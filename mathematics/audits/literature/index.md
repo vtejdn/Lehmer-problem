@@ -14,6 +14,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [AD22](AD22/readme.md) | [Power fields](AD22/Yin_U001.md#power-field) and [Galois closures of lacunary roots](AD22/Yin_U001.md#lacunary) |
 | [AD99](AD99/readme.md) | [Yin_U001](AD99/Yin_U001.md) |
 | [ADZ14](ADZ14/readme.md) | [Yin_U001](ADZ14/Yin_U001.md) |
+| [AF14](AF14/readme.md#positive-roots) | Positive roots counted with multiplicity in the boundary period bound. |
 | [AJL16](AJL16/readme.md) | [Yin_U001](AJL16/Yin_U001.md) |
 | [AJL17](AJL17/readme.md) | [Yin_U001](AJL17/Yin_U001.md) |
 | [AKNR18](AKNR18/readme.md) | [Univariate root localization and geometric tail bounds](AKNR18/Yin_U001.md#tail) |

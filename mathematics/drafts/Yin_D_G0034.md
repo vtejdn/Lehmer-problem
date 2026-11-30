@@ -28,6 +28,8 @@ For two shrinking Salem records, [all earlier powers in the allowed window](../c
 The much deeper congruence to \(2/B\) requires [large multiplicative order](../claims/Yin_C_G0901_v210.md#order) at its actual precision.
 The two units then [generate the same local field](../claims/Yin_C_G0901_v212.md#records) whenever their joint absolute local degree exceeds a fixed power of the logarithm of the later degree.
 At large local degree the [factor incidences are disjoint directed paths](../claims/Yin_C_G0901_v214.md#matching), and places nonsplit over both individual trace fields have negligible mass.
+Counting ordered pairs inside each residue ball [charges all nonunique incidences to the two global discriminants](../claims/Yin_C_G0901_v216.md#balls).
+If \(d\le D^C\) and a fixed prime set carries positive mass, a positive mass occurs on unique pairs at depth proportional to \(n\), even at small absolute local degree.
 
 <a id="trace"></a>
 ## Completing the second residue period on the one-denominator controls
@@ -56,7 +58,8 @@ At the neighboring period \(A=N-2u\), a [full-degree word of exact order \(A\)](
 The two possible words on the same row have opposite return behavior at \(A\) and \(N\).
 At a separate [family of periods](../claims/Yin_C_G0901_v211.md#subfields), two proper subfields supply the final \(O(\log d)\) degrees without introducing a power of three into the order.
 On another [one-denominator family](../claims/Yin_C_G0901_v213.md#periods), both full-degree words now have the prescribed difference of orders at the exact pole.
-At least one dyadic factor there has bounded degree, leaving synchronization under the original large-degree requirement open.
+One can now [make the smallest local degrees grow at both two and three](../claims/Yin_C_G0901_v215.md#statement) while retaining both exact periods and the real pin.
+These modified rows allow one denominator prime and leave the original prescribed times open.
 
 <a id="dynamics"></a>
 ## Central directions, finite memory and periodic orbit resolution
@@ -117,6 +120,8 @@ For complete irreducible record closures the [reciprocal resultant and weighted 
 Thus the sublinear-width obstruction to returns cannot occur on this class of records.
 At width \(d/2-1\), the [prime-avoidance examples](../claims/Yin_C_G0904_v10.md#salem) show why fixed height and decreasing Salem measure give insufficient information about a prescribed prime list.
 For a sparse reduction the [binomial extraction test](../claims/Yin_C_G0904_v10.md#cosets) also measures how much of the returning factor survives capping.
+Allowing a choice of profile, [one additional boundary period](../claims/Yin_C_G0904_v11.md#doubling) incorporates any return with at most twice the optimal support.
+At degree eight the full return modulo two at time seventeen [requires ten terms](../claims/Yin_C_G0904_v11.md#degree-eight), although five terms give the unconstrained optimum.
 Strict minimality also requires every shorter closure \(X^jQ\pm Q^*\), \(1\le j<n\), of positive logarithmic measure to have larger measure than the record.
 On the positive Salem branch there is a [sign and crossing test](../claims/Yin_C_G0904_v8.md#shorter) for a competing closure.
 In a [degree-twenty example](../claims/Yin_C_G0904_v8.md#example), shortening \(j=15\) to \(j=12\) and taking the minus sign gives precisely Lehmer's polynomial times cyclotomic factors.
@@ -277,5 +282,9 @@ When \((x-1)P\) has four terms the [open volume is bounded absolutely](../claims
 For [many disjoint twists](../claims/Yin_C_G0883_v12.md#rotation), the open volume is linear in the support even for dense polynomials of unbounded degree.
 At two the same construction returns at least half the closed degree in linear time.
 The [period search](../claims/Yin_C_G0883_v13.md#search) finds the minimal admissible support for any given record and proves optimality of the five-term open multiple of \(L(-X)\).
-For a shrinking record sequence, existence of a saving in support and linear volume control for those multiples remain open.
+At each required zero in the first half, the [multiplicity of that boundary period](../claims/Yin_C_G0883_v15.md#prefix) is determined by the preceding coefficients and periods.
+Over any fixed coefficient alphabet, only \(\exp(o(d))\) reciprocal polynomials of degree \(d\) can pass a sublinear budget.
+A [sequence using intersecting twists](../claims/Yin_C_G0883_v14.md#statement) has full closed support, sublinear open support, linear open volume in that support, and negligible linear-time returns at every prime of a prescribed finite set.
+Its measure exceeds two.
+Finding a comparably short twist word for a dense strict record requires exploiting the record coefficients.
 A lift can have arbitrarily large volume with every homology group in the original tower fixed.

@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R562 v1318](Yin_R_G0562_v1318.md#finding) checks the first-half search, the period covering bound and the count over a fixed coefficient alphabet.
+- [R562 v1317](Yin_R_G0562_v1317.md#finding) checks the total discriminant cost of nonunique matches and the linear-depth conclusion on adjacent Salem records.
+- [R562 v1316](Yin_R_G0562_v1316.md#finding) checks the two exact residue periods with growing minimum factor degrees at two and three.
+- [R562 v1315](Yin_R_G0562_v1315.md#finding) checks the intersecting twists, open volume, dense capped polynomial and simultaneous avoidance of a fixed prime set.
+- [R562 v1314](Yin_R_G0562_v1314.md#finding) checks the cost of prescribing a modular binomial and the sharp constrained minimum on the degree-eight record.
 - [R562 v1313](Yin_R_G0562_v1313.md#finding) checks the synchronized exact periods, pole and retained binary factor in the one-denominator models.
 - [R562 v1312](Yin_R_G0562_v1312.md#finding) checks the grading of deep factor incidences and the negligible mass of places nonsplit over both individual trace fields.
 - [R562 v1311](Yin_R_G0562_v1311.md#finding) checks the finite boundary-period bounds and exact support minima at degrees eight and ten.
