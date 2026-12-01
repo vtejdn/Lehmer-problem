@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R562 v1401](Yin_R_G0562_v1401.md#finding) checks why local uniqueness removes the doubled-exponent exception in the full rational norm comparison.
+- [R562 v1400](Yin_R_G0562_v1400.md#finding) checks the marked conjugate count, the capped mass and the full rational norm comparison for non-Salem record pairs.
+- [R562 v1399](Yin_R_G0562_v1399.md#finding) checks the largest-depth comparison across exponents for original polynomials with one real exterior root or a nonreal exterior pair.
+- [R562 v1398](Yin_R_G0562_v1398.md#finding) checks the clipped trace discriminant, the lower count next to the short endpoint and the signed long derivative.
+- [R562 v1397](Yin_R_G0562_v1397.md#finding) checks the compatible-label argument for full prime valuations and the unramified and ramified Salem examples.
+- [R562 v1396](Yin_R_G0562_v1396.md#finding) checks the moving trace intervals, sharp denominator and angular discrepancy for a prescribed sublinear prefix.
+- [R562 v1395](Yin_R_G0562_v1395.md#finding) checks the attainable linear prefix and the exact largest denominator on the signed endpoint branch.
+- [R562 v1394](Yin_R_G0562_v1394.md#finding) checks rational prime overlap across the exponent window on complex-conjugation primes for adjacent Salem records.
+- [R562 v1393](Yin_R_G0562_v1393.md#finding) checks the single resultant, pole derivatives and the degree-ten Salem example with two intermediate failures.
 - [R562 v1392](Yin_R_G0562_v1392.md#finding) checks the Salem controls with exact endpoint data, initial integer coefficients and nearly uniform reconstructed short angles.
 - [R562 v1391](Yin_R_G0562_v1391.md#finding) checks the matching logarithmic bounds for the prefix length in the narrow trace window.
 - [R562 v1390](Yin_R_G0562_v1390.md#finding) checks the simultaneous adjustment of the pole norm and a growing prefix of integral Taylor coefficients.

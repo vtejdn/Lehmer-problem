@@ -16,6 +16,10 @@ The [original record pair products](../claims/Yin_C_G0901_v262.md#sum) restrict 
 The translate may still have many matches between different residues of the two coordinates at one prime.
 The [estimate for repeated coordinate matches](../claims/Yin_C_G0901_v267.md#matching) counts actual embeddings even at positive depths less than one.
 At large degree jumps its bound for the capped contribution can tend to zero in ranges where the ordinary discriminant bound alone allows positive mass.
+For Salem pairs at primes of complex-conjugation type, [at most two window exponents](../claims/Yin_C_G0901_v280.md#critical) can use one critical prime, and only one of them can exceed the explicit depth bound.
+At the prescribed exponent an upper bound on this remaining depth is still needed.
+Some [additional decomposition groups](../claims/Yin_C_G0901_v283.md#example) have only one compatible fixed inverse-pair edge; the unramified prime \(2503\) realizes this case for two actual Salem units.
+For two nonreal exterior pairs with \(y=x^{\lambda+o(1)}\) and \(1\le\lambda<2\), [local uniqueness](../claims/Yin_C_G0901_v287.md#comparison) makes the full rational norms at distinct exponents nearly coprime on primes of complex-conjugation type, including doubled exponents.
 When the two orientations of an earlier inverse pair both match, [the late products near four](../claims/Yin_C_G0901_v271.md#pairs) give an additional cost even for a one-to-one matching.
 For several exterior factors the [relative permutation of labels inside one active block](../claims/Yin_C_G0901_v268.md#relative) supplies a conditional residue estimate directly in the actual orbit.
 The [estimate for partial residue support of an arbitrary unit](../claims/Yin_C_G0901_v264.md#statement) also applies to the noncyclotomic source itself without assuming record minimality.
@@ -78,7 +82,10 @@ For an actual small Salem source, the [long power determines the original graph 
 The [all-height norm equation](../claims/Yin_C_G0901_v270.md#statement) and [full integrality test](../claims/Yin_C_G0901_v273.md#test) turn the reverse search into a question about a single proposed long Salem minimum.
 Already at height two a [sextic Salem polynomial](../claims/Yin_C_G0901_v273.md#example) passes the exact norm test and fails the required endpoint divisibility.
 At height forty the [explicit degree-192 minimum](../computations/programs/Yin_J_G0185/long_norm_salem_control.md#census) gives a finite-precision version at the same prime.
-On the [angularly distributed examples](../claims/Yin_C_G0901_v278.md#statement), the inverse coordinate has the expected real signature and neutral angular distribution, yet its minimum has a nonintegral coefficient.
+For [any prescribed sublinear number of coefficients](../claims/Yin_C_G0901_v282.md#statement), the inverse coordinate can have the expected real signature and limiting neutral angular distribution while its next coefficient fails.
+A [degree-ten example](../claims/Yin_C_G0901_v279.md#example) misses just the two middle tests, and the same pole derivative detects both denominators.
+At a genuine pole, [the discriminant of the short trace](../claims/Yin_C_G0901_v284.md#statement) forces at least order \(\sqrt{D\log D}\) neutral reciprocal traces above a constant times \(D/\log D\).
+On the signed branch their contribution gives a lower bound for the actual long endpoint derivative.
 When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
 At height two the [remaining unit exponents](../claims/Yin_C_G0901_v242.md#lattice) and the [five-adic condition on the long exponent](../claims/Yin_C_G0901_v241.md#two) refer to the same prospective trace polynomial.
