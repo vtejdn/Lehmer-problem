@@ -61,6 +61,10 @@ An [unbounded-height choice](../claims/Yin_C_G0901_v223.md#degrees) passes the t
 The [exact endpoint ideal and cubic pole calculation](../claims/Yin_C_G0901_v233.md#pole) exclude primitive short exponent three at every \(q\ge2\) and both long-exponent parities.
 The [extension to nonprimitive cube roots](../claims/Yin_C_G0901_v230.md#transfer) removes every multiple of three on heights \(q\equiv8\bmod12,\ q\ge1000\).
 At primitive \(u=s\) an odd prime, the [pole ideals](../claims/Yin_C_G0901_v235.md#ideals) and the [unit residues modulo the conductor](../claims/Yin_C_G0901_v236.md#units) give a degree-independent restriction on candidates.
+At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
+At height two the [remaining unit exponents](../claims/Yin_C_G0901_v242.md#lattice) and the [five-adic condition on the long exponent](../claims/Yin_C_G0901_v241.md#two) refer to the same prospective trace polynomial.
+Their [combined endpoint test](../claims/Yin_C_G0901_v243.md#statement) leaves \(v=1\bmod50\) and prescribes the five-adic unit class of the integer \((v-1)/(2P(-2))\).
+To test a surviving unit at further places, evaluate the graph polynomial at primitive sixth, fourth and third roots of unity and compare its divisibility by \(P(1),P(0),P(-1)\), respectively, for the same \(v\) and trace degree.
 
 ### Prime divisors of the required order on the original degree progression
 
@@ -206,7 +210,7 @@ In that case \(V/((1+Y)U)\) is invariant under \(Y\mapsto1/Y\) and hence belongs
 The simplest tests left by this calculation have \(U=1,\ V=c(1+Y)\).
 An actual descent still requires a lower degree and a total measure in \((1,M(P)]\).
 The [two-part average example](../claims/Yin_C_G0904_v12.md#average) illustrates the need to verify positivity of the logarithmic measure for the proposed factor.
-For positive Salem records of degree at least ten, the [strict-alternation exclusion](../claims/Yin_C_G0904_v15.md#exclusion) directs this test to the first pair of consecutive traces of the same sign in order of increasing absolute value.
+For positive Salem records of degree at least ten, [at least one consecutive same-sign pair](../claims/Yin_C_G0904_v16.md#insertion) lies within a single absolute-value interval cut out by zero, one and two.
 The location of the roots of both parts after that pair still has to be established before applying a sign test or estimating the full measure.
 
 <a id="geometry"></a>

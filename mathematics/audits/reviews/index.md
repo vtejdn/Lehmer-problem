@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R562 v1353](Yin_R_G0562_v1353.md#finding) checks the global unit residues, the selected five-adic trace root and the signed endpoint divisor at height two.
+- [R562 v1352](Yin_R_G0562_v1352.md#finding) checks the certified ramified quintic units, their exact generator lattice, the complementary denominator and the excluded half-plane.
+- [R562 v1351](Yin_R_G0562_v1351.md#finding) checks the genuine five-adic trace root, normalized graph equation, critical exponent classes and their densities.
+- [R562 v1350](Yin_R_G0562_v1350.md#finding) checks the comparison of Salem trace orders, the small norm factor and the capped mass bound at moving primes.
+- [R562 v1349](Yin_R_G0562_v1349.md#finding) checks the simultaneous residues at the complementary and linear primes and the finite exclusion for quintic heights three through thirty.
+- [R562 v1348](Yin_R_G0562_v1348.md#finding) checks the finite quintic signature and degree bounds and the necessary asymptotic rates for two units.
+- [R562 v1347](Yin_R_G0562_v1347.md#finding) checks the signed trace defect inside one interval, the inertia count and all reciprocal combinations for the degree-ten example.
 - [R562 v1346](Yin_R_G0562_v1346.md#finding) checks the infinite family with a scalar root over every full modulus and a nonprincipal ideal for every candidate.
 - [R562 v1345](Yin_R_G0562_v1345.md#finding) checks the everywhere unramified character of the quintic field, its Jacobi symbol and the first Pell family of excluded heights.
 - [R562 v1344](Yin_R_G0562_v1344.md#finding) checks the finite quintic ideal census, both class orders at the ternary height and the obstruction at the degree-four prime above two.
