@@ -28,9 +28,10 @@ For example, if each source has two exterior roots the cost still tends to zero 
 In these ranges [almost the entire norm](../claims/Yin_C_G0901_v217.md#depth) lies at places of relative degree one over both coordinate fields, even when neither measure is Salem.
 The [order at the full precision of the translate](../claims/Yin_C_G0901_v219.md#statement) now tends to infinity outside a set of places of vanishing total norm mass, over all rational primes and without a Salem assumption.
 With a fixed common exception count \(r\) and comparable source degrees, [orders through \(x^{(r+1)/2-\varepsilon}\)](../claims/Yin_C_G0901_v219.md#unique) carry vanishing mass for each fixed \(0<\varepsilon<(r+1)/2\).
-Next distinguish growth already visible in the residue field from growth supplied by principal units at higher precision.
-The latter can occur at fixed primes, whereas varying primes of large residue order can contribute even at depth one.
-Any contradiction must control their total contribution or derive a further restriction from the strict record condition.
+The [principal-unit estimate](../claims/Yin_C_G0901_v220.md#residue) forces a large gain in depth over the first lift if small residue orders are to carry positive mass.
+At bounded depth relative to the earlier field, [short relations in the residue group](../claims/Yin_C_G0901_v220.md#relations) also account for vanishing mass.
+Test whether strict minimality forces a lower-degree competitor when almost the whole norm is supported on shallow, moving primes admitting no such relation.
+A comparison of norms between consecutive rows must also accommodate the [near-coprimality of the ideal divisors](../claims/Yin_C_G0901_v200.md#across-records).
 For more unequal exception counts and larger degree jumps, the ratios of the two measure-field degrees in the [height terms](../claims/Yin_C_G0901_v217.md#statement) remain a separate cost.
 
 It remains to bound the depths attained by the unique pairs.
@@ -51,7 +52,12 @@ A sequence with unbounded \(q\) would settle the zero-gap direction.
 
 First apply the [rank-two trace test modulo \(2q+1\)](../claims/Yin_C_G0901_v218.md#trace) at the original degree and exponents.
 It excludes every half-degree for [\(\nu\equiv34\bmod48\)](../claims/Yin_C_G0901_v218.md#heights) and every prescribed half-degree for [\(\nu\equiv70\bmod330\)](../claims/Yin_C_G0901_v218.md#degree-progression) in this binary short-exponent family.
-On the surviving rows use the [orbit-degree congruence](../claims/Yin_C_G0901_v205.md#degrees) where its divisor and central-range hypotheses hold.
+For unbounded heights the [order-of-four obstruction](../claims/Yin_C_G0901_v221.md#heights) requires every sufficiently late surviving coefficient sum \(2q+1\) to be composite.
+At \(h=1\) first seek an unbounded family of heights satisfying the [exact arithmetic criterion](../claims/Yin_C_G0901_v221.md#half-degree), using its [factorization-free form](../computations/programs/Yin_J_G0185/rank_two_rows.md#without-factorization).
+The [bounded census](../computations/programs/Yin_J_G0185/rank_two_rows.md#census) finds none for even \(\nu\le256\).
+Existence at unbounded height remains open.
+At \(q=8,h=2\) the [actual nearest degrees](../claims/Yin_C_G0901_v221.md#passing) pass the coefficient-sum test.
+They give a fixed-height test case for the second period, where the [orbit-degree congruence](../claims/Yin_C_G0901_v205.md#degrees) applies when its divisor and central-range hypotheses hold.
 Failure of that test excludes only the specified substitution class.
 A zero in the [exact count of full-degree words](../claims/Yin_C_G0901_v203.md#count) excludes the prescribed second period on that row.
 A positive count warrants testing characteristic-zero divisibility on the same row.
@@ -64,6 +70,9 @@ Further precision on those models has lower priority until it supplies an integr
 On a strict record polynomial \(P\) of degree \(d\), a [modular return](../claims/Yin_C_G0904_v2.md#return-ranks) of degree \(\deg\gcd(P\bmod p,X^j-1)\ge\eta d\) at \(j\le Cd\) gives \(\log M(P)\ge C^{-1}\exp(-(1+\log 2)/\eta)\).
 The proof obligation is to force such a return with uniform \(C,\eta>0\) on any hypothetical shrinking record sequence.
 Reopen this proof direction when the absence of a return suggests a lower-degree competitor \(Q\) for which one can test \(1<M(Q)\le M(P)\), including every exterior root.
+The [signed shifts of the odd coefficients](../claims/Yin_C_G0904_v12.md#folds) cannot produce such a factor below the plastic number.
+Even the [average for the two separate parts](../claims/Yin_C_G0904_v12.md#average) can fall below the original measure through a zero logarithmic measure.
+For other fixed linear combinations, test the [reciprocity condition](../drafts/Yin_D_G0034.md#reciprocal-filters) before comparing measures.
 For a positive Salem polynomial given by a complete separated closure, the [shorter-closure test](../claims/Yin_C_G0904_v8.md#shorter) supplies a concrete first comparison with a count of all exterior roots.
 A successful descent for that representation would still leave its coverage of general strict records to prove.
 
@@ -3094,7 +3103,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Separate residue-field orders from growth in the principal units at primes carrying the translate norm. Test integral factors on original trace rows surviving the rank-two congruence. |
+| priority | Seek a strict-record restriction on shallow moving primes with no short residue relation, and an unbounded family of trace heights passing the coefficient-sum test. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

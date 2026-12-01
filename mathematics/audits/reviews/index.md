@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R562 v1325](Yin_R_G0562_v1325.md#finding) checks the finite coefficient-sum census, the projection of the half-degree progression, and the factorization-free calculation at short exponent two.
+- [R562 v1324](Yin_R_G0562_v1324.md#signed-shifts-and-measures) checks the obstruction for signed shifts of the odd coefficients and the small average on the explicit Salem family.
+- [R562 v1323](Yin_R_G0562_v1323.md#finding) checks the coefficient-sum obstruction, the full degree-progression criterion and the original passing degrees at height eight.
+- [R562 v1322](Yin_R_G0562_v1322.md#finding) checks the residue-order and ramification estimates and the joint subgroup bound at shallow places.
 - [R562 v1321](Yin_R_G0562_v1321.md#full-depth-orders) checks both estimates for the mass of places of small order modulo the full prime power dividing an adjacent-record translate.
 - [R562 v1320](Yin_R_G0562_v1320.md#finding) checks the trace test over the full coefficient sum and both height progressions with their respective degree conditions.
 - [R562 v1319](Yin_R_G0562_v1319.md#finding) checks the discriminant bounds for general adjacent records with few exceptional coordinates and the resulting local matches.

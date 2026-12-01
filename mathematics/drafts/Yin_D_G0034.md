@@ -33,7 +33,9 @@ If \(d\le D^C\) and a fixed prime set carries positive mass, a positive mass occ
 
 On [general records with few exceptional coordinates](../claims/Yin_C_G0901_v217.md#ranges), the two discriminants can still charge only \(o(1)\) of the norm to nonunique matches.
 Across arbitrary shrinking adjacent records, [short multiplicative orders](../claims/Yin_C_G0901_v219.md#overlap) of the earlier powered measure modulo the entire prime power dividing the translate account for vanishing mass up to a growing threshold.
-The remaining problem is to locate the order within the residue group and the higher principal-unit quotients, retaining the contributions from varying rational primes.
+The [principal-unit estimate](../claims/Yin_C_G0901_v220.md#residue) now bounds the mass where both the residue order and the depth relative to the first lift are small.
+At bounded depth relative to the earlier field, [products of the two residues](../claims/Yin_C_G0901_v220.md#relations) avoid every nontrivial relation in a growing rectangle outside a set of vanishing mass.
+This leaves in particular shallow varying primes with large residue groups.
 
 One test uses simultaneous relations in the common residue ring of \(Y=A^a\) and \(B\) at the full power of a prime ideal \(Q\) dividing \(2-YB\).
 There \(Y^iB^j=1\) implies \(2^jY^{i-j}=1\).
@@ -43,7 +45,7 @@ There are \(O(L^2)\) factors, each of absolute logarithmic height \(O(L)\) since
 The normalized log norm of the product is therefore \(O(L^3)\).
 The [relative-conjugate gcd inequality](../claims/Yin_C_G0901_v219.md#overlap) bounds the total mass of places admitting any of these relations by \(O(\sqrt{UL^3})\), since clearing powers of two preserves the valuation above every odd prime.
 Taking \(L=o(U^{-1/3})\) leaves almost all the mass on places with no such relation.
-The next question is how much of this two-generator separation can survive reduction from the full prime power to its residue field.
+To bound the surviving shallow contribution, a new input must control the primes where the indicated products really are distinct.
 
 <a id="trace"></a>
 ## Completing the second residue period on the one-denominator controls
@@ -65,6 +67,22 @@ The additional restriction would require \(11\mid q+3=3^\nu+2\), or \(\nu\equiv2
 This argument concerns the prescribed degree progression, including its congruences at primes away from \(pq\).
 The next question is whether the test is compatible with an unbounded family of heights when the prime divisors of \(2q+1\) vary.
 Every fixed finite list of primes away from \(3\) can be avoided in \(2q+1\) by choosing even \(\nu\) divisible by all their orders of \(3\) at the odd primes in the list.
+The [degree-progression criterion](../claims/Yin_C_G0901_v221.md#half-degree) now answers compatibility for each individual height when \(u=2\).
+Among the [tested even exponents](../computations/programs/Yin_J_G0185/rank_two_rows.md#census) through 256 none passes at \(u=2\).
+For all binary short exponents the [order-of-four obstruction](../claims/Yin_C_G0901_v221.md#heights) applies whenever \(\operatorname{ord}_{2q+1}(4)\mid q\), including prime coefficient sums.
+The same calculation with \(t_0=-7/4\) applies whenever \(\operatorname{ord}_{2q+1}(4)\mid pq\), since binomial expansion of the second endpoint condition modulo \(p^2\) gives \(D\equiv2\bmod p\) as well.
+At the one passing height \(q=8\) in the all-exponent run through \(\nu=36\), the actual nearest degrees pass the coefficient-sum test.
+Their prescribed full second period is still open.
+
+The criterion at \(h=1\) also constrains repeated prime divisors of \(L=2q+1\).
+In that case \(m=\operatorname{ord}_L(2)\) has all its prime divisors in \(3(q+3)\).
+The integer \(L\) is prime to three, its common divisors with \(q+3\) divide five, and \(5\nmid L\) for even \(\nu\).
+Hence \(L\) is coprime to \(3(q+3)\).
+Thus for each \(\ell^a\parallel L\), the order of two modulo \(\ell^a\) is prime to \(\ell\).
+The kernel of reduction to \((\mathbb Z/\ell\mathbb Z)^\times\) is an \(\ell\)-group, so \(2^{\ell-1}\equiv1\bmod\ell^a\) is necessary.
+For example \(3^6\equiv1-7\bmod49\) and \(3^4\equiv32\bmod49\) give \(49\mid L\) whenever \(\nu\equiv16\bmod42\).
+The test at seven forces \(h=1\), but \(2^6\not\equiv1\bmod49\).
+For this progression the obstruction detects the square of a single prime in the coefficient sum.
 
 [The rowwise criterion and pole correction](../claims/Yin_C_G0901_v198.md#trace) specify the coefficient at offset \(J+1\) and reduce exact order \(N=A+2u\) to polynomial division over \(\mathbb Z/(q+1)\mathbb Z\).
 The even-side substitution \(V(Z^t)\) fails this test at every prime of \(q+1\).
@@ -161,6 +179,21 @@ Along a [decreasing Salem sequence](../claims/Yin_C_G0904_v3.md#salem) even the 
 The [fibers of a fixed hyperbolic exterior](../claims/Yin_C_G0904_v4.md#braid) have the same uniform obstruction by a different calculation, which counts repeated roots as well.
 On the Salem branch, the [subfield estimate](../claims/Yin_C_G0904_v2.md#salem-subfields) requires consideration of vectors whose relative norms generate the whole trace field.
 The [short-time Salem examples](../claims/Yin_C_G0904_v1.md#salem) and the [initial Gaussian behavior](../claims/Yin_C_G0904_v1.md#heat) constrain attempts to use shorter intervals.
+
+<a id="reciprocal-filters"></a>
+### Which combinations of the even and odd coefficients can give a smaller record?
+
+For \(P(X)=A(X^2)+XB(X^2)\) as in the [signed-shift obstruction](../claims/Yin_C_G0904_v12.md#folds), the parts are coprime and satisfy \(A(Y)=Y^g A(1/Y)\), \(B(Y)=Y^{g-1}B(1/Y)\).
+Consider \(Q=U A+V B\) with fixed integer Laurent polynomials \(U,V\) and \(U\ne0\).
+At a nonzero common root \(y\) of \(Q\) and its reciprocal, the vector \((A(y),B(y))\ne(0,0)\) satisfies the two homogeneous equations obtained from \(Q(Y)\) and \(Y^gQ(1/Y)\).
+Consequently every noncyclotomic reciprocal irreducible factor of \(Q\) divides \(Y U(Y)V(1/Y)-V(Y)U(1/Y)\) if that determinant is nonzero.
+For a fixed finite collection of pairs with nonzero determinants, the positive measures of all such factors are therefore bounded away from one.
+The other irreducible factors of positive measure have the Smyth bound or leading coefficient of absolute value at least two.
+This leaves the determinant-zero case for a fixed choice seeking a positive competitor on records approaching one.
+In that case \(V/((1+Y)U)\) is invariant under \(Y\mapsto1/Y\) and hence belongs to \(\mathbb Q(Y+Y^{-1})\), the fixed field of this involution.
+The simplest tests left by this calculation have \(U=1,\ V=c(1+Y)\).
+An actual descent still requires a lower degree and a total measure in \((1,M(P)]\).
+The [two-part average example](../claims/Yin_C_G0904_v12.md#average) illustrates the need to verify positivity of the logarithmic measure for the proposed factor.
 
 <a id="geometry"></a>
 ## A second short element in the same arithmetic space
