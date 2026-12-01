@@ -6,6 +6,7 @@ author: Yin
 
 For the first nonunit pole the [all-height census](dense_trace_census.md#census) excludes all grids through trace degree forty and gives additional fixed-height ranges.
 On the original binary short-exponent rows, the [coefficient-sum calculation](rank_two_rows.md#census) tests every half-degree class for even height exponents through 36, and through 256 when the short exponent is two.
+At primitive short exponent five, the [certified ideal class computation](quintic_ideal_classes.md#census) excludes four small heights by their ordinary classes and \(q=3^8-1\) by a ray class of order \(45\).
 
 The coefficients \(2,3\) give a nonmonic parent with a degree-six Salem factor. [Exact witness and finite search](witnesses.md#witness)
 The [catalogue test](catalogue.md#catalogue) treats the 72 retained Salem numbers, including a degree-eight witness at \(q=1\), and also examines [parents with short exponent one](catalogue.md#short-one).
