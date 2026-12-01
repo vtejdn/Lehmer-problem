@@ -1,5 +1,8 @@
 # Reviews Index
 
+- [R562 v1380](Yin_R_G0562_v1380.md#finding) checks the excess count for adjacent Salem matches and the cost of repeated earlier residues.
+- [R562 v1379](Yin_R_G0562_v1379.md#finding) checks recovery of a genuine Salem pole from the long power and the simultaneous bounds for the original exponents.
+- [R562 v1378](Yin_R_G0562_v1378.md#finding) checks the simultaneous residue-mass bound on arbitrary units and its weighted consequences for low residue degrees.
 - [R562 v1377](Yin_R_G0562_v1377.md#finding) checks the integer product of transversal discriminants and the lower bound for partial residue support on every nontorsion unit.
 - [R562 v1376](Yin_R_G0562_v1376.md#finding) checks the two torsion compressions and the counting of distinct pair products within a pair of residues.
 - [R562 v1375](Yin_R_G0562_v1375.md#finding) checks the simultaneous discriminant budget for the original conjugates of strict degree records at all primes.
