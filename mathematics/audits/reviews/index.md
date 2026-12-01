@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R562 v1409](Yin_R_G0562_v1409.md#finding) checks the global ramification bound, large residue orders and rational prime separation for the nearby primitive shifts.
+- [R562 v1408](Yin_R_G0562_v1408.md#finding) checks the joint Frobenius criterion at 1879 and the exclusions at each depth in the delayed Salem family.
+- [R562 v1407](Yin_R_G0562_v1407.md#finding) checks the good-prime source factorizations and their fixed-row natural density bound.
+- [R562 v1406](Yin_R_G0562_v1406.md#finding) checks the primitive power norms at every shift, the coefficient-prime loss and the disjoint ideal divisors.
+- [R562 v1405](Yin_R_G0562_v1405.md#finding) checks rationality of the reference pair and the common local field of the retained mixed matches.
+- [R562 v1404](Yin_R_G0562_v1404.md#finding) checks every prescribed depth in the degree-one construction with bounded measures and a nonreal exterior pair.
+- [R562 v1403](Yin_R_G0562_v1403.md#finding) checks concentration of the full prime depths on at most four actual embeddings throughout the window.
+- [R562 v1402](Yin_R_G0562_v1402.md#finding) checks the critical phase, the integer trace deviations and the original graph cofactor at the endpoint.
 - [R562 v1401](Yin_R_G0562_v1401.md#finding) checks why local uniqueness removes the doubled-exponent exception in the full rational norm comparison.
 - [R562 v1400](Yin_R_G0562_v1400.md#finding) checks the marked conjugate count, the capped mass and the full rational norm comparison for non-Salem record pairs.
 - [R562 v1399](Yin_R_G0562_v1399.md#finding) checks the largest-depth comparison across exponents for original polynomials with one real exterior root or a nonreal exterior pair.
