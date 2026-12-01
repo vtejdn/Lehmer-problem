@@ -64,6 +64,8 @@ At primitive \(u=s\) an odd prime, the [pole ideals](../claims/Yin_C_G0901_v235.
 For composite \(u\) the [cyclotomic allocation at every prime](../claims/Yin_C_G0901_v246.md#allocation) separates repeated eigenvalues from distinct inverse pairs.
 For the latter, compare the [normalized derivative data](../claims/Yin_C_G0901_v248.md#statement) across the marked cyclotomic residues before accepting a proposed common long exponent.
 The [whole cyclotomic congruence](../claims/Yin_C_G0901_v250.md#derivative) gives the admissible derivative class at each such conductor.
+The [integral interpolation kernel](../claims/Yin_C_G0901_v253.md#kernel) now allows exact choices of the signed remainders and a fixed radical generator.
+For a true construction the remaining task is to place all roots of a member of that fiber; [large pencil parameters](../claims/Yin_C_G0901_v254.md#escape) may preserve an arbitrarily high proportion of neutral roots while producing one unbounded exterior conjugate.
 When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
 At height two the [remaining unit exponents](../claims/Yin_C_G0901_v242.md#lattice) and the [five-adic condition on the long exponent](../claims/Yin_C_G0901_v241.md#two) refer to the same prospective trace polynomial.
