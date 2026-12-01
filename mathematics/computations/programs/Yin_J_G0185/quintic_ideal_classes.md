@@ -51,11 +51,12 @@ At \(q=6560\) the program also checks that the prime of degree four above two di
 <a id="reproduction"></a>
 ## Reproducing the census
 
-Run the following command at the repository root with PARI/GP on the executable path.
+Run the following PowerShell command at the repository root with the PARI/GP executable on the search path.
+On Unix the executable name is `gp`.
 The program was run with the standalone Windows build of GP 2.17.4 and writes its results to standard output. [Official distribution](https://pari.math.u-bordeaux.fr/pub/pari/windows/)
 
 ~~~powershell
-gp -fq -s 256M mathematics/computations/programs/Yin_J_G0185/quintic_ideal_classes.gp
+gp.exe -fq -s 256M mathematics/computations/programs/Yin_J_G0185/quintic_ideal_classes.gp
 ~~~
 
 The program enumerates every scalar residue and computes the field from the monic polynomial \(x^5-q((x+1)^5-x^5)\).

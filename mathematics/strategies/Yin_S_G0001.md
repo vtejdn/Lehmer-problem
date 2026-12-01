@@ -71,8 +71,11 @@ For a principal candidate in \(R\), its [orbit under the residues of \(R^\times\
 In the quintic field with maximal order \(\mathcal O\), a true generator is positive at the real place and congruent to one modulo \(V\mathcal O\), so the [class of \(I_\lambda\mathcal O\) in the corresponding ray class group](../computations/programs/Yin_J_G0185/quintic_ideal_classes.md#ray) must vanish.
 The [quintic calculations](../computations/programs/Yin_J_G0185/quintic_ideal_classes.md#census) exclude both candidates by their ordinary ideal classes in \(\mathcal O\) at \(q=9,14,20,27\).
 At \(q=6560=3^8-1\) both ordinary classes vanish and both positive ray classes have order \(45\).
-Seek a uniform restriction on these ray classes and on the unit image in the conductor quotient as \(q\) varies, first with \(s=5\) and then for other odd primes.
-To obtain an exclusion, the same height must lose every candidate \(\lambda\).
+The [quadratic character from \(4a+5\)](../claims/Yin_C_G0901_v237.md#character) gives an ordinary class obstruction when its norm is a square with the stated coprimality conditions.
+The [character from \(16a+17\)](../claims/Yin_C_G0901_v238.md#statement) excludes every candidate on an infinite sequence of heights at which the full scalar equation has a solution.
+This proves that scalar solubility can persist at arbitrarily large heights even when the ordinary ideal class eliminates the entire height.
+For further work at five, test the actual unit residues and the pole sign conditions on the five small heights that pass both class tests, and seek an obstruction at even ternary heights beyond \(6560\).
+For a bound over all heights, determine which heights escape the character conditions and whether their remaining candidates can have the required generators.
 For a surviving ray class, one must still find a generator of the required polynomial form, with the exact pole and prescribed real signature.
 At five, [balancing by powers of the natural unit alone](../claims/Yin_C_G0901_v234.md#balance) has a positive limiting cost on true solutions as \(q\to\infty\).
 The uniform test must account for the other units of the order.

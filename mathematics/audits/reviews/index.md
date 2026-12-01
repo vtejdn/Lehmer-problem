@@ -1,5 +1,7 @@
 # Reviews Index
 
+- [R562 v1346](Yin_R_G0562_v1346.md#finding) checks the infinite family with a scalar root over every full modulus and a nonprincipal ideal for every candidate.
+- [R562 v1345](Yin_R_G0562_v1345.md#finding) checks the everywhere unramified character of the quintic field, its Jacobi symbol and the first Pell family of excluded heights.
 - [R562 v1344](Yin_R_G0562_v1344.md#finding) checks the finite quintic ideal census, both class orders at the ternary height and the obstruction at the degree-four prime above two.
 - [R562 v1343](Yin_R_G0562_v1343.md#finding) checks the conductor of the trace order and the exact denominator of the complementary pole factor.
 - [R562 v1342](Yin_R_G0562_v1342.md#finding) checks the degree-independent principal ideal candidates and their complementary factorization at five.
