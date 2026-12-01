@@ -61,6 +61,10 @@ An [unbounded-height choice](../claims/Yin_C_G0901_v223.md#degrees) passes the t
 The [exact endpoint ideal and cubic pole calculation](../claims/Yin_C_G0901_v233.md#pole) exclude primitive short exponent three at every \(q\ge2\) and both long-exponent parities.
 The [extension to nonprimitive cube roots](../claims/Yin_C_G0901_v230.md#transfer) removes every multiple of three on heights \(q\equiv8\bmod12,\ q\ge1000\).
 At primitive \(u=s\) an odd prime, the [pole ideals](../claims/Yin_C_G0901_v235.md#ideals) and the [unit residues modulo the conductor](../claims/Yin_C_G0901_v236.md#units) give a degree-independent restriction on candidates.
+For composite \(u\) the [cyclotomic allocation at every prime](../claims/Yin_C_G0901_v246.md#allocation) separates repeated eigenvalues from distinct inverse pairs.
+For the latter, compare the [normalized derivative data](../claims/Yin_C_G0901_v248.md#statement) across the marked cyclotomic residues before accepting a proposed common long exponent.
+The [whole cyclotomic congruence](../claims/Yin_C_G0901_v250.md#derivative) gives the admissible derivative class at each such conductor.
+When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
 At height two the [remaining unit exponents](../claims/Yin_C_G0901_v242.md#lattice) and the [five-adic condition on the long exponent](../claims/Yin_C_G0901_v241.md#two) refer to the same prospective trace polynomial.
 Their [combined endpoint test](../claims/Yin_C_G0901_v243.md#statement) leaves \(v=1\bmod50\) and prescribes the five-adic unit class of the integer \((v-1)/(2P(-2))\).

@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R562 v1361](Yin_R_G0562_v1361.md#finding) checks the global derivative identity modulo each real cyclotomic endpoint and the precision at its simple local components.
+- [R562 v1360](Yin_R_G0562_v1360.md#finding) checks the alternative density branch, the primes of exact multiplicity in the primitive endpoint and its common signed derivative congruence.
+- [R562 v1359](Yin_R_G0562_v1359.md#finding) checks the unramified lift and the precision needed to recover the common long exponent at a simple pole component.
+- [R562 v1358](Yin_R_G0562_v1358.md#finding) checks the density-one restriction on short exponents, the independence of their factors and the explicit family with full coefficient-sum divisibility.
+- [R562 v1357](Yin_R_G0562_v1357.md#finding) checks the root ordering for all small powers, the exact integral coefficient prefix and the finite-place contribution of the irreducible examples.
+- [R562 v1356](Yin_R_G0562_v1356.md#finding) checks the local Hilbert symbols, the restriction on the even coefficient, and the unbounded quintic family at even long exponents.
+- [R562 v1355](Yin_R_G0562_v1355.md#finding) checks independent inversion for actual non-Salem exterior products and the source-degree scale of the height and truncated prime mass.
+- [R562 v1354](Yin_R_G0562_v1354.md#finding) checks the complete local allocation of a composite short endpoint and the unique local trace root at repeated eigenvalue minus one above primes at least seven.
 - [R562 v1353](Yin_R_G0562_v1353.md#finding) checks the global unit residues, the selected five-adic trace root and the signed endpoint divisor at height two.
 - [R562 v1352](Yin_R_G0562_v1352.md#finding) checks the certified ramified quintic units, their exact generator lattice, the complementary denominator and the excluded half-plane.
 - [R562 v1351](Yin_R_G0562_v1351.md#finding) checks the genuine five-adic trace root, normalized graph equation, critical exponent classes and their densities.
