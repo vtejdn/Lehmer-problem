@@ -31,8 +31,40 @@ At large local degree the [factor incidences are disjoint directed paths](../cla
 Counting ordered pairs inside each residue ball [charges all nonunique incidences to the two global discriminants](../claims/Yin_C_G0901_v216.md#balls).
 If \(d\le D^C\) and a fixed prime set carries positive mass, a positive mass occurs on unique pairs at depth proportional to \(n\), even at small absolute local degree.
 
+On [general records with few exceptional coordinates](../claims/Yin_C_G0901_v217.md#ranges), the two discriminants can still charge only \(o(1)\) of the norm to nonunique matches.
+Across arbitrary shrinking adjacent records, [short multiplicative orders](../claims/Yin_C_G0901_v219.md#overlap) of the earlier powered measure modulo the entire prime power dividing the translate account for vanishing mass up to a growing threshold.
+The remaining problem is to locate the order within the residue group and the higher principal-unit quotients, retaining the contributions from varying rational primes.
+
+One test uses simultaneous relations in the common residue ring of \(Y=A^a\) and \(B\) at the full power of a prime ideal \(Q\) dividing \(2-YB\).
+There \(Y^iB^j=1\) implies \(2^jY^{i-j}=1\).
+For \((i,j)\ne(0,0)\), the latter equality cannot hold in characteristic zero: taking valuations over two forces \(j=0\) since \(Y\) is a unit, and \(Y>1\) then forces \(i=0\).
+For a box \(|i|,|j|\le L\), clear negative powers of two in \(2^jY^{i-j}-1\) and multiply the resulting nonzero integers of \(\mathbb Q(Y)\).
+There are \(O(L^2)\) factors, each of absolute logarithmic height \(O(L)\) since \(h(Y)<\log 2\).
+The normalized log norm of the product is therefore \(O(L^3)\).
+The [relative-conjugate gcd inequality](../claims/Yin_C_G0901_v219.md#overlap) bounds the total mass of places admitting any of these relations by \(O(\sqrt{UL^3})\), since clearing powers of two preserves the valuation above every odd prime.
+Taking \(L=o(U^{-1/3})\) leaves almost all the mass on places with no such relation.
+The next question is how much of this two-generator separation can survive reduction from the full prime power to its residue field.
+
 <a id="trace"></a>
 ## Completing the second residue period on the one-denominator controls
+
+### Prime divisors of the required order on the original degree progression
+
+The [rank-two trace test](../claims/Yin_C_G0901_v218.md#trace) gives \(\operatorname{ord}_{2q+1}(2)\mid 2D-1\) on any surviving row with \(u=2\), where \(p=q+1=3^\nu\) and \(D\) is the original half-degree.
+Here is a further restriction suggested by the [rotation congruences in the degree progression](../claims/Yin_C_G0901_v172.md#congruences).
+Write \(k=\operatorname{ord}_{2q+1}(2)\).
+Since \(k\) must be odd, it divides \(\varphi(2q+1)/2\) and hence \(k\le q\).
+If a prime \(r\mid k\) divides \(q\), the endpoint congruence \(D\equiv2\bmod q\) forces \(r\mid3\), impossible since \(q=3^\nu-1\).
+For \(r\ne3\) the remaining case has \(r\nmid pq\) and \(r\le q\), so the rotation congruence is \(D\equiv J+1=q/2+2\bmod r\).
+Therefore \(r\mid 2D-1\) requires \(r\mid q+3\).
+In particular all prime divisors of \(k\) would divide \(3(q+3)\).
+
+For example, if \(\nu\equiv4\bmod66\), both \(7\) and \(23\) divide \(2q+1\).
+The prime \(7\) forces \(h=1\) for \(u=2^h\), and \(23\) gives \(11\mid k\) as in the [two-prime calculation](../claims/Yin_C_G0901_v218.md#degree-progression).
+The additional restriction would require \(11\mid q+3=3^\nu+2\), or \(\nu\equiv2\bmod5\), since \(3\) has order five modulo eleven and \(3^2\equiv-2\bmod11\).
+This argument concerns the prescribed degree progression, including its congruences at primes away from \(pq\).
+The next question is whether the test is compatible with an unbounded family of heights when the prime divisors of \(2q+1\) vary.
+Every fixed finite list of primes away from \(3\) can be avoided in \(2q+1\) by choosing even \(\nu\) divisible by all their orders of \(3\) at the odd primes in the list.
 
 [The rowwise criterion and pole correction](../claims/Yin_C_G0901_v198.md#trace) specify the coefficient at offset \(J+1\) and reduce exact order \(N=A+2u\) to polynomial division over \(\mathbb Z/(q+1)\mathbb Z\).
 The even-side substitution \(V(Z^t)\) fails this test at every prime of \(q+1\).

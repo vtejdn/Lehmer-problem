@@ -1,5 +1,8 @@
 # Reviews Index
 
+- [R562 v1321](Yin_R_G0562_v1321.md#full-depth-orders) checks both estimates for the mass of places of small order modulo the full prime power dividing an adjacent-record translate.
+- [R562 v1320](Yin_R_G0562_v1320.md#finding) checks the trace test over the full coefficient sum and both height progressions with their respective degree conditions.
+- [R562 v1319](Yin_R_G0562_v1319.md#finding) checks the discriminant bounds for general adjacent records with few exceptional coordinates and the resulting local matches.
 - [R562 v1318](Yin_R_G0562_v1318.md#finding) checks the first-half search, the period covering bound and the count over a fixed coefficient alphabet.
 - [R562 v1317](Yin_R_G0562_v1317.md#finding) checks the total discriminant cost of nonunique matches and the linear-depth conclusion on adjacent Salem records.
 - [R562 v1316](Yin_R_G0562_v1316.md#finding) checks the two exact residue periods with growing minimum factor degrees at two and three.

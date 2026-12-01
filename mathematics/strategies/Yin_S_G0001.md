@@ -13,7 +13,7 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-As of 2026-12-02, the first priority for the [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) is to test the adjacent-record estimates beyond the Salem case.
+As of 2026-12-02, the first priority for the [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) is to track the norm contributions of general adjacent records as the rational primes vary.
 The November 30 results forced unique local matches under a fixed-prime mass hypothesis and realized two exact periods in models with a possible denominator.
 The latter result motivates a separate attempt to construct an integral polynomial at the originally prescribed exponents.
 
@@ -23,12 +23,17 @@ Write \(A,B\) for the Mahler measures at two consecutive strict improvements as 
 Failure of the unrestricted gap is [equivalent to \(A^aB\to2\) from below](../claims/Yin_C_G0901_v165.md#statement) along admissible rows.
 Under that failure take the second exponent below two, \(a=\lfloor(\log 2-\log B)/\log A\rfloor-1\).
 For \(K=\mathbb Q(A,B)\) the normalized log norm of \(2-A^aB\) tends to \(\log 2\).
-First bound the contribution from [nonunique matches](../claims/Yin_C_G0901_v216.md#balls) when at least one of the two record measures is non-Salem.
-For the minimal polynomials \(f\) of \(A^a\) and \(g\) of \(B\), estimate \((\log|\operatorname{disc} f|+\log|\operatorname{disc}g|)/[K:\mathbb Q]\) using the [degrees and heights of the measure values](../claims/Yin_C_G0901_v159.md#statement).
-Keep the degrees of the original record polynomials separate from \(\deg f,\deg g\), and retain the cost of the prescribed power.
-Return either a new range on which this quotient is \(o(1)\), or the specific term and parameter range that prevent this estimate.
+The [new discriminant estimate](../claims/Yin_C_G0901_v217.md#ranges) bounds the mass of nonunique matches by \(x^{-1+o(1)}\) when the source degrees \(x<y\le Cx\) have the same number \(o(\log x/\log\log x)\) of exceptional inverse-pair coordinates.
+For example, if each source has two exterior roots the cost still tends to zero for \(y=x^{\lambda+o(1)}\) with \(1\le\lambda<2\).
+In these ranges [almost the entire norm](../claims/Yin_C_G0901_v217.md#depth) lies at places of relative degree one over both coordinate fields, even when neither measure is Salem.
+The [order at the full precision of the translate](../claims/Yin_C_G0901_v219.md#statement) now tends to infinity outside a set of places of vanishing total norm mass, over all rational primes and without a Salem assumption.
+With a fixed common exception count \(r\) and comparable source degrees, [orders through \(x^{(r+1)/2-\varepsilon}\)](../claims/Yin_C_G0901_v219.md#unique) carry vanishing mass for each fixed \(0<\varepsilon<(r+1)/2\).
+Next distinguish growth already visible in the residue field from growth supplied by principal units at higher precision.
+The latter can occur at fixed primes, whereas varying primes of large residue order can contribute even at depth one.
+Any contradiction must control their total contribution or derive a further restriction from the strict record condition.
+For more unequal exception counts and larger degree jumps, the ratios of the two measure-field degrees in the [height terms](../claims/Yin_C_G0901_v217.md#statement) remain a separate cost.
 
-On a range where the quotient tends to zero, almost all the norm still needs to be accounted for on unique pairs.
+It remains to bound the depths attained by the unique pairs.
 On shrinking adjacent Salem rows with degrees \(D<d\le D^C\) for fixed \(C\), if a fixed finite set \(S\) of odd primes carries mass bounded below by \(\delta>0\), [unique pairs at depths at least \(c_{\delta,S}[K:\mathbb Q(A)]\)](../claims/Yin_C_G0901_v216.md#depth) eventually carry mass at least \(\delta/2\).
 Test whether the archimedean restriction on the exponent and strict minimality can bound the mass at those depths.
 Two [fixed quartic Salem units](../claims/Yin_C_G0901_v208.md#example) already give arbitrarily deep matches at 17 with a freely chosen exponent.
@@ -44,7 +49,9 @@ A candidate must give a monic integral irreducible reciprocal factor of degree \
 A single such factor gives \(1<M<1+1/q\).
 A sequence with unbounded \(q\) would settle the zero-gap direction.
 
-First use the [orbit-degree congruence](../claims/Yin_C_G0901_v205.md#degrees) where its divisor and central-range hypotheses hold.
+First apply the [rank-two trace test modulo \(2q+1\)](../claims/Yin_C_G0901_v218.md#trace) at the original degree and exponents.
+It excludes every half-degree for [\(\nu\equiv34\bmod48\)](../claims/Yin_C_G0901_v218.md#heights) and every prescribed half-degree for [\(\nu\equiv70\bmod330\)](../claims/Yin_C_G0901_v218.md#degree-progression) in this binary short-exponent family.
+On the surviving rows use the [orbit-degree congruence](../claims/Yin_C_G0901_v205.md#degrees) where its divisor and central-range hypotheses hold.
 Failure of that test excludes only the specified substitution class.
 A zero in the [exact count of full-degree words](../claims/Yin_C_G0901_v203.md#count) excludes the prescribed second period on that row.
 A positive count warrants testing characteristic-zero divisibility on the same row.
@@ -3087,7 +3094,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Estimate the discriminant cost on general adjacent records and test integral factors at the original trace exponents. Reopen modular and geometric work when strict minimality supplies a descent or a uniform bound. |
+| priority | Separate residue-field orders from growth in the principal units at primes carrying the translate norm. Test integral factors on original trace rows surviving the rank-two congruence. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
