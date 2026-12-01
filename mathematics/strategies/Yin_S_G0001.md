@@ -13,41 +13,63 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-The [current Task decision](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) resumes the adjacent-record investigation and the sign-constrained trace trial on this route.
-The consecutive-coefficient construction below offers one way to seek arbitrarily small positive logarithmic Mahler measures.
-The main researcher may pursue a uniform lower bound, this construction or another approach as the evidence warrants.
-Investigate the following questions in parallel under the unrestricted contract.
-For adjacent Salem records, use the archimedean restriction on the exponent to test whether the [trace conic](../claims/Yin_C_G0901_v206.md#conic) can reach [depth of order \(n/\log n\) at places of relative degree \(O(\log n)\)](../claims/Yin_C_G0901_v208.md#records) over a fixed prime set.
-The [separation of earlier powers](../claims/Yin_C_G0901_v210.md#window) identifies the only possible exponent at a much smaller depth.
-At a fixed prime the [simultaneously nonsplit places have negligible mass](../claims/Yin_C_G0901_v214.md#mass).
-For degree jumps \(d\le D^C\), test whether the prescribed translate can reach [depth proportional to the relative degree on unique local pairs](../claims/Yin_C_G0901_v216.md#depth).
-For unrestricted jumps, the same linear threshold applies if large-degree matched places carry positive mass, leaving the [small-degree alternative](../claims/Yin_C_G0901_v216.md#large).
-For the trace construction, seek positivity of the [exact count of full-degree, prescribed-order words](../claims/Yin_C_G0901_v203.md#count) on unbounded zero-boundary rows.
-Use the [residue-degree test](../claims/Yin_C_G0901_v205.md#degrees) for the last degree correction after constructing a factor of degree \(d-o(d)\) with the full prescribed order.
-The [known missing-frequency test](../claims/Yin_C_G0901_v209.md#sieve) passes on unbounded synchronized rows.
-The [one-denominator models with growing local degrees](../claims/Yin_C_G0901_v215.md#statement) synchronize both exact orders while the smallest factor degree tends to infinity at two and three.
-Seek the original prescribed times and integral characteristic-zero graph on the same rows.
-For integral toral automorphisms, look for a bounded prime and an order \(j=O(d)\) at which the minimal [cyclic mod-\(p\) homology rank](../claims/Yin_C_G0904_v2.md#return-ranks) reaches a fixed fraction of the strict record degree.
-Such a return certifies uniform positive lower bounds for both previously specified observation windows.
-For complete irreducible separated closures below the plastic number, [averaging the local zero counts](../claims/Yin_C_G0904_v9.md#width) forces \(r\gg d\) at a fixed measure ceiling.
-At linear width a [decreasing Salem family](../claims/Yin_C_G0904_v10.md#salem) avoids any preassigned finite prime list.
-For freely chosen admissible multiples, [one extra boundary period](../claims/Yin_C_G0904_v11.md#doubling) incorporates any such return at a cost of at most twice the least support.
-Use strict minimality on the closed polynomial to force a return and independently test whether the record admits sublinear support.
-When a particular profile must be kept, the [coefficient sums in residue classes](../claims/Yin_C_G0904_v11.md#prime-filter) identify its possible primes.
-For finite positive Salem candidates, the [phase-crossing test](../claims/Yin_C_G0904_v8.md#shorter) still seeks an explicit lower-degree competitor.
-For more general supports, test which relations of the coefficients evade the [short-relation bound for a two-variable specialization](../claims/Yin_C_G0904_v4.md#torus).
-For Salem fields, seek an independent [second element of controlled height](../drafts/Yin_D_G0034.md#geometry) in relative degree at most two over the same trace field, allowing for the [degree required of an integral trace polynomial](../claims/Yin_C_G0901_v199.md#statement).
-The [closed hyperbolic mapping-torus realization](../claims/Yin_C_G0883_v2.md#mapping-tori) also applies to unrestricted strict records.
-For the least volume realizing the whole polynomial, compare the [lower bound from cyclotomic support](../claims/Yin_C_G0883_v3.md#statement) with the [upper bound linear in the number of noncentral coefficient pairs](../claims/Yin_C_G0883_v7.md#support).
-For a sparse cyclotomic multiple, the unique [boundary cycle counts](../claims/Yin_C_G0883_v8.md#cycles) determine realizability when the lift can be chosen.
-The [open construction](../claims/Yin_C_G0883_v9.md#volume) costs \(O(1+s(P)+t)\) for \(t\) cycles.
-An [arbitrary sparse cyclotomic completion](../claims/Yin_C_G0883_v11.md#transfer) can be made admissible at a cost bounded in terms of its own support.
-The [rotation with disjoint twists](../claims/Yin_C_G0883_v12.md#rotation) attains linear cost at growing support on dense polynomials, and its uniform mod-two return imposes a positive measure gap.
-Use [forced multiplicities at zero coefficients](../claims/Yin_C_G0883_v15.md#prefix) and period deletion to test the first half of a record for a sublinear admissible multiple.
-The [intersecting-twist construction](../claims/Yin_C_G0883_v14.md#volume) gives linear volume even when all prescribed primes have negligible returns.
-Determine which profiles of small-measure records admit a local twist description costing only a bounded number of operations per nonzero term.
-When such a multiple contains a large signed binomial modulo a prime, its [boundary periods must supply the missing residue degree](../claims/Yin_C_G0904_v6.md#boundary).
-A fixed-parent model can have [vanishing return fractions at every prime](../claims/Yin_C_G0904_v4.md#braid), so each route needs its own transfer to strict records.
+As of 2026-12-02, the first priority for the [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) is to test the adjacent-record estimates beyond the Salem case.
+The November 30 results forced unique local matches under a fixed-prime mass hypothesis and realized two exact periods in models with a possible denominator.
+The latter result motivates a separate attempt to construct an integral polynomial at the originally prescribed exponents.
+
+### The translate norm on general adjacent records
+
+Write \(A,B\) for the Mahler measures at two consecutive strict improvements as the allowed degree grows.
+Failure of the unrestricted gap is [equivalent to \(A^aB\to2\) from below](../claims/Yin_C_G0901_v165.md#statement) along admissible rows.
+Under that failure take the second exponent below two, \(a=\lfloor(\log 2-\log B)/\log A\rfloor-1\).
+For \(K=\mathbb Q(A,B)\) the normalized log norm of \(2-A^aB\) tends to \(\log 2\).
+First bound the contribution from [nonunique matches](../claims/Yin_C_G0901_v216.md#balls) when at least one of the two record measures is non-Salem.
+For the minimal polynomials \(f\) of \(A^a\) and \(g\) of \(B\), estimate \((\log|\operatorname{disc} f|+\log|\operatorname{disc}g|)/[K:\mathbb Q]\) using the [degrees and heights of the measure values](../claims/Yin_C_G0901_v159.md#statement).
+Keep the degrees of the original record polynomials separate from \(\deg f,\deg g\), and retain the cost of the prescribed power.
+Return either a new range on which this quotient is \(o(1)\), or the specific term and parameter range that prevent this estimate.
+
+On a range where the quotient tends to zero, almost all the norm still needs to be accounted for on unique pairs.
+On shrinking adjacent Salem rows with degrees \(D<d\le D^C\) for fixed \(C\), if a fixed finite set \(S\) of odd primes carries mass bounded below by \(\delta>0\), [unique pairs at depths at least \(c_{\delta,S}[K:\mathbb Q(A)]\)](../claims/Yin_C_G0901_v216.md#depth) eventually carry mass at least \(\delta/2\).
+Test whether the archimedean restriction on the exponent and strict minimality can bound the mass at those depths.
+Two [fixed quartic Salem units](../claims/Yin_C_G0901_v208.md#example) already give arbitrarily deep matches at 17 with a freely chosen exponent.
+A fixed-prime argument also needs a reason why one finite set \(S\) carries positive mass along a subsequence.
+If every fixed set loses its mass, or the discriminant estimate adds no range, shift attention to the [unramified relative-degree-one places](../claims/Yin_C_G0901_v200.md#records) where the existing weighted inequality gives zero cost.
+The next question there is whether strict minimality bounds their *total* contribution as the rational primes vary.
+
+### An integral trace factor at the original exponents
+
+Keep the [original synchronized parameters](../claims/Yin_C_G0901_v198.md#statement) with \(p=q+1=3^\nu\), \(\nu\) even and sufficiently large, \(u=2^h\), even-side order \(A\), degree \(d\), \(v=A+u\) and second order \(N=A+2u\).
+At that same \(q,u,v,d\), seek a factor criterion applying to a family of rows for the [integer polynomial](../claims/Yin_C_G0901_v177.md#census) \(Z^v(p-qZ)^u-(pZ-q)^u\).
+A candidate must give a monic integral irreducible reciprocal factor of degree \(d\) whose trace polynomial has the [exact pole and prescribed simple real roots](../claims/Yin_C_G0345_v891.md#statement).
+A single such factor gives \(1<M<1+1/q\).
+A sequence with unbounded \(q\) would settle the zero-gap direction.
+
+First use the [orbit-degree congruence](../claims/Yin_C_G0901_v205.md#degrees) where its divisor and central-range hypotheses hold.
+Failure of that test excludes only the specified substitution class.
+A zero in the [exact count of full-degree words](../claims/Yin_C_G0901_v203.md#count) excludes the prescribed second period on that row.
+A positive count warrants testing characteristic-zero divisibility on the same row.
+Look for a divisibility obstruction or factor construction that applies to infinitely many original rows before attempting full factorization at growing degree.
+The [two exact periods with growing local degrees](../claims/Yin_C_G0901_v215.md#statement) use modified exponents, and a [genuine denominator prevents the exact power relation](../claims/Yin_C_G0901_v179.md#statement).
+Further precision on those models has lower priority until it supplies an integrality or factor test on the original rows.
+
+### Conditional work on modular returns and geometry
+
+On a strict record polynomial \(P\) of degree \(d\), a [modular return](../claims/Yin_C_G0904_v2.md#return-ranks) of degree \(\deg\gcd(P\bmod p,X^j-1)\ge\eta d\) at \(j\le Cd\) gives \(\log M(P)\ge C^{-1}\exp(-(1+\log 2)/\eta)\).
+The proof obligation is to force such a return with uniform \(C,\eta>0\) on any hypothetical shrinking record sequence.
+Reopen this proof direction when the absence of a return suggests a lower-degree competitor \(Q\) for which one can test \(1<M(Q)\le M(P)\), including every exterior root.
+For a positive Salem polynomial given by a complete separated closure, the [shorter-closure test](../claims/Yin_C_G0904_v8.md#shorter) supplies a concrete first comparison with a count of all exterior roots.
+A successful descent for that representation would still leave its coverage of general strict records to prove.
+
+The [doubling bound](../claims/Yin_C_G0904_v11.md#doubling) incorporates a return into a freely chosen admissible multiple once a return exists.
+Use the [first-half coefficient test](../claims/Yin_C_G0883_v15.md#prefix) when a restriction from strict minimality supplies a candidate sparse multiple.
+The [intersecting-twist examples](../claims/Yin_C_G0883_v14.md#statement) have sublinear support and linear volume in that support while avoiding returns at preassigned primes.
+Their measures exceed two.
+Defer further bundle constructions until a property of the record coefficients forces a modular return or gives a [uniform volume ceiling](../claims/Yin_C_G0883_v2.md#bounded-volume) for realizations of the full record polynomials.
+The other strategies retain their recorded pause conditions.
+For example, the [second-element approach](../drafts/Yin_D_G0034.md#geometry) would merit renewed work if shrinking Salem records supplied a multiplicatively independent element with the required height and relative degree.
+
+### Supporting estimates and further questions
+
 The [scope of the two routes](../ledger/Yin_L_G0462_v328.md#gap) distinguishes the equivalent record criterion from the sufficient trace construction and its partial data tests.
 For the trace construction, bounded support of the reciprocal lift permits [effective finite enumeration across all heights and degrees](../claims/Yin_C_G0901_v175.md#statement).
 For dense supports, one finite place already gives [reconstruction and separation criteria](../ledger/Yin_L_G0462_v330.md#results).
@@ -3065,7 +3087,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Force a return on the closed record, test its first-half coefficients for sublinear admissible support, realize surviving profiles by short twist words, and test linear translate depth and the original integral trace periods. |
+| priority | Estimate the discriminant cost on general adjacent records and test integral factors at the original trace exponents. Reopen modular and geometric work when strict minimality supplies a descent or a uniform bound. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
