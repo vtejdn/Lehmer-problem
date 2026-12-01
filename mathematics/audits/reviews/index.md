@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R562 v1335](Yin_R_G0562_v1335.md#finding) checks the cubic allocation for intermediate cube roots and the restrictions on every short exponent divisible by three.
+- [R562 v1334](Yin_R_G0562_v1334.md#finding) checks the full endpoint norm and simultaneous congruences in the smaller cubic order.
+- [R562 v1333](Yin_R_G0562_v1333.md#finding) checks the balanced norm equality, the prime over three and the rational coefficient fixed by the endpoints.
+- [R562 v1332](Yin_R_G0562_v1332.md#finding) checks the two invertible endpoint ideals, generators of their cubes and the conditional class and size restrictions.
+- [R562 v1331](Yin_R_G0562_v1331.md#finding) checks the two extreme endpoint allocations for an even long exponent and the quadratic-character restriction.
+- [R562 v1330](Yin_R_G0562_v1330.md#finding) checks the cubic pole unit, its integral order and the exclusion of short exponent three with odd long exponent.
+- [R562 v1329](Yin_R_G0562_v1329.md#finding) checks the sign and interlacing tests for actual lower-degree competitors on alternating Salem trace rows.
+- [R562 v1328](Yin_R_G0562_v1328.md#finding) checks the two incompatible reductions of the Pell unit and the exclusion of even short exponents.
+- [R562 v1327](Yin_R_G0562_v1327.md#finding) checks the unbounded heights passing the coefficient-sum test and the range of the second-period divisor.
+- [R562 v1326](Yin_R_G0562_v1326.md#finding) checks the moving-prime construction and the failure of absolute dominance for its second coordinate.
 - [R562 v1325](Yin_R_G0562_v1325.md#finding) checks the finite coefficient-sum census, the projection of the half-degree progression, and the factorization-free calculation at short exponent two.
 - [R562 v1324](Yin_R_G0562_v1324.md#signed-shifts-and-measures) checks the obstruction for signed shifts of the odd coefficients and the small average on the explicit Salem family.
 - [R562 v1323](Yin_R_G0562_v1323.md#finding) checks the coefficient-sum obstruction, the full degree-progression criterion and the original passing degrees at height eight.

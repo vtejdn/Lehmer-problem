@@ -13,9 +13,9 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-As of 2026-12-02, the first priority for the [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) is to track the norm contributions of general adjacent records as the rational primes vary.
-The November 30 results forced unique local matches under a fixed-prime mass hypothesis and realized two exact periods in models with a possible denominator.
-The latter result motivates a separate attempt to construct an integral polynomial at the originally prescribed exponents.
+As of 2026-12-02, the [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) has two immediate questions.
+On the proof side, can strict minimality or the global conjugates of both record measures constrain a translate supported on large moving primes?
+On the construction side, can an odd short exponent survive the endpoint and characteristic-zero pole conditions at unbounded height?
 
 ### The translate norm on general adjacent records
 
@@ -30,7 +30,10 @@ The [order at the full precision of the translate](../claims/Yin_C_G0901_v219.md
 With a fixed common exception count \(r\) and comparable source degrees, [orders through \(x^{(r+1)/2-\varepsilon}\)](../claims/Yin_C_G0901_v219.md#unique) carry vanishing mass for each fixed \(0<\varepsilon<(r+1)/2\).
 The [principal-unit estimate](../claims/Yin_C_G0901_v220.md#residue) forces a large gain in depth over the first lift if small residue orders are to carry positive mass.
 At bounded depth relative to the earlier field, [short relations in the residue group](../claims/Yin_C_G0901_v220.md#relations) also account for vanishing mass.
-Test whether strict minimality forces a lower-degree competitor when almost the whole norm is supported on shallow, moving primes admitting no such relation.
+A [pair of shrinking units at the prescribed exponent](../claims/Yin_C_G0901_v222.md#statement) puts essentially the entire norm on a moving prime at depth one, with a large joint residue group.
+In this example an embedding fixing the product sends the later coordinate to a conjugate of modulus greater than the product, and the [product field is strictly smaller than the compositum](../claims/Yin_C_G0901_v222.md#scope).
+For actual record measures the product generates the compositum by strict dominance of both coordinates.
+Test whether that equality changes the possible prime decomposition or gives a lower-degree positive-measure competitor.
 A comparison of norms between consecutive rows must also accommodate the [near-coprimality of the ideal divisors](../claims/Yin_C_G0901_v200.md#across-records).
 For more unequal exception counts and larger degree jumps, the ratios of the two measure-field degrees in the [height terms](../claims/Yin_C_G0901_v217.md#statement) remain a separate cost.
 
@@ -42,28 +45,21 @@ A fixed-prime argument also needs a reason why one finite set \(S\) carries posi
 If every fixed set loses its mass, or the discriminant estimate adds no range, shift attention to the [unramified relative-degree-one places](../claims/Yin_C_G0901_v200.md#records) where the existing weighted inequality gives zero cost.
 The next question there is whether strict minimality bounds their *total* contribution as the rational primes vary.
 
-### An integral trace factor at the original exponents
+### Integral trace factors at odd short exponents
 
-Keep the [original synchronized parameters](../claims/Yin_C_G0901_v198.md#statement) with \(p=q+1=3^\nu\), \(\nu\) even and sufficiently large, \(u=2^h\), even-side order \(A\), degree \(d\), \(v=A+u\) and second order \(N=A+2u\).
-At that same \(q,u,v,d\), seek a factor criterion applying to a family of rows for the [integer polynomial](../claims/Yin_C_G0901_v177.md#census) \(Z^v(p-qZ)^u-(pZ-q)^u\).
-A candidate must give a monic integral irreducible reciprocal factor of degree \(d\) whose trace polynomial has the [exact pole and prescribed simple real roots](../claims/Yin_C_G0345_v891.md#statement).
-A single such factor gives \(1<M<1+1/q\).
-A sequence with unbounded \(q\) would settle the zero-gap direction.
+The first nonunit pole remains a sufficient construction for failure of the unrestricted gap: an integral trace polynomial with the prescribed signature at each of unboundedly many heights \(q\) gives [Salem measures in \((1,1+1/q)\)](../claims/Yin_C_G0345_v891.md#return).
+The [quadratic-order proof](../claims/Yin_C_G0901_v224.md#parity) excludes every even primitive short exponent in that construction at every height \(q\ge2\).
+This closes the search for integral factors on the binary short-exponent rows.
+The [unbounded-height family passing the whole coefficient-sum test](../claims/Yin_C_G0901_v223.md#heights) and its [divisor of nearly full degree carrying the second period](../claims/Yin_C_G0901_v223.md#second) show which finite-place data can coexist with that exclusion.
 
-First apply the [rank-two trace test modulo \(2q+1\)](../claims/Yin_C_G0901_v218.md#trace) at the original degree and exponents.
-It excludes every half-degree for [\(\nu\equiv34\bmod48\)](../claims/Yin_C_G0901_v218.md#heights) and every prescribed half-degree for [\(\nu\equiv70\bmod330\)](../claims/Yin_C_G0901_v218.md#degree-progression) in this binary short-exponent family.
-For unbounded heights the [order-of-four obstruction](../claims/Yin_C_G0901_v221.md#heights) requires every sufficiently late surviving coefficient sum \(2q+1\) to be composite.
-At \(h=1\) first seek an unbounded family of heights satisfying the [exact arithmetic criterion](../claims/Yin_C_G0901_v221.md#half-degree), using its [factorization-free form](../computations/programs/Yin_J_G0185/rank_two_rows.md#without-factorization).
-The [bounded census](../computations/programs/Yin_J_G0185/rank_two_rows.md#census) finds none for even \(\nu\le256\).
-Existence at unbounded height remains open.
-At \(q=8,h=2\) the [actual nearest degrees](../claims/Yin_C_G0901_v221.md#passing) pass the coefficient-sum test.
-They give a fixed-height test case for the second period, where the [orbit-degree congruence](../claims/Yin_C_G0901_v205.md#degrees) applies when its divisor and central-range hypotheses hold.
-Failure of that test excludes only the specified substitution class.
-A zero in the [exact count of full-degree words](../claims/Yin_C_G0901_v203.md#count) excludes the prescribed second period on that row.
-A positive count warrants testing characteristic-zero divisibility on the same row.
-Look for a divisibility obstruction or factor construction that applies to infinitely many original rows before attempting full factorization at growing degree.
-The [two exact periods with growing local degrees](../claims/Yin_C_G0901_v215.md#statement) use modified exponents, and a [genuine denominator prevents the exact power relation](../claims/Yin_C_G0901_v179.md#statement).
-Further precision on those models has lower priority until it supplies an integrality or factor test on the original rows.
+Work on the surviving integral problem should first use the primitive short exponent and both endpoint norms.
+At \(u=3\) and \(q\ge100\), the [cubic unit at the pole](../claims/Yin_C_G0901_v225.md#pole) excludes odd \(v\).
+At \(q\ge1000\) the [smaller cubic order](../claims/Yin_C_G0901_v229.md#statement) forces \(|P(1)|=1\) and gives two congruences for the same unit exponent at even \(v\).
+Test the archimedean size and these simultaneous congruences on heights left by the quadratic character, including \(12\mid q\).
+A test using only one of the two quotients misses the coefficient constraint on that same exponent.
+On the original heights \(q=3^\nu-1\) for even \(\nu\ge8\), [every primitive short exponent is coprime to six](../claims/Yin_C_G0901_v230.md#statement).
+For the first remaining choice \(u=5\), determine the factorization of \(1+T\) into the endpoint factors of the primitive generator and the allocation of the pole norm in the order obtained by adjoining a fifth root of \(p/q\).
+To use the cubic method there, one must control the units in that new order and their reductions at the coefficient sum.
 
 ### Conditional work on modular returns and geometry
 
@@ -73,6 +69,8 @@ Reopen this proof direction when the absence of a return suggests a lower-degree
 The [signed shifts of the odd coefficients](../claims/Yin_C_G0904_v12.md#folds) cannot produce such a factor below the plastic number.
 Even the [average for the two separate parts](../claims/Yin_C_G0904_v12.md#average) can fall below the original measure through a zero logarithmic measure.
 For other fixed linear combinations, test the [reciprocity condition](../drafts/Yin_D_G0034.md#reciprocal-filters) before comparing measures.
+On positive Salem rows with strictly alternating trace roots in order of absolute value, the [two endpoint signs](../claims/Yin_C_G0904_v13.md#endpoint) test an actual lower-degree competitor from a reciprocal combination.
+Establishing that the required signs occur, or covering nonalternating and non-Salem records, would change the allocation to this route.
 For a positive Salem polynomial given by a complete separated closure, the [shorter-closure test](../claims/Yin_C_G0904_v8.md#shorter) supplies a concrete first comparison with a count of all exterior roots.
 A successful descent for that representation would still leave its coverage of general strict records to prove.
 
@@ -3103,7 +3101,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a strict-record restriction on shallow moving primes with no short residue relation, and an unbounded family of trace heights passing the coefficient-sum test. |
+| priority | Use dominance of both actual record measures or a lower-degree competitor to test moving primes. Seek integral trace factors only at the surviving odd short exponents. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

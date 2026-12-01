@@ -46,9 +46,21 @@ The normalized log norm of the product is therefore \(O(L^3)\).
 The [relative-conjugate gcd inequality](../claims/Yin_C_G0901_v219.md#overlap) bounds the total mass of places admitting any of these relations by \(O(\sqrt{UL^3})\), since clearing powers of two preserves the valuation above every odd prime.
 Taking \(L=o(U^{-1/3})\) leaves almost all the mass on places with no such relation.
 To bound the surviving shallow contribution, a new input must control the primes where the indicated products really are distinct.
+The [moving-prime construction](../claims/Yin_C_G0901_v222.md#scope) keeps the prescribed exponent and small absolute heights while making the shallow contribution tend to \(\log 2\).
+Its failure of global dominance for the later measure singles out the actual equality of its product field and the compositum as a necessary input for this approach.
 
 <a id="trace"></a>
 ## Completing the second residue period on the one-denominator controls
+
+### The integral obstruction and the remaining short powers
+
+The [Pell unit calculation](../claims/Yin_C_G0901_v224.md#parity) excludes all even short exponents for integral first-pole realizations.
+The finite-period questions below still describe one-denominator models.
+An [unbounded-height choice](../claims/Yin_C_G0901_v223.md#degrees) passes the test at the full coefficient sum on a refinement of the allowed degree progression and retains the second period on a divisor of degree \(d-o(d)\).
+For the remaining integral problem, the [cubic pole evaluation](../claims/Yin_C_G0901_v229.md#evaluation) gives a single unit exponent simultaneously constrained modulo \(L^2\) and \(pq\) when the primitive short exponent is three and the long exponent is even.
+The [extension to nonprimitive cube roots](../claims/Yin_C_G0901_v230.md#transfer) removes every multiple of three on heights \(q\equiv8\bmod12,\ q\ge1000\).
+At \(u=3\) the next case on heights divisible by four has \(12\mid q\) and even \(v\).
+At \(u=5\), the real fifth root of \(p/q\) gives a pole order of potentially higher unit rank, so the cyclic-unit argument used in degree three requires a new input.
 
 ### Prime divisors of the required order on the original degree progression
 
@@ -65,7 +77,7 @@ For example, if \(\nu\equiv4\bmod66\), both \(7\) and \(23\) divide \(2q+1\).
 The prime \(7\) forces \(h=1\) for \(u=2^h\), and \(23\) gives \(11\mid k\) as in the [two-prime calculation](../claims/Yin_C_G0901_v218.md#degree-progression).
 The additional restriction would require \(11\mid q+3=3^\nu+2\), or \(\nu\equiv2\bmod5\), since \(3\) has order five modulo eleven and \(3^2\equiv-2\bmod11\).
 This argument concerns the prescribed degree progression, including its congruences at primes away from \(pq\).
-The next question is whether the test is compatible with an unbounded family of heights when the prime divisors of \(2q+1\) vary.
+Passing the test at unbounded height requires accommodating the prime divisors of \(2q+1\) as they vary.
 Every fixed finite list of primes away from \(3\) can be avoided in \(2q+1\) by choosing even \(\nu\) divisible by all their orders of \(3\) at the odd primes in the list.
 The [degree-progression criterion](../claims/Yin_C_G0901_v221.md#half-degree) now answers compatibility for each individual height when \(u=2\).
 Among the [tested even exponents](../computations/programs/Yin_J_G0185/rank_two_rows.md#census) through 256 none passes at \(u=2\).
