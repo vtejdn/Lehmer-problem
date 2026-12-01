@@ -23,6 +23,7 @@ For two nonreal exterior pairs with \(y=x^{\lambda+o(1)}\) and \(1\le\lambda<2\)
 At a single exponent, [cancelling the exceptional source roots](../claims/Yin_C_G0901_v289.md#remaining) bounds the total depth outside four embeddings per prime by \(o(N)\) in logarithmic norm over the whole prime set.
 At a critical prime each retained quadratic embedding also gives [a rational congruence at four](../claims/Yin_C_G0901_v291.md#statement) at the same precision.
 The [quadratic trace and norm differences](../claims/Yin_C_G0901_v298.md#trace) recover the actual depth at every critical prime when \(1<\lambda<2\).
+The [resultant of two rational local polynomials](../claims/Yin_C_G0901_v304.md#scalar) gives the depth also at \(\lambda=1\).
 When the two orientations of an earlier inverse pair both match, [the late products near four](../claims/Yin_C_G0901_v271.md#pairs) give an additional cost even for a one-to-one matching.
 For several exterior factors the [relative permutation of labels inside one active block](../claims/Yin_C_G0901_v268.md#relative) supplies a conditional residue estimate directly in the actual orbit.
 The [estimate for partial residue support of an arbitrary unit](../claims/Yin_C_G0901_v264.md#statement) also applies to the noncyclotomic source itself without assuming record minimality.
@@ -92,6 +93,7 @@ On the signed branch their contribution gives a lower bound for the actual long 
 At the primitive shifts \(v-su\), the [complete power norms](../claims/Yin_C_G0901_v292.md#statement) have logarithm \(d\log q+o(d/q)\); for the interior shifts the ideals carrying this norm can be chosen pairwise coprime outside all graph coefficients.
 For shifts two and three, [the near-quadratic comparison](../claims/Yin_C_G0901_v296.md#statement) separates their rational primes up to a vanishing logarithmic loss on its stated scale at every genuine height.
 At fixed height and bounded short exponent, [the comparison of the two Lucas integers](../claims/Yin_C_G0901_v301.md#statement) gives this separation over all rational primes.
+The [five integral trace evaluations](../claims/Yin_C_G0901_v303.md#interpolation) couple the signed choices at the two shifts by an additional congruence modulo \(q^2\), once both endpoints and the pole are fixed.
 Independently of height, [the valuation estimate in the two imaginary quadratic fields](../claims/Yin_C_G0901_v302.md#application) forces nearly the entire norm above the stated rational-prime cutoff, including when the prime is inert.
 When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).

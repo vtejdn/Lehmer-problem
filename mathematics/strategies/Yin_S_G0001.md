@@ -72,6 +72,9 @@ At a surviving quadratic place, [the trace difference and the norm difference](.
 For \(1<\lambda<2\) their smaller valuation equals the depth at each critical prime on late rows.
 Two surviving quadratic places must use different neutral inverse pairs in both original polynomials.
 Test whether the original record polynomials allow both scalar differences to vanish to high order at even one of these places.
+The [single local resultant](../claims/Yin_C_G0901_v304.md#statement) now gives the exact depth throughout the critical range, including \(\lambda=1\).
+When two places survive, [their common reference parameter](../claims/Yin_C_G0901_v304.md#two) bounds the lesser depth by a determinant in the coefficients of the original quadratic factors.
+Seek an upper bound for that determinant at actual record primes, retaining the single-place resultant when only one place is present.
 The [fixed-prime example](../claims/Yin_C_G0901_v290.md#statement) attains arbitrarily large depth at bounded measures.
 At every depth the [full Frobenius test](../claims/Yin_C_G0901_v294.md#statement) excludes at least 62 of its 94 delay classes from the joint type.
 Two [actual Salem units of bounded measure](../claims/Yin_C_G0901_v251.md#control) can give a global logarithmic trace index of quadratic size in the later degree with the earlier coordinate fixed.
@@ -162,6 +165,10 @@ The [short-power index and large-order cofactor estimate](../claims/Yin_C_G0901_
 At the two rational trace values \(1/q\) and \((q+1)/q\), [a common short minimum selects essentially whole prime powers](../claims/Yin_C_G0901_v297.md#allocation) of two explicit Lucas integers.
 For fixed \(q,u\), [independence of the two quadratic roots](../claims/Yin_C_G0901_v301.md#statement) gives \(o(d/q)\) overlap over all rational primes.
 For growing parameters, test which simultaneous choices of prime powers are compatible with both values of the same integral trace polynomial and its exact pole evaluation.
+There is now an [exact integral interpolation criterion](../claims/Yin_C_G0901_v303.md#statement) for the signed Lucas divisors, the pole and both short endpoints.
+After the separate divisibilities are imposed, one additional congruence of index \(q^2\) couples the two normalized integers.
+For even \(v\) the negative endpoint is fixed at \((-1)^D L^2\).
+Test the prime factors of the signed divisor candidates against that joint congruence and the remaining Salem root conditions.
 At every genuine height both selected norms now [require rational primes above \(d\exp(\kappa\log d/\log\log d)\)](../claims/Yin_C_G0901_v302.md#statement) for \(0<\kappa<0.000005\), after a total loss of \(o(d/q)\).
 The [split-prime bound](../claims/Yin_C_G0901_v299.md#statement) permits a larger constant on its own prime type.
 At more shifts [large absolute prime-ideal norms are necessary](../claims/Yin_C_G0901_v300.md#statement), uniformly even when the number of shifts grows in the stated range.
@@ -3223,7 +3230,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the simultaneous trace and norm congruences at one surviving quadratic place. Determine which full prime powers from the two Lucas integers can be selected by the same short trace polynomial at the exact pole. |
+| priority | Bound the critical local resultant or the common determinant at two places. Test signed Lucas divisors against the joint trace congruence, fixed endpoints and Salem root locations. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
