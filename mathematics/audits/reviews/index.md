@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1386](Yin_R_G0562_v1386.md#finding) checks recognition of a genuine pole and the Salem polynomials satisfying the exact norm in prescribed finite congruence classes.
+- [R562 v1385](Yin_R_G0562_v1385.md#finding) checks all real and rational zeros of the long-power norm polynomial and the one-sided location of its second positive zero.
+- [R562 v1384](Yin_R_G0562_v1384.md#finding) checks the contribution from both orientations of an earlier Salem inverse pair and the construction of actual disjoint Salem fields matching one orientation.
+- [R562 v1383](Yin_R_G0562_v1383.md#finding) checks all-height recovery of the true height and the exact scalar denominator of the transformed unit.
+- [R562 v1382](Yin_R_G0562_v1382.md#finding) checks local Frobenius inversion and concentration on a single rational place at primes of complex-conjugation type.
+- [R562 v1381](Yin_R_G0562_v1381.md#finding) checks residue dispersion of the later exterior product conditioned on the earlier field, including the contribution from each active inertia orbit.
 - [R562 v1380](Yin_R_G0562_v1380.md#finding) checks the excess count for adjacent Salem matches and the cost of repeated earlier residues.
 - [R562 v1379](Yin_R_G0562_v1379.md#finding) checks recovery of a genuine Salem pole from the long power and the simultaneous bounds for the original exponents.
 - [R562 v1378](Yin_R_G0562_v1378.md#finding) checks the simultaneous residue-mass bound on arbitrary units and its weighted consequences for low residue degrees.

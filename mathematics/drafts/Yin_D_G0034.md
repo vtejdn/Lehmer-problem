@@ -16,6 +16,8 @@ The [original record pair products](../claims/Yin_C_G0901_v262.md#sum) restrict 
 The translate may still have many matches between different residues of the two coordinates at one prime.
 The [estimate for repeated coordinate matches](../claims/Yin_C_G0901_v267.md#matching) counts actual embeddings even at positive depths less than one.
 At large degree jumps its bound for the capped contribution can tend to zero in ranges where the ordinary discriminant bound alone allows positive mass.
+When the two orientations of an earlier inverse pair both match, [the late products near four](../claims/Yin_C_G0901_v271.md#pairs) give an additional cost even for a one-to-one matching.
+For several exterior factors the [relative permutation of labels inside one active block](../claims/Yin_C_G0901_v268.md#relative) supplies a conditional residue estimate directly in the actual orbit.
 The [estimate for partial residue support of an arbitrary unit](../claims/Yin_C_G0901_v264.md#statement) also applies to the noncyclotomic source itself without assuming record minimality.
 
 <a id="across-records"></a>
@@ -73,6 +75,8 @@ The [integral interpolation kernel](../claims/Yin_C_G0901_v253.md#kernel) now al
 For a true construction the remaining task is to place all roots of a member of that fiber; [large pencil parameters](../claims/Yin_C_G0901_v254.md#escape) may preserve an arbitrarily high proportion of neutral roots while producing one unbounded exterior conjugate.
 On the [selected totally ramified fields](../claims/Yin_C_G0901_v258.md#degrees), changing the choice of unit anywhere inside the field still leaves its measure above the prescribed bound.
 For an actual small Salem source, the [long power determines the original graph parameters](../claims/Yin_C_G0901_v266.md#valuation) through the valuations at its finite places.
+The [all-height norm equation](../claims/Yin_C_G0901_v270.md#statement) and [full integrality test](../claims/Yin_C_G0901_v273.md#test) turn the reverse search into a question about a single proposed long Salem minimum.
+Already at height two a [sextic Salem polynomial](../claims/Yin_C_G0901_v273.md#example) passes the exact norm test and fails the required endpoint divisibility.
 When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
 At height two the [remaining unit exponents](../claims/Yin_C_G0901_v242.md#lattice) and the [five-adic condition on the long exponent](../claims/Yin_C_G0901_v241.md#two) refer to the same prospective trace polynomial.
