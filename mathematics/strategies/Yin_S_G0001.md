@@ -124,8 +124,13 @@ On an exact Salem realization with sufficiently small \(\log\beta\), the [median
 Apply this test and the [restrictions on the prime-to-characteristic parts of the exponents](../claims/Yin_C_G0901_v266.md#exponents) to the same candidate whose full exterior product is being tested.
 At every height the [rational roots of the long-power norm polynomial](../claims/Yin_C_G0901_v272.md#statement) determine the only possible positive height of a genuine input.
 At that height the [integer trace-coefficient divisibilities](../claims/Yin_C_G0901_v273.md#test), together with the norm and the Salem signature, are sufficient to recover both original powers.
-Seek an integral long trace satisfying the full divisibility sequence, starting with the constant term \(S_Y(1)\) divisible by \((2q+1)^{d-2}\).
-The [Salem polynomials in arbitrary prescribed finite congruence classes on the norm slice](../claims/Yin_C_G0901_v273.md#round) show why fixed-precision agreement can persist while this first divisibility fails.
+The [integer trace of the long Salem unit](../claims/Yin_C_G0901_v275.md#statement) already determines an entire genuine realization once that integer is sufficiently large, even across unknown degrees.
+Search the admissible rational-power centers for candidates and test their full integer coefficients.
+The [degree-192 example](../computations/programs/Yin_J_G0185/long_norm_salem_control.md#census) realizes the exact norm and twenty-four base-81 digits while missing the required endpoint valuation.
+Other actual Salem minima meet [both signed endpoint values and prescribed initial Taylor divisibilities](../claims/Yin_C_G0901_v276.md#statement) at growing heights.
+In the [specified narrow interval](../claims/Yin_C_G0901_v277.md#statement), logarithmically many of these tests can pass, and an integer trace bounds the possible prefix length by the same order.
+The [angular controls](../claims/Yin_C_G0901_v278.md#statement) can approach the full short-coordinate angular law while passing any fixed number of coefficient tests.
+The next construction question is whether integrality can persist into the middle and final coefficients on a broad trace distribution, or whether the exact norm forces failure somewhere in that range.
 If \(u\) has few large prime factors at a typical height, the alternative [forces \(9\mid L,\ 9\mid u\) and many primes occurring exactly once in \(\lvert P(1)\rvert\)](../claims/Yin_C_G0901_v249.md#statement), all with one derivative sign.
 In this branch \(\lvert P(1)\rvert\) cannot be a norm from any of \(\mathbb Q(i),\mathbb Q(\sqrt2),\mathbb Q(\sqrt{-3})\).
 The [three-adic endpoint calculation](../claims/Yin_C_G0901_v255.md#three) fixes \(v_3(u)=v_3(L)\) and \(v_3(P(1))=1\) at all sufficiently large heights with \(3\mid L\).
@@ -3184,7 +3189,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the depth and prime weights of matches on split earlier inverse pairs. Seek an exact Salem long trace satisfying the full integer coefficient divisibilities at its recovered height. |
+| priority | Bound the depth of matches on split earlier inverse pairs. Determine what forces the middle and final integer coefficients of a proposed Salem long trace once its recovered height and initial coefficients pass. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

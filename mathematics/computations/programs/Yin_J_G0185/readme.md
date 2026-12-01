@@ -10,6 +10,7 @@ At primitive short exponent five, the [certified ideal class computation](quinti
 The [joint residue computation](quintic_joint_residues.md#census) gives the full exclusion for \(3\le q\le30\), including the square-class conflict at height 29.
 At \(q=2\), the [explicit degree-51 trace pencil](explicit_quintic_pencil.md#construction) realizes the exact pole and endpoint data in irreducible integral polynomials.
 For one specified member, [exact real and five-adic checks at \(v=7501\)](explicit_quintic_real.md#witness) confirm the two approximations and a large additional exterior conjugate.
+At height forty, the [degree-192 long Salem minimum](long_norm_salem_control.md#census) has the prescribed norm and twenty-four base-81 digits of its coefficient class, while its endpoint has 3-adic valuation 104 against the required 760.
 For the remaining ramified height two, the [positive unit basis](ramified_quintic_units.gp) determines the [exact integral generator lattice](../../../claims/Yin_C_G0901_v242.md#lattice).
 From the repository root, `gp.exe -fq -s 256M mathematics/computations/programs/Yin_J_G0185/ramified_quintic_units.gp` certifies the field and verifies the two unit norms, free index one and the natural unit identity in GP 2.17.4.
 It prints the four integer checks and `Positive unit basis verified.` on success.

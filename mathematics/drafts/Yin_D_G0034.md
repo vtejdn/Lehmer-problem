@@ -77,6 +77,8 @@ On the [selected totally ramified fields](../claims/Yin_C_G0901_v258.md#degrees)
 For an actual small Salem source, the [long power determines the original graph parameters](../claims/Yin_C_G0901_v266.md#valuation) through the valuations at its finite places.
 The [all-height norm equation](../claims/Yin_C_G0901_v270.md#statement) and [full integrality test](../claims/Yin_C_G0901_v273.md#test) turn the reverse search into a question about a single proposed long Salem minimum.
 Already at height two a [sextic Salem polynomial](../claims/Yin_C_G0901_v273.md#example) passes the exact norm test and fails the required endpoint divisibility.
+At height forty the [explicit degree-192 minimum](../computations/programs/Yin_J_G0185/long_norm_salem_control.md#census) gives a finite-precision version at the same prime.
+On the [angularly distributed examples](../claims/Yin_C_G0901_v278.md#statement), the inverse coordinate has the expected real signature and neutral angular distribution, yet its minimum has a nonintegral coefficient.
 When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
 At height two the [remaining unit exponents](../claims/Yin_C_G0901_v242.md#lattice) and the [five-adic condition on the long exponent](../claims/Yin_C_G0901_v241.md#two) refer to the same prospective trace polynomial.

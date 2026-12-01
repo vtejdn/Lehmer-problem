@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1392](Yin_R_G0562_v1392.md#finding) checks the Salem controls with exact endpoint data, initial integer coefficients and nearly uniform reconstructed short angles.
+- [R562 v1391](Yin_R_G0562_v1391.md#finding) checks the matching logarithmic bounds for the prefix length in the narrow trace window.
+- [R562 v1390](Yin_R_G0562_v1390.md#finding) checks the simultaneous adjustment of the pole norm and a growing prefix of integral Taylor coefficients.
+- [R562 v1389](Yin_R_G0562_v1389.md#finding) independently reproduces the degree-192 Salem certificate, including the exact modulus, endpoint discrepancy and root counts.
+- [R562 v1388](Yin_R_G0562_v1388.md#finding) checks the separation of integer traces across heights and degrees and finite reconstruction of a genuine pole from its trace.
+- [R562 v1387](Yin_R_G0562_v1387.md#finding) checks exact long trace endpoints and the examples first failing either of the next two coefficient tests.
 - [R562 v1386](Yin_R_G0562_v1386.md#finding) checks recognition of a genuine pole and the Salem polynomials satisfying the exact norm in prescribed finite congruence classes.
 - [R562 v1385](Yin_R_G0562_v1385.md#finding) checks all real and rational zeros of the long-power norm polynomial and the one-sided location of its second positive zero.
 - [R562 v1384](Yin_R_G0562_v1384.md#finding) checks the contribution from both orientations of an earlier Salem inverse pair and the construction of actual disjoint Salem fields matching one orientation.
