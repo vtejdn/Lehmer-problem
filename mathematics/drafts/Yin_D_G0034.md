@@ -22,6 +22,7 @@ Some [additional decomposition groups](../claims/Yin_C_G0901_v283.md#example) ha
 For two nonreal exterior pairs with \(y=x^{\lambda+o(1)}\) and \(1\le\lambda<2\), [local uniqueness](../claims/Yin_C_G0901_v287.md#comparison) makes the full rational norms at distinct exponents nearly coprime on primes of complex-conjugation type, including doubled exponents.
 At a single exponent, [cancelling the exceptional source roots](../claims/Yin_C_G0901_v289.md#remaining) bounds the total depth outside four embeddings per prime by \(o(N)\) in logarithmic norm over the whole prime set.
 At a critical prime each retained quadratic embedding also gives [a rational congruence at four](../claims/Yin_C_G0901_v291.md#statement) at the same precision.
+The [quadratic trace and norm differences](../claims/Yin_C_G0901_v298.md#trace) recover the actual depth at every critical prime when \(1<\lambda<2\).
 When the two orientations of an earlier inverse pair both match, [the late products near four](../claims/Yin_C_G0901_v271.md#pairs) give an additional cost even for a one-to-one matching.
 For several exterior factors the [relative permutation of labels inside one active block](../claims/Yin_C_G0901_v268.md#relative) supplies a conditional residue estimate directly in the actual orbit.
 The [estimate for partial residue support of an arbitrary unit](../claims/Yin_C_G0901_v264.md#statement) also applies to the noncyclotomic source itself without assuming record minimality.
@@ -89,7 +90,9 @@ A [degree-ten example](../claims/Yin_C_G0901_v279.md#example) misses just the tw
 At a genuine pole, [the discriminant of the short trace](../claims/Yin_C_G0901_v284.md#statement) forces at least order \(\sqrt{D\log D}\) neutral reciprocal traces above a constant times \(D/\log D\).
 On the signed branch their contribution gives a lower bound for the actual long endpoint derivative.
 At the primitive shifts \(v-su\), the [complete power norms](../claims/Yin_C_G0901_v292.md#statement) have logarithm \(d\log q+o(d/q)\); for the interior shifts the ideals carrying this norm can be chosen pairwise coprime outside all graph coefficients.
-For shifts two and three, [the large residue orders](../claims/Yin_C_G0901_v295.md#two) also separate their rational primes below \(d^{2-\epsilon}\), up to a vanishing logarithmic loss and the single possible prime \(2v-5\) when \(u=1\).
+For shifts two and three, [the near-quadratic comparison](../claims/Yin_C_G0901_v296.md#statement) separates their rational primes up to a vanishing logarithmic loss on its stated scale at every genuine height.
+At fixed height and bounded short exponent, [the comparison of the two Lucas integers](../claims/Yin_C_G0901_v301.md#statement) gives this separation over all rational primes.
+Independently of height, [the valuation estimate in the two imaginary quadratic fields](../claims/Yin_C_G0901_v302.md#application) forces nearly the entire norm above the stated rational-prime cutoff, including when the prime is inert.
 When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
 At height two the [remaining unit exponents](../claims/Yin_C_G0901_v242.md#lattice) and the [five-adic condition on the long exponent](../claims/Yin_C_G0901_v241.md#two) refer to the same prospective trace polynomial.

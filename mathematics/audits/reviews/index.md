@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R562 v1416](Yin_R_G0562_v1416.md#finding) checks the auxiliary norm-one elements and the inert-prime estimate at unrestricted genuine heights.
+- [R562 v1415](Yin_R_G0562_v1415.md#finding) checks independence of the quadratic roots and all-prime gcd separation at fixed graph parameters.
+- [R562 v1414](Yin_R_G0562_v1414.md#finding) checks the large absolute prime-ideal norms at a growing number of primitive shifts.
+- [R562 v1413](Yin_R_G0562_v1413.md#finding) checks the prime valuation bounds on the selected quadratic shifts and the loss at critical derivative primes.
+- [R562 v1412](Yin_R_G0562_v1412.md#finding) checks the trace and norm estimate at surviving quadratic places and the distinct neutral labels needed for two such places.
+- [R562 v1411](Yin_R_G0562_v1411.md#finding) checks allocation of full Lucas prime powers, the derivative bound on the common part and the exact simple-place depths.
+- [R562 v1410](Yin_R_G0562_v1410.md#finding) checks near-quadratic rational prime separation, the cofactor tail and the short-power index excluding the exceptional prime.
 - [R562 v1409](Yin_R_G0562_v1409.md#finding) checks the global ramification bound, large residue orders and rational prime separation for the nearby primitive shifts.
 - [R562 v1408](Yin_R_G0562_v1408.md#finding) checks the joint Frobenius criterion at 1879 and the exclusions at each depth in the delayed Salem family.
 - [R562 v1407](Yin_R_G0562_v1407.md#finding) checks the good-prime source factorizations and their fixed-row natural density bound.

@@ -1,5 +1,13 @@
 # BGH21: large-prime statements and the general-degree valuation boundary
 
+<a id="bgh21-v5"></a>
+## Preprint edition and valuation estimates
+
+The [archived preprint](../../../literature/pdf/BGH21.pdf) is arXiv:2108.09857v5, submitted 2 October 2022 and dated 4 October 2022 on its title page.
+Printed and PDF page numbers agree.
+Yin's [valuation unit](Yin_U001.md#bgh21-u001) records the conventions on pp. 2–4 and the two estimates on p. 3, [Theorem 1.4 for arbitrary degree](Yin_U001.md#general-valuation) and [Theorem 1.5 for quadratic norm \(\pm1\)](Yin_U001.md#quadratic-valuation). [Author preprint](https://arxiv.org/abs/2108.09857v5)
+The same unit records [Theorem 3.1 in the authors' normalization](Yin_U001.md#yu-bound), [Proposition 6.1 on auxiliary split primes in an imaginary quadratic field](Yin_U001.md#split-auxiliaries), and the [degree-two height bound in Lemma 4.2](Yin_U001.md#height-lower-bound).
+
 <a id="bgh21-s8-discovery-screen"></a>
 ## Bounded S8 source screen, 2026-10-09
 
@@ -13,7 +21,7 @@ This screen asks whether a large-prime theorem supplies that missing input on an
 **Date/review and state:** 2026-10-09, Codex for Yin.
 The assigned entropy_status AI read the online statement/model and scope remarks; the coordinating AI reread the retained artifact, pp.1--4 and 19.
 This is a statement-and-applicability discovery screen, with the full proof and its external dependencies unreviewed.
-No fixed source unit or accepted new proof dependency is created.
+The October screen created no source unit or accepted proof dependency.
 
 **Finding and hypotheses:** Theorems 1.1--1.3 on p.2 concern rational inputs, or degree-two inputs of norm plus or minus one.
 Theorem 1.3 requires a nonzero non-root-of-unity input, uses n_0=exp(exp(max(10^9,3|D_K|))), and for every integer n>=n_0 guarantees a prime ideal pfrak with v_pfrak(gamma^n-1)>=1 and underlying rational prime p>=n exp(0.0002 log(n)/log(log(n))).

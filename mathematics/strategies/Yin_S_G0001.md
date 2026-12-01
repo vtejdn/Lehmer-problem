@@ -68,7 +68,10 @@ On the mixed rows with a single later real exterior root only one degree-one pla
 Every surviving prime gives [a rational reference pair](../claims/Yin_C_G0901_v291.md#reference); at the critical scale the mixed matches in the two-pair case lie in the same unramified quadratic extension.
 Good primes supporting these matches have a [specific reciprocal factorization of both original polynomials](../claims/Yin_C_G0901_v293.md#statement).
 Its natural density bounds the number of such primes in the fixed-field limit, leaving their total norm weight open.
-At a surviving quadratic place, compare the rational reference congruence at four and the quotient of a matched unit by its local conjugate at one, keeping both conditions at the same precision.
+At a surviving quadratic place, [the trace difference and the norm difference](../claims/Yin_C_G0901_v298.md#statement) give its depth up to a total logarithmic error \(o(N)\).
+For \(1<\lambda<2\) their smaller valuation equals the depth at each critical prime on late rows.
+Two surviving quadratic places must use different neutral inverse pairs in both original polynomials.
+Test whether the original record polynomials allow both scalar differences to vanish to high order at even one of these places.
 The [fixed-prime example](../claims/Yin_C_G0901_v290.md#statement) attains arbitrarily large depth at bounded measures.
 At every depth the [full Frobenius test](../claims/Yin_C_G0901_v294.md#statement) excludes at least 62 of its 94 delay classes from the joint type.
 Two [actual Salem units of bounded measure](../claims/Yin_C_G0901_v251.md#control) can give a global logarithmic trace index of quadratic size in the later degree with the earlier coordinate fixed.
@@ -155,8 +158,13 @@ The [short trace discriminant](../claims/Yin_C_G0901_v284.md#prefix) already for
 At the original exponent \(v-(2q+1)u\), [cubic contact of the circle map](../claims/Yin_C_G0901_v288.md#statement) forces a positive, quantitative deviation of the integer power traces.
 For every \(2\le s\le 2q+1\), the [primitive exponent \(v-su\)](../claims/Yin_C_G0901_v292.md#statement) also requires logarithmic ideal norm \(d\log q+o(d/q)\) away from \(q(q+1)(2q+1)\), on pairwise disjoint sets of prime ideals.
 At shifts two and three, [almost all the norm requires residue order above \(d^{1-\delta}\)](../claims/Yin_C_G0901_v295.md#statement) for each fixed \(\delta>0\).
-Below \(d^{2-\epsilon}\) the two rational norms have logarithmic overlap \(o(d/q)\), with a possible exception only at \(u=1\) and \(\ell=2v-5\).
-Use the two explicit quadratic trace values \(1/q\) and \((q+1)/q\) to test individual prime powers at greater depth or above that scale.
+The [short-power index and large-order cofactor estimate](../claims/Yin_C_G0901_v296.md#statement) remove the \(u=1\) exception and give logarithmic overlap \(o(d/q)\) up to \(d^2\exp(-C\sqrt{\log d})\).
+At the two rational trace values \(1/q\) and \((q+1)/q\), [a common short minimum selects essentially whole prime powers](../claims/Yin_C_G0901_v297.md#allocation) of two explicit Lucas integers.
+For fixed \(q,u\), [independence of the two quadratic roots](../claims/Yin_C_G0901_v301.md#statement) gives \(o(d/q)\) overlap over all rational primes.
+For growing parameters, test which simultaneous choices of prime powers are compatible with both values of the same integral trace polynomial and its exact pole evaluation.
+At every genuine height both selected norms now [require rational primes above \(d\exp(\kappa\log d/\log\log d)\)](../claims/Yin_C_G0901_v302.md#statement) for \(0<\kappa<0.000005\), after a total loss of \(o(d/q)\).
+The [split-prime bound](../claims/Yin_C_G0901_v299.md#statement) permits a larger constant on its own prime type.
+At more shifts [large absolute prime-ideal norms are necessary](../claims/Yin_C_G0901_v300.md#statement), uniformly even when the number of shifts grows in the stated range.
 If \(u\) has few large prime factors at a typical height, the alternative [forces \(9\mid L,\ 9\mid u\) and many primes occurring exactly once in \(\lvert P(1)\rvert\)](../claims/Yin_C_G0901_v249.md#statement), all with one derivative sign.
 In this branch \(\lvert P(1)\rvert\) cannot be a norm from any of \(\mathbb Q(i),\mathbb Q(\sqrt2),\mathbb Q(\sqrt{-3})\).
 The [three-adic endpoint calculation](../claims/Yin_C_G0901_v255.md#three) fixes \(v_3(u)=v_3(L)\) and \(v_3(P(1))=1\) at all sufficiently large heights with \(3\mid L\).
@@ -3215,7 +3223,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound a surviving quadratic match at its rational reference place. Compare the primitive power norms at shifts two and three using their quadratic trace equations at the same prime. |
+| priority | Bound the simultaneous trace and norm congruences at one surviving quadratic place. Determine which full prime powers from the two Lucas integers can be selected by the same short trace polynomial at the exact pole. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

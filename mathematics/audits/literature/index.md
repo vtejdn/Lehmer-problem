@@ -34,7 +34,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [BCP82](BCP82/readme.md) | [Order bound with restricted composition factors](BCP82/Yin_U001.md#composition-factors) |
 | [BDGY21](BDGY21/readme.md) | [Principal angles between cluster subspaces and comparison with time-coordinate leverage](BDGY21/Yin_U001.md#cluster-angles) |
 | [BDM07](BDM07/readme.md) | [Yin_U001](BDM07/Yin_U001.md) |
-| [BGH21](BGH21/readme.md) | Source and edition notes |
+| [BGH21](BGH21/readme.md) | [Explicit prime-ideal valuation bounds for a power minus one](BGH21/Yin_U001.md#bgh21-u001) |
 | [BGMP24](BGMP24/readme.md) | [Yin_U001](BGMP24/Yin_U001.md) |
 | [BIR08](BIR08/readme.md) | [Logarithmic averages over roots of unity at a complex embedding](BIR08/Yin_U001.md#torsion-logarithm) |
 | [BK21](BK21/readme.md) | [Yin_U001](BK21/Yin_U001.md) |
