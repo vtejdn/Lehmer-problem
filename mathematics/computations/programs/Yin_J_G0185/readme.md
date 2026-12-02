@@ -20,6 +20,12 @@ The [integer calculation](plastic_local_lines.py) checks every delay residue and
 The `--tables` option prints each nonzero exponent branch at the two representative delays.
 The [quartic short-exponent calculation](quartic_short_square.md#classes) checks every odd residue at the three split primes and certifies the first differences used for [the complete Salem classification](../../../claims/Yin_C_G0901_v454.md#statement).
 
+<a id="sextic-short-two"></a>
+For the [two sextic Salem minima at short exponent two](../../../claims/Yin_C_G0901_v462.md#indices), run `python -B mathematics/computations/programs/Yin_J_G0185/sextic_short_square.py` from the repository root with Python 3.8 or later.
+The [integer calculation](sextic_short_square.py) tested every pair of the six roots at every odd exponent class modulo 192 and 156 for each sign, then lifted the first two roots modulo \(193^2\) and \(157^2\).
+At 193 it returned the classes \(13,179\) for the minus sign with first differences \(161,147\); at 157 it returned \(5,151\) for the plus sign with first differences \(7,58\).
+The other sign had no surviving class at either prime.
+
 The [whole-parent rational moments](whole_parent_moments.md#moments) exclude unit factors at short exponent two, height three and long exponents 9999 and 10001.
 The [reconstruction from lifted power sums](moment_unit_recovery.md#recovery) returns the height-two Salem sextic at its original exponent and checks repeated factors whose roots coincide after powering.
 

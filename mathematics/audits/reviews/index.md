@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R562 v1580](Yin_R_G0562_v1580.md#finding) examines the full-window bound for pairs whose late quotients cancel to two products of a growing number of original roots.
+- [R562 v1579](Yin_R_G0562_v1579.md#finding) examines the cyclotomic obstructions to a common dilation and the complete short-two sextic Salem list through the golden ratio. [Independent modular calculation](Yin_R_G0562_v1579.md#program)
+- [R562 v1578](Yin_R_G0562_v1578.md#finding) examines neighboring matched entries, their mixed discriminants and the dependence on two or more exceptional late positions.
+- [R562 v1577](Yin_R_G0562_v1577.md#finding) examines the order and repetition of late quotients at the common full depth, including repeated sides across the window.
 - [R562 v1576](Yin_R_G0562_v1576.md#finding) examines the odd-prime discriminants of the plastic trace fields and the two ramified places that exclude short exponents five and seven.
 - [R562 v1575](Yin_R_G0562_v1575.md#finding) examines the reflected logarithm, the norm dividing the cyclic value and the height and order-index errors as the coefficient ratio tends to one.
 - [R562 v1574](Yin_R_G0562_v1574.md#finding) examines the unramified trace fields at three and the remaining possible quadratic ramification in the full Salem fields.

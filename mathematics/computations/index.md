@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J185, sextic Salem inputs through the golden ratio at short exponent two](programs/Yin_J_G0185/readme.md#sextic-short-two) checks all odd exponent classes at the two split primes and the four nonzero first differences. [Independent execution](../audits/reviews/Yin_R_G0562_v1579.md#program)
+
 - [J185, all quartic Salem inputs at short exponent two](programs/Yin_J_G0185/quartic_short_square.md#classes) checks all odd residue classes, the ten local lifts and their first differences. [Independent execution](../audits/reviews/Yin_R_G0562_v1571.md#program)
 
 - [J185, Salem lines approaching the plastic number](programs/Yin_J_G0185/plastic_local_lines.py) verifies the two positive-density exclusions and the 25 initial delay certificates. [Local sieve](../claims/Yin_C_G0901_v435.md#sieve) · [Independent computations](../audits/reviews/Yin_R_G0562_v1552.md#program)
