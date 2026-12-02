@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R562 v1438](Yin_R_G0562_v1438.md#finding) checks the uniform gap for bounded coefficient ratios on the stated slope range, using both clusters in the discriminant of the short power.
+- [R562 v1437](Yin_R_G0562_v1437.md#finding) checks the extension of the archimedean and residue-degree estimates to small heights and the uniform gap on the prescribed range of slopes.
+- [R562 v1436](Yin_R_G0562_v1436.md#finding) checks the primitive norms and local fields for an arbitrary unit factor, including the coefficient primes and the exceptional pairs of shifts.
+- [R562 v1435](Yin_R_G0562_v1435.md#finding) checks the paired resultant, the sharp radial inequality and the circle conjugate when the slope or a single denominator prime meets the criterion.
+- [R562 v1434](Yin_R_G0562_v1434.md#finding) checks the archimedean center, the three residue periods and the degree bounds at coefficient primes for arbitrary unit factors.
+- [R562 v1433](Yin_R_G0562_v1433.md#finding) checks the exterior sum in every primitive direction, its sharp leading constant and the circle conjugates at large height.
+- [R562 v1432](Yin_R_G0562_v1432.md#finding) checks the individual shift-factor norms and the integral interpolation conditions for the two fourth-shift divisors at split heights.
+- [R562 v1431](Yin_R_G0562_v1431.md#finding) checks the depth of short angular relations at a mixed place and the sum of their weights over the full record exponent window.
+- [R562 v1430](Yin_R_G0562_v1430.md#finding) checks the number of inverse pairs retained at one rational prime of a shift for fixed and growing numbers of pairs.
+- [R562 v1429](Yin_R_G0562_v1429.md#finding) checks the equivalence between reducibility and the presence of a unit factor at prime-power height under the coprimality condition.
 - [R562 v1428](Yin_R_G0562_v1428.md#finding) checks the all-prime comparison across every shift at fixed height and bounded short exponent, including the exceptional dependent pair.
 - [R562 v1427](Yin_R_G0562_v1427.md#finding) checks the local degrees, the comparison of the two derivative valuations and the converse selection of full prime powers.
 - [R562 v1426](Yin_R_G0562_v1426.md#finding) checks the contribution with nonrational trace residue at every shift and the separation of rational primes through the near-quadratic cutoff.
