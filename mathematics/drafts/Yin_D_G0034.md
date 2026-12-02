@@ -97,6 +97,10 @@ The [five integral trace evaluations](../claims/Yin_C_G0901_v303.md#interpolatio
 At even \(v\) and \(q\equiv3\bmod4\), the [quadratic character at shift three](../claims/Yin_C_G0901_v305.md#parity) cuts the remaining third-shift progression in half.
 At odd \(v\) and \(q=2\), [the character at shift two](../claims/Yin_C_G0901_v306.md#character) rules out \(a_-=1\) in odd half-degree \(D\ge5\).
 Independently of height, [the valuation estimate in the two imaginary quadratic fields](../claims/Yin_C_G0901_v302.md#application) forces nearly the entire norm above the stated rational-prime cutoff, including when the prime is inert.
+For any fixed number of shifts a [superlinear rational-prime cutoff](../claims/Yin_C_G0901_v311.md#statement) holds uniformly in height.
+Across the full window \(2\le s\le 2q+1\), [the trace reduces to the prime field](../claims/Yin_C_G0901_v312.md#statement) and [the actual completions have degree at most two and are unramified](../claims/Yin_C_G0901_v313.md#statement) outside \(o(d/q)\) of the logarithmic norm at each shift.
+For fixed \(q\) and bounded \(u\), each rational prime can be assigned [to one shift and one auxiliary inverse pair](../claims/Yin_C_G0901_v314.md#statement) with the same loss.
+At \(q=2,\ u=5\), the [two full divisor orders and both signed endpoints](../claims/Yin_C_G0901_v307.md#statement) constrain the same long exponent, which excludes \(43\mid A_2\) together with \(23\mid A_3\).
 When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
 At height two the [remaining unit exponents](../claims/Yin_C_G0901_v242.md#lattice) and the [five-adic condition on the long exponent](../claims/Yin_C_G0901_v241.md#two) refer to the same prospective trace polynomial.

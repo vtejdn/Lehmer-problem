@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R562 v1428](Yin_R_G0562_v1428.md#finding) checks the all-prime comparison across every shift at fixed height and bounded short exponent, including the exceptional dependent pair.
+- [R562 v1427](Yin_R_G0562_v1427.md#finding) checks the local degrees, the comparison of the two derivative valuations and the converse selection of full prime powers.
+- [R562 v1426](Yin_R_G0562_v1426.md#finding) checks the contribution with nonrational trace residue at every shift and the separation of rational primes through the near-quadratic cutoff.
+- [R562 v1425](Yin_R_G0562_v1425.md#finding) checks the superlinear cutoff for the underlying rational primes at each fixed shift.
+- [R562 v1424](Yin_R_G0562_v1424.md#finding) checks the transfer from the real trace-field valuation to the primitive norm at each fixed shift.
+- [R562 v1423](Yin_R_G0562_v1423.md#finding) checks the rational gcd controlling the lesser quadratic depth and the degree and height cost of cancelling the four matches.
+- [R562 v1422](Yin_R_G0562_v1422.md#finding) checks the valuation estimate in terms of the real trace residue field and the independence of the auxiliary norm-one elements.
+- [R562 v1421](Yin_R_G0562_v1421.md#finding) checks the full divisor orders at height two, their joint endpoint congruences and the upper bound for the number of signed pairs.
 - [R562 v1420](Yin_R_G0562_v1420.md#finding) checks the odd-exponent endpoint congruences, including the zero residue at height two and the scope of the quintic branch.
 - [R562 v1419](Yin_R_G0562_v1419.md#finding) checks the Chebyshev congruence modulo the full divisor and the additional parity restriction on the third trace evaluation.
 - [R562 v1418](Yin_R_G0562_v1418.md#finding) checks exact recovery of the critical quadratic depth by one rational local resultant and the shared determinant at two places.

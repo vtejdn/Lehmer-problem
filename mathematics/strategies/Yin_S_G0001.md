@@ -75,6 +75,10 @@ Test whether the original record polynomials allow both scalar differences to va
 The [single local resultant](../claims/Yin_C_G0901_v304.md#statement) now gives the exact depth throughout the critical range, including \(\lambda=1\).
 When two places survive, [their common reference parameter](../claims/Yin_C_G0901_v304.md#two) bounds the lesser depth by a determinant in the coefficients of the original quadratic factors.
 Seek an upper bound for that determinant at actual record primes, retaining the single-place resultant when only one place is present.
+The [gcd of three explicit integer products](../claims/Yin_C_G0901_v309.md#statement) bounds the sum of the lesser depths over primes with two retained quadratic places.
+Every nonconstant monomial orbit obtained by cancelling the constant in the four matches has logarithmic Mahler measure at least \(Nx^{1-o(1)}\).
+Seek a bound \(o(N)\) for the logarithm of the gcd of the three integer products using the fact that both sources are adjacent records.
+The depth at the remaining place is a separate question.
 The [fixed-prime example](../claims/Yin_C_G0901_v290.md#statement) attains arbitrarily large depth at bounded measures.
 At every depth the [full Frobenius test](../claims/Yin_C_G0901_v294.md#statement) excludes at least 62 of its 94 delay classes from the joint type.
 Two [actual Salem units of bounded measure](../claims/Yin_C_G0901_v251.md#control) can give a global logarithmic trace index of quadratic size in the later degree with the earlier coordinate fixed.
@@ -174,9 +178,17 @@ For even \(v\) and \(q\equiv3\bmod4\) this [determines a further parity](../clai
 For odd \(v\) and even height, [the pole also fixes the character of the divided second-shift evaluation](../claims/Yin_C_G0901_v306.md#statement) when the remaining integer is coprime to \(L\).
 At \(q=2\) it requires \(1-(-1)^D|N(1+\beta)|\) to be a square modulo five, including zero.
 The known \(u=5\) branch passes this test; a further restriction there must use more than the residue of this endpoint modulo five.
+At \(q=2,\ u=5\), the [multiplicative orders modulo both full signed divisors](../claims/Yin_C_G0901_v307.md#orders) must admit the same long exponent as both endpoints.
+For example \(43\mid A_2\) and \(23\mid A_3\) cannot occur together.
 At every genuine height both selected norms now [require rational primes above \(d\exp(\kappa\log d/\log\log d)\)](../claims/Yin_C_G0901_v302.md#statement) for \(0<\kappa<0.000005\), after a total loss of \(o(d/q)\).
 The [split-prime bound](../claims/Yin_C_G0901_v299.md#statement) permits a larger constant on its own prime type.
 At more shifts [large absolute prime-ideal norms are necessary](../claims/Yin_C_G0901_v300.md#statement), uniformly even when the number of shifts grows in the stated range.
+For any fixed number of shifts the [valuation bound in the real trace field](../claims/Yin_C_G0901_v308.md#statement) first forces [large trace residue fields](../claims/Yin_C_G0901_v310.md#statement) and then [large underlying rational primes](../claims/Yin_C_G0901_v311.md#statement), uniformly in height.
+Throughout \(2\le s\le 2q+1\), places where \(T+T^{-1}\) has [residue outside the prime field](../claims/Yin_C_G0901_v312.md#statement) contribute only \(o(d/q)\) to the logarithmic norm at each shift.
+This separates the rational prime divisors of the complete norms through \(d^2\exp(-C\sqrt{\log(2d)})\), with the same loss per shift.
+The [retained places of the original field](../claims/Yin_C_G0901_v313.md#statement) are unramified of degree one or two, and their depths are determined by the nearest auxiliary root and two derivative terms.
+For fixed \(q\) and bounded \(u\), the [gcd with the lcm of all the other shift norms](../claims/Yin_C_G0901_v314.md#statement) has logarithm \(o(d/q)\) over all rational primes.
+Test whether one integral trace polynomial can realize these prime powers on distinct auxiliary inverse pairs when \(q\) or \(u\) grows, especially above the near-quadratic cutoff.
 If \(u\) has few large prime factors at a typical height, the alternative [forces \(9\mid L,\ 9\mid u\) and many primes occurring exactly once in \(\lvert P(1)\rvert\)](../claims/Yin_C_G0901_v249.md#statement), all with one derivative sign.
 In this branch \(\lvert P(1)\rvert\) cannot be a norm from any of \(\mathbb Q(i),\mathbb Q(\sqrt2),\mathbb Q(\sqrt{-3})\).
 The [three-adic endpoint calculation](../claims/Yin_C_G0901_v255.md#three) fixes \(v_3(u)=v_3(L)\) and \(v_3(P(1))=1\) at all sufficiently large heights with \(3\mid L\).
@@ -3235,7 +3247,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the critical local resultant or the common determinant at two places. Test signed Lucas divisors against the joint trace congruence, fixed endpoints and Salem root locations. |
+| priority | Bound the common divisor that controls the lesser of two quadratic depths on adjacent records. Test the allocation of complete primitive norms to single shifts and auxiliary inverse pairs as the height and short exponent vary. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
