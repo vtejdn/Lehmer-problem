@@ -96,6 +96,9 @@ When the number of late blocks stays bounded, the same conclusions hold with the
 For a fixed count \(s\ge3\) of actual late exterior roots, the [absolute local degrees above each rational prime](../claims/Yin_C_G0901_v487.md#statement) now sum to \(O_s(N/b^{\lfloor(s+1)/2\rfloor})\) after deleting \(o(N)\) log norm at the prescribed exponent.
 With a [growing number of movable late positions](../claims/Yin_C_G0901_v490.md#statement), a single bound per prime applies across the full window at every degree jump, and gives a lower bound for the characteristic of the original quotient.
 Compare this characteristic with the full norm and bound the contribution from a second distinct place over the same rational prime, using the [earlier relative norm](../claims/Yin_C_G0901_v476.md#places) and the original record polynomials.
+The [fixed-prime construction](../claims/Yin_C_G0901_v491.md#statement) allows the earlier coordinate to be prescribed and gives a reciprocal later unit with several full-depth lifts.
+On the explicit sequence at three, keeping the largest place over every rational prime loses a fraction of the full norm tending to one.
+Use the fact that the later coordinate is the Mahler measure of the original strict record when comparing two such lifts.
 The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -180,6 +183,9 @@ For the finite-unramified root extension, [every factor left after dividing by t
 Seek an integral trace of increasing degree meeting all three restrictions and verify the original four-term equation at its recovered exponents.
 At these fixed coefficients the [slope bound for one exterior root](../claims/Yin_C_G0901_v408.md#statement) requires testing long exponents beyond the stated cubic-root threshold.
 Test a surviving integral trace of increasing degree against the pole norm, the original coefficient equation and the [ordinary class group of the required quadratic extension of its trace field](../claims/Yin_C_G0901_v482.md#heights).
+For short exponent one and a prime-power displacement, [all normal trace fields are excluded](../claims/Yin_C_G0901_v493.md#elimination).
+For nonnormal traces the [short residue orbits and odd subdegrees](../claims/Yin_C_G0901_v492.md#statement) exclude additional trace actions on a positive-density set of primes at each fixed \(q,h\), uniformly in the displacement exponent.
+Test the residual degrees forced by the coefficient primes on the nonnormal fields that survive these restrictions.
 In the plastic Salem families the [dyadic trace-field classification](../claims/Yin_C_G0901_v456.md#statement) excludes reduced short exponents two and four on two positive-sign progressions.
 Their [trace fields are always unramified at three](../claims/Yin_C_G0901_v457.md#statement), while the [actual places at five and seven](../claims/Yin_C_G0901_v459.md#attainment) exclude the corresponding short exponents on further progressions.
 For close coefficients, compare the degree, the two power orders and the pole norm with the [explicit height error](../claims/Yin_C_G0901_v458.md#statement) as the primitive unit measure decreases.
@@ -3444,7 +3450,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the contribution from a second place over one rational prime at the prescribed adjacent-record exponent. Seek an integral Salem trace meeting the small-prime and displacement-prime constraints and test the original coefficients and exponents. |
+| priority | Use the original late record polynomial to bound simultaneous deep lifts over one rational prime. Test nonnormal Salem traces on the short-one prime-power sections and integral traces at growing even short exponents. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

@@ -1,5 +1,8 @@
 # Reviews Index
 
+- [R562 v1610](Yin_R_G0562_v1610.md#finding) examines the pole-unit trace congruence, the bound at a divisor of a composite displacement and the elimination of all normal-trace cases on the prime-power section.
+- [R562 v1609](Yin_R_G0562_v1609.md#finding) examines the short residue orbits on a positive-density set of primes, the parity of the subdegrees and the connected orbital graphs on the remaining trace actions.
+- [R562 v1608](Yin_R_G0562_v1608.md#finding) examines interpolation at a prescribed prime, the depths over every earlier place and the reciprocal Perron examples in which three carries nearly all the norm.
 - [R562 v1607](Yin_R_G0562_v1607.md#finding) examines the full-window bound at arbitrary degree jumps, including the relative derivative estimates for a growing number of roots and the return to complete original prime powers.
 - [R562 v1606](Yin_R_G0562_v1606.md#finding) examines the Frobenius action on the trace residues, the count of returning points of the resulting correspondence and the lower bound on long periods.
 - [R562 v1605](Yin_R_G0562_v1605.md#finding) examines parity in ordered pairs of traces at all places, factorization over odd-degree fields and the finite normal-trace family at short exponent one.
