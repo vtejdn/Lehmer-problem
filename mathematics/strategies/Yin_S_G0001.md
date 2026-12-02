@@ -169,6 +169,9 @@ There is now an [exact integral interpolation criterion](../claims/Yin_C_G0901_v
 After the separate divisibilities are imposed, one additional congruence of index \(q^2\) couples the two normalized integers.
 For even \(v\) the negative endpoint is fixed at \((-1)^D L^2\).
 Test the prime factors of the signed divisor candidates against that joint congruence and the remaining Salem root conditions.
+At the odd primitive shift, [an inverse exponent gives a quadratic residue modulo the complete selected divisor](../claims/Yin_C_G0901_v305.md#power), after removing the indicated height primes at shift two.
+For even \(v\) and \(q\equiv3\bmod4\) this [determines a further parity](../claims/Yin_C_G0901_v305.md#parity) beyond the joint interpolation congruence.
+Use it before factoring the Lucas integers, and examine the corresponding odd-\(v\) branch with the exact powers of primes dividing \(L\) retained.
 At every genuine height both selected norms now [require rational primes above \(d\exp(\kappa\log d/\log\log d)\)](../claims/Yin_C_G0901_v302.md#statement) for \(0<\kappa<0.000005\), after a total loss of \(o(d/q)\).
 The [split-prime bound](../claims/Yin_C_G0901_v299.md#statement) permits a larger constant on its own prime type.
 At more shifts [large absolute prime-ideal norms are necessary](../claims/Yin_C_G0901_v300.md#statement), uniformly even when the number of shifts grows in the stated range.
