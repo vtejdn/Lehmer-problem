@@ -68,7 +68,13 @@ When each conjugate has at most \(b^{1/2-\delta}\) partners in a Galois-invarian
 When the two later coordinates are independent modulo torsion, [two moving original roots](../claims/Yin_C_G0901_v433.md#statement) increase this range to \(b^{1-\delta}\) partners.
 Across the whole window the [Smith factor estimate](../claims/Yin_C_G0901_v431.md#places) retains almost all the norm using complete places of total local degree at most \(\lceil Nb^{-1+\delta}\rceil\) per rational prime.
 A [primitive Perron field](../claims/Yin_C_G0901_v434.md#statement) still loses nearly all the norm at a single split prime even when every pair has normalized common depth \(o(\log n/n)\) and many conjugates approach the circle of radius two.
-Estimate the loss between distinct embeddings of the proper earlier measure field inside the actual compositum, retaining the simultaneous congruences imposed by the later coordinate.
+The [largest clusters of the original late roots](../claims/Yin_C_G0901_v440.md#clusters) bound full depths above every earlier embedding at once.
+The [whole-place selection over the later field](../claims/Yin_C_G0901_v438.md#quotient) compares all Smith factors there for an early coordinate measure and any later signature.
+When both measures lie on coordinate lines and the later degree grows polynomially in the earlier degree, [the same retained places project with relative degree one to both fields](../claims/Yin_C_G0901_v445.md#both).
+For earlier norms a [rational prime power visible on many early embeddings](../claims/Yin_C_G0901_v446.md#divisors) can persist at only the stated number of indices, up to a total error negligible at their relative degree scale on early coordinate rows.
+At large jumps a [two-field Perron construction](../claims/Yin_C_G0901_v442.md#statement) meets both projection tests exactly throughout the window, while one place per rational prime keeps a vanishing share of the norm.
+The actual late conjugates [come in inverse pairs or contain large multiplicative rectangles](../claims/Yin_C_G0901_v443.md#statement); the symmetric late root action in that construction lacks both alternatives.
+Use these relations to estimate the full depth of competing matches at primes seen by few embeddings of the earlier field, including configurations in which only part of a rectangle matches.
 The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -124,6 +130,9 @@ On the two [Salem–Boyd families approaching the plastic number](../claims/Yin_
 For a candidate trace factor compare its roots at the two endpoints with the [exact local depth and square class](../claims/Yin_C_G0901_v436.md#statement) forced by the original coefficients and exponents before lifting it to an integral factor.
 For a trace polynomial \(H\) of degree \(d\) whose unit preserves its field under squaring, a [common prime above \(2d+3\) in the two integers \(H(2),H(-2)\)](../claims/Yin_C_G0901_v437.md#trace) already excludes every direction.
 At each surviving prime in that range the full trace quotient is cyclic, with its precise order prescribed by the candidate coefficients and exponents.
+For odd primitive exponents the [coefficient-prime restrictions at the positive reciprocal sign](../claims/Yin_C_G0901_v439.md#statement) rule out entire directions through all common dilations.
+At the negative sign and short exponent one, [the endpoint-deleted factor at height \(q=2^h\)](../claims/Yin_C_G0901_v444.md#statement) stays irreducible at every dilation along \(u+v=2(q+1)^k\) whenever \(q+1\) is prime.
+Reconstruct candidates on the remaining directions where a factor degree survives the two coefficient primes and its endpoint values meet the trace test.
 The [common-factor degree estimate](../claims/Yin_C_G0901_v421.md#statement) controls repeated occurrences on nearby directions before reconstruction.
 The [two independent prime powers at heights three and five](../claims/Yin_C_G0901_v372.md#statement) already give complete irreducibility on the indicated mixed towers.
 At height eleven, the [third-, sixth- and eighth-root evaluations](../claims/Yin_C_G0901_v374.md#eleven) exclude every odd prime-to-three cofactor through 270911 in the shifted ternary family.
@@ -3385,7 +3394,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the loss at one rational prime across different embeddings of the earlier measure field. Use the original exponents and endpoint depths to reconstruct trace factors for units of primitive field degree at least 56. |
+| priority | Estimate how inverse pairs and multiplicative rectangles constrain simultaneous depths on a few earlier embeddings at one prime. Seek integral trace factors in the remaining nonmonic directions of primitive unit-field degree at least 56. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

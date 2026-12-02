@@ -162,6 +162,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [GM84](GM84/readme.md) | [Three fixed primes generating the multiplicative group modulo a prime](GM84/Yin_U001.md#gm84-u001) |
 | [GMR18](GMR18/readme.md) | [Yin_U001](GMR18/Yin_U001.md) |
 | [GO08](GO08/readme.md) | [Yin_U001](GO08/Yin_U001.md) |
+| [GS20](GS20/readme.md) | [Irreducibles with leading coefficients and a finite congruence](GS20/Yin_U001.md#prescribed-irreducibles) |
 | [GW21](GW21/readme.md) | [Yin_U001](GW21/Yin_U001.md), [Yin_U002](GW21/Yin_U002.md) |
 | [GW96](GW96/readme.md) | Source and edition notes; [L460](../../ledger/Yin_L_G0460_v1.md#hadamard-variant): selected Hadamard real-rootedness input and signed adaptation |
 | [Gar07](Gar07/readme.md) | [Height as a function of the proportion of real conjugates](Gar07/Yin_U001.md#real-conjugates) |
