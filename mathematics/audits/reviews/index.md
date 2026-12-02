@@ -1,5 +1,19 @@
 # Reviews Index
 
+- [R562 v1532](Yin_R_G0562_v1532.md#finding) examines the relative degree over the Salem field, the real cyclotomic intersection, the two local square-class tests and the classification at arbitrary torsion translates.
+
+- [R562 v1531](Yin_R_G0562_v1531.md#finding) examines the common ideal of the original powers, the four Smith forms in the power order and the exclusion by a mixed residual rank.
+- [R562 v1530](Yin_R_G0562_v1530.md#finding) examines all signed rational incidences on the degree-ten and degree-eight Salem records and their positive rational powers. [Independent interval and modular computation](Yin_R_G0562_v1530.md#program)
+
+- [R562 v1529](Yin_R_G0562_v1529.md#finding) examines the local norm of the actual ratio, multiplicity after cancelling common original roots and the window estimates with fixed exterior counts.
+
+- [R562 v1528](Yin_R_G0562_v1528.md#finding) examines the integral norm at denominator two, the two full clusters and the exponent bounds at growing coefficient ratios.
+- [R562 v1527](Yin_R_G0562_v1527.md#finding) examines the finite sublevels of complementary degree times height over all primitive parents and dilations.
+- [R562 v1526](Yin_R_G0562_v1526.md#finding) examines the original-exponent height bounds, the exceptional monic dyadic case and the simultaneous degree allocation of every factor.
+- [R562 v1525](Yin_R_G0562_v1525.md#finding) examines the original slope and signature restrictions over all coefficient magnitudes.
+- [R562 v1524](Yin_R_G0562_v1524.md#finding) examines the reflected trace resultant and order index, the quartic exclusion and the contribution of nonreal conjugates to the short-power discriminant.
+- [R562 v1523](Yin_R_G0562_v1523.md#finding) examines full-place removal and the short multiplicative relations between endpoints on distinct paths throughout an adjacent-record window.
+
 - [R562 v1522](Yin_R_G0562_v1522.md#finding) examines the relative norm and its inverse-coordinate conjugate, the endpoint norm at four and full-depth pruning inside paths.
 - [R562 v1521](Yin_R_G0562_v1521.md#finding) examines the complete degree-55 range at the degree-eight record, signatures in the registered table and the exceptional quadratic place at the neighboring exponent.
 

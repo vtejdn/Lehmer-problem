@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J185, all rational signed incidences at the two Salem records](programs/Yin_J_G0185/record_salem_incidence.md#enumeration) finds none on Lehmer's number and exactly one on the preceding degree-eight record after verifying both exponent cutoffs. [Independent execution](../audits/reviews/Yin_R_G0562_v1530.md#program)
+
 - [J194, the degree-eight record with mixed-signature later sources](programs/Yin_J_G0194/record_eight_signatures.md#certificate) checks both exponents below two on fourteen measure coordinates, including nine with multiple exterior conjugates in the original source. [Independent execution](../audits/reviews/Yin_R_G0562_v1521.md#program)
 
 - [J194, the 65 prescribed pairs in the finite Salem table](programs/Yin_J_G0194/prescribed_matches.md#certificate) identifies four nontrivial Smith losses and their unramified quadratic places. [Independent execution](../audits/reviews/Yin_R_G0562_v1519.md#program)

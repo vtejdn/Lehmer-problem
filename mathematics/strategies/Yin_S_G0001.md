@@ -54,7 +54,9 @@ The [all-signature path reduction](../claims/Yin_C_G0901_v398.md#statement) cost
 In the [finite Salem comparison](../claims/Yin_C_G0901_v402.md#local), a path of length two already produces a nontrivial second invariant factor at the prescribed exponent.
 For the [degree-eight strict record](../claims/Yin_C_G0901_v404.md#statement) every eligible later measure through source degree 55 gives a scalar quotient at the prescribed exponent, while the next exponent has one quadratic exception.
 The [relative norm and its inverse-coordinate conjugate](../claims/Yin_C_G0901_v405.md#ideal) measure the full common depth inside a path at every clean prime.
-Estimate their ideal gcd at the designated exponent in the comparable-degree regime, and determine whether separate paths can contribute substantial depth to the same prime.
+On different paths the [two-endpoint multiplicative test](../claims/Yin_C_G0901_v406.md#statement) removes short relations at the common original precision throughout every Salem degree jump.
+When the residues generate a large subgroup, the [quotient of two actual products](../claims/Yin_C_G0901_v412.md#ranges) bounds the full common depth if enough of the original exterior roots cancel.
+Test pairs with large residue subgroups and few shared original roots, and estimate the ideal gcd within a path at comparable degrees.
 In the small-minor case, test whether the simultaneous integer representatives at the full surviving modulus are compatible with record minimality.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -90,7 +92,15 @@ With unrestricted coefficient ratios, [quadratic complements on a Pell sequence]
 A new unit at consecutive coefficients needs [nonunit degree at least 34 in a new primitive row](../claims/Yin_C_G0901_v397.md#census).
 For any coefficient ratio, each shrinking unit requires [nonunit degree large compared with its own degree](../claims/Yin_C_G0901_v399.md#statement).
 Throughout this signed nonmonic family a factor of measure strictly below Lehmer's requires [nonunit degree at least 130 at the actual exponents](../claims/Yin_C_G0901_v401.md#statement).
-Seek an original integral factor on the remaining slopes where this ratio of degrees can grow, using the compressed moments to test its conjugates at the same coefficients and exponents.
+On every shrinking sequence the [degree of each factor relative to the original span](../claims/Yin_C_G0901_v409.md#exterior) is determined asymptotically by its leading coefficient and its share of exterior roots, including at unbounded ratios of coefficients.
+The [normalized complementary degree times height](../claims/Yin_C_G0901_v410.md#statement) has only finitely many values below each strict cutoff less than \(\log2\).
+Seek a unit in the original exponents with the relative degree and leading coefficient required by these estimates.
+The [two-cluster estimate at growing poles](../claims/Yin_C_G0901_v411.md#envelopes) gives a uniform gap when the long exponent grows at most polynomially in the short exponent and coefficient magnitudes grow at most polynomially in the slope, even with arbitrarily many exterior conjugates.
+For few exterior roots apply the [stronger original-exponent test](../claims/Yin_C_G0901_v408.md#statement) before reconstruction.
+At even short exponents the [sum of two reflected traces](../claims/Yin_C_G0901_v407.md#statement) constrains each proposed integral factor at the original coefficients.
+For any proposed unit minimum the [four Smith forms in its original power basis](../claims/Yin_C_G0901_v414.md#sieve) restrict the reductions at primes chosen before the coefficients are known.
+The [complete two-record calculation](../claims/Yin_C_G0901_v413.md#statement) and [descent for arbitrary roots of unity](../claims/Yin_C_G0901_v415.md#statement) exhaust both known multiplicative lines, leaving only the degree-eight monic example and its signed power substitutions.
+Test substantially steeper exponents at consecutive heights and rapidly increasing coefficient ratios on uncovered directions, retaining all exterior roots of any factor recovered from the moments.
 The [two independent prime powers at heights three and five](../claims/Yin_C_G0901_v372.md#statement) already give complete irreducibility on the indicated mixed towers.
 At height eleven, the [third-, sixth- and eighth-root evaluations](../claims/Yin_C_G0901_v374.md#eleven) exclude every odd prime-to-three cofactor through 270911 in the shifted ternary family.
 For arbitrary short exponents and both signs, impose the [joint degree restrictions at odd primes dividing the determinant and long exponent](../claims/Yin_C_G0901_v369.md#statement) before trying to reconstruct an integer trace factor.
@@ -3351,7 +3361,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the common depth within and between paths of actual record matches using endpoint products and coordinate trace forms. Seek an original unit on an exceptional exponent with nonunit degree large relative to its own degree. |
+| priority | Bound the depth of competing record matches with large residue subgroups. Reconstruct original unit factors on steep or high-coefficient sections that survive the degree, signature and trace tests. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

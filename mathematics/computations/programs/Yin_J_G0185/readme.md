@@ -8,6 +8,7 @@ The [complete classification through nonunit degree 32](complement_census.md#cen
 The [original-exponent search at Lehmer's measure](sublehmer_complement.md#census) permits arbitrary coprime coefficient magnitudes and excludes every factor strictly between one and Lehmer's measure through nonunit degree 128.
 
 For the degree-six Salem root, [certified angle bounds](salem_incidence.md#certificate) reduce both exponents to a finite range and the [complete rational coefficient test](salem_incidence.md#enumeration) leaves only the original height-two witness.
+At the degree-ten and degree-eight records, [separate angle certificates](record_salem_incidence.md#angles) and the [original power-basis enumeration](record_salem_incidence.md#enumeration) give zero and one rational signed incidence, respectively, including nonprimitive exponents.
 
 The [whole-parent rational moments](whole_parent_moments.md#moments) exclude unit factors at short exponent two, height three and long exponents 9999 and 10001.
 The [reconstruction from lifted power sums](moment_unit_recovery.md#recovery) returns the height-two Salem sextic at its original exponent and checks repeated factors whose roots coincide after powering.
