@@ -1,5 +1,9 @@
 # Computations Index
 
+- [J185, quadratic computation of the primitive trace discriminant](programs/Yin_J_G0185/primitive_trace_critical.md#evaluation) includes modular evaluation at denominator primes and a 301-digit exponent. [Independent reproduction](../audits/reviews/Yin_R_G0562_v1452.md#finding)
+
+- [J185, three squarefree trace discriminants](programs/Yin_J_G0185/short_one_trace_discriminants.md#census) proves the prime factorization and endpoint data at \((q,v)=(3,254),(3,432),(5,430)\). [Independent computation](../audits/reviews/Yin_R_G0562_v1447.md#finding)
+
 - [J185, all heights through trace degree forty](programs/Yin_J_G0185/dense_trace_census.md#census) covers every separating grid and reports two additional fixed-height ranges. [Independent reproduction](../audits/reviews/Yin_R_G0562_v1261.md#finding)
 
 - [J185, trace degrees under the shared discriminant bound](programs/Yin_J_G0185/reflected_trace_search.md#census) excludes every grid through degree 100000 at height forty and 200000 at height one hundred. [Independent reproduction](../audits/reviews/Yin_R_G0562_v1242.md#finding)

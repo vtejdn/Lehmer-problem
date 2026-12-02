@@ -1,5 +1,20 @@
 # Reviews Index
 
+- [R562 v1453](Yin_R_G0562_v1453.md#finding) checks the height inequality giving multiplicative independence of the two critical bases and the conditions forcing their real quadratic field.
+- [R562 v1452](Yin_R_G0562_v1452.md#finding) checks the exact and modular evaluator in the quadratic integer ring, including the denominator primes and the 301-digit exponent.
+- [R562 v1451](Yin_R_G0562_v1451.md#finding) checks the reduction of the general critical resultant to one quadratic evaluation and the resulting integer calculation.
+- [R562 v1450](Yin_R_G0562_v1450.md#finding) checks the coefficient content, quadratic valuation bound, large residual orders and simultaneous choice of distinct primes across unit factors.
+- [R562 v1449](Yin_R_G0562_v1449.md#finding) checks the parity and coprimality forced by a squarefree trace discriminant and the exact exceptional signed group.
+- [R562 v1448](Yin_R_G0562_v1448.md#finding) checks the finite bound for a nonmonic splitting, its linear cost at steep slopes and the dilation criterion for a leading coefficient that is not a perfect power.
+- [R562 v1447](Yin_R_G0562_v1447.md#finding) checks the three computed trace discriminants, complete proven prime factorizations, endpoint primes and original finite-field irreducibility certificates.
+- [R562 v1446](Yin_R_G0562_v1446.md#finding) checks the single critical trace residue, the complete even valuation, the Teichmuller tests and the coefficient-prime exceptions for general short exponent.
+- [R562 v1445](Yin_R_G0562_v1445.md#finding) checks the discriminant formula and the lower bound for the complementary resultant for any selected union of original unit factors.
+- [R562 v1444](Yin_R_G0562_v1444.md#finding) checks the irreducibility and Galois-group consequences of a squarefree trace discriminant and their application to the three computed directions.
+- [R562 v1443](Yin_R_G0562_v1443.md#finding) checks the split quadratic condition and the coefficient-modulus tests at primes shared by two factors in the short-exponent-one section.
+- [R562 v1442](Yin_R_G0562_v1442.md#finding) checks the path matrix, orthogonal lattices, trace discriminant and lower bound with constant three halves for a possible unit factor.
+- [R562 v1441](Yin_R_G0562_v1441.md#finding) checks the common degree constraints in the coefficient reductions, including the low-height examples and the ramified and unramified prime-power families.
+- [R562 v1440](Yin_R_G0562_v1440.md#finding) checks the alignment of references over a list of records, the common depth along paths and the allocation of incoming edges.
+- [R562 v1439](Yin_R_G0562_v1439.md#finding) checks the simultaneous orders and local multiplicities at the denominator prime, the effective irreducible families and the nonmonic remainder.
 - [R562 v1438](Yin_R_G0562_v1438.md#finding) checks the uniform gap for bounded coefficient ratios on the stated slope range, using both clusters in the discriminant of the short power.
 - [R562 v1437](Yin_R_G0562_v1437.md#finding) checks the extension of the archimedean and residue-degree estimates to small heights and the uniform gap on the prescribed range of slopes.
 - [R562 v1436](Yin_R_G0562_v1436.md#finding) checks the primitive norms and local fields for an arbitrary unit factor, including the coefficient primes and the exceptional pairs of shifts.

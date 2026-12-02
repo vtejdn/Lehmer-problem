@@ -66,6 +66,8 @@ For genuine records the product generates the compositum, and [the index inside 
 The [proof route](../strategies/Yin_S_G0001.md#adaptive-allocation) asks for an upper bound on this index from the original record polynomials.
 For records with one nonreal exterior pair each, [short relations among the angular units](../claims/Yin_C_G0901_v317.md#statement) account for the full contribution of certain deep mixed places, even after summing over all window exponents.
 The [common divisor controlling the lesser depth at two places](../claims/Yin_C_G0901_v309.md#statement) remains to be bounded when both angular orders are large.
+For three records the [simultaneous depth estimate](../claims/Yin_C_G0901_v326.md#statement) applies even when the strongest matches occur at different embeddings.
+It leaves open the maximal depth of a prime occurring on one edge alone.
 
 <a id="trace"></a>
 ## Completing the second residue period on the one-denominator controls
@@ -107,6 +109,9 @@ The [leading coefficient of each auxiliary factor](../claims/Yin_C_G0901_v318.md
 At sufficiently large heights, even for an original unit factor with several exterior conjugates, [the same primitive norms and local degrees](../claims/Yin_C_G0901_v322.md#statement) are required at every \(2\le s\le 2q+1\).
 At prime heights [reducibility after removing the endpoint factors](../claims/Yin_C_G0901_v315.md#bridge) tests for the existence of a nontorsion unit without prescribing its signature.
 In every fixed region \(v\le u^A\), the [two-cluster estimate](../claims/Yin_C_G0901_v324.md#statement) already gives a uniform positive lower bound for the logarithmic measures of positive-measure factors, even with all common dilations.
+For the remaining steep directions the [trace discriminant formula](../claims/Yin_C_G0901_v331.md#identity) gives a test that can be applied before choosing a unit factor.
+A shared good prime has a [unique common trace residue](../claims/Yin_C_G0901_v332.md#critical), and a [positive amount of the required resultant](../claims/Yin_C_G0901_v335.md#large) must occur at large primes with large residue order.
+When several unit factors occur, distinct primes can be chosen [along a tree connecting them to the nonmonic part](../claims/Yin_C_G0901_v335.md#tree).
 When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
 At height two the [remaining unit exponents](../claims/Yin_C_G0901_v242.md#lattice) and the [five-adic condition on the long exponent](../claims/Yin_C_G0901_v241.md#two) refer to the same prospective trace polynomial.

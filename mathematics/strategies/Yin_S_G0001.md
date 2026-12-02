@@ -20,6 +20,12 @@ A second way to seek a counterexample is to find unbounded prime heights \(q\) a
 At prime height exactly one remaining irreducible factor is nonmonic, so a second factor supplies the required algebraic unit.
 The [uniform gap for nonmonic reciprocal and antireciprocal tetranomials](../claims/Yin_C_G0901_v324.md#statement) excludes every fixed range \(v\le u^A\) for the primitive exponents, even with arbitrary common dilations and bounded ratios of coefficient magnitudes.
 Concentrate on steeper primitive directions and compare the compulsory factors modulo primes of \(q,\ q+1,\ 2q+1\) with the auxiliary prime powers needed by a monic factor of the same original polynomial.
+Along a sequence of unit factors with \(q\to\infty\), the [discriminant of the original trace polynomial](../claims/Yin_C_G0901_v331.md#statement) must have a square divisor whose square root has logarithm at least \((3/2-o(1))(v/u)\log(1+1/q)\).
+For a selected product of trace degree \(h\), [large rational primes of large residue order](../claims/Yin_C_G0901_v335.md#statement) must carry logarithmic weight \(\gg h\log\log q\) in its resultant with the complement, even after charging the coefficient primes.
+Test whether the [quadratic evaluation of this discriminant](../claims/Yin_C_G0901_v336.md#statement) has sufficient split prime powers in directions surviving the coefficient-prime tests.
+The [critical bases are multiplicatively independent](../claims/Yin_C_G0901_v337.md#statement) for every \(v>(2q+1)u\), so their two powers can be compared on the entire remaining slope range.
+Use [modular evaluation of the signed integer](../computations/programs/Yin_J_G0185/primitive_trace_critical.md#evaluation) to test individual primes without constructing the full discriminant.
+For the general gap, bound the deepest place that remains on a single edge between records after the comparison across several records.
 
 ### The translate norm on general adjacent records
 
@@ -88,6 +94,9 @@ At two places a short relation between the two later angular units gives the cor
 The total loss in either estimate is \(o(N)\) even after summing over the exponent window.
 The outstanding case has large order at that precision.
 Use the actual adjacent source polynomials to bound the shared rational divisor there.
+For a fixed list of records of this type, [eliminating the common source along a path](../claims/Yin_C_G0901_v326.md#statement) excludes a simultaneous direct edge between its endpoints after a loss of \(o(N_{ij})\) per edge on the indicated primes.
+At a strict increase of the degree exponent at most one incoming edge remains per prime.
+A prime occurring only for one adjacent pair can still contribute its full matching depth.
 The [fixed-prime example](../claims/Yin_C_G0901_v290.md#statement) attains arbitrarily large depth at bounded measures.
 At every depth the [full Frobenius test](../claims/Yin_C_G0901_v294.md#statement) excludes at least 62 of its 94 delay classes from the joint type.
 Two [actual Salem units of bounded measure](../claims/Yin_C_G0901_v251.md#control) can give a global logarithmic trace index of quadratic size in the later degree with the earlier coordinate fixed.
@@ -429,6 +438,14 @@ An arbitrary unit factor at sufficiently large height now satisfies the [three c
 For every \(2\le s\le 2q+1\), [unramified places of degree one or two](../claims/Yin_C_G0901_v322.md#statement) account for the logarithmic norm up to \(o(d/q)\), allowing any number of exterior conjugates.
 For small fixed heights the [two archimedean logarithms and the coefficient-prime bounds](../claims/Yin_C_G0901_v323.md#statement) also apply along every putative shrinking sequence.
 Use these necessary conditions when testing prime-height reducibility, including possible unit factors outside the first nonunit pole.
+The [complete residue orders at a denominator prime](../claims/Yin_C_G0901_v325.md#statement) exclude long differences with several independently growing prime-power factors, including \(v-u=11^t2^a\) at \(q=11,\ a\ge3\).
+At low heights the [same degree must be available in all three coefficient reductions](../claims/Yin_C_G0901_v327.md#statement), including all residual multiplicities.
+For \(u=1\), the [rational path matrix](../claims/Yin_C_G0901_v328.md#lattice) identifies the resultant with an integral lattice index.
+At each good prime contributing to this index, the [discriminant valuation is positive and even](../claims/Yin_C_G0901_v329.md#statement), and the index takes exactly half that valuation.
+The [three squarefree discriminants and their endpoint data](../computations/programs/Yin_J_G0185/short_one_trace_discriminants.md#endpoints) determine the [full signed permutation groups](../claims/Yin_C_G0901_v330.md#rows) at the sampled directions.
+The [endpoint and coprimality classification](../claims/Yin_C_G0901_v334.md#statement) characterizes when a squarefree trace discriminant instead gives only even sign changes.
+At general \(u\) a good prime shared between distinct trace factors still has [a single double residue and an exact local splitting test](../claims/Yin_C_G0901_v332.md#statement).
+When \(v/(uq)\to\infty\), splitting into two nonmonic parts also has a [resultant cost linear in \(v\)](../claims/Yin_C_G0901_v333.md#statement), regardless of the prime factorization of \(q\).
 For a fixed Salem generator, [signed powers with rational Cayley ratio](../claims/Yin_C_G0901_v122.md#statement) occur at only an absolutely bounded number of parameter pairs; the trace fields may still vary across candidates.
 The [sextic Salem factor at \(q=2,v=13\)](../computations/programs/Yin_J_G0185/witnesses.md#witness) shows that the threshold \(q\ge3\) for this exclusion is sharp.
 Across all heights and exponents, the [test of 72 small Salem numbers](../computations/programs/Yin_J_G0185/catalogue.md#catalogue) gives just one occurrence, an octic factor at \(q=1,u=3,v=14\).
@@ -3265,7 +3282,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the common divisor at adjacent record places whose angular units have large order. Test prime-height reducibility at steep primitive slopes against the coefficient-prime degrees and all required shift norms. |
+| priority | Bound a deepest place supported on one adjacent record pair. Compare the large split square divisors of the trace discriminant with the prime powers required for a unit factor at steep primitive slopes. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

@@ -18,6 +18,10 @@ It prints the four integer checks and `Positive unit basis verified.` on success
 The coefficients \(2,3\) give a nonmonic parent with a degree-six Salem factor. [Exact witness and finite search](witnesses.md#witness)
 The [catalogue test](catalogue.md#catalogue) treats the 72 retained Salem numbers, including a degree-eight witness at \(q=1\), and also examines [parents with short exponent one](catalogue.md#short-one).
 At short exponent one, the degree-six witness and its sign changes give the [complete classification for \(q\ge2\) through primitive degree 44](short_one.md#classification).
+The [trace discriminants at \((q,v)=(3,254),(3,432),(5,430)\)](short_one_trace_discriminants.md#census) are squarefree and give irreducibility at every dilation.
+Their [independent computation](../../../audits/reviews/Yin_R_G0562_v1447.md#finding) also verifies the three endpoint primes and the finite-field factorizations.
+For arbitrary primitive \(u,v\) with \(v>(2q+1)u\), the [quadratic evaluator](primitive_trace_critical.md#evaluation) returns the full discriminant or the signed scalar modulo a specified integer.
+The [301-digit exponent calculation](primitive_trace_critical.md#long) verifies two local residues.
 For primitive units with one exterior reciprocal pair, the same sextic gives the [complete degree-44 classification in all directions](salem_directions.md#classification).
 
 For each of Mossinghoff's 10,236 listed small-measure polynomials, the [pole and endpoint norms](pole_catalogue.md#endpoint) exclude its roots and their negatives as short coordinates possessing an integral graph partner at any \(q\ge2\).
