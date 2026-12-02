@@ -25,6 +25,7 @@ For the [two sextic Salem minima at short exponent two](../../../claims/Yin_C_G0
 The [integer calculation](sextic_short_square.py) tested every pair of the six roots at every odd exponent class modulo 192 and 156 for each sign, then lifted the first two roots modulo \(193^2\) and \(157^2\).
 At 193 it returned the classes \(13,179\) for the minus sign with first differences \(161,147\); at 157 it returned \(5,151\) for the plus sign with first differences \(7,58\).
 The other sign had no surviving class at either prime.
+The [octic trace census](octic_short_square.md#certificate) tests all six surviving trace minima through the golden ratio and lifts the only two residue classes at three.
 
 The [whole-parent rational moments](whole_parent_moments.md#moments) exclude unit factors at short exponent two, height three and long exponents 9999 and 10001.
 The [reconstruction from lifted power sums](moment_unit_recovery.md#recovery) returns the height-two Salem sextic at its original exponent and checks repeated factors whose roots coincide after powering.

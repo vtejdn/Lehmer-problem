@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R562 v1584](Yin_R_G0562_v1584.md#finding) examines the coefficient-independent pole norm, the exact dyadic correction and the allocation of complete prime powers at trace zero.
+- [R562 v1583](Yin_R_G0562_v1583.md#finding) examines the uniform norm bounds for each individual pair-product orbit and the separate local conditions for a prime ideal of exact residue order.
+- [R562 v1582](Yin_R_G0562_v1582.md#finding) examines the relative degree for two exceptional positions, the number of accessible pairs of blocks and the cost of cross-block cancellation.
+- [R562 v1581](Yin_R_G0562_v1581.md#finding) examines the unique short-two octic Salem solution through the golden ratio and excludes every common dilation greater than one. [Independent trace and residue calculations](Yin_R_G0562_v1581.md#program)
 - [R562 v1580](Yin_R_G0562_v1580.md#finding) examines the full-window bound for pairs whose late quotients cancel to two products of a growing number of original roots.
 - [R562 v1579](Yin_R_G0562_v1579.md#finding) examines the cyclotomic obstructions to a common dilation and the complete short-two sextic Salem list through the golden ratio. [Independent modular calculation](Yin_R_G0562_v1579.md#program)
 - [R562 v1578](Yin_R_G0562_v1578.md#finding) examines neighboring matched entries, their mixed discriminants and the dependence on two or more exceptional late positions.

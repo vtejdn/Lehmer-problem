@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J185, octic Salem inputs through the golden ratio at short exponent two](programs/Yin_J_G0185/octic_short_square.md#certificate) enumerates the trace minima, checks both signs at every odd index class and verifies the surviving first differences. [Independent execution](../audits/reviews/Yin_R_G0562_v1581.md#program)
+
 - [J185, sextic Salem inputs through the golden ratio at short exponent two](programs/Yin_J_G0185/readme.md#sextic-short-two) checks all odd exponent classes at the two split primes and the four nonzero first differences. [Independent execution](../audits/reviews/Yin_R_G0562_v1579.md#program)
 
 - [J185, all quartic Salem inputs at short exponent two](programs/Yin_J_G0185/quartic_short_square.md#classes) checks all odd residue classes, the ten local lifts and their first differences. [Independent execution](../audits/reviews/Yin_R_G0562_v1571.md#program)

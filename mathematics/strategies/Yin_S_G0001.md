@@ -81,7 +81,8 @@ The [reciprocal two-field construction](../claims/Yin_C_G0901_v451.md#statement)
 With an early coordinate, [every two matched late entries](../claims/Yin_C_G0901_v460.md#statement) have a quotient of large order at their smaller original depth after a negligible deletion.
 The [mixed discriminants on a single late block](../claims/Yin_C_G0901_v461.md#statement) pay for all neighboring pairs throughout the window when the late measure has three exceptional positions or more, and through a growing initial segment even with only two.
 The [estimate after cancelling original late roots](../claims/Yin_C_G0901_v463.md#statement) also covers pairs on different paths when the number of uncancelled roots on either side is sufficiently small compared with the exceptional count.
-At the prescribed exponent, estimate the contribution from two exceptional positions whose active blocks cover a positive fraction of the late blocks, and from pairs sharing too few roots for this cancellation.
+With two exceptional late positions, [counting reachable block pairs](../claims/Yin_C_G0901_v465.md#statement) also pays for neighboring matches at the prescribed exponent when the average number of partner blocks diverges.
+Estimate the remaining contribution when a positive fraction of the blocks is reachable but each has only a bounded number of partners on average, with unrestricted early matches; also treat pairs sharing too few original roots for cancellation.
 The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -143,7 +144,10 @@ Reconstruct candidates on the remaining directions where a factor degree survive
 The [two power orders](../claims/Yin_C_G0901_v452.md#statement) prescribe every local elementary divisor; the [trace orders and integral cofactor](../claims/Yin_C_G0901_v453.md#statement) impose a norm bound independent of the degree.
 At reduced short exponent two the [quartic Salem classification](../claims/Yin_C_G0901_v454.md#statement) leaves only three monic cases, including all common dilations.
 The [sextic classification through the golden ratio](../claims/Yin_C_G0901_v462.md#statement) leaves two monic parents, with long exponents five and thirteen.
-Test the [cyclotomic factors of the squared-trace index](../claims/Yin_C_G0901_v462.md#layers) in higher degree and recover the rational coefficient ratio on the original exponents for each surviving integral trace.
+In degree eight the [unique incidence through the golden ratio](../claims/Yin_C_G0901_v464.md#statement) is also monic and lies above the plastic number.
+At arbitrary Salem degree the [individual pair-product norms](../claims/Yin_C_G0901_v466.md#statement) already bound the dilations at which the squared trace can generate the trace order.
+The [cyclotomic resultant of the original unit minimum](../claims/Yin_C_G0901_v467.md#statement) now fixes the pole norm for every primitive short exponent, sign and parity of the long exponent.
+At short exponent two the pole norm is exactly \(|H(2\epsilon)|\,|H(0)|^2\), and every prime power of \(|b+q|\) occurring in \(|H(0)|\) occurs there in full.
 For an unlisted Salem candidate apply the [ramification restriction on its entire line](../claims/Yin_C_G0901_v455.md#statement) before searching the long exponent.
 In the plastic Salem families the [dyadic trace-field classification](../claims/Yin_C_G0901_v456.md#statement) excludes reduced short exponents two and four on two positive-sign progressions.
 Their [trace fields are always unramified at three](../claims/Yin_C_G0901_v457.md#statement), while the [actual places at five and seven](../claims/Yin_C_G0901_v459.md#attainment) exclude the corresponding short exponents on further progressions.
@@ -3409,7 +3413,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | At the prescribed exponent estimate pairs with two exceptional late positions or too few common original roots. At short exponent two test higher-degree integral trace factors and recover the original rational coefficient ratio on each surviving direction. |
+| priority | At the prescribed exponent estimate unrestricted matches on sparse pairs of late blocks and matches with too few common roots. Recover nonmonic coefficients and test the original long exponent on growing families of integral units using their cyclotomic pole norms. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
