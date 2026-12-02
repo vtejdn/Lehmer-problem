@@ -105,7 +105,9 @@ At a fixed odd prime the [bound on proximity to local roots of unity](../claims/
 For a late unit on an original four-term section, [the derivative bounds repeated lifts of one early target](../claims/Yin_C_G0901_v501.md#one) uniformly in the earlier field.
 For distinct targets, the [all-place gcd estimate](../claims/Yin_C_G0901_v501.md#different) separates whole prime powers on the long-exponent scale for a fixed earlier field.
 For a shrinking late Salem record of degree \(y\), the [two-logarithm bound for the full prime powers](../claims/Yin_C_G0901_v505.md#statement) controls the common depth on the relative factor-degree scale if either early residue field is small enough.
-When both residue fields exceed the permitted power of \(y\), compare the number of early embeddings with the residue degrees that each matching target requires.
+The [two eliminations of the long exponent](../claims/Yin_C_G0901_v507.md#statement) restrict complete inverse pairs and prevent repeated contributions from a high-degree early place at two indices after the stated norm cost.
+At a single index the [relative product](../claims/Yin_C_G0901_v510.md#statement) bounds a common depth whenever the matches cover all embeddings above a base place, including the case of two large places exhausting the early field.
+Estimate the norm of the remaining incomplete sets of unrelated embeddings, including those with many distinct global Galois translates.
 The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -199,7 +201,10 @@ Within the remaining residue class, [complex conjugation on the periodic points]
 Test the original coefficient-prime factor degrees on the remaining traces, particularly those whose point stabilizers have large orbits.
 Among prime heights \(q\equiv1\bmod3\), the [value at a primitive cube root](../claims/Yin_C_G0901_v504.md#statement) leaves only odd powers of primes congruent to twenty-three modulo twenty-four at a relative-density-one set of heights.
 The [three-exterior-root construction](../claims/Yin_C_G0901_v506.md#statement) meets the exact pole and endpoint norms and approximates the ramified pair of the parent to any prescribed precision.
-On the surviving rows, require a common integral divisor of the original trace polynomial with just one trace above two and all its other roots in \((-2,2)\).
+The [fifth-root evaluation](../claims/Yin_C_G0901_v508.md#statement) gives three explicit classes modulo one hundred twenty at typical prime heights congruent to seven modulo fifteen.
+For every fixed odd displacement exponent, [cyclotomic trace divisibility](../claims/Yin_C_G0901_v511.md#statement) makes the proportion of admissible prime pairs tend to zero.
+On the exceptional rows use the [three exact evaluations on a real half-line](../claims/Yin_C_G0901_v509.md#statement) to construct or exclude the complementary factor at the original exponent.
+The [degree and Frobenius orbits of that factor](../claims/Yin_C_G0901_v512.md#statement) exclude a normal complementary trace field and constrain the residual orders at each prime of the coefficient sum.
 The [bounds from normal subfields and endpoint Frobenius](../claims/Yin_C_G0901_v495.md#statement) give effective finiteness when the trace field has bounded degree over a Galois subfield, and on the stated classes with bounded normal-closure index.
 For square-displacement candidates at fixed coefficients two and three, [ordinary ideal classes determine the available unramified quadratic fields and couple the signs at the coefficient primes](../claims/Yin_C_G0901_v496.md#local).
 Test the primitive norm-one units of the surviving fields against the original exponents.
@@ -3469,7 +3474,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound common depths when both early residue fields are large on the scale of the late Salem degree. Test global trace divisibility at the surviving displacements and retain the original square-displacement Salem sections. |
+| priority | Test the three cofactor norms on exceptional prime-power displacements and control incomplete sets of unrelated early embeddings in the original norm. Retain the square-displacement Salem sections. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

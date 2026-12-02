@@ -75,7 +75,7 @@ This direct division is a notation conversion, not a new project theorem.
 The introductory consequence is stated more generally by the source; the present unit deliberately uses only the displayed unit/field hypotheses, so no additional reduction to that greater generality is needed.
 
 <a id="two-logarithms-at-odd-primes"></a>
-## Two logarithms at odd primes
+## The coefficient for two logarithms at odd primes
 
 Take \(n=2\) and \(p>2\) under the field, unit and nonvanishing hypotheses [above](#fixed-input-logarithmic-bound).
 Write \(r=e_{\mathfrak p}\), \(f=f_{\mathfrak p}\), and let \(m\) be the largest integer for which \(K\) contains a primitive \(2^m\)-th root of unity.

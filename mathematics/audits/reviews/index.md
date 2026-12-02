@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1629](Yin_R_G0562_v1629.md#finding) examines the complementary factor degree, the two types of residual inverse pairs and their Frobenius degrees.
+- [R562 v1628](Yin_R_G0562_v1628.md#finding) examines cyclotomic unit residues, the exclusions on prime pairs and the density limits at fixed exponent.
+- [R562 v1627](Yin_R_G0562_v1627.md#finding) examines the relative logarithmic estimate for a complete set of early conjugates and the joint cost of deleting prime powers.
+- [R562 v1626](Yin_R_G0562_v1626.md#finding) examines both directions of the three-evaluation criterion, including the ideals and the root of unity in the reconstruction.
+- [R562 v1625](Yin_R_G0562_v1625.md#finding) examines the fifth-root obstruction, heights and remaining displacement classes modulo one hundred twenty.
+- [R562 v1624](Yin_R_G0562_v1624.md#finding) examines elimination at inverse targets and repeated indices with the full cost of removing original places.
 - [R562 v1623](Yin_R_G0562_v1623.md#finding) examines the pole and endpoint interpolation, the original ramified pair, the compatible local factors and the three exterior conjugates.
 - [R562 v1622](Yin_R_G0562_v1622.md#finding) examines the fourth-power degree dependence in the two-logarithm bound, the full original powers and both residue-field thresholds.
 - [R562 v1621](Yin_R_G0562_v1621.md#finding) examines the cube-root evaluation, the Eisenstein norm exclusion and irreducibility on the excluded prime displacements.
