@@ -4,6 +4,9 @@ author: Yin
 
 # Salem units in the consecutive-coefficient family
 
+The [complete classification through nonunit degree 32](complement_census.md#census) gives the minimum nonunit degree eight among consecutive-coefficient parents with a nontorsion unit.
+The [original-exponent search at Lehmer's measure](sublehmer_complement.md#census) permits arbitrary coprime coefficient magnitudes and excludes every factor strictly between one and Lehmer's measure through nonunit degree 128.
+
 For the degree-six Salem root, [certified angle bounds](salem_incidence.md#certificate) reduce both exponents to a finite range and the [complete rational coefficient test](salem_incidence.md#enumeration) leaves only the original height-two witness.
 
 The [whole-parent rational moments](whole_parent_moments.md#moments) exclude unit factors at short exponent two, height three and long exponents 9999 and 10001.

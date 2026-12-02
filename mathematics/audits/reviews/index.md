@@ -1,5 +1,21 @@
 # Reviews Index
 
+- [R562 v1522](Yin_R_G0562_v1522.md#finding) examines the relative norm and its inverse-coordinate conjugate, the endpoint norm at four and full-depth pruning inside paths.
+- [R562 v1521](Yin_R_G0562_v1521.md#finding) examines the complete degree-55 range at the degree-eight record, signatures in the registered table and the exceptional quadratic place at the neighboring exponent.
+
+- [R562 v1520](Yin_R_G0562_v1520.md#finding) examines the two integral transfer maps, all invariant-factor tails, the derivative ideal and the growing-rank approximation through every Salem degree jump.
+- [R562 v1519](Yin_R_G0562_v1519.md#finding) examines the 65 prescribed Salem cells, their four quadratic exceptions, actual product fields and full integer quotients.
+
+- [R562 v1518](Yin_R_G0562_v1518.md#finding) examines the complementary-degree cutoff 128 at Lehmer's measure, the eight coefficient pairs at comparable degrees and the original signed factor and measure certificates.
+- [R562 v1517](Yin_R_G0562_v1517.md#finding) examines the restricted trace pairing, the total discrepancy in its entire Smith profile and the estimate across every prime and exponent of a Salem window.
+- [R562 v1516](Yin_R_G0562_v1516.md#finding) examines the individual degree ratio, the full nontorsion measure sum and the torsion contribution to the original parent at all coefficient ratios.
+- [R562 v1515](Yin_R_G0562_v1515.md#finding) examines the canonical rounding of the forest cost, its full-window error at all signatures and the local places represented by a path.
+- [R562 v1514](Yin_R_G0562_v1514.md#finding) examines the effective original exponent and coefficient bounds and the complete consecutive-coefficient census through nonunit degree 32.
+- [R562 v1513](Yin_R_G0562_v1513.md#finding) examines the two ordered lists around a cycle, powers at ramified primes and the logarithmic cost of the common depths through all cycles.
+- [R562 v1512](Yin_R_G0562_v1512.md#finding) examines the nonunit degree bound, two sharp thresholds for a quadratic complement and an infinite Pell family of quartic Salem factors.
+- [R562 v1511](Yin_R_G0562_v1511.md#finding) examines the compressed dyadic moments, the local prime-power layers and the four-orbit tower exclusions at all heights.
+- [R562 v1510](Yin_R_G0562_v1510.md#finding) examines weighted traces on the actual orbit, the additive group at clean primes, the first subresultant and the cancellation example above 59.
+
 - [R562 v1509](Yin_R_G0562_v1509.md#finding) examines the two resultant contents, the full-depth bounds for the actual orbit, the converse at product degree and the finite record pair.
 
 - [R562 v1508](Yin_R_G0562_v1508.md#finding) examines stability under powers, the rational two-logarithm comparison and uniqueness of the signed high-height section under independent dilations.

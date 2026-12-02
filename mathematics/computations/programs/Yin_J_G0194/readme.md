@@ -4,6 +4,10 @@ author: Yin
 
 # Rational primes in translates of two consecutive Mahler records
 
+At the degree-eight record the [all-signature calculation](record_eight_signatures.md#certificate) determines the two original exponent cells for all eligible measures presented through degree 55 and for the entire registered coefficient table.
+
+The [prescribed-exponent calculation on the finite Salem list](prescribed_matches.md#certificate) supplies four quadratic local factors on nonrecord pairs and scalar quotients for the other 61 pairs.
+
 The [two resultant contents](collision_content.md#certificate) test repeated common roots on the true exponent window and give a separate example of a collision on squaring in a Salem polynomial of degree fourteen.
 
 <a id="records"></a>

@@ -1,5 +1,12 @@
 # Computations Index
 
+- [J194, the degree-eight record with mixed-signature later sources](programs/Yin_J_G0194/record_eight_signatures.md#certificate) checks both exponents below two on fourteen measure coordinates, including nine with multiple exterior conjugates in the original source. [Independent execution](../audits/reviews/Yin_R_G0562_v1521.md#program)
+
+- [J194, the 65 prescribed pairs in the finite Salem table](programs/Yin_J_G0194/prescribed_matches.md#certificate) identifies four nontrivial Smith losses and their unramified quadratic places. [Independent execution](../audits/reviews/Yin_R_G0562_v1519.md#program)
+
+- [J185, all coefficient pairs at the strict sub-Lehmer threshold](programs/Yin_J_G0185/sublehmer_complement.md#census) covers nonunit degree through 128 and certifies the 25 degree-qualified occurrences after the original power substitutions. [Independent execution](../audits/reviews/Yin_R_G0562_v1518.md#program)
+- [J185, nonunit degree at consecutive coefficients](programs/Yin_J_G0185/complement_census.md#census) identifies all eight signed rows through complementary degree 32. [Independent execution](../audits/reviews/Yin_R_G0562_v1514.md#program)
+
 - [J194, resultant contents for the degree-eight and degree-ten records](programs/Yin_J_G0194/collision_content.md#certificate) checks both exponents in the window and compares a fourth-order residual-root collision on a degree-fourteen nonrecord. [Independent execution](../audits/reviews/Yin_R_G0562_v1509.md#program)
 
 - [J185, all signed rational incidences on the height-two Salem sextic](programs/Yin_J_G0185/salem_incidence.md#enumeration) certifies the exponent cutoffs and finds exactly one direction and coefficient ratio. [Independent execution](../audits/reviews/Yin_R_G0562_v1505.md#program)
