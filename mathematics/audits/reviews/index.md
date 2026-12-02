@@ -1,5 +1,6 @@
 # Reviews Index
 
+- [R562 v1420](Yin_R_G0562_v1420.md#finding) checks the odd-exponent endpoint congruences, including the zero residue at height two and the scope of the quintic branch.
 - [R562 v1419](Yin_R_G0562_v1419.md#finding) checks the Chebyshev congruence modulo the full divisor and the additional parity restriction on the third trace evaluation.
 - [R562 v1418](Yin_R_G0562_v1418.md#finding) checks exact recovery of the critical quadratic depth by one rational local resultant and the shared determinant at two places.
 - [R562 v1417](Yin_R_G0562_v1417.md#finding) checks the finite signed divisors, both primitive endpoints and the exact joint congruence for the five short trace evaluations.

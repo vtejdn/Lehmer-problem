@@ -171,7 +171,9 @@ For even \(v\) the negative endpoint is fixed at \((-1)^D L^2\).
 Test the prime factors of the signed divisor candidates against that joint congruence and the remaining Salem root conditions.
 At the odd primitive shift, [an inverse exponent gives a quadratic residue modulo the complete selected divisor](../claims/Yin_C_G0901_v305.md#power), after removing the indicated height primes at shift two.
 For even \(v\) and \(q\equiv3\bmod4\) this [determines a further parity](../claims/Yin_C_G0901_v305.md#parity) beyond the joint interpolation congruence.
-Use it before factoring the Lucas integers, and examine the corresponding odd-\(v\) branch with the exact powers of primes dividing \(L\) retained.
+For odd \(v\) and even height, [the pole also fixes the character of the divided second-shift evaluation](../claims/Yin_C_G0901_v306.md#statement) when the remaining integer is coprime to \(L\).
+At \(q=2\) it requires \(1-(-1)^D|N(1+\beta)|\) to be a square modulo five, including zero.
+The known \(u=5\) branch passes this test; a further restriction there must use more than the residue of this endpoint modulo five.
 At every genuine height both selected norms now [require rational primes above \(d\exp(\kappa\log d/\log\log d)\)](../claims/Yin_C_G0901_v302.md#statement) for \(0<\kappa<0.000005\), after a total loss of \(o(d/q)\).
 The [split-prime bound](../claims/Yin_C_G0901_v299.md#statement) permits a larger constant on its own prime type.
 At more shifts [large absolute prime-ideal norms are necessary](../claims/Yin_C_G0901_v300.md#statement), uniformly even when the number of shifts grows in the stated range.

@@ -95,6 +95,7 @@ For shifts two and three, [the near-quadratic comparison](../claims/Yin_C_G0901_
 At fixed height and bounded short exponent, [the comparison of the two Lucas integers](../claims/Yin_C_G0901_v301.md#statement) gives this separation over all rational primes.
 The [five integral trace evaluations](../claims/Yin_C_G0901_v303.md#interpolation) couple the signed choices at the two shifts by an additional congruence modulo \(q^2\), once both endpoints and the pole are fixed.
 At even \(v\) and \(q\equiv3\bmod4\), the [quadratic character at shift three](../claims/Yin_C_G0901_v305.md#parity) cuts the remaining third-shift progression in half.
+At odd \(v\) and \(q=2\), [the character at shift two](../claims/Yin_C_G0901_v306.md#character) rules out \(a_-=1\) in odd half-degree \(D\ge5\).
 Independently of height, [the valuation estimate in the two imaginary quadratic fields](../claims/Yin_C_G0901_v302.md#application) forces nearly the entire norm above the stated rational-prime cutoff, including when the prime is inert.
 When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
