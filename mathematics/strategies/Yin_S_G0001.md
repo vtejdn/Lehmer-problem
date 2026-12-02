@@ -43,7 +43,11 @@ For the [actual records of degrees eight and ten](../claims/Yin_C_G0901_v377.md#
 For the minimum \(P\) of the actual product \(A^aB\), the [gcd of its derivative at two and the repeated part of its value](../claims/Yin_C_G0901_v379.md#statement) detects whether the loss is negligible, at every signature.
 When the coordinates admit independent inversions, the [relative norm to their two trace fields](../claims/Yin_C_G0901_v383.md#statement) gives the same test in degree \(N/4\), up to a negligible logarithmic cost.
 Estimate this gcd using the prescribed real inequality \(A^aB<2\) and the strict degree minimality of both records.
-Compare consecutive genuine records first, retaining the actual product orbit in each resultant.
+For adjacent Salem records the [cycle lengths on the two original root sets](../claims/Yin_C_G0901_v387.md#statement) control the entire exponent window on the designated prime types at polynomial degree jumps.
+The proportion of these types is bounded below when the numbers of inverse-pair blocks stay bounded.
+The [two integer contents at a common root](../claims/Yin_C_G0901_v392.md#statement) bound the full loss from pairs which never become isolated on both coordinate lists, including when the coordinate fields intersect.
+Either coordinate can supply the smaller content at a given prime.
+For the remaining primes, bound the competing isolated matches at the prescribed exponent and test the content estimate on the actual product orbit.
 In the small-minor case, test whether the simultaneous integer representatives at the full surviving modulus are compatible with record minimality.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -69,7 +73,13 @@ The [degree estimate at all heights](../claims/Yin_C_G0901_v381.md#statement) an
 At short exponent two, [whole-parent rational moments](../claims/Yin_C_G0901_v378.md#statement) and their [centered bounds](../claims/Yin_C_G0901_v384.md#statement) test the original coefficients without selecting any local factors.
 At short exponent one the [whole-parent reconstruction](../claims/Yin_C_G0901_v385.md#statement) recovers the unit part at the original exponent, including coincident powered roots.
 On the positive Salem branch with even long exponent, the [square-root dichotomy](../claims/Yin_C_G0901_v380.md#statement) also tests whether a putative unit could be a strict degree record.
-Seek a sequence of original exponents passing the moment tests at increasing heights, and pull any candidate back to an exact integral divisor before estimating its measure.
+At short exponent two, [the exact moment denominators and the explicit exception count](../claims/Yin_C_G0901_v386.md#statement) hold with no factorization of the long exponent.
+Across arbitrary short exponents the [single exceptional set for each fixed coefficient difference](../claims/Yin_C_G0901_v389.md#long) leaves at most a polylogarithmic number of possible long exponents in each dyadic interval for failure of the uniform gap.
+The [complete incidence calculation for the known sextic](../claims/Yin_C_G0901_v388.md#sextic) gives exactly one direction and coefficient ratio.
+More generally, [the finite exponent window at a fixed unit](../claims/Yin_C_G0901_v390.md#statement) applies at unrestricted coefficient heights to all units of multiplicative measure below the golden ratio.
+At sufficiently large height [distinct original sections have disjoint unit factors](../claims/Yin_C_G0901_v391.md#statement), even when their positive dilations differ.
+Seek a new unit at each increasing height on the surviving slopes.
+Test the whole-parent moments, pull the candidate back to the original polynomial, and measure its exterior roots.
 The [two independent prime powers at heights three and five](../claims/Yin_C_G0901_v372.md#statement) already give complete irreducibility on the indicated mixed towers.
 At height eleven, the [third-, sixth- and eighth-root evaluations](../claims/Yin_C_G0901_v374.md#eleven) exclude every odd prime-to-three cofactor through 270911 in the shifted ternary family.
 For arbitrary short exponents and both signs, impose the [joint degree restrictions at odd primes dividing the determinant and long exponent](../claims/Yin_C_G0901_v369.md#statement) before trying to reconstruct an integer trace factor.
@@ -3330,7 +3340,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Estimate the derivative gcd at two on genuine adjacent records, using the relative norm when the coordinates admit inversions. Test surviving original exponents by centered moments and recover integral factors at increasing coefficient heights. |
+| priority | Bound the derivative gcd on the remaining prime types of genuine adjacent records. At the sparse surviving exponents, reconstruct a distinct unit for each increasing coefficient height and verify its original integral factor. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

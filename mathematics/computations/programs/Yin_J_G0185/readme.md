@@ -4,6 +4,8 @@ author: Yin
 
 # Salem units in the consecutive-coefficient family
 
+For the degree-six Salem root, [certified angle bounds](salem_incidence.md#certificate) reduce both exponents to a finite range and the [complete rational coefficient test](salem_incidence.md#enumeration) leaves only the original height-two witness.
+
 The [whole-parent rational moments](whole_parent_moments.md#moments) exclude unit factors at short exponent two, height three and long exponents 9999 and 10001.
 The [reconstruction from lifted power sums](moment_unit_recovery.md#recovery) returns the height-two Salem sextic at its original exponent and checks repeated factors whose roots coincide after powering.
 

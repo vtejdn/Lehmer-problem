@@ -4,6 +4,8 @@ author: Yin
 
 # Rational primes in translates of two consecutive Mahler records
 
+The [two resultant contents](collision_content.md#certificate) test repeated common roots on the true exponent window and give a separate example of a collision on squaring in a Salem polynomial of degree fourteen.
+
 <a id="records"></a>
 ## The finite records and the arithmetic to verify
 

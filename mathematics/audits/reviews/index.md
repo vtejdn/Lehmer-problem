@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R562 v1509](Yin_R_G0562_v1509.md#finding) examines the two resultant contents, the full-depth bounds for the actual orbit, the converse at product degree and the finite record pair.
+
+- [R562 v1508](Yin_R_G0562_v1508.md#finding) examines stability under powers, the rational two-logarithm comparison and uniqueness of the signed high-height section under independent dilations.
+- [R562 v1507](Yin_R_G0562_v1507.md#finding) examines the effective exponent bounds at a unit of any signature and the reciprocal quadratic power exception with its sharp golden-ratio gap.
+- [R562 v1506](Yin_R_G0562_v1506.md#finding) examines the two-cluster count over all primitive slopes, the sum over coefficient heights and the common exceptional set of long exponents.
+- [R562 v1505](Yin_R_G0562_v1505.md#finding) examines two logarithmic forms, finite Salem exponent bounds and the unique rational section containing the specified sextic root.
+- [R562 v1504](Yin_R_G0562_v1504.md#finding) examines the actual-root partial matching, cycle-type proportions and full depths across a window of Salem record exponents.
+- [R562 v1503](Yin_R_G0562_v1503.md#finding) examines the explicit height and long-exponent counts, the two clusters and the numerator congruences for the original moments.
+
 - [R562 v1502](Yin_R_G0562_v1502.md#finding) examines exact rounding of the full power sums, recovery through power collisions and the positive Salem sextic.
 - [R562 v1501](Yin_R_G0562_v1501.md#finding) examines the Blaschke arc count, the energy estimate for the actual unit, centered moment reconstruction and the sixth moment at 9999.
 - [R562 v1500](Yin_R_G0562_v1500.md#finding) examines the primitive relative norm in the joint trace field and the cost of descending every Smith invariant.

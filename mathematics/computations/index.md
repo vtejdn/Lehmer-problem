@@ -1,5 +1,9 @@
 # Computations Index
 
+- [J194, resultant contents for the degree-eight and degree-ten records](programs/Yin_J_G0194/collision_content.md#certificate) checks both exponents in the window and compares a fourth-order residual-root collision on a degree-fourteen nonrecord. [Independent execution](../audits/reviews/Yin_R_G0562_v1509.md#program)
+
+- [J185, all signed rational incidences on the height-two Salem sextic](programs/Yin_J_G0185/salem_incidence.md#enumeration) certifies the exponent cutoffs and finds exactly one direction and coefficient ratio. [Independent execution](../audits/reviews/Yin_R_G0562_v1505.md#program)
+
 - [J185, recovering the full algebraic-unit part](programs/Yin_J_G0185/moment_unit_recovery.md#recovery) recovers the height-two Salem sextic and checks the negative case and multiplicities under powering. [Independent execution](../audits/reviews/Yin_R_G0562_v1502.md#program)
 - [J185, rational moments of the original four-term polynomial](programs/Yin_J_G0185/whole_parent_moments.md#moments) evaluates the sixth moment at 9999 and the eighth at 10001 using exact fractions. [Independent execution](../audits/reviews/Yin_R_G0562_v1495.md#program)
 

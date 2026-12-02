@@ -30,6 +30,9 @@ The [characteristics of the two relative norm quotients](../claims/Yin_C_G0901_v
 For the [actual degree-eight and degree-ten pair](../claims/Yin_C_G0901_v377.md#norms), no norm is lost on passing to scalar congruences throughout the positive exponent range below two.
 For \(P=\min(A^aB)\) and \(M=|P(2)|\), can strict degree minimality force \(\log\gcd(M/\operatorname{rad}M,|P'(2)|)=o(\deg P)\) at the prescribed exponent?
 The [ordinary derivative](../claims/Yin_C_G0901_v379.md#statement) measures the loss there, and the [relative norm in the joint trace field](../claims/Yin_C_G0901_v383.md#statement) reduces the degree fourfold when both independent inversions occur.
+At prime types outside the [one-match cycle estimate](../claims/Yin_C_G0901_v387.md#matching), what simultaneous restrictions do two genuine shared cycles impose on the rational prime and its depth?
+After accounting for the [integer bound on crowded coordinate matches](../claims/Yin_C_G0901_v392.md#crowding), can two disjoint isolated pairs sustain large depths at the same rational prime when the sources are strict degree records?
+When every coordinate pair is an actual embedding, compare the depths of these pairs with the first subresultant of the two monic coordinate polynomials at primes where their common residues are simple.
 Can the [cross-cell integer](../claims/Yin_C_G0901_v376.md#statement) be estimated from the original degree records as that range grows?
 On the retained mixed quadratic places a [nonzero determinant of the principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) bounds all matching exponents at once, with exact depth one when the two Fermat quotients are independent.
 Some [additional decomposition groups](../claims/Yin_C_G0901_v283.md#example) have only one compatible fixed inverse-pair edge; the unramified prime \(2503\) realizes this case for two actual Salem units.
@@ -139,6 +142,8 @@ When an odd prime divides both the determinant and the long exponent, the [ramif
 At prime long exponent the [Cayley polynomial](../claims/Yin_C_G0901_v370.md#cayley) requires orbit products with prescribed values in the residue field.
 One can test an integral lift against [the two prescribed neighboring traces in a single number field](../claims/Yin_C_G0901_v373.md#test).
 Which increasing coefficient heights and exponents can pass the [centered rational moment inequalities](../claims/Yin_C_G0901_v384.md#rounding) simultaneously?
+Can the [numerator congruences for the original moments](../claims/Yin_C_G0901_v386.md#moments) resolve the unknown fractional parts on the [exceptional exponents](../claims/Yin_C_G0901_v389.md#long)?
+A positive sequence with bounded coefficient differences and increasing heights must supply [distinct primitive units on distinct multiplicative lines whenever both slopes are sufficiently large](../claims/Yin_C_G0901_v391.md#dependent).
 For the signed sections with short exponent one, the [integral pullback](../claims/Yin_C_G0901_v385.md#recover) recovers the original unit factor if these sections contain one, even when distinct roots coincide after powering.
 The [mixed determinant-prime and ternary towers](../claims/Yin_C_G0901_v372.md#statement) and the [three exact neighboring endpoint ideals](../claims/Yin_C_G0901_v374.md#three) restrict which exponents can reach that test.
 For a proposed selection, the [coefficients of the logarithmic derivative](../claims/Yin_C_G0901_v347.md#coefficients) give a bounded integer polynomial that determines the factor.
