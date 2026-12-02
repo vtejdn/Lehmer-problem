@@ -1,5 +1,8 @@
 # Reviews Index
 
+- [R562 v1595](Yin_R_G0562_v1595.md#finding) examines the quartic units realizing all eight dyadic quadratic algebras, their frequencies in the stated parameter class and their growing Mahler measures.
+- [R562 v1594](Yin_R_G0562_v1594.md#finding) examines ramification in the full root field, including the dyadic square class at short exponent two and the ternary obstruction on the two plastic families.
+- [R562 v1593](Yin_R_G0562_v1593.md#finding) examines the mean fraction of early conjugates with compatible periods, its uniformity over powers and its consequences for rational divisors of the relative norm.
 - [R562 v1592](Yin_R_G0562_v1592.md#finding) examines the cycle periods for two bounded exceptional supports, their joint distribution and the cost at primes excluding all targets of a fixed low residue degree.
 - [R562 v1591](Yin_R_G0562_v1591.md#finding) examines full-depth four-corner comparisons, inverse diagonals and the sizes of complete rectangles in local cyclic orbits.
 - [R562 v1590](Yin_R_G0562_v1590.md#finding) examines lifting in the original Salem order, all coefficient and determinant characteristics and the example at equality in the lattice bound.

@@ -86,6 +86,8 @@ At the prescribed exponent the [discriminant on each exact pair of blocks](../cl
 Compare the unrestricted early matches on those graphs across nearby exponents, where the [smaller exponent difference](../claims/Yin_C_G0901_v470.md#compare) controls shared full depth after a cancellation.
 Across the whole window and every degree jump, [a rectangle with exactly one inverse early diagonal](../claims/Yin_C_G0901_v474.md#statement) can be eliminated at negligible cost when the later measure is noncoordinate.
 The [cycle-period criterion](../claims/Yin_C_G0901_v475.md#statement) rules out all isolated matches with bounded unramified degree on a positive proportion of Galois elements when both block counts and exceptional counts are bounded.
+For polynomial jumps in the original degrees, [the average fraction of early conjugates admitting a common period](../claims/Yin_C_G0901_v476.md#statement) tends to zero even with slowly growing exceptional counts.
+Use the [full depths in the earlier relative norm](../claims/Yin_C_G0901_v476.md#places) to estimate the weight of the prime divisors that can still contribute many matches at the prescribed exponent.
 The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -158,6 +160,9 @@ For unbounded differences the [order test at every coefficient prime](../claims/
 The [rounding formula at the original exponents](../claims/Yin_C_G0901_v472.md#statement) then gives the only long index from the large coefficient, the short exponent, the common divisor and the relevant parity, with error exponentially small in the delay.
 The [coefficient valuations in the original Salem order](../claims/Yin_C_G0901_v473.md#statement) test divisibility of integer remainders, including a family where the residual lattice bound is attained.
 For an unlisted Salem candidate apply the [ramification restriction on its entire line](../claims/Yin_C_G0901_v455.md#statement) before searching the long exponent.
+The [full root field](../claims/Yin_C_G0901_v477.md#statement) must also be unramified at every prime dividing a reduced exponent and prime to the coefficient determinant.
+At reduced short exponent two compare the [dyadic square class from the original coefficients](../claims/Yin_C_G0901_v477.md#dyadic) with the actual field of each near-one candidate.
+At valuation one all eight quadratic algebras [occur on a quartic section with growing measure](../claims/Yin_C_G0901_v478.md#statement), so the coefficient and small-measure conditions must be used together.
 In the plastic Salem families the [dyadic trace-field classification](../claims/Yin_C_G0901_v456.md#statement) excludes reduced short exponents two and four on two positive-sign progressions.
 Their [trace fields are always unramified at three](../claims/Yin_C_G0901_v457.md#statement), while the [actual places at five and seven](../claims/Yin_C_G0901_v459.md#attainment) exclude the corresponding short exponents on further progressions.
 For close coefficients, compare the degree, the two power orders and the pole norm with the [explicit height error](../claims/Yin_C_G0901_v458.md#statement) as the primitive unit measure decreases.
