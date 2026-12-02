@@ -148,6 +148,8 @@ In degree eight the [unique incidence through the golden ratio](../claims/Yin_C_
 At arbitrary Salem degree the [individual pair-product norms](../claims/Yin_C_G0901_v466.md#statement) already bound the dilations at which the squared trace can generate the trace order.
 The [cyclotomic resultant of the original unit minimum](../claims/Yin_C_G0901_v467.md#statement) now fixes the pole norm for every primitive short exponent, sign and parity of the long exponent.
 At short exponent two the pole norm is exactly \(|H(2\epsilon)|\,|H(0)|^2\), and every prime power of \(|b+q|\) occurring in \(|H(0)|\) occurs there in full.
+For a fixed coefficient difference, the [integer norm polynomial](../claims/Yin_C_G0901_v468.md#statement) recovers all candidate coefficient pairs at the chosen short power and parity.
+Apply it to a family of integral traces of increasing degree and test the original long exponent on each surviving nonmonic pair.
 For an unlisted Salem candidate apply the [ramification restriction on its entire line](../claims/Yin_C_G0901_v455.md#statement) before searching the long exponent.
 In the plastic Salem families the [dyadic trace-field classification](../claims/Yin_C_G0901_v456.md#statement) excludes reduced short exponents two and four on two positive-sign progressions.
 Their [trace fields are always unramified at three](../claims/Yin_C_G0901_v457.md#statement), while the [actual places at five and seven](../claims/Yin_C_G0901_v459.md#attainment) exclude the corresponding short exponents on further progressions.

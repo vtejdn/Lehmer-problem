@@ -1,5 +1,6 @@
 # Reviews Index
 
+- [R562 v1585](Yin_R_G0562_v1585.md#finding) examines the recovery of the rational coefficients, the separate test at the original exponent and the unique candidates on the indicated Salem branches.
 - [R562 v1584](Yin_R_G0562_v1584.md#finding) examines the coefficient-independent pole norm, the exact dyadic correction and the allocation of complete prime powers at trace zero.
 - [R562 v1583](Yin_R_G0562_v1583.md#finding) examines the uniform norm bounds for each individual pair-product orbit and the separate local conditions for a prime ideal of exact residue order.
 - [R562 v1582](Yin_R_G0562_v1582.md#finding) examines the relative degree for two exceptional positions, the number of accessible pairs of blocks and the cost of cross-block cancellation.
