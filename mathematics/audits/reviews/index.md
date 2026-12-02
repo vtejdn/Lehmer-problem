@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1459](Yin_R_G0562_v1459.md#finding) checks the simultaneous prescription of residue orders and split depths, both irreducible families and the positive densities at fixed heights.
+- [R562 v1458](Yin_R_G0562_v1458.md#finding) checks the progression count for square discriminant divisors and the resultant mass threshold outside the exceptional long exponents.
+- [R562 v1457](Yin_R_G0562_v1457.md#finding) checks both auxiliary polynomials, their nonvanishing and the uniform counts for torsion lifts and small subgroups.
+- [R562 v1456](Yin_R_G0562_v1456.md#finding) checks the dyadic ramification and height estimates, the endpoint irreducibility theorem and the two finite mixed-tower certificates.
+- [R562 v1455](Yin_R_G0562_v1455.md#finding) checks the power-residue obstruction on all exponents of a fixed record pair, both relative densities and the explicit prime example.
+- [R562 v1454](Yin_R_G0562_v1454.md#finding) checks the exact distributions of the trace discriminant valuation and local splitting, the cubic-divisor count and the two heights at five.
 - [R562 v1453](Yin_R_G0562_v1453.md#finding) checks the height inequality giving multiplicative independence of the two critical bases and the conditions forcing their real quadratic field.
 - [R562 v1452](Yin_R_G0562_v1452.md#finding) checks the exact and modular evaluator in the quadratic integer ring, including the denominator primes and the 301-digit exponent.
 - [R562 v1451](Yin_R_G0562_v1451.md#finding) checks the reduction of the general critical resultant to one quadratic evaluation and the resulting integer calculation.

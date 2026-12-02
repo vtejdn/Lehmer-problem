@@ -18,6 +18,8 @@ The [estimate for repeated coordinate matches](../claims/Yin_C_G0901_v267.md#mat
 At large degree jumps its bound for the capped contribution can tend to zero in ranges where the ordinary discriminant bound alone allows positive mass.
 For Salem pairs at primes of complex-conjugation type, [at most two window exponents](../claims/Yin_C_G0901_v280.md#critical) can use one critical prime, and only one of them can exceed the explicit depth bound.
 At the prescribed exponent an upper bound on this remaining depth is still needed.
+For a fixed pair with one exterior real root or one exterior conjugate pair in each source, [power residues of the original reference factors](../claims/Yin_C_G0901_v339.md#residues) can already exclude a prime for all exponents.
+The surviving primes still have to account for the logarithmic norm of the prescribed translate.
 Some [additional decomposition groups](../claims/Yin_C_G0901_v283.md#example) have only one compatible fixed inverse-pair edge; the unramified prime \(2503\) realizes this case for two actual Salem units.
 For two nonreal exterior pairs with \(y=x^{\lambda+o(1)}\) and \(1\le\lambda<2\), [local uniqueness](../claims/Yin_C_G0901_v287.md#comparison) makes the full rational norms at distinct exponents nearly coprime on primes of complex-conjugation type, including doubled exponents.
 At a single exponent, [cancelling the exceptional source roots](../claims/Yin_C_G0901_v289.md#remaining) bounds the total depth outside four embeddings per prime by \(o(N)\) in logarithmic norm over the whole prime set.
@@ -112,6 +114,11 @@ In every fixed region \(v\le u^A\), the [two-cluster estimate](../claims/Yin_C_G
 For the remaining steep directions the [trace discriminant formula](../claims/Yin_C_G0901_v331.md#identity) gives a test that can be applied before choosing a unit factor.
 A shared good prime has a [unique common trace residue](../claims/Yin_C_G0901_v332.md#critical), and a [positive amount of the required resultant](../claims/Yin_C_G0901_v335.md#large) must occur at large primes with large residue order.
 When several unit factors occur, distinct primes can be chosen [along a tree connecting them to the nonmonic part](../claims/Yin_C_G0901_v335.md#tree).
+For almost all \(v\in[V,2V]\), the [two counts of graph points](../claims/Yin_C_G0901_v341.md#statement) and [the sum over possible orders](../claims/Yin_C_G0901_v342.md#orders) put the necessary large-order mass above \(V^{3/5-\epsilon}\).
+At a single good prime the [local distribution](../claims/Yin_C_G0901_v338.md#density) allows arbitrarily deep split pairs on certain exponent progressions.
+At the fixed prime height \(1051\), this [occurs at five on an irreducible tower](../claims/Yin_C_G0901_v343.md#irreducible).
+Which integral divisor could separate the local roots at many of the required large primes simultaneously?
+The [binary endpoint calculation](../claims/Yin_C_G0901_v340.md#endpoint) supplies a separate obstruction at the even coefficient, including on mixed towers.
 When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
 At height two the [remaining unit exponents](../claims/Yin_C_G0901_v242.md#lattice) and the [five-adic condition on the long exponent](../claims/Yin_C_G0901_v241.md#two) refer to the same prospective trace polynomial.
