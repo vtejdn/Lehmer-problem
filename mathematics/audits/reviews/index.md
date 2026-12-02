@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R562 v1502](Yin_R_G0562_v1502.md#finding) examines exact rounding of the full power sums, recovery through power collisions and the positive Salem sextic.
+- [R562 v1501](Yin_R_G0562_v1501.md#finding) examines the Blaschke arc count, the energy estimate for the actual unit, centered moment reconstruction and the sixth moment at 9999.
+- [R562 v1500](Yin_R_G0562_v1500.md#finding) examines the primitive relative norm in the joint trace field and the cost of descending every Smith invariant.
+- [R562 v1499](Yin_R_G0562_v1499.md#finding) examines the simultaneous prime divisors, the count over unrestricted heights and the joint degree obstruction at 4021.
+- [R562 v1498](Yin_R_G0562_v1498.md#finding) examines the uniform degree center, shifted rational approximations and the common orbit orders at three neighboring exponents.
+- [R562 v1497](Yin_R_G0562_v1497.md#finding) examines the same-degree square-root descent, unramified characters and dyadic inertia on the positive short-one Salem branch.
+- [R562 v1496](Yin_R_G0562_v1496.md#finding) examines the derivative gcd at two, the Taylor coefficient bounds and the comparison with the full Smith loss on adjacent records.
+- [R562 v1495](Yin_R_G0562_v1495.md#finding) examines recovery from the full rational trace moments, the power fields and the eighth moment at long exponent 10001.
+
 - [R562 v1494](Yin_R_G0562_v1494.md#finding) examines the finite degree records, their complete integer quotients and the two independent lifts to arbitrary depth above 59.
 - [R562 v1493](Yin_R_G0562_v1493.md#finding) examines the square-wide characteristic, the loss from rounding local depths and the single simultaneous integer realization.
 - [R562 v1492](Yin_R_G0562_v1492.md#finding) examines the coordinate-field Smith minors, the all-prime local choice and the degree and signature ranges.

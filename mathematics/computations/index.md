@@ -1,5 +1,8 @@
 # Computations Index
 
+- [J185, recovering the full algebraic-unit part](programs/Yin_J_G0185/moment_unit_recovery.md#recovery) recovers the height-two Salem sextic and checks the negative case and multiplicities under powering. [Independent execution](../audits/reviews/Yin_R_G0562_v1502.md#program)
+- [J185, rational moments of the original four-term polynomial](programs/Yin_J_G0185/whole_parent_moments.md#moments) evaluates the sixth moment at 9999 and the eighth at 10001 using exact fractions. [Independent execution](../audits/reviews/Yin_R_G0562_v1495.md#program)
+
 - [J185, Frobenius products at the prime long exponent](programs/Yin_J_G0185/prime_long_endpoints.md#products) recomputes all orbit degrees and endpoint values at 911 and 9901. [Independent recomputation](../audits/reviews/Yin_R_G0562_v1487.md#program)
 - [J194, scalar quotients of consecutive records](programs/Yin_J_G0194/readme.md#quotients) checks all positive exponents below two for the degrees eight and ten, together with the local starting values at 59. [Independent recomputation](../audits/reviews/Yin_R_G0562_v1494.md#finding)
 - [J185, finite-field degrees on the height-two tower](programs/Yin_J_G0185/salem_witness_tower.md#rows) rules out unit factors at all eight intermediate exponents below the analytic cutoff. [Independent recomputation](../audits/reviews/Yin_R_G0562_v1469.md#finding)
