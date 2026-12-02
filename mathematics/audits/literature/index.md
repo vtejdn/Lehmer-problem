@@ -349,6 +349,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [WWT+99](WWT+99/readme.md) | Online ATLAS source notes; [exceptional-generator parity in Jo13 U001](Jo13/Yin_U001.md#small-degree-even) |
 | [Wus02](Wus02/readme.md) | [Yin_U001](Wus02/Yin_U001.md#logarithmic-form) gives the Baker–Wüstholz lower bound with explicit degree and height dependence. |
 | [WvL21](WvL21/readme.md) | [Yin_U001](WvL21/Yin_U001.md#full-isometry-and-transitivity): full positive E8 isometry group and norm-two root transitivity |
+| [Xia24](Xia24/readme.md) | [Greatest common divisors at almost units](Xia24/Yin_U001.md#all-places) and [at terms of recurrence sequences](Xia24/Yin_U001.md#gcd) |
 | [Xyl11](Xyl11/readme.md) | [Yin_U001](Xyl11/Yin_U001.md) |
 | [Yin20](Yin20/readme.md) | [Yin_U001](Yin20/Yin_U001.md), [Yin_U002](Yin20/Yin_U002.md), [Yin_U003](Yin20/Yin_U003.md), [Yin_U004](Yin20/Yin_U004.md) |
 | [Yu99](Yu99/readme.md) | [Yin_U001](Yu99/Yin_U001.md) |

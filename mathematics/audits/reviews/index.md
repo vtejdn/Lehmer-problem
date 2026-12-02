@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R562 v1620](Yin_R_G0562_v1620.md#finding) examines the antiholomorphic return equation, the short residue orbits at primes of complex-conjugation type, and the consequences for the remaining trace actions.
+- [R562 v1619](Yin_R_G0562_v1619.md#finding) examines the complete prime powers in the trace value at zero, the character matrix and the constructions at unbounded even heights.
+- [R562 v1618](Yin_R_G0562_v1618.md#finding) examines the repeated-target derivative estimate, the all-place almost-unit gcd bound with a fixed earlier field and the normalization by exponent or degree.
+- [R562 v1617](Yin_R_G0562_v1617.md#finding) examines the density-one height conditions, the displacement restrictions and irreducibility through common dilations at prime height.
+- [R562 v1616](Yin_R_G0562_v1616.md#finding) examines the Frobenius depth estimates, the count by distinct late places and the local orders under bounded ramification.
 - [R562 v1615](Yin_R_G0562_v1615.md#finding) examines the field determined by real signs, the equality of measures under one possible squaring and the near-one spectrum after arbitrary totally real base change.
 - [R562 v1614](Yin_R_G0562_v1614.md#finding) examines relative norm one at small measure, exact compression, the alternating group required in a real tower and the cyclic norm projection.
 - [R562 v1613](Yin_R_G0562_v1613.md#finding) examines the real embeddings allowed by finite inertia, ordinary class-group twists, their norm-one units and the two explicit trace fields.

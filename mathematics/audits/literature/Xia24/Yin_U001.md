@@ -29,6 +29,31 @@ Theorem 3.3 on p. 13 gives, for fixed nonconstant coprime \(f,g\in k[X_1,\ldots,
 The exceptional subset may depend on \(\delta,f,g,S,k\).
 There is no condition on the values at the origin for this outside-\(S\) estimate. [Theorem 3.3](../../../literature/pdf/Xia24--arxiv-v3.pdf#page=13)
 
+<a id="all-places"></a>
+## Theorem 1.3 at all places
+
+Fix \(k,S\) and the [height conventions above](#almost), and let \(d\ge1\).
+Let \(f,g\in k[X_1,\ldots,X_d]\) be nonconstant coprime polynomials with \((f(0),g(0))\ne(0,0)\).
+For each \(\epsilon>0\) there exist \(\delta>0\) and a proper Zariski closed subset \(Z\subset\mathbb G_m^d\) such that every \(u\in(k^\times)^d\setminus Z\) with
+\[
+  \sum_{v\notin S}\bigl(\lambda_v(u)+\lambda_v(u^{-1})\bigr)\le\delta h(u)
+\]
+satisfies
+\[
+  G_{M_k}(f(u),g(u))<\epsilon\max_{1\le i\le d} h(u_i).
+\]
+Definition 2.2 sums over every place, including the archimedean places, and allows one of the two arguments to vanish.
+The common zero locus of \(f,g\) in the torus can be included in \(Z\), so the two arguments are never simultaneously zero on the stated domain. [Theorem 1.3, p. 2](../../../literature/pdf/Xia24--arxiv-v3.pdf#page=2) and [Definition 2.2, p. 8](../../../literature/pdf/Xia24--arxiv-v3.pdf#page=8)
+
+The proof of Corollary 3.7 uses Theorem 3.6, which combines Theorem 3.3 outside \(S\) with Theorem 3.5 on \(S\), applied to a polynomial whose constant term is nonzero.
+The statements of Theorem 3.6 and Corollary 3.7 omit the coprimality hypothesis required by Theorem 3.3 and stated in Theorem 1.3.
+The all-place estimate here retains that hypothesis.
+For fixed \(k,S,f,g,\epsilon\), the same \(Z\) works for every qualifying \(u\).
+Applying the inequality eventually along a sequence requires a separate argument that only finitely many of its terms lie in this \(Z\), or a bound on the terms that do lie in it.
+This use requires only properness of \(Z\) and leaves aside the further description of \(Z\) by torus cosets.
+The statements and the deduction on p. 21 were checked in the [author preprint](readme.md#edition).
+The Subspace Theorem estimates in Theorems 3.3 and 3.5 are accepted at statement scope. [Theorem 3.5, p. 18](../../../literature/pdf/Xia24--arxiv-v3.pdf#page=18) and [Theorem 3.6 and Corollary 3.7, p. 21](../../../literature/pdf/Xia24--arxiv-v3.pdf#page=21)
+
 <a id="arch"></a>
 ## Lemma 4.1 and the local exponential rate
 

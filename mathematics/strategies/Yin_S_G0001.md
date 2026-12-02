@@ -101,6 +101,10 @@ On the explicit sequence at three, keeping the largest place over every rational
 For an early coordinate measure, the [comparison of two targets at their common depth](../claims/Yin_C_G0901_v494.md#statement) removes pairs of low multiplicative order across indices from the specified partial matchings.
 When both measures are coordinate and the degree jump is polynomial, the corresponding two-power test starts with all original places.
 Estimate the weight of the surviving pairs whose targets have large order at their smaller depth, including pairs at a single index.
+At a fixed odd prime the [bound on proximity to local roots of unity](../claims/Yin_C_G0901_v499.md#statement) forces a large power of that prime in the orders of both targets under the stated local ramification and degree hypotheses.
+For a late unit on an original four-term section, [the derivative bounds repeated lifts of one early target](../claims/Yin_C_G0901_v501.md#one) uniformly in the earlier field.
+For distinct targets, the [all-place gcd estimate](../claims/Yin_C_G0901_v501.md#different) separates whole prime powers on the long-exponent scale for a fixed earlier field.
+Seek an estimate on the degree of the actual unit factor as the earlier field and the coefficient heights change.
 The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -188,6 +192,10 @@ Test a surviving integral trace of increasing degree against the pole norm, the 
 For short exponent one and a prime-power displacement, [all normal trace fields are excluded](../claims/Yin_C_G0901_v493.md#elimination).
 For nonnormal traces the [short residue orbits and odd subdegrees](../claims/Yin_C_G0901_v492.md#statement) exclude additional trace actions on a positive-density set of primes at each fixed \(q,h\), uniformly in the displacement exponent.
 Test the residual degrees forced by the coefficient primes on the nonnormal fields that survive these restrictions.
+For a [density-one set of prime heights](../claims/Yin_C_G0901_v500.md#statement), only an odd power of a displacement prime congruent to seven modulo eight can give a unit, however large the long exponent.
+The [test at trace zero](../claims/Yin_C_G0901_v502.md#zero) gives the same restriction at explicit even heights with arbitrarily many prime factors in the coefficient sum.
+Within the remaining residue class, [complex conjugation on the periodic points](../claims/Yin_C_G0901_v503.md#statement) excludes further nonnormal trace actions on a positive-density set of primes.
+Test the original coefficient-prime factor degrees on the remaining traces, particularly those whose point stabilizers have large orbits.
 The [bounds from normal subfields and endpoint Frobenius](../claims/Yin_C_G0901_v495.md#statement) give effective finiteness when the trace field has bounded degree over a Galois subfield, and on the stated classes with bounded normal-closure index.
 For square-displacement candidates at fixed coefficients two and three, [ordinary ideal classes determine the available unramified quadratic fields and couple the signs at the coefficient primes](../claims/Yin_C_G0901_v496.md#local).
 Test the primitive norm-one units of the surviving fields against the original exponents.
@@ -3457,7 +3465,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the norm of two surviving targets of large multiplicative order at a single rational prime. Test the primitive Salem units selected by the trace field and coefficient-prime conditions against the original four-term equation. |
+| priority | Seek a bound for distinct large-order targets on the degree scale of the actual late factor as the early field varies. Test the surviving odd powers of displacement primes congruent to seven modulo eight and the original square-displacement Salem sections. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
