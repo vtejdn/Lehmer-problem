@@ -203,7 +203,9 @@ Among prime heights \(q\equiv1\bmod3\), the [value at a primitive cube root](../
 The [three-exterior-root construction](../claims/Yin_C_G0901_v506.md#statement) meets the exact pole and endpoint norms and approximates the ramified pair of the parent to any prescribed precision.
 The [fifth-root evaluation](../claims/Yin_C_G0901_v508.md#statement) gives three explicit classes modulo one hundred twenty at typical prime heights congruent to seven modulo fifteen.
 For every fixed odd displacement exponent, [cyclotomic trace divisibility](../claims/Yin_C_G0901_v511.md#statement) makes the proportion of admissible prime pairs tend to zero.
+This proportion still tends to zero for [bounded lists of unbounded odd exponents](../claims/Yin_C_G0901_v513.md#statement) chosen separately at each height when their numbers of distinct prime divisors are bounded.
 On the exceptional rows use the [three exact evaluations on a real half-line](../claims/Yin_C_G0901_v509.md#statement) to construct or exclude the complementary factor at the original exponent.
+Solutions at unbounded eligible prime heights give Salem minima with Mahler measures strictly between one and \(1+1/q\) by the [short-one pole theorem](../claims/Yin_C_G0345_v877.md#sign).
 The [degree and Frobenius orbits of that factor](../claims/Yin_C_G0901_v512.md#statement) exclude a normal complementary trace field and constrain the residual orders at each prime of the coefficient sum.
 The [bounds from normal subfields and endpoint Frobenius](../claims/Yin_C_G0901_v495.md#statement) give effective finiteness when the trace field has bounded degree over a Galois subfield, and on the stated classes with bounded normal-closure index.
 For square-displacement candidates at fixed coefficients two and three, [ordinary ideal classes determine the available unramified quadratic fields and couple the signs at the coefficient primes](../claims/Yin_C_G0901_v496.md#local).
