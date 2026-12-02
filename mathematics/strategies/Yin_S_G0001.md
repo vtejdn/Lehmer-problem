@@ -98,7 +98,9 @@ With a [growing number of movable late positions](../claims/Yin_C_G0901_v490.md#
 Compare this characteristic with the full norm and bound the contribution from a second distinct place over the same rational prime, using the [earlier relative norm](../claims/Yin_C_G0901_v476.md#places) and the original record polynomials.
 The [fixed-prime construction](../claims/Yin_C_G0901_v491.md#statement) allows the earlier coordinate to be prescribed and gives a reciprocal later unit with several full-depth lifts.
 On the explicit sequence at three, keeping the largest place over every rational prime loses a fraction of the full norm tending to one.
-Use the fact that the later coordinate is the Mahler measure of the original strict record when comparing two such lifts.
+For an early coordinate measure, the [comparison of two targets at their common depth](../claims/Yin_C_G0901_v494.md#statement) removes pairs of low multiplicative order across indices from the specified partial matchings.
+When both measures are coordinate and the degree jump is polynomial, the corresponding two-power test starts with all original places.
+Estimate the weight of the surviving pairs whose targets have large order at their smaller depth, including pairs at a single index.
 The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -186,6 +188,11 @@ Test a surviving integral trace of increasing degree against the pole norm, the 
 For short exponent one and a prime-power displacement, [all normal trace fields are excluded](../claims/Yin_C_G0901_v493.md#elimination).
 For nonnormal traces the [short residue orbits and odd subdegrees](../claims/Yin_C_G0901_v492.md#statement) exclude additional trace actions on a positive-density set of primes at each fixed \(q,h\), uniformly in the displacement exponent.
 Test the residual degrees forced by the coefficient primes on the nonnormal fields that survive these restrictions.
+The [bounds from normal subfields and endpoint Frobenius](../claims/Yin_C_G0901_v495.md#statement) give effective finiteness when the trace field has bounded degree over a Galois subfield, and on the stated classes with bounded normal-closure index.
+For square-displacement candidates at fixed coefficients two and three, [ordinary ideal classes determine the available unramified quadratic fields and couple the signs at the coefficient primes](../claims/Yin_C_G0901_v496.md#local).
+Test the primitive norm-one units of the surviving fields against the original exponents.
+The [spectrum after arbitrary totally real base change](../claims/Yin_C_G0901_v498.md#salem) shows that a near-one measure obtained from a field with one split real place is already the measure of a Salem unit over its original trace field.
+For a proposed family of such fields, use the distinguished real embedding and the original trace-field units when searching for a sequence.
 In the plastic Salem families the [dyadic trace-field classification](../claims/Yin_C_G0901_v456.md#statement) excludes reduced short exponents two and four on two positive-sign progressions.
 Their [trace fields are always unramified at three](../claims/Yin_C_G0901_v457.md#statement), while the [actual places at five and seven](../claims/Yin_C_G0901_v459.md#attainment) exclude the corresponding short exponents on further progressions.
 For close coefficients, compare the degree, the two power orders and the pole norm with the [explicit height error](../claims/Yin_C_G0901_v458.md#statement) as the primitive unit measure decreases.
@@ -3450,7 +3457,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use the original late record polynomial to bound simultaneous deep lifts over one rational prime. Test nonnormal Salem traces on the short-one prime-power sections and integral traces at growing even short exponents. |
+| priority | Bound the norm of two surviving targets of large multiplicative order at a single rational prime. Test the primitive Salem units selected by the trace field and coefficient-prime conditions against the original four-term equation. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

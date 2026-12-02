@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R562 v1615](Yin_R_G0562_v1615.md#finding) examines the field determined by real signs, the equality of measures under one possible squaring and the near-one spectrum after arbitrary totally real base change.
+- [R562 v1614](Yin_R_G0562_v1614.md#finding) examines relative norm one at small measure, exact compression, the alternating group required in a real tower and the cyclic norm projection.
+- [R562 v1613](Yin_R_G0562_v1613.md#finding) examines the real embeddings allowed by finite inertia, ordinary class-group twists, their norm-one units and the two explicit trace fields.
+- [R562 v1612](Yin_R_G0562_v1612.md#finding) examines effective finiteness for the stated nonnormal trace fields and the displacement-prime conditions uniform in the exponent.
+- [R562 v1611](Yin_R_G0562_v1611.md#finding) examines separation for two targets at their common depth, including the initial matching conditions, full-place deletions and local residue-degree estimates.
 - [R562 v1610](Yin_R_G0562_v1610.md#finding) examines the pole-unit trace congruence, the bound at a divisor of a composite displacement and the elimination of all normal-trace cases on the prime-power section.
 - [R562 v1609](Yin_R_G0562_v1609.md#finding) examines the short residue orbits on a positive-density set of primes, the parity of the subdegrees and the connected orbital graphs on the remaining trace actions.
 - [R562 v1608](Yin_R_G0562_v1608.md#finding) examines interpolation at a prescribed prime, the depths over every earlier place and the reciprocal Perron examples in which three carries nearly all the norm.
