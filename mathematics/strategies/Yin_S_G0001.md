@@ -87,7 +87,13 @@ Compare the unrestricted early matches on those graphs across nearby exponents, 
 Across the whole window and every degree jump, [a rectangle with exactly one inverse early diagonal](../claims/Yin_C_G0901_v474.md#statement) can be eliminated at negligible cost when the later measure is noncoordinate.
 The [cycle-period criterion](../claims/Yin_C_G0901_v475.md#statement) rules out all isolated matches with bounded unramified degree on a positive proportion of Galois elements when both block counts and exceptional counts are bounded.
 For polynomial jumps in the original degrees, [the average fraction of early conjugates admitting a common period](../claims/Yin_C_G0901_v476.md#statement) tends to zero even with slowly growing exceptional counts.
-Use the [full depths in the earlier relative norm](../claims/Yin_C_G0901_v476.md#places) to estimate the weight of the prime divisors that can still contribute many matches at the prescribed exponent.
+The [bound at places inverting a presenting late root](../claims/Yin_C_G0901_v480.md#statement) controls the full original norm throughout the exponent window for fixed exterior counts, even at ramified primes and at every degree jump.
+For a noncoordinate late measure, [separating the individual signed roots](../claims/Yin_C_G0901_v483.md#statement) forces each late period to divide the least common multiple of the early measure period and the other late periods on the remaining places.
+With two actual late exterior roots, a coordinate early measure and bounded valency of the block graph, [each of the two projections](../claims/Yin_C_G0901_v483.md#window) retains at most one place and index above each base place, of relative local degree one, across the full window.
+With at least three late exterior roots, [a fixed-index projection can omit two original roots](../claims/Yin_C_G0901_v484.md#projection) even when they lie on the same signed cycle.
+For fixed late exterior count and an early count satisfying the [whole-window bound](../claims/Yin_C_G0901_v485.md#range), one deletion of negligible total log norm in the original field gives uniqueness throughout the window over every one-root cofactor field and at each index over every two-root cofactor field with its block pair specified.
+When the number of late blocks stays bounded, the same conclusions hold with the cofactor alone.
+At the prescribed exponent, bound the weight of distinct surviving base places over the same rational prime using the [earlier relative norm](../claims/Yin_C_G0901_v476.md#places) and the original record polynomials.
 The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -163,6 +169,11 @@ For an unlisted Salem candidate apply the [ramification restriction on its entir
 The [full root field](../claims/Yin_C_G0901_v477.md#statement) must also be unramified at every prime dividing a reduced exponent and prime to the coefficient determinant.
 At reduced short exponent two compare the [dyadic square class from the original coefficients](../claims/Yin_C_G0901_v477.md#dyadic) with the actual field of each near-one candidate.
 At valuation one all eight quadratic algebras [occur on a quartic section with growing measure](../claims/Yin_C_G0901_v478.md#statement), so the coefficient and small-measure conditions must be used together.
+At the [odd primes outside the three specified common divisors](../claims/Yin_C_G0901_v481.md#statement), the original coefficients determine the relative quadratic order at an occupied endpoint, including its full index and inertia.
+For consecutive positive coefficients and even short exponent, [square endpoint values](../claims/Yin_C_G0901_v479.md#heights) give an infinite set of directions at each coefficient height on which a Salem factor must have odd trace degree and an everywhere finitely unramified quadratic root field over its trace field.
+At fixed coefficients two and three on the negative-sign section, a genuine Salem root satisfies \(1<\beta^u<3/2\), so realizing such factors for unbounded even \(u\) would give measures tending to one.
+At these fixed coefficients the [slope bound for one exterior root](../claims/Yin_C_G0901_v408.md#statement) requires testing long exponents beyond the stated cubic-root threshold.
+Test a surviving integral trace of increasing degree against the pole norm, the original coefficient equation and the [ordinary class group of the required quadratic extension of its trace field](../claims/Yin_C_G0901_v482.md#heights).
 In the plastic Salem families the [dyadic trace-field classification](../claims/Yin_C_G0901_v456.md#statement) excludes reduced short exponents two and four on two positive-sign progressions.
 Their [trace fields are always unramified at three](../claims/Yin_C_G0901_v457.md#statement), while the [actual places at five and seven](../claims/Yin_C_G0901_v459.md#attainment) exclude the corresponding short exponents on further progressions.
 For close coefficients, compare the degree, the two power orders and the pole norm with the [explicit height error](../claims/Yin_C_G0901_v458.md#statement) as the primitive unit measure decreases.
@@ -3427,7 +3438,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the norm on the remaining local cycle types of adjacent records at the prescribed exponent. Test integral trace candidates approaching two using the original pole norm and the local restrictions at primes of the exponents and coefficients. |
+| priority | Bound the norm carried by distinct cofactor places above one rational prime at the prescribed adjacent-record exponent. Test integral Salem traces of increasing degree against the original four-term equation, its pole norm and the required class-group quotient. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

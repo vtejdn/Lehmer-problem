@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R562 v1602](Yin_R_G0562_v1602.md#finding) examines the discriminant averaged over the early measure field, the total window cost in the original ideals and the projections to cofactor fields with and without the late support blocks.
+- [R562 v1601](Yin_R_G0562_v1601.md#finding) examines omission of two exterior roots at a fixed index, the cost of deleting whole powers in the original field and the return of a pair on one signed cycle.
+- [R562 v1600](Yin_R_G0562_v1600.md#finding) examines separation of marked original roots, the resulting period divisibility and the simultaneous projections over the entire window for two exterior roots.
+- [R562 v1599](Yin_R_G0562_v1599.md#finding) examines ordinary class-group quotients over intermediate trace fields, their local ramification and their application to the degree-eight and degree-ten Salem records.
+- [R562 v1598](Yin_R_G0562_v1598.md#finding) examines the relative quadratic order at an occupied trace endpoint, the full group of inverse-pair swaps at odd valuation and prime-power displacements at short exponent one.
+- [R562 v1597](Yin_R_G0562_v1597.md#finding) examines the full original norm at places reversing actual late roots and the separate calculation of proportions for independent signed permutations.
+- [R562 v1596](Yin_R_G0562_v1596.md#finding) examines the endpoint prime powers, relative discriminants, unit signatures and class-group restrictions for even short exponents at unbounded coefficient heights.
 - [R562 v1595](Yin_R_G0562_v1595.md#finding) examines the quartic units realizing all eight dyadic quadratic algebras, their frequencies in the stated parameter class and their growing Mahler measures.
 - [R562 v1594](Yin_R_G0562_v1594.md#finding) examines ramification in the full root field, including the dyadic square class at short exponent two and the ternary obstruction on the two plastic families.
 - [R562 v1593](Yin_R_G0562_v1593.md#finding) examines the mean fraction of early conjugates with compatible periods, its uniformity over powers and its consequences for rational divisors of the relative norm.

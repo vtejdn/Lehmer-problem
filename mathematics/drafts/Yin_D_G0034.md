@@ -57,7 +57,11 @@ Can the [comparison across nearby exponents](../claims/Yin_C_G0901_v470.md#compa
 For pairs on different paths, what remains after [removing all quotients with sufficiently few uncancelled original roots](../claims/Yin_C_G0901_v463.md#statement) throughout the window?
 At primes outside the [low-degree exclusion](../claims/Yin_C_G0901_v475.md#local), can a substantial share of the actual norm occupy cyclic orbits surviving the [four-corner estimate](../claims/Yin_C_G0901_v474.md#cycles)?
 The [relative norm estimate by matching periods](../claims/Yin_C_G0901_v476.md#places) controls primes dividing many early embeddings at full depth.
-How much norm can the remaining primes carry when their Frobenius types permit very few early matches?
+After [deleting the full norm at places reversing original late roots](../claims/Yin_C_G0901_v480.md#depths), how much norm can still occur on cycles whose occupied signed roots have compatible periods?
+For two exterior roots the [whole-window projections](../claims/Yin_C_G0901_v483.md#window) separate places over either single-root field under the stated early-coordinate and block-valency hypotheses.
+Which constraints on the original polynomials prevent the surviving places of these fields from accumulating over one rational prime, as happens for the [two-field Perron models](../claims/Yin_C_G0901_v442.md#statement)?
+With at least three late exterior roots, the [simultaneous projections to all one- and two-root cofactors](../claims/Yin_C_G0901_v485.md#statement) impose several such restrictions on the same original ideal.
+Can the residues at distinct places over one rational prime meet all these restrictions with positive normalized log norm at the prescribed exponent?
 The [scalar exponents allowed by lower-degree annihilators](../claims/Yin_C_G0901_v418.md#valuation) already exclude a direct compression of the full quotient in the stated degree ranges.
 Can the [cross-cell integer](../claims/Yin_C_G0901_v376.md#statement) be estimated from the original degree records as that range grows?
 On the retained mixed quadratic places a [nonzero determinant of the principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) bounds all matching exponents at once, with exact depth one when the two Fermat quotients are independent.
@@ -190,6 +194,7 @@ For each remaining direction, do the [trace Smith factors](../claims/Yin_C_G0901
 At short exponent two, can a family of increasing trace degrees survive [the individual dilation obstructions](../claims/Yin_C_G0901_v466.md#statement) and give \(q>1\) and a valid long exponent in the [original coefficient recovery](../claims/Yin_C_G0901_v468.md#recovery)?
 The [height lower bound on both plastic families](../claims/Yin_C_G0901_v469.md#plastic) excludes any fixed difference as the delay grows.
 For traces closer to two, which candidates satisfy both the exact pole norm and the [dyadic square class in the full root field](../claims/Yin_C_G0901_v477.md#dyadic) at the recovered coefficients?
+For consecutive coefficients, can an integral Salem trace with the [required endpoint ramification](../claims/Yin_C_G0901_v481.md#even) and [ordinary class-group quotient](../claims/Yin_C_G0901_v482.md#heights) satisfy the original equation at an unbounded sequence of coefficient heights?
 For the signed sections with short exponent one, the [integral pullback](../claims/Yin_C_G0901_v385.md#recover) recovers the original unit factor if these sections contain one, even when distinct roots coincide after powering.
 The [mixed determinant-prime and ternary towers](../claims/Yin_C_G0901_v372.md#statement) and the [three exact neighboring endpoint ideals](../claims/Yin_C_G0901_v374.md#three) restrict which exponents can reach that test.
 For a proposed selection, the [coefficients of the logarithmic derivative](../claims/Yin_C_G0901_v347.md#coefficients) give a bounded integer polynomial that determines the factor.
