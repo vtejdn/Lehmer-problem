@@ -2,7 +2,7 @@
 author: Yin
 ---
 
-# Yu99-U001: fixed-algebraic-input p-adic logarithmic precision bound
+# Yu's bound for \(p\)-adic logarithmic forms
 
 <a id="yu99-u001"></a>
 ## Source and inspection
@@ -19,7 +19,8 @@ Inspection: Root,2026-10-28: direct extracted-text and full-page visual inspecti
 The coverage state is Read, with the specified statement and hypotheses checked.
 The established Theorem1 and its displayed introductory consequence are accepted as external inputs for the exact hypotheses below.
 This acceptance does not assert an independent audit of the original proof or an independent project review.
-The intended use is the fixed finite cyclotomic-alphabet precision question of [G0001](../../../tasks/Yin_T_G0001_v1.md), with all project-specific nonvanishing, unit and degree arguments still to be supplied at their responsible home.
+The fixed finite cyclotomic-alphabet precision question of [G0001](../../../tasks/Yin_T_G0001_v1.md) uses the introductory consequence.
+The dependence on the field for two logarithms at odd primes comes from the coefficient in Theorem 1 itself.
 
 <a id="prime-ideal-valuation-and-height-conventions"></a>
 ## Valuation and height conventions
@@ -73,6 +74,28 @@ Thus the normalized valuation is at most(K_Y/e_mathfrak p)log B.
 This direct division is a notation conversion, not a new project theorem.
 The introductory consequence is stated more generally by the source; the present unit deliberately uses only the displayed unit/field hypotheses, so no additional reduction to that greater generality is needed.
 
+<a id="two-logarithms-at-odd-primes"></a>
+## Two logarithms at odd primes
+
+Take \(n=2\) and \(p>2\) under the field, unit and nonvanishing hypotheses [above](#fixed-input-logarithmic-bound).
+Write \(r=e_{\mathfrak p}\), \(f=f_{\mathfrak p}\), and let \(m\) be the largest integer for which \(K\) contains a primitive \(2^m\)-th root of unity.
+In [the published edition](../../../literature/pdf/Yu99.pdf), printed pp. 338–339, equations (1.3)–(1.10) give the following coefficient after dividing the ideal valuation by \(r\):
+\[
+ \frac{C(2,d,\mathfrak p)}{r}
+ =c_2
+ \frac{p^{2\kappa}}{r^2\vartheta}
+ \max\{p^{-fr\vartheta},1/4\}
+ \frac{p^f-1}{2^m}\,
+ \frac{d^4}{(f\log p)^3}
+ \max\{f\log p,\log(3\exp(4)d)\}.
+\]
+Here \(c_2>0\) collects only the numerical factors for \(n=2\) and Yu's \(q=2\) in (1.10).
+Equation (1.6) defines \(\kappa\ge0\) by \(\varphi(p^\kappa)\le 2r<\varphi(p^{\kappa+1})\).
+It takes \(\vartheta=(p-2)/(p-1)\) for \(r=1,\ p\ge5\), and \(\vartheta=p^\kappa/(2r)\) otherwise.
+The coefficient multiplies \(h'(\alpha_1)h'(\alpha_2)\log B\), retaining both height floors \(f\log(p)/d\) from (1.5).
+This specialization uses the published Theorem 1 with its full coefficient and requires no additional Kummer-degree hypothesis.
+The source inspection covers the statement and these parameter definitions.
+
 ## Inspection limits, intended application and search evidence
 
 The source's proof is not re-established here.
@@ -83,7 +106,7 @@ No numerical constant has been evaluated, and no effective usable cutoff for the
 For a project input of the form eta product_j u_j^(m_j)-1, the intended application includes eta as one fixed alpha with exponent1.
 Every eta,u_j must actually lie in the selected K, be nonzero mathfrak p-units, and the whole difference must be nonzero.
 Passing from such a single-value bound to a coefficientwise residual bound requires a proved evaluation identity and the actual integral divisor and degree costs.
-No such application, no uniformity over growing alphabets or changing fields, and no Mahler-gap conclusion is supplied by this source unit alone.
+A single cutoff across a family of changing fields or alphabets requires control of the field and height factors in the applicable bound.
 In particular the totally real960 trace field does not contain zeta_3; a project may instead use the full cyclotomic field if it proves the other hypotheses and pays its degree.
 
 The search was triggered by the need to distinguish fixed-alphabet high-precision construction from efficient degree growth.

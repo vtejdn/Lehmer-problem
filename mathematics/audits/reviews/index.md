@@ -1,5 +1,8 @@
 # Reviews Index
 
+- [R562 v1623](Yin_R_G0562_v1623.md#finding) examines the pole and endpoint interpolation, the original ramified pair, the compatible local factors and the three exterior conjugates.
+- [R562 v1622](Yin_R_G0562_v1622.md#finding) examines the fourth-power degree dependence in the two-logarithm bound, the full original powers and both residue-field thresholds.
+- [R562 v1621](Yin_R_G0562_v1621.md#finding) examines the cube-root evaluation, the Eisenstein norm exclusion and irreducibility on the excluded prime displacements.
 - [R562 v1620](Yin_R_G0562_v1620.md#finding) examines the antiholomorphic return equation, the short residue orbits at primes of complex-conjugation type, and the consequences for the remaining trace actions.
 - [R562 v1619](Yin_R_G0562_v1619.md#finding) examines the complete prime powers in the trace value at zero, the character matrix and the constructions at unbounded even heights.
 - [R562 v1618](Yin_R_G0562_v1618.md#finding) examines the repeated-target derivative estimate, the all-place almost-unit gcd bound with a fixed earlier field and the normalization by exponent or degree.
