@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R562 v1592](Yin_R_G0562_v1592.md#finding) examines the cycle periods for two bounded exceptional supports, their joint distribution and the cost at primes excluding all targets of a fixed low residue degree.
+- [R562 v1591](Yin_R_G0562_v1591.md#finding) examines full-depth four-corner comparisons, inverse diagonals and the sizes of complete rectangles in local cyclic orbits.
+- [R562 v1590](Yin_R_G0562_v1590.md#finding) examines lifting in the original Salem order, all coefficient and determinant characteristics and the example at equality in the lattice bound.
+- [R562 v1589](Yin_R_G0562_v1589.md#finding) examines the neutral power sums, the exponential precision of long-exponent recovery and the pole norm on residue classes of a delay.
+- [R562 v1588](Yin_R_G0562_v1588.md#finding) examines the power fibers over finite fields and the consequent restrictions at all coefficient primes on both plastic families.
+- [R562 v1587](Yin_R_G0562_v1587.md#finding) examines the exact reachable supports, the relative field degree and comparisons between two exponent indices.
+- [R562 v1586](Yin_R_G0562_v1586.md#finding) examines coefficient separation near a fixed Perron number and the growth of coefficients and indices on both plastic families.
 - [R562 v1585](Yin_R_G0562_v1585.md#finding) examines the recovery of the rational coefficients, the separate test at the original exponent and the unique candidates on the indicated Salem branches.
 - [R562 v1584](Yin_R_G0562_v1584.md#finding) examines the coefficient-independent pole norm, the exact dyadic correction and the allocation of complete prime powers at trace zero.
 - [R562 v1583](Yin_R_G0562_v1583.md#finding) examines the uniform norm bounds for each individual pair-product orbit and the separate local conditions for a prime ideal of exact residue order.

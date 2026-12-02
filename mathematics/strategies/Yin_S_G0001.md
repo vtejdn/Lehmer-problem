@@ -82,7 +82,10 @@ With an early coordinate, [every two matched late entries](../claims/Yin_C_G0901
 The [mixed discriminants on a single late block](../claims/Yin_C_G0901_v461.md#statement) pay for all neighboring pairs throughout the window when the late measure has three exceptional positions or more, and through a growing initial segment even with only two.
 The [estimate after cancelling original late roots](../claims/Yin_C_G0901_v463.md#statement) also covers pairs on different paths when the number of uncancelled roots on either side is sufficiently small compared with the exceptional count.
 With two exceptional late positions, [counting reachable block pairs](../claims/Yin_C_G0901_v465.md#statement) also pays for neighboring matches at the prescribed exponent when the average number of partner blocks diverges.
-Estimate the remaining contribution when a positive fraction of the blocks is reachable but each has only a bounded number of partners on average, with unrestricted early matches; also treat pairs sharing too few original roots for cancellation.
+At the prescribed exponent the [discriminant on each exact pair of blocks](../claims/Yin_C_G0901_v470.md#statement) leaves possible substantial loss from neighboring matches only when the global block graph has bounded valency and the ratio of the product of the field degrees to the compositum degree stays bounded.
+Compare the unrestricted early matches on those graphs across nearby exponents, where the [smaller exponent difference](../claims/Yin_C_G0901_v470.md#compare) controls shared full depth after a cancellation.
+Across the whole window and every degree jump, [a rectangle with exactly one inverse early diagonal](../claims/Yin_C_G0901_v474.md#statement) can be eliminated at negligible cost when the later measure is noncoordinate.
+The [cycle-period criterion](../claims/Yin_C_G0901_v475.md#statement) rules out all isolated matches with bounded unramified degree on a positive proportion of Galois elements when both block counts and exceptional counts are bounded.
 The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -150,6 +153,10 @@ The [cyclotomic resultant of the original unit minimum](../claims/Yin_C_G0901_v4
 At short exponent two the pole norm is exactly \(|H(2\epsilon)|\,|H(0)|^2\), and every prime power of \(|b+q|\) occurring in \(|H(0)|\) occurs there in full.
 For a fixed coefficient difference, the [integer norm polynomial](../claims/Yin_C_G0901_v468.md#statement) recovers all candidate coefficient pairs at the chosen short power and parity.
 Apply it to a family of integral traces of increasing degree and test the original long exponent on each surviving nonmonic pair.
+On the two families approaching the plastic number, the [coefficient difference grows exponentially with the delay](../claims/Yin_C_G0901_v469.md#statement) at every possible incidence, so these families exhaust the fixed-difference search after finitely many delays.
+For unbounded differences the [order test at every coefficient prime](../claims/Yin_C_G0901_v471.md#statement) constrains the prime-to-characteristic parts of the two neighboring indices.
+The [rounding formula at the original exponents](../claims/Yin_C_G0901_v472.md#statement) then gives the only long index from the large coefficient, the short exponent, the common divisor and the relevant parity, with error exponentially small in the delay.
+The [coefficient valuations in the original Salem order](../claims/Yin_C_G0901_v473.md#statement) test divisibility of integer remainders, including a family where the residual lattice bound is attained.
 For an unlisted Salem candidate apply the [ramification restriction on its entire line](../claims/Yin_C_G0901_v455.md#statement) before searching the long exponent.
 In the plastic Salem families the [dyadic trace-field classification](../claims/Yin_C_G0901_v456.md#statement) excludes reduced short exponents two and four on two positive-sign progressions.
 Their [trace fields are always unramified at three](../claims/Yin_C_G0901_v457.md#statement), while the [actual places at five and seven](../claims/Yin_C_G0901_v459.md#attainment) exclude the corresponding short exponents on further progressions.
@@ -3415,7 +3422,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | At the prescribed exponent estimate unrestricted matches on sparse pairs of late blocks and matches with too few common roots. Recover nonmonic coefficients and test the original long exponent on growing families of integral units using their cyclotomic pole norms. |
+| priority | Bound the norm on the remaining local cycle types of adjacent records at the prescribed exponent. Test integral trace candidates approaching two using the original pole norm and the local restrictions at primes of the exponents and coefficients. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
