@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J185, all quartic Salem inputs at short exponent two](programs/Yin_J_G0185/quartic_short_square.md#classes) checks all odd residue classes, the ten local lifts and their first differences. [Independent execution](../audits/reviews/Yin_R_G0562_v1571.md#program)
+
 - [J185, Salem lines approaching the plastic number](programs/Yin_J_G0185/plastic_local_lines.py) verifies the two positive-density exclusions and the 25 initial delay certificates. [Local sieve](../claims/Yin_C_G0901_v435.md#sieve) · [Independent computations](../audits/reviews/Yin_R_G0562_v1552.md#program)
 
 - [J185, all signed directions on the 9,292 listed higher-degree cores](programs/Yin_J_G0185/listed_high_core_incidence.md#enumeration) excludes every original exponent pair. [Local division certificates](programs/Yin_J_G0185/listed_high_core_incidence.md#division) and [independent execution](../audits/reviews/Yin_R_G0562_v1543.md#program) cover their torsion translates and radicals.

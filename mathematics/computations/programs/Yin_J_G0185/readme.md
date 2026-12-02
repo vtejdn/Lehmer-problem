@@ -18,6 +18,7 @@ Two [nonmonic parents with degree-76 irreducible remainders](two_coefficient_pac
 Run `python -B mathematics/computations/programs/Yin_J_G0185/plastic_local_lines.py` from the repository root to verify the two delay sieves for the [Salem lines approaching the plastic number](../../../claims/Yin_C_G0901_v435.md#sieve).
 The [integer calculation](plastic_local_lines.py) checks every delay residue and the 25 small-delay places.
 The `--tables` option prints each nonzero exponent branch at the two representative delays.
+The [quartic short-exponent calculation](quartic_short_square.md#classes) checks every odd residue at the three split primes and certifies the first differences used for [the complete Salem classification](../../../claims/Yin_C_G0901_v454.md#statement).
 
 The [whole-parent rational moments](whole_parent_moments.md#moments) exclude unit factors at short exponent two, height three and long exponents 9999 and 10001.
 The [reconstruction from lifted power sums](moment_unit_recovery.md#recovery) returns the height-two Salem sextic at its original exponent and checks repeated factors whose roots coincide after powering.

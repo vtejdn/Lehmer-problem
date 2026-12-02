@@ -1,5 +1,18 @@
 # Reviews Index
 
+- [R562 v1576](Yin_R_G0562_v1576.md#finding) examines the odd-prime discriminants of the plastic trace fields and the two ramified places that exclude short exponents five and seven.
+- [R562 v1575](Yin_R_G0562_v1575.md#finding) examines the reflected logarithm, the norm dividing the cyclic value and the height and order-index errors as the coefficient ratio tends to one.
+- [R562 v1574](Yin_R_G0562_v1574.md#finding) examines the unramified trace fields at three and the remaining possible quadratic ramification in the full Salem fields.
+- [R562 v1573](Yin_R_G0562_v1573.md#finding) examines the dyadic discriminant in the two plastic families and the short-exponent restrictions at every ramified delay.
+- [R562 v1572](Yin_R_G0562_v1572.md#finding) examines the Frobenius defect, the trace-field discriminant bound and its persistence under taking any root on a Salem line.
+- [R562 v1571](Yin_R_G0562_v1571.md#finding) examines all quartic Salem inputs at reduced short exponent two. [Independent residue and lifting checks](Yin_R_G0562_v1571.md#program)
+- [R562 v1570](Yin_R_G0562_v1570.md#finding) examines both trace power orders, the norm of the integral cofactor and the even-odd resultant at short exponent two.
+- [R562 v1569](Yin_R_G0562_v1569.md#finding) examines the elementary divisors of the two integer power orders, recovery of the determinant and the low-degree boundary.
+- [R562 v1568](Yin_R_G0562_v1568.md#finding) examines the two reciprocal Perron coordinates, both prime-ideal projections, joint depths and exclusion from the actual record branches.
+- [R562 v1567](Yin_R_G0562_v1567.md#finding) examines reciprocal integral interpolation, the full signed group and simultaneous control of the Perron root and total Mahler measure.
+- [R562 v1566](Yin_R_G0562_v1566.md#finding) examines three index values in arithmetic progression over an individual earlier embedding and the integer norm costs.
+- [R562 v1565](Yin_R_G0562_v1565.md#finding) examines orders of sides at the original depth and separation of the two ratios at three matched corners.
+- [R562 v1564](Yin_R_G0562_v1564.md#finding) examines the actual embedding at a fourth corner, multiple paths to the same corner and the cost of the six-root comparisons.
 - [R562 v1563](Yin_R_G0562_v1563.md#finding) examines the budget for earlier norm places, the rational divisors across multiple indices and the lower bound on their original characteristics.
 - [R562 v1562](Yin_R_G0562_v1562.md#finding) examines moving the early original roots over the later splitting field and the common quotient of both coordinate norm groups.
 - [R562 v1561](Yin_R_G0562_v1561.md#finding) examines both endpoint disks of the negative reciprocal family and irreducibility at every dilation of the specified directions.

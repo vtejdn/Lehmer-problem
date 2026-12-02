@@ -74,7 +74,11 @@ When both measures lie on coordinate lines and the later degree grows polynomial
 For earlier norms a [rational prime power visible on many early embeddings](../claims/Yin_C_G0901_v446.md#divisors) can persist at only the stated number of indices, up to a total error negligible at their relative degree scale on early coordinate rows.
 At large jumps a [two-field Perron construction](../claims/Yin_C_G0901_v442.md#statement) meets both projection tests exactly throughout the window, while one place per rational prime keeps a vanishing share of the norm.
 The actual late conjugates [come in inverse pairs or contain large multiplicative rectangles](../claims/Yin_C_G0901_v443.md#statement); the symmetric late root action in that construction lacks both alternatives.
-Use these relations to estimate the full depth of competing matches at primes seen by few embeddings of the earlier field, including configurations in which only part of a rectangle matches.
+With a coordinate early source, [three matched corners determine whether the fourth can match](../claims/Yin_C_G0901_v447.md#criterion) above the indicated discriminant depth.
+For a noncoordinate late source, [two neighboring corners force a large quotient order](../claims/Yin_C_G0901_v448.md#roots) at their common depth after negligible loss; three matched corners also give a two-dimensional array of distinct residues in the early coordinate case.
+At one early embedding the [cost of three indices in arithmetic progression](../claims/Yin_C_G0901_v449.md#statement) bounds overlaps even when the earlier rational divisor is too sparse for the degree budget.
+The [reciprocal two-field construction](../claims/Yin_C_G0901_v451.md#statement) has inversion in both coordinate lists and still loses nearly all the norm over the rational primes.
+Use the [small total measure of the true coordinate minimum](../claims/Yin_C_G0901_v443.md#fibers) and the original late-root order estimates to bound isolated pairs of matches, where a third corner or a third index may be absent.
 The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -133,6 +137,12 @@ At each surviving prime in that range the full trace quotient is cyclic, with it
 For odd primitive exponents the [coefficient-prime restrictions at the positive reciprocal sign](../claims/Yin_C_G0901_v439.md#statement) rule out entire directions through all common dilations.
 At the negative sign and short exponent one, [the endpoint-deleted factor at height \(q=2^h\)](../claims/Yin_C_G0901_v444.md#statement) stays irreducible at every dilation along \(u+v=2(q+1)^k\) whenever \(q+1\) is prime.
 Reconstruct candidates on the remaining directions where a factor degree survives the two coefficient primes and its endpoint values meet the trace test.
+The [two power orders](../claims/Yin_C_G0901_v452.md#statement) prescribe every local elementary divisor; the [trace orders and integral cofactor](../claims/Yin_C_G0901_v453.md#statement) impose a norm bound independent of the degree.
+At reduced short exponent two the [quartic Salem classification](../claims/Yin_C_G0901_v454.md#statement) leaves only three monic cases, including all common dilations.
+For an unlisted Salem candidate apply the [ramification restriction on its entire line](../claims/Yin_C_G0901_v455.md#statement) before searching the long exponent.
+In the plastic Salem families the [dyadic trace-field classification](../claims/Yin_C_G0901_v456.md#statement) excludes reduced short exponents two and four on two positive-sign progressions.
+Their [trace fields are always unramified at three](../claims/Yin_C_G0901_v457.md#statement), while the [actual places at five and seven](../claims/Yin_C_G0901_v459.md#attainment) exclude the corresponding short exponents on further progressions.
+For close coefficients, compare the degree, the two power orders and the pole norm with the [explicit height error](../claims/Yin_C_G0901_v458.md#statement) as the primitive unit measure decreases.
 The [common-factor degree estimate](../claims/Yin_C_G0901_v421.md#statement) controls repeated occurrences on nearby directions before reconstruction.
 The [two independent prime powers at heights three and five](../claims/Yin_C_G0901_v372.md#statement) already give complete irreducibility on the indicated mixed towers.
 At height eleven, the [third-, sixth- and eighth-root evaluations](../claims/Yin_C_G0901_v374.md#eleven) exclude every odd prime-to-three cofactor through 270911 in the shifted ternary family.
@@ -3394,7 +3404,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Estimate how inverse pairs and multiplicative rectangles constrain simultaneous depths on a few earlier embeddings at one prime. Seek integral trace factors in the remaining nonmonic directions of primitive unit-field degree at least 56. |
+| priority | Estimate isolated two-corner collisions using the small total measure of genuine coordinate minima and the original late-root orders. Reconstruct a unit on a surviving nonmonic direction after testing both power orders and intrinsic trace-field ramification. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

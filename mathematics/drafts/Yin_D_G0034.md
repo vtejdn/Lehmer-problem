@@ -51,7 +51,9 @@ For [independent later coordinates](../claims/Yin_C_G0901_v433.md#statement) the
 The [symmetric-group example with many split places](../claims/Yin_C_G0901_v434.md#places) has small common ideals for all pairs at once and still loses nearly all its norm at three.
 The [two-field model](../claims/Yin_C_G0901_v442.md#relative) reproduces exact projection to both coordinate fields throughout the window while losing nearly the whole norm at the rational level.
 On true records, [relative root clusters](../claims/Yin_C_G0901_v440.md#clusters) and [the budget from the opposite field](../claims/Yin_C_G0901_v446.md#places) limit the number of earlier embeddings that can share a given prime power.
-When few earlier embeddings carry the overlap, can the [late inverse pairs or four-corner identities](../claims/Yin_C_G0901_v443.md#depth) bound its total depth even if a matching contains only two of the four corners?
+Above the [three-corner depth threshold](../claims/Yin_C_G0901_v447.md#criterion), a matched fourth corner for an early coordinate exists precisely for an inverse pair in the two nonpivot positions.
+When only two adjacent corners occur, the [power separation of the two original labels](../claims/Yin_C_G0901_v448.md#roots) gives a large order at their smaller depth.
+Can the small total measure of a true coordinate minimum force this large-order overlap to have small total norm, even without any third match across corners or indices?
 The [scalar exponents allowed by lower-degree annihilators](../claims/Yin_C_G0901_v418.md#valuation) already exclude a direct compression of the full quotient in the stated degree ranges.
 Can the [cross-cell integer](../claims/Yin_C_G0901_v376.md#statement) be estimated from the original degree records as that range grows?
 On the retained mixed quadratic places a [nonzero determinant of the principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) bounds all matching exponents at once, with exact depth one when the two Fermat quotients are independent.
@@ -180,6 +182,7 @@ For a proposed integral trace factor, can its two endpoint values allocate the [
 The [simultaneous endpoint obstruction](../claims/Yin_C_G0901_v437.md#statement) assigns each prime above twice the trace degree plus three to at most one endpoint whenever the unit field survives squaring.
 The [positive-density exclusions at bounded measure](../claims/Yin_C_G0901_v435.md#sieve) give independent tests on two explicit Salem–Boyd families.
 For odd primitive exponents, the [positive-sign coefficient restrictions](../claims/Yin_C_G0901_v439.md#odd) and the [negative-sign endpoint disks](../claims/Yin_C_G0901_v444.md#odd) restrict which original directions can supply an integral factor.
+For each remaining direction, do the [trace Smith factors](../claims/Yin_C_G0901_v453.md#orders) and the [ramification budget](../claims/Yin_C_G0901_v455.md#frobenius) permit an actual trace generator with both required powers?
 For the signed sections with short exponent one, the [integral pullback](../claims/Yin_C_G0901_v385.md#recover) recovers the original unit factor if these sections contain one, even when distinct roots coincide after powering.
 The [mixed determinant-prime and ternary towers](../claims/Yin_C_G0901_v372.md#statement) and the [three exact neighboring endpoint ideals](../claims/Yin_C_G0901_v374.md#three) restrict which exponents can reach that test.
 For a proposed selection, the [coefficients of the logarithmic derivative](../claims/Yin_C_G0901_v347.md#coefficients) give a bounded integer polynomial that determines the factor.
