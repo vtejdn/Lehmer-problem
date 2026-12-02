@@ -42,6 +42,12 @@ The [cyclic norms of the quotients of the actual products](../claims/Yin_C_G0901
 How much logarithmic weight can the [exceptional primes for the common exponent](../claims/Yin_C_G0901_v416.md#sieve) carry on the designated cell as the two fields change?
 The [all-prime fixed-field estimate](../claims/Yin_C_G0901_v422.md#gcd) leaves its exceptional heights dependent on the field.
 Can the uniquely smallest translate at the prescribed real embedding give a uniform bound along the record fields?
+The [sub-two moving examples](../claims/Yin_C_G0901_v425.md#statement) show that the small height and unique real maximum allow a retained fraction tending to zero.
+For genuine records, [the late supported orbit survives over solvable bases](../claims/Yin_C_G0901_v428.md#relative), and [the translate ratios recover the late coordinates](../claims/Yin_C_G0901_v423.md#three).
+How much can distinct primes of the recovered field share above one rational prime?
+The [uniform norm comparison over each embedding](../claims/Yin_C_G0901_v429.md#norm) prevents a small number of atypical archimedean fibers from accounting for a large discrepancy.
+The [bound on the depth common to every pair of distinct translates](../claims/Yin_C_G0901_v430.md#consequences) makes the total loss negligible over the entire window for Galois-invariant families with at most \(b^{1/2-\delta}\) partners per conjugate.
+Can the full depth at a rational prime force a comparable contribution from such a family even when many more conjugates meet there?
 The [scalar exponents allowed by lower-degree annihilators](../claims/Yin_C_G0901_v418.md#valuation) already exclude a direct compression of the full quotient in the stated degree ranges.
 Can the [cross-cell integer](../claims/Yin_C_G0901_v376.md#statement) be estimated from the original degree records as that range grows?
 On the retained mixed quadratic places a [nonzero determinant of the principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) bounds all matching exponents at once, with exact depth one when the two Fermat quotients are independent.
@@ -164,6 +170,8 @@ The [single list of exceptional Smith entries](../claims/Yin_C_G0901_v414.md#ent
 Which original directions admit a new unit outside the [two classified Salem lines and their torsion translates](../claims/Yin_C_G0901_v415.md#statement), while meeting these four congruence conditions for the same minimum?
 The [field norm of each radical](../claims/Yin_C_G0901_v419.md#fields) has exactly its measure, and the [complete small-field intersection](../claims/Yin_C_G0901_v420.md#intersection) excludes all 944 source lines for a nonmonic parent.
 Can the [two new monic parents with nonreal exterior pairs](../claims/Yin_C_G0901_v417.md#witness) suggest a construction with growing primitive field degree, while respecting the [mixed-area bound for nearby sections](../claims/Yin_C_G0901_v421.md#degree)?
+The [remaining listed high-degree units](../claims/Yin_C_G0901_v426.md#division) give no further intersections even after division and torsion twists.
+Can an unlisted input pass both the [unit-degree obstruction from the two coefficient primes](../claims/Yin_C_G0901_v424.md#packets) and the [pair-product obstruction before choosing a dilation](../claims/Yin_C_G0901_v427.md#test)?
 For the signed sections with short exponent one, the [integral pullback](../claims/Yin_C_G0901_v385.md#recover) recovers the original unit factor if these sections contain one, even when distinct roots coincide after powering.
 The [mixed determinant-prime and ternary towers](../claims/Yin_C_G0901_v372.md#statement) and the [three exact neighboring endpoint ideals](../claims/Yin_C_G0901_v374.md#three) restrict which exponents can reach that test.
 For a proposed selection, the [coefficients of the logarithmic derivative](../claims/Yin_C_G0901_v347.md#coefficients) give a bounded integer polynomial that determines the factor.

@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R562 v1547](Yin_R_G0562_v1547.md#finding) examines the full depth shared by every pair of distinct translates and the total loss over families with a bounded number of partners per conjugate.
+- [R562 v1546](Yin_R_G0562_v1546.md#finding) examines angular discrepancy on each supported orbit and the uniform logarithmic norm over all archimedean embeddings of every allowed base.
+- [R562 v1545](Yin_R_G0562_v1545.md#finding) examines the many large conjugates over solvable coefficient fields, the gap in subfield degrees and the exclusion of the moving countermodel from adjacent-record products.
+- [R562 v1544](Yin_R_G0562_v1544.md#finding) examines reconstruction from pair products, the discriminant at all primes and the two exact orders in the degree-fourteen example.
+- [R562 v1543](Yin_R_G0562_v1543.md#finding) examines the two-radius bound and the higher-degree extension to all 10,236 listed lines. [Independent computational checks](Yin_R_G0562_v1543.md#program)
+- [R562 v1542](Yin_R_G0562_v1542.md#finding) examines the sub-two Perron examples, their many places at the same original depth, and the distinction from actual record products.
+- [R562 v1541](Yin_R_G0562_v1541.md#finding) examines the two coefficient-prime restrictions, irreducibility through common power substitutions and the full Mahler measure on the critical rows. [Independent computations](Yin_R_G0562_v1541.md#program)
+- [R562 v1540](Yin_R_G0562_v1540.md#finding) examines the quadratic recovery from several translate ratios, simultaneous full-depth selection and the simultaneous-inversion example on actual records.
+
 - [R562 v1539](Yin_R_G0562_v1539.md#finding) examines the all-prime weighted estimate in a fixed field, the disjoint degree-one places and the moving strict Perron example with at least half the norm lost.
 
 - [R562 v1538](Yin_R_G0562_v1538.md#finding) examines the two distinct pullback curves, their mixed area and tangent losses, and the sharp golden-ratio bound for neighboring long exponents.

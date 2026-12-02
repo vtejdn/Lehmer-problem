@@ -1,5 +1,8 @@
 # Computations Index
 
+- [J185, all signed directions on the 9,292 listed higher-degree cores](programs/Yin_J_G0185/listed_high_core_incidence.md#enumeration) excludes every original exponent pair. [Local division certificates](programs/Yin_J_G0185/listed_high_core_incidence.md#division) and [independent execution](../audits/reviews/Yin_R_G0562_v1543.md#program) cover their torsion translates and radicals.
+- [J185, two coefficient primes and the critical short square](programs/Yin_J_G0185/two_coefficient_packets.md#parents) certifies both degree-76 parents and the limiting constant. [Independent execution](../audits/reviews/Yin_R_G0562_v1541.md#program)
+
 - [J185, all signed directions at the small-degree cores](programs/Yin_J_G0185/all_ratio_small_cores.md#certificate) checks all 944 representatives, the five higher-degree thresholds and the three non-Salem examples. [Independent execution](../audits/reviews/Yin_R_G0562_v1534.md#program)
 - [J185, roots of unity of the 944 source fields](programs/Yin_J_G0185/small_core_root_fields.md#certificate) certifies the full torsion group with two to four primes per input. [Independent execution](../audits/reviews/Yin_R_G0562_v1537.md#program)
 
