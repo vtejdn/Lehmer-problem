@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R562 v1478](Yin_R_G0562_v1478.md#finding) checks the integral congruences, cyclic norm budget and simultaneous full residue powers at all coefficient primes on common original conjugate labels.
+- [R562 v1477](Yin_R_G0562_v1477.md#finding) checks the finite pole norm and archimedean center of nonmonic factors, both degree allocations and the composite-height irreducibility criteria.
+- [R562 v1476](Yin_R_G0562_v1476.md#finding) checks the discriminant estimates on the actual joint orbit, the relative norm ideals and both exponent windows.
+- [R562 v1475](Yin_R_G0562_v1475.md#finding) checks the captured multiplicities at low-index orders, including the sum over complementary divisors and the consequence at the three coefficient indices.
+- [R562 v1474](Yin_R_G0562_v1474.md#finding) checks the nearly linear index restriction at the actual coefficient moduli and the uniform factor gap over arbitrary dilations.
+- [R562 v1473](Yin_R_G0562_v1473.md#finding) checks the residue-order norm bound with ramification and the Frobenius index tradeoff for an arbitrary captured part of a unit polynomial.
+- [R562 v1472](Yin_R_G0562_v1472.md#finding) checks the two independent coefficient-prime restrictions on the same degree digits and the resulting uniform exceptional set.
+- [R562 v1471](Yin_R_G0562_v1471.md#finding) checks the disjoint relative norm divisors across exponents and the degree ranges for their full near-target norm.
+- [R562 v1470](Yin_R_G0562_v1470.md#finding) checks the quadratic character restrictions on whole leading coefficients, their simultaneous realization and the upper count for a real pole root.
 - [R562 v1469](Yin_R_G0562_v1469.md#finding) checks the complete height-two tower, the analytic cutoff, the eight finite-field certificates and the optimal measure under every dilation.
 - [R562 v1468](Yin_R_G0562_v1468.md#finding) checks fixed-height tower irreducibility, quantitative repulsion of the odd cofactor and the local approximations at 139.
 - [R562 v1467](Yin_R_G0562_v1467.md#finding) checks the complementary resultant and the large primes of large original order on the reciprocal four-term section.

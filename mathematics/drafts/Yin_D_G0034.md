@@ -20,6 +20,8 @@ For Salem pairs at primes of complex-conjugation type, [at most two window expon
 At the prescribed exponent an upper bound on this remaining depth is still needed.
 For a fixed pair with one exterior real root or one exterior conjugate pair in each source, [power residues of the original reference factors](../claims/Yin_C_G0901_v339.md#residues) can already exclude a prime for all exponents.
 The surviving primes still have to account for the logarithmic norm of the prescribed translate.
+In a growing window the [relative norm ideals in the fixed field](../claims/Yin_C_G0901_v354.md#pooled) can be divided into pairwise coprime parts with small total loss in the stated ranges.
+For the [grouping by actual neighbors](../claims/Yin_C_G0901_v359.md#statement), the remaining comparable-degree question involves the height of the varied measure relative to its logarithm.
 On the retained mixed quadratic places a [nonzero determinant of the principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) bounds all matching exponents at once, with exact depth one when the two Fermat quotients are independent.
 Some [additional decomposition groups](../claims/Yin_C_G0901_v283.md#example) have only one compatible fixed inverse-pair edge; the unramified prime \(2503\) realizes this case for two actual Salem units.
 For two nonreal exterior pairs with \(y=x^{\lambda+o(1)}\) and \(1\le\lambda<2\), [local uniqueness](../claims/Yin_C_G0901_v287.md#comparison) makes the full rational norms at distinct exponents nearly coprime on primes of complex-conjugation type, including doubled exponents.
@@ -119,6 +121,8 @@ For almost all \(v\in[V,2V]\), the [two counts of graph points](../claims/Yin_C_
 At a single good prime the [local distribution](../claims/Yin_C_G0901_v338.md#density) allows arbitrarily deep split pairs on certain exponent progressions.
 At the fixed prime height \(1051\), this [occurs at five on an irreducible tower](../claims/Yin_C_G0901_v343.md#irreducible).
 Which integral divisor could separate the local roots at many of the required large primes simultaneously?
+At the coefficient places the same divisor must have [large individual residue-order indices](../claims/Yin_C_G0901_v358.md#mass) where the binomial captures its roots.
+The [cyclic norms of the original powers](../claims/Yin_C_G0901_v361.md#powers) bound all weighted losses together, giving a test on the remainders of one degree modulo the required local degrees.
 For a proposed selection, the [coefficients of the logarithmic derivative](../claims/Yin_C_G0901_v347.md#coefficients) give a bounded integer polynomial that determines the factor.
 Even at one quadratic collision, the [two possible lifts](../claims/Yin_C_G0901_v348.md#precision) can be tested at precision independent of its depth.
 On the reciprocal section this recovered the genuine height-two sextic at \(139\), while [three other rows](../computations/programs/Yin_J_G0185/trace_factor_recovery.md#census) excluded every proper rational factor.

@@ -28,7 +28,11 @@ Use [modular evaluation of the signed integer](../computations/programs/Yin_J_G0
 On the adjacent-record route, the [power-residue test](../claims/Yin_C_G0901_v339.md#statement) excludes a positive fraction of the primes of complex-conjugation type for single-real or single-nonreal-pair sources, simultaneously for every exponent.
 On the rows with one nonreal exterior pair in both sources, [the two principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) cap the depth at an unramified quadratic place when their determinant is nonzero.
 At a retained biquadratic place a [three-conjugate determinant](../claims/Yin_C_G0901_v345.md#determinant) gives a finite bound for the fixed place at every exponent.
-Seek a bound relative to the global norm degree for the remaining rational places and for the unramified quadratic places where the first-digit test does not settle the depth.
+For fixed exterior counts, [pairwise coprime divisors in the fixed measure field](../claims/Yin_C_G0901_v354.md#statement) now retain almost the entire relative norm at a growing number of exponents approaching two, even across arbitrary jumps in the original degrees.
+With unrestricted exterior counts, the [actual joint orbit of the conjugates](../claims/Yin_C_G0901_v359.md#statement) gives this near-two conclusion in original order when the measure-field degrees satisfy \(D_A\le D_B^{1-\epsilon}\) for a fixed \(\epsilon>0\).
+At comparable measure-field degrees, test whether the original record minimality bounds \(n h(U)/(s\log U)\), with \(n\) the relative degree over the fixed coordinate and \(s\) the number of its conjugates with identical neighbors.
+Across the exponent window, the remaining prime ideals may vary with the exponent, including different ideals over the same rational prime.
+Control their total norm or show that an additional global relation forces some of them to recur.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
 [Prescribed finite lists of split local roots and depths](../claims/Yin_C_G0901_v343.md#simultaneous) can occur together in one rational irreducible factor, even at unbounded prime heights and slopes.
@@ -36,7 +40,12 @@ At each required large prime, [bounded-precision reconstruction](../claims/Yin_C
 For the reciprocal section containing the known Salem unit, [the same large-order mass](../claims/Yin_C_G0901_v350.md#statement) is necessary, and the [actual separation at 139](../claims/Yin_C_G0901_v349.md#sextic) recovers the sextic unit.
 The [dyadic degree constraint](../claims/Yin_C_G0901_v351.md#varying) requires a growing odd cofactor of the relevant index at unbounded height.
 At height two the [complete factorization for \(u=1,\ v=1+3\cdot2^a\)](../claims/Yin_C_G0901_v352.md#statement) gives the known sextic measure as the exact minimum over every exponent and every common dilation.
-Concentrate on reciprocal directions whose odd cofactor meets the required growth bound, including exceptional long exponents, and use the exact finite reconstruction on allocations still consistent with the coefficient primes.
+For either sign at growing consecutive coefficient heights, most [individual residue orders have large Frobenius index](../claims/Yin_C_G0901_v358.md#original) at every fixed coefficient characteristic to which the test applies.
+Across all coefficient primes, including moving ones, [the same original conjugates carry the full large prime powers of the three prescribed exponents](../claims/Yin_C_G0901_v361.md#statement), except for the quantified fraction.
+Use the [single weighted condition on the original degree](../claims/Yin_C_G0901_v361.md#finite) before reconstructing local allocations, concentrating on indices that pass the [uniform gap test](../claims/Yin_C_G0901_v357.md#statement).
+At varying composite heights the [leading coefficient and exterior count of each rational factor](../claims/Yin_C_G0901_v360.md#statement) are already forced on the two stated tower ranges.
+The [quadratic character construction](../claims/Yin_C_G0901_v353.md#statement) also gives composite heights with arbitrarily many prime factors at which the short-exponent-one reciprocal remainder is irreducible at every exponent and dilation.
+For nonconsecutive magnitudes, the [two coefficient primes in the base-31 family](../claims/Yin_C_G0901_v355.md#statement) leave a common exceptional set to test across all long exponents of that tower.
 For the antireciprocal sign, the [long binomial at primes of the determinant](../claims/Yin_C_G0901_v344.md#statement) excludes further unbounded families, while [irreducible dyadic towers](../claims/Yin_C_G0901_v346.md#statement) can realize many prescribed split pairs simultaneously.
 
 ### The translate norm on general adjacent records
@@ -3294,7 +3303,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the norm carried by rational and unramified quadratic places that survive the local depth tests on adjacent records. Seek actual unit factors at growing height on reciprocal directions with a large odd cofactor, using the single-prime reconstruction. |
+| priority | Control the norm carried by prime ideals that vary with the near-target exponent, and the height condition at comparable measure-field degrees. On the construction side, compare the same original factor at all coefficient primes on directions with large Frobenius index. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
