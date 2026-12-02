@@ -25,6 +25,10 @@ For the [grouping by actual neighbors](../claims/Yin_C_G0901_v359.md#statement),
 The [common large exponent](../claims/Yin_C_G0901_v365.md#statement) and [cross-row estimate](../claims/Yin_C_G0901_v362.md#projection) give separate tests after taking relative norms.
 For the [prescribed adjacent-record translate](../claims/Yin_C_G0901_v366.md#window), the sheared square stays below two even when the consecutive log measures are arbitrarily close.
 After [projection to the later measure field](../claims/Yin_C_G0901_v367.md#statement), what prevents one changing rational prime from carrying large norm at different places of local degree one?
+The [coordinate order at the matched component](../claims/Yin_C_G0901_v371.md#projection) measures the cost of these common depths.
+The [characteristics of the two relative norm quotients](../claims/Yin_C_G0901_v375.md#comparison) also determine the additive exponent of the original quotient up to the indicated discriminants.
+For the [actual degree-eight and degree-ten pair](../claims/Yin_C_G0901_v377.md#norms), no norm is lost on passing to scalar congruences throughout the positive exponent range below two.
+Can the [cross-cell integer](../claims/Yin_C_G0901_v376.md#statement) be estimated from the original degree records as that range grows?
 On the retained mixed quadratic places a [nonzero determinant of the principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) bounds all matching exponents at once, with exact depth one when the two Fermat quotients are independent.
 Some [additional decomposition groups](../claims/Yin_C_G0901_v283.md#example) have only one compatible fixed inverse-pair edge; the unramified prime \(2503\) realizes this case for two actual Salem units.
 For two nonreal exterior pairs with \(y=x^{\lambda+o(1)}\) and \(1\le\lambda<2\), [local uniqueness](../claims/Yin_C_G0901_v287.md#comparison) makes the full rational norms at distinct exponents nearly coprime on primes of complex-conjugation type, including doubled exponents.
@@ -130,6 +134,9 @@ For a long exponent with small prime-to-tower part, the [short geometric sum on 
 At short exponent two the [two exact endpoint ideals](../claims/Yin_C_G0901_v363.md#units) and the [trace congruence](../claims/Yin_C_G0901_v363.md#reconstruction) hold for the same unit at every odd long exponent on the positive-middle-coefficient section.
 At this short exponent the [norm of the long endpoint](../claims/Yin_C_G0901_v368.md#cofactor) bounds the part of the exponent that is coprime to the entire coefficient sum.
 When an odd prime divides both the determinant and the long exponent, the [ramification constraint on the same global degree](../claims/Yin_C_G0901_v369.md#statement) also applies with arbitrary coprime short exponent.
+At prime long exponent the [Cayley polynomial](../claims/Yin_C_G0901_v370.md#cayley) requires orbit products with prescribed values in the residue field.
+One can test an integral lift against [the two prescribed neighboring traces in a single number field](../claims/Yin_C_G0901_v373.md#test).
+The [mixed determinant-prime and ternary towers](../claims/Yin_C_G0901_v372.md#statement) and the [three exact neighboring endpoint ideals](../claims/Yin_C_G0901_v374.md#three) restrict which exponents can reach that test.
 For a proposed selection, the [coefficients of the logarithmic derivative](../claims/Yin_C_G0901_v347.md#coefficients) give a bounded integer polynomial that determines the factor.
 Even at one quadratic collision, the [two possible lifts](../claims/Yin_C_G0901_v348.md#precision) can be tested at precision independent of its depth.
 On the reciprocal section this recovered the genuine height-two sextic at \(139\), while [three other rows](../computations/programs/Yin_J_G0185/trace_factor_recovery.md#census) excluded every proper rational factor.

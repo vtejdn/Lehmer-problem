@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J185, Frobenius products at the prime long exponent](programs/Yin_J_G0185/prime_long_endpoints.md#products) recomputes all orbit degrees and endpoint values at 911 and 9901. [Independent recomputation](../audits/reviews/Yin_R_G0562_v1487.md#program)
+- [J194, scalar quotients of consecutive records](programs/Yin_J_G0194/readme.md#quotients) checks all positive exponents below two for the degrees eight and ten, together with the local starting values at 59. [Independent recomputation](../audits/reviews/Yin_R_G0562_v1494.md#finding)
 - [J185, finite-field degrees on the height-two tower](programs/Yin_J_G0185/salem_witness_tower.md#rows) rules out unit factors at all eight intermediate exponents below the analytic cutoff. [Independent recomputation](../audits/reviews/Yin_R_G0562_v1469.md#finding)
 
 - [J185, reconstruction at split trace primes](programs/Yin_J_G0185/trace_factor_recovery.md#census) excludes all proper factors on three rows and recovers the sextic unit at 139. [Independent recomputation](../audits/reviews/Yin_R_G0562_v1465.md#finding)

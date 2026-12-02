@@ -35,7 +35,13 @@ For a [two-dimensional square of selected exponents](../claims/Yin_C_G0901_v362.
 The [explicit neighborhood of the prescribed exponent](../claims/Yin_C_G0901_v366.md#statement) contains the original translate itself and separates its prime powers from all the neighbors in the compositum.
 At every retained original prime power, a growing square of monomials in the two record measures takes distinct values.
 When the earlier measure field has power-separated smaller degree, [keeping one lift of local degree one per retained prime of the later field](../claims/Yin_C_G0901_v367.md#places) preserves the allocated norm up to a total error negligible on the scale of a single cell.
-Determine whether the same rational primes can supply that total through different degree-one places, and use the original product order to test the size of their contribution at the prescribed cell.
+The [coordinate-order index on the component above two](../claims/Yin_C_G0901_v371.md#statement) bounds the full depths shared by different places over a rational prime, including primes dividing both coordinate discriminants.
+At the prescribed cell the [Smith minors in the two coordinate fields](../claims/Yin_C_G0901_v375.md#statement) determine the loss outside one cyclic prime power per rational prime up to the common coordinate discriminant and an absolute factor.
+The logarithmic discriminant error is negligible for every jump between Salem records and also when only the later source has sufficiently few exterior roots.
+Across the [entire prescribed square](../claims/Yin_C_G0901_v376.md#statement), one can likewise separate the overlap between cells from the loss within each cell under the relative-degree hypothesis.
+For the [actual records of degrees eight and ten](../claims/Yin_C_G0901_v377.md#statement) the loss is zero at all three positive exponent pairs below two, yet on the same pair of fields two places above 59 can attain arbitrary depth outside this range.
+Estimate the minors using the real bound on the prescribed exponent and the original polynomial of each record.
+In the small-minor case, test whether the simultaneous integer representatives at the full surviving modulus are compatible with record minimality.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
 [Prescribed finite lists of split local roots and depths](../claims/Yin_C_G0901_v343.md#simultaneous) can occur together in one rational irreducible factor, even at unbounded prime heights and slopes.
@@ -54,8 +60,11 @@ At short exponent two with positive middle coefficient and odd long exponent, th
 Compare this divisor and the [lower bounds for all proper trace subfield indices](../claims/Yin_C_G0901_v363.md#degree) with the degrees permitted by the same factor at the original coefficient primes.
 The [local ramification divisors in the trace degree](../claims/Yin_C_G0901_v368.md#ramification) already rule out every long exponent supported on the coefficient sum at short exponent two in this section.
 For instance at coefficients seven and eight the whole remainder after removing the endpoint is irreducible at every dilation whenever the odd long exponent greater than two has only three and five as possible prime divisors.
-Start with a prime long exponent outside \(q(q+1)(2q+1)\).
-Compare the degrees of the Frobenius orbits of the reduced parent at that prime with the required trace-degree divisor, then test the surviving allocations by integral reconstruction.
+For prime long exponents, the [values of products of entire Frobenius orbits](../claims/Yin_C_G0901_v370.md#certificate) exclude height five at 9901 even though the same degree passes the local degree tests.
+At two neighboring powers, [one normalized integral trace determines the only possible short trace](../claims/Yin_C_G0901_v373.md#test) and tests the original graph sign at the actual exponent.
+Apply these tests together on surviving nonempty orbit selections, looking for a single monic integral representative shared by the two neighboring minima.
+The [two independent prime powers at heights three and five](../claims/Yin_C_G0901_v372.md#statement) already give complete irreducibility on the indicated mixed towers.
+At height eleven, the [third-, sixth- and eighth-root evaluations](../claims/Yin_C_G0901_v374.md#eleven) exclude every odd prime-to-three cofactor through 270911 in the shifted ternary family.
 For arbitrary short exponents and both signs, impose the [joint degree restrictions at odd primes dividing the determinant and long exponent](../claims/Yin_C_G0901_v369.md#statement) before trying to reconstruct an integer trace factor.
 For the antireciprocal sign, the [long binomial at primes of the determinant](../claims/Yin_C_G0901_v344.md#statement) excludes further unbounded families, while [irreducible dyadic towers](../claims/Yin_C_G0901_v346.md#statement) can realize many prescribed split pairs simultaneously.
 
@@ -3314,7 +3323,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the contribution of changing rational primes to the prescribed adjacent-record translate. For the trace construction, test long exponents with a large part coprime to the coefficient sum against the simultaneous local restrictions on the original degree. |
+| priority | Estimate the coordinate-field Smith minors on genuine adjacent records at the prescribed exponent. On the construction side, impose the Frobenius orbit products on surviving prime exponents and recover the same integral trace from its two neighboring powers. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

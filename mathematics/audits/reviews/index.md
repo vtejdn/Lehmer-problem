@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R562 v1494](Yin_R_G0562_v1494.md#finding) examines the finite degree records, their complete integer quotients and the two independent lifts to arbitrary depth above 59.
+- [R562 v1493](Yin_R_G0562_v1493.md#finding) examines the square-wide characteristic, the loss from rounding local depths and the single simultaneous integer realization.
+- [R562 v1492](Yin_R_G0562_v1492.md#finding) examines the coordinate-field Smith minors, the all-prime local choice and the degree and signature ranges.
+- [R562 v1491](Yin_R_G0562_v1491.md#finding) examines the three neighboring endpoint ideals, cyclotomic evaluations and the cofactor cutoff at height eleven.
+- [R562 v1490](Yin_R_G0562_v1490.md#finding) examines the common normalized trace, the two order indices and reconstruction at the original exponents.
+- [R562 v1489](Yin_R_G0562_v1489.md#finding) examines the ramified and unramified parts of a mixed exponent, the complete towers at heights three and five, and the density statement.
+- [R562 v1488](Yin_R_G0562_v1488.md#finding) examines the interpolation on the matched component, projection of common depths and the sum over large primes.
+- [R562 v1487](Yin_R_G0562_v1487.md#finding) examines the signed trace orders, exact orbit products at two prime exponents and the fixed-triple prime count.
 - [R562 v1486](Yin_R_G0562_v1486.md#finding) examines the ramification at moving odd primes of the coefficient determinant, allocation of the endpoint factors and the simultaneous restrictions on a global factor degree.
 - [R562 v1485](Yin_R_G0562_v1485.md#finding) examines the two power orders, local ramification divisors and the exclusion of every long exponent supported on the coefficient sum at short exponent two.
 - [R562 v1484](Yin_R_G0562_v1484.md#finding) examines the relative norm at the prescribed exponent and its neighbors, the reference-row count and retention of an original prime of local degree one.
