@@ -47,7 +47,9 @@ For genuine records, [the late supported orbit survives over solvable bases](../
 How much can distinct primes of the recovered field share above one rational prime?
 The [uniform norm comparison over each embedding](../claims/Yin_C_G0901_v429.md#norm) prevents a small number of atypical archimedean fibers from accounting for a large discrepancy.
 The [bound on the depth common to every pair of distinct translates](../claims/Yin_C_G0901_v430.md#consequences) makes the total loss negligible over the entire window for Galois-invariant families with at most \(b^{1/2-\delta}\) partners per conjugate.
-Can the full depth at a rational prime force a comparable contribution from such a family even when many more conjugates meet there?
+For [independent later coordinates](../claims/Yin_C_G0901_v433.md#statement) the corresponding range increases to \(b^{1-\delta}\) partners.
+The [symmetric-group example with many split places](../claims/Yin_C_G0901_v434.md#places) has small common ideals for all pairs at once and still loses nearly all its norm at three.
+How do the norm projections to the two actual source fields constrain many simultaneous matches above the same rational prime after [selection of whole local factors](../claims/Yin_C_G0901_v431.md#places)?
 The [scalar exponents allowed by lower-degree annihilators](../claims/Yin_C_G0901_v418.md#valuation) already exclude a direct compression of the full quotient in the stated degree ranges.
 Can the [cross-cell integer](../claims/Yin_C_G0901_v376.md#statement) be estimated from the original degree records as that range grows?
 On the retained mixed quadratic places a [nonzero determinant of the principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) bounds all matching exponents at once, with exact depth one when the two Fermat quotients are independent.
@@ -172,6 +174,9 @@ The [field norm of each radical](../claims/Yin_C_G0901_v419.md#fields) has exact
 Can the [two new monic parents with nonreal exterior pairs](../claims/Yin_C_G0901_v417.md#witness) suggest a construction with growing primitive field degree, while respecting the [mixed-area bound for nearby sections](../claims/Yin_C_G0901_v421.md#degree)?
 The [remaining listed high-degree units](../claims/Yin_C_G0901_v426.md#division) give no further intersections even after division and torsion twists.
 Can an unlisted input pass both the [unit-degree obstruction from the two coefficient primes](../claims/Yin_C_G0901_v424.md#packets) and the [pair-product obstruction before choosing a dilation](../claims/Yin_C_G0901_v427.md#test)?
+For a proposed integral trace factor, can its two endpoint values allocate the [required local inverse pairs at their exact depths](../claims/Yin_C_G0901_v436.md#lifting) at the same original exponents?
+The [simultaneous endpoint obstruction](../claims/Yin_C_G0901_v437.md#statement) assigns each prime above twice the trace degree plus three to at most one endpoint whenever the unit field survives squaring.
+The [positive-density exclusions at bounded measure](../claims/Yin_C_G0901_v435.md#sieve) give independent tests on two explicit Salem–Boyd families.
 For the signed sections with short exponent one, the [integral pullback](../claims/Yin_C_G0901_v385.md#recover) recovers the original unit factor if these sections contain one, even when distinct roots coincide after powering.
 The [mixed determinant-prime and ternary towers](../claims/Yin_C_G0901_v372.md#statement) and the [three exact neighboring endpoint ideals](../claims/Yin_C_G0901_v374.md#three) restrict which exponents can reach that test.
 For a proposed selection, the [coefficients of the logarithmic derivative](../claims/Yin_C_G0901_v347.md#coefficients) give a bounded integer polynomial that determines the factor.

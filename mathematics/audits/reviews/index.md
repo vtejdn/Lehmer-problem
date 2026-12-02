@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R562 v1554](Yin_R_G0562_v1554.md#finding) examines the competition between the two deep endpoint disks, the full trace quotient and the quartic Salem lines excluded at every rational power.
+- [R562 v1553](Yin_R_G0562_v1553.md#finding) examines the existence, full depth and splitting field of the reciprocal pair in either endpoint disk and the boundary examples.
+- [R562 v1552](Yin_R_G0562_v1552.md#finding) examines the Salem lines approaching the plastic number from both sides, the delay classes and the extension to every torsion translate and rational power. [Independent execution](Yin_R_G0562_v1552.md#program)
+- [R562 v1551](Yin_R_G0562_v1551.md#finding) examines a primitive symmetric-group field with equal full depths at many split places, the norm shared by every pair and the growing set of roots near two.
+- [R562 v1550](Yin_R_G0562_v1550.md#finding) examines the two independent later coordinates, the conditional product of the two relative distributions and the full-depth bound for pairs.
+- [R562 v1549](Yin_R_G0562_v1549.md#finding) examines the discriminant identity, its local tests and the excluded Salem lines in each even degree at least six.
+- [R562 v1548](Yin_R_G0562_v1548.md#finding) examines the Smith layer identity at ramified primes and the shared budget for whole places across the exponent window.
 - [R562 v1547](Yin_R_G0562_v1547.md#finding) examines the full depth shared by every pair of distinct translates and the total loss over families with a bounded number of partners per conjugate.
 - [R562 v1546](Yin_R_G0562_v1546.md#finding) examines angular discrepancy on each supported orbit and the uniform logarithmic norm over all archimedean embeddings of every allowed base.
 - [R562 v1545](Yin_R_G0562_v1545.md#finding) examines the many large conjugates over solvable coefficient fields, the gap in subfield degrees and the exclusion of the moving countermodel from adjacent-record products.

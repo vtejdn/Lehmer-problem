@@ -65,7 +65,10 @@ In every admissible relative fiber the [late arguments have small discrepancy](.
 The [ratios of the actual translates](../claims/Yin_C_G0901_v423.md#statement) recover the late coordinates over the early ones up to a common quadratic extension and carry almost all full depth over the resulting ratio field.
 For [each pair of distinct record conjugates](../claims/Yin_C_G0901_v430.md#statement), moving a single original root bounds the normalized common depth independently of the signatures.
 When each conjugate has at most \(b^{1/2-\delta}\) partners in a Galois-invariant family, the full window loses \(o(N)\) to that family.
-Estimate how much the remaining families with more partners can contribute above the same rational prime.
+When the two later coordinates are independent modulo torsion, [two moving original roots](../claims/Yin_C_G0901_v433.md#statement) increase this range to \(b^{1-\delta}\) partners.
+Across the whole window the [Smith factor estimate](../claims/Yin_C_G0901_v431.md#places) retains almost all the norm using complete places of total local degree at most \(\lceil Nb^{-1+\delta}\rceil\) per rational prime.
+A [primitive Perron field](../claims/Yin_C_G0901_v434.md#statement) still loses nearly all the norm at a single split prime even when every pair has normalized common depth \(o(\log n/n)\) and many conjugates approach the circle of radius two.
+Estimate the loss between distinct embeddings of the proper earlier measure field inside the actual compositum, retaining the simultaneous congruences imposed by the later coordinate.
 The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
@@ -116,6 +119,11 @@ The [two-radius bound and higher-degree census](../claims/Yin_C_G0901_v426.md#st
 The higher-degree catalogue is not exhaustive.
 Seek an unlisted unit in a primitive field of degree at least 56 for a strict sub-Lehmer measure.
 Use the [two coefficient-prime tests](../claims/Yin_C_G0901_v424.md#statement) to exclude unit-free rows and the [discriminant of the pair products](../claims/Yin_C_G0901_v427.md#local) to restrict the coefficients and original exponents before reconstructing a candidate.
+The [discriminant identity for powered roots](../claims/Yin_C_G0901_v432.md#invariant) excludes entire multiplicative lines in every even degree at least six.
+On the two [Salem–Boyd families approaching the plastic number](../claims/Yin_C_G0901_v435.md#statement), it excludes every original direction for positive-density sets of delays on both sides.
+For a candidate trace factor compare its roots at the two endpoints with the [exact local depth and square class](../claims/Yin_C_G0901_v436.md#statement) forced by the original coefficients and exponents before lifting it to an integral factor.
+For a trace polynomial \(H\) of degree \(d\) whose unit preserves its field under squaring, a [common prime above \(2d+3\) in the two integers \(H(2),H(-2)\)](../claims/Yin_C_G0901_v437.md#trace) already excludes every direction.
+At each surviving prime in that range the full trace quotient is cyclic, with its precise order prescribed by the candidate coefficients and exponents.
 The [common-factor degree estimate](../claims/Yin_C_G0901_v421.md#statement) controls repeated occurrences on nearby directions before reconstruction.
 The [two independent prime powers at heights three and five](../claims/Yin_C_G0901_v372.md#statement) already give complete irreducibility on the indicated mixed towers.
 At height eleven, the [third-, sixth- and eighth-root evaluations](../claims/Yin_C_G0901_v374.md#eleven) exclude every odd prime-to-three cofactor through 270911 in the shifted ternary family.
@@ -3377,7 +3385,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the total common depth in the remaining families with many partners above the same rational prime. Seek unlisted units in primitive fields of degree at least 56 on nonmonic rows surviving both coefficient-prime and pair-product tests. |
+| priority | Bound the loss at one rational prime across different embeddings of the earlier measure field. Use the original exponents and endpoint depths to reconstruct trace factors for units of primitive field degree at least 56. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
