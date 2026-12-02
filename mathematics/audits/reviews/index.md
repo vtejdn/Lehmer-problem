@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R562 v1607](Yin_R_G0562_v1607.md#finding) examines the full-window bound at arbitrary degree jumps, including the relative derivative estimates for a growing number of roots and the return to complete original prime powers.
+- [R562 v1606](Yin_R_G0562_v1606.md#finding) examines the Frobenius action on the trace residues, the count of returning points of the resulting correspondence and the lower bound on long periods.
+- [R562 v1605](Yin_R_G0562_v1605.md#finding) examines parity in ordered pairs of traces at all places, factorization over odd-degree fields and the finite normal-trace family at short exponent one.
+- [R562 v1604](Yin_R_G0562_v1604.md#finding) examines the number of local embeddings surviving above each rational prime, the resulting ideal gcd estimate and the characteristic of the original quotient.
+- [R562 v1603](Yin_R_G0562_v1603.md#finding) examines the coefficient-prime and prime-five order restrictions at fixed coefficients, their compatibility with the degree bound and the two excluded families.
 - [R562 v1602](Yin_R_G0562_v1602.md#finding) examines the discriminant averaged over the early measure field, the total window cost in the original ideals and the projections to cofactor fields with and without the late support blocks.
 - [R562 v1601](Yin_R_G0562_v1601.md#finding) examines omission of two exterior roots at a fixed index, the cost of deleting whole powers in the original field and the return of a pair on one signed cycle.
 - [R562 v1600](Yin_R_G0562_v1600.md#finding) examines separation of marked original roots, the resulting period divisibility and the simultaneous projections over the entire window for two exterior roots.

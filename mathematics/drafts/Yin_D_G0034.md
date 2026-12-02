@@ -61,7 +61,8 @@ After [deleting the full norm at places reversing original late roots](../claims
 For two exterior roots the [whole-window projections](../claims/Yin_C_G0901_v483.md#window) separate places over either single-root field under the stated early-coordinate and block-valency hypotheses.
 Which constraints on the original polynomials prevent the surviving places of these fields from accumulating over one rational prime, as happens for the [two-field Perron models](../claims/Yin_C_G0901_v442.md#statement)?
 With at least three late exterior roots, the [simultaneous projections to all one- and two-root cofactors](../claims/Yin_C_G0901_v485.md#statement) impose several such restrictions on the same original ideal.
-Can the residues at distinct places over one rational prime meet all these restrictions with positive normalized log norm at the prescribed exponent?
+After imposing the [bound on all common rational divisors](../claims/Yin_C_G0901_v487.md#rational), can a second place over the same prime still account for positive normalized log norm at the prescribed exponent?
+The [whole-window estimate with many movable roots](../claims/Yin_C_G0901_v490.md#descent) gives a large quotient characteristic, but its logarithm still needs to be compared with the full norm of the translate.
 The [scalar exponents allowed by lower-degree annihilators](../claims/Yin_C_G0901_v418.md#valuation) already exclude a direct compression of the full quotient in the stated degree ranges.
 Can the [cross-cell integer](../claims/Yin_C_G0901_v376.md#statement) be estimated from the original degree records as that range grows?
 On the retained mixed quadratic places a [nonzero determinant of the principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) bounds all matching exponents at once, with exact depth one when the two Fermat quotients are independent.
@@ -195,6 +196,8 @@ At short exponent two, can a family of increasing trace degrees survive [the ind
 The [height lower bound on both plastic families](../claims/Yin_C_G0901_v469.md#plastic) excludes any fixed difference as the delay grows.
 For traces closer to two, which candidates satisfy both the exact pole norm and the [dyadic square class in the full root field](../claims/Yin_C_G0901_v477.md#dyadic) at the recovered coefficients?
 For consecutive coefficients, can an integral Salem trace with the [required endpoint ramification](../claims/Yin_C_G0901_v481.md#even) and [ordinary class-group quotient](../claims/Yin_C_G0901_v482.md#heights) satisfy the original equation at an unbounded sequence of coefficient heights?
+On the even short-exponent square-displacement family, can the [required long Frobenius orbits](../claims/Yin_C_G0901_v489.md#growth) be realized in the same integral trace as the [coefficient-prime cycles](../claims/Yin_C_G0901_v486.md#cycles) and the [even degrees over the trace field](../claims/Yin_C_G0901_v488.md#statement)?
+At short exponent one, does any member of the [finite normal-trace family](../claims/Yin_C_G0901_v488.md#sections) satisfy the [exact unit norm at the rational pole](../claims/Yin_C_G0345_v877.md#statement)?
 For the signed sections with short exponent one, the [integral pullback](../claims/Yin_C_G0901_v385.md#recover) recovers the original unit factor if these sections contain one, even when distinct roots coincide after powering.
 The [mixed determinant-prime and ternary towers](../claims/Yin_C_G0901_v372.md#statement) and the [three exact neighboring endpoint ideals](../claims/Yin_C_G0901_v374.md#three) restrict which exponents can reach that test.
 For a proposed selection, the [coefficients of the logarithmic derivative](../claims/Yin_C_G0901_v347.md#coefficients) give a bounded integer polynomial that determines the factor.
