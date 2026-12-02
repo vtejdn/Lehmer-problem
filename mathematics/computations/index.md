@@ -1,5 +1,9 @@
 # Computations Index
 
+- [J185, finite-field degrees on the height-two tower](programs/Yin_J_G0185/salem_witness_tower.md#rows) rules out unit factors at all eight intermediate exponents below the analytic cutoff. [Independent recomputation](../audits/reviews/Yin_R_G0562_v1469.md#finding)
+
+- [J185, reconstruction at split trace primes](programs/Yin_J_G0185/trace_factor_recovery.md#census) excludes all proper factors on three rows and recovers the sextic unit at 139. [Independent recomputation](../audits/reviews/Yin_R_G0562_v1465.md#finding)
+
 - [J185, quadratic computation of the primitive trace discriminant](programs/Yin_J_G0185/primitive_trace_critical.md#evaluation) includes modular evaluation at denominator primes and a 301-digit exponent. [Independent reproduction](../audits/reviews/Yin_R_G0562_v1452.md#finding)
 
 - [J185, three squarefree trace discriminants](programs/Yin_J_G0185/short_one_trace_discriminants.md#census) proves the prime factorization and endpoint data at \((q,v)=(3,254),(3,432),(5,430)\). [Independent computation](../audits/reviews/Yin_R_G0562_v1447.md#finding)

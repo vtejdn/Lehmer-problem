@@ -22,6 +22,8 @@ The [trace discriminants at \((q,v)=(3,254),(3,432),(5,430)\)](short_one_trace_d
 Their [independent computation](../../../audits/reviews/Yin_R_G0562_v1447.md#finding) also verifies the three endpoint primes and the finite-field factorizations.
 For arbitrary primitive \(u,v\) with \(v>(2q+1)u\), the [quadratic evaluator](primitive_trace_critical.md#evaluation) returns the full discriminant or the signed scalar modulo a specified integer.
 The [301-digit exponent calculation](primitive_trace_critical.md#long) verifies two local residues.
+At actual split primes the [one-prime reconstruction](trace_factor_recovery.md#census) recovers the sextic unit at 139 and excludes every factor allocation on three other directions, including at the composite height 57.
+On the height-two tower containing that sextic, [eight finite-field certificates](salem_witness_tower.md#rows) complete the degree exclusions below the analytic cutoff.
 For primitive units with one exterior reciprocal pair, the same sextic gives the [complete degree-44 classification in all directions](salem_directions.md#classification).
 
 For each of Mossinghoff's 10,236 listed small-measure polynomials, the [pole and endpoint norms](pole_catalogue.md#endpoint) exclude its roots and their negatives as short coordinates possessing an integral graph partner at any \(q\ge2\).

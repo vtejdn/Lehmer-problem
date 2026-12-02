@@ -26,12 +26,18 @@ Test whether the [quadratic evaluation of this discriminant](../claims/Yin_C_G09
 The [critical bases are multiplicatively independent](../claims/Yin_C_G0901_v337.md#statement) for every \(v>(2q+1)u\), so their two powers can be compared on the entire remaining slope range.
 Use [modular evaluation of the signed integer](../computations/programs/Yin_J_G0185/primitive_trace_critical.md#evaluation) to test individual primes without constructing the full discriminant.
 On the adjacent-record route, the [power-residue test](../claims/Yin_C_G0901_v339.md#statement) excludes a positive fraction of the primes of complex-conjugation type for single-real or single-nonreal-pair sources, simultaneously for every exponent.
-The next question is how much of the prescribed norm can be concentrated at the primes that pass this test on a single edge.
+On the rows with one nonreal exterior pair in both sources, [the two principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) cap the depth at an unramified quadratic place when their determinant is nonzero.
+At a retained biquadratic place a [three-conjugate determinant](../claims/Yin_C_G0901_v345.md#determinant) gives a finite bound for the fixed place at every exponent.
+Seek a bound relative to the global norm degree for the remaining rational places and for the unramified quadratic places where the first-digit test does not settle the depth.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
 [Prescribed finite lists of split local roots and depths](../claims/Yin_C_G0901_v343.md#simultaneous) can occur together in one rational irreducible factor, even at unbounded prime heights and slopes.
-For the remaining primes, seek a single integral factor whose reductions separate the two local roots at enough of them to supply the required total resultant.
-On the exceptional exponents, retain the earlier pointwise size and order bounds and test the same factor against the restrictions at the coefficient primes.
+At each required large prime, [bounded-precision reconstruction](../claims/Yin_C_G0901_v348.md#large) now tests whether a given residual factor allocation comes from a rational factor.
+For the reciprocal section containing the known Salem unit, [the same large-order mass](../claims/Yin_C_G0901_v350.md#statement) is necessary, and the [actual separation at 139](../claims/Yin_C_G0901_v349.md#sextic) recovers the sextic unit.
+The [dyadic degree constraint](../claims/Yin_C_G0901_v351.md#varying) requires a growing odd cofactor of the relevant index at unbounded height.
+At height two the [complete factorization for \(u=1,\ v=1+3\cdot2^a\)](../claims/Yin_C_G0901_v352.md#statement) gives the known sextic measure as the exact minimum over every exponent and every common dilation.
+Concentrate on reciprocal directions whose odd cofactor meets the required growth bound, including exceptional long exponents, and use the exact finite reconstruction on allocations still consistent with the coefficient primes.
+For the antireciprocal sign, the [long binomial at primes of the determinant](../claims/Yin_C_G0901_v344.md#statement) excludes further unbounded families, while [irreducible dyadic towers](../claims/Yin_C_G0901_v346.md#statement) can realize many prescribed split pairs simultaneously.
 
 ### The translate norm on general adjacent records
 
@@ -3288,7 +3294,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the norm weight at surviving primes on a single adjacent-record edge. Test whether split trace roots at large primes belong to different global factors, also on the exceptional long exponents. |
+| priority | Bound the norm carried by rational and unramified quadratic places that survive the local depth tests on adjacent records. Seek actual unit factors at growing height on reciprocal directions with a large odd cofactor, using the single-prime reconstruction. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

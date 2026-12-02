@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R562 v1469](Yin_R_G0562_v1469.md#finding) checks the complete height-two tower, the analytic cutoff, the eight finite-field certificates and the optimal measure under every dilation.
+- [R562 v1468](Yin_R_G0562_v1468.md#finding) checks fixed-height tower irreducibility, quantitative repulsion of the odd cofactor and the local approximations at 139.
+- [R562 v1467](Yin_R_G0562_v1467.md#finding) checks the complementary resultant and the large primes of large original order on the reciprocal four-term section.
+- [R562 v1466](Yin_R_G0562_v1466.md#finding) checks the negative graph's repeated trace, the square-divisor estimate and the two orientations at the actual sextic crossing.
+- [R562 v1465](Yin_R_G0562_v1465.md#finding) independently recomputes all four finite factor allocations using the trace recurrence, local lifting and an exact rational comparison.
+- [R562 v1464](Yin_R_G0562_v1464.md#finding) checks the one-prime precision bound for a double residue and the uniqueness of its integral orientation.
+- [R562 v1463](Yin_R_G0562_v1463.md#finding) checks the sizes of the logarithmic derivative coefficients, the angular spacing and the reconstruction from several prime powers.
+- [R562 v1462](Yin_R_G0562_v1462.md#finding) checks joint positive-density local splitting on dyadically Eisenstein towers and the prescribed coefficient reductions.
+- [R562 v1461](Yin_R_G0562_v1461.md#finding) checks the depth formulas at surviving quadratic places, the biquadratic determinant bound and the example at 43.
+- [R562 v1460](Yin_R_G0562_v1460.md#finding) checks the local factors at primes of the graph determinant and the consequences for complete irreducibility at composite heights.
 - [R562 v1459](Yin_R_G0562_v1459.md#finding) checks the simultaneous prescription of residue orders and split depths, both irreducible families and the positive densities at fixed heights.
 - [R562 v1458](Yin_R_G0562_v1458.md#finding) checks the progression count for square discriminant divisors and the resultant mass threshold outside the exceptional long exponents.
 - [R562 v1457](Yin_R_G0562_v1457.md#finding) checks both auxiliary polynomials, their nonvanishing and the uniform counts for torsion lifts and small subgroups.

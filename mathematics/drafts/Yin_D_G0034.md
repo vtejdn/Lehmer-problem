@@ -20,6 +20,7 @@ For Salem pairs at primes of complex-conjugation type, [at most two window expon
 At the prescribed exponent an upper bound on this remaining depth is still needed.
 For a fixed pair with one exterior real root or one exterior conjugate pair in each source, [power residues of the original reference factors](../claims/Yin_C_G0901_v339.md#residues) can already exclude a prime for all exponents.
 The surviving primes still have to account for the logarithmic norm of the prescribed translate.
+On the retained mixed quadratic places a [nonzero determinant of the principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) bounds all matching exponents at once, with exact depth one when the two Fermat quotients are independent.
 Some [additional decomposition groups](../claims/Yin_C_G0901_v283.md#example) have only one compatible fixed inverse-pair edge; the unramified prime \(2503\) realizes this case for two actual Salem units.
 For two nonreal exterior pairs with \(y=x^{\lambda+o(1)}\) and \(1\le\lambda<2\), [local uniqueness](../claims/Yin_C_G0901_v287.md#comparison) makes the full rational norms at distinct exponents nearly coprime on primes of complex-conjugation type, including doubled exponents.
 At a single exponent, [cancelling the exceptional source roots](../claims/Yin_C_G0901_v289.md#remaining) bounds the total depth outside four embeddings per prime by \(o(N)\) in logarithmic norm over the whole prime set.
@@ -118,6 +119,11 @@ For almost all \(v\in[V,2V]\), the [two counts of graph points](../claims/Yin_C_
 At a single good prime the [local distribution](../claims/Yin_C_G0901_v338.md#density) allows arbitrarily deep split pairs on certain exponent progressions.
 At the fixed prime height \(1051\), this [occurs at five on an irreducible tower](../claims/Yin_C_G0901_v343.md#irreducible).
 Which integral divisor could separate the local roots at many of the required large primes simultaneously?
+For a proposed selection, the [coefficients of the logarithmic derivative](../claims/Yin_C_G0901_v347.md#coefficients) give a bounded integer polynomial that determines the factor.
+Even at one quadratic collision, the [two possible lifts](../claims/Yin_C_G0901_v348.md#precision) can be tested at precision independent of its depth.
+On the reciprocal section this recovered the genuine height-two sextic at \(139\), while [three other rows](../computations/programs/Yin_J_G0185/trace_factor_recovery.md#census) excluded every proper rational factor.
+On a fixed dyadic tower the [limiting degree allocation and local degrees](../claims/Yin_C_G0901_v351.md#fixed) force eventual irreducibility for any height, including composite heights with several prime divisors.
+For \(q=2,\ u=1,\ v=1+3\cdot2^a\), the [archimedean cutoff](../claims/Yin_C_G0901_v352.md#center) and [eight finite-field degree certificates](../computations/programs/Yin_J_G0185/salem_witness_tower.md#rows) pin down the unique member with a nontorsion unit factor.
 The [binary endpoint calculation](../claims/Yin_C_G0901_v340.md#endpoint) supplies a separate obstruction at the even coefficient, including on mixed towers.
 When many distinct primes instead mark the same sixth-root component, the [primitive endpoint at one](../claims/Yin_C_G0901_v249.md#derivative) and its complementary divisor must satisfy a single integer congruence with the sign prescribed by \(v\bmod6\).
 At five, combining the scalar and trace residues [excludes the interval \(3\le q\le30\)](../computations/programs/Yin_J_G0185/quintic_joint_residues.md#census).
