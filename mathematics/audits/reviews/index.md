@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R562 v1486](Yin_R_G0562_v1486.md#finding) examines the ramification at moving odd primes of the coefficient determinant, allocation of the endpoint factors and the simultaneous restrictions on a global factor degree.
+- [R562 v1485](Yin_R_G0562_v1485.md#finding) examines the two power orders, local ramification divisors and the exclusion of every long exponent supported on the coefficient sum at short exponent two.
+- [R562 v1484](Yin_R_G0562_v1484.md#finding) examines the relative norm at the prescribed exponent and its neighbors, the reference-row count and retention of an original prime of local degree one.
+- [R562 v1483](Yin_R_G0562_v1483.md#finding) examines the explicit growing neighborhood, the sum of absolute norm errors and separation of short monomials at every retained full prime power.
+- [R562 v1482](Yin_R_G0562_v1482.md#finding) examines the single common power, archimedean mean squares, field intersection and descent of whole relative prime powers.
+- [R562 v1481](Yin_R_G0562_v1481.md#finding) examines the last occupied residue layer, the exceptional coefficient count and full exclusion in the two-prime family.
+- [R562 v1480](Yin_R_G0562_v1480.md#finding) examines the two nonreal poles, exact endpoint ideals, trace congruence and proper trace subfield indices.
+- [R562 v1479](Yin_R_G0562_v1479.md#finding) examines the two-variable exponent square, the cross-row marker, conditional projections and the local affine-line restriction.
 - [R562 v1478](Yin_R_G0562_v1478.md#finding) checks the integral congruences, cyclic norm budget and simultaneous full residue powers at all coefficient primes on common original conjugate labels.
 - [R562 v1477](Yin_R_G0562_v1477.md#finding) checks the finite pole norm and archimedean center of nonmonic factors, both degree allocations and the composite-height irreducibility criteria.
 - [R562 v1476](Yin_R_G0562_v1476.md#finding) checks the discriminant estimates on the actual joint orbit, the relative norm ideals and both exponent windows.

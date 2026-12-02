@@ -22,6 +22,9 @@ For a fixed pair with one exterior real root or one exterior conjugate pair in e
 The surviving primes still have to account for the logarithmic norm of the prescribed translate.
 In a growing window the [relative norm ideals in the fixed field](../claims/Yin_C_G0901_v354.md#pooled) can be divided into pairwise coprime parts with small total loss in the stated ranges.
 For the [grouping by actual neighbors](../claims/Yin_C_G0901_v359.md#statement), the remaining comparable-degree question involves the height of the varied measure relative to its logarithm.
+The [common large exponent](../claims/Yin_C_G0901_v365.md#statement) and [cross-row estimate](../claims/Yin_C_G0901_v362.md#projection) give separate tests after taking relative norms.
+For the [prescribed adjacent-record translate](../claims/Yin_C_G0901_v366.md#window), the sheared square stays below two even when the consecutive log measures are arbitrarily close.
+After [projection to the later measure field](../claims/Yin_C_G0901_v367.md#statement), what prevents one changing rational prime from carrying large norm at different places of local degree one?
 On the retained mixed quadratic places a [nonzero determinant of the principal logarithms](../claims/Yin_C_G0901_v345.md#quadratic) bounds all matching exponents at once, with exact depth one when the two Fermat quotients are independent.
 Some [additional decomposition groups](../claims/Yin_C_G0901_v283.md#example) have only one compatible fixed inverse-pair edge; the unramified prime \(2503\) realizes this case for two actual Salem units.
 For two nonreal exterior pairs with \(y=x^{\lambda+o(1)}\) and \(1\le\lambda<2\), [local uniqueness](../claims/Yin_C_G0901_v287.md#comparison) makes the full rational norms at distinct exponents nearly coprime on primes of complex-conjugation type, including doubled exponents.
@@ -123,6 +126,10 @@ At the fixed prime height \(1051\), this [occurs at five on an irreducible tower
 Which integral divisor could separate the local roots at many of the required large primes simultaneously?
 At the coefficient places the same divisor must have [large individual residue-order indices](../claims/Yin_C_G0901_v358.md#mass) where the binomial captures its roots.
 The [cyclic norms of the original powers](../claims/Yin_C_G0901_v361.md#powers) bound all weighted losses together, giving a test on the remainders of one degree modulo the required local degrees.
+For a long exponent with small prime-to-tower part, the [short geometric sum on its highest occupied layer](../claims/Yin_C_G0901_v364.md#local) already bounds the full depth at a determinant prime.
+At short exponent two the [two exact endpoint ideals](../claims/Yin_C_G0901_v363.md#units) and the [trace congruence](../claims/Yin_C_G0901_v363.md#reconstruction) hold for the same unit at every odd long exponent on the positive-middle-coefficient section.
+At this short exponent the [norm of the long endpoint](../claims/Yin_C_G0901_v368.md#cofactor) bounds the part of the exponent that is coprime to the entire coefficient sum.
+When an odd prime divides both the determinant and the long exponent, the [ramification constraint on the same global degree](../claims/Yin_C_G0901_v369.md#statement) also applies with arbitrary coprime short exponent.
 For a proposed selection, the [coefficients of the logarithmic derivative](../claims/Yin_C_G0901_v347.md#coefficients) give a bounded integer polynomial that determines the factor.
 Even at one quadratic collision, the [two possible lifts](../claims/Yin_C_G0901_v348.md#precision) can be tested at precision independent of its depth.
 On the reciprocal section this recovered the genuine height-two sextic at \(139\), while [three other rows](../computations/programs/Yin_J_G0185/trace_factor_recovery.md#census) excluded every proper rational factor.

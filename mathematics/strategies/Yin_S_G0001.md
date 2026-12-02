@@ -30,9 +30,12 @@ On the rows with one nonreal exterior pair in both sources, [the two principal l
 At a retained biquadratic place a [three-conjugate determinant](../claims/Yin_C_G0901_v345.md#determinant) gives a finite bound for the fixed place at every exponent.
 For fixed exterior counts, [pairwise coprime divisors in the fixed measure field](../claims/Yin_C_G0901_v354.md#statement) now retain almost the entire relative norm at a growing number of exponents approaching two, even across arbitrary jumps in the original degrees.
 With unrestricted exterior counts, the [actual joint orbit of the conjugates](../claims/Yin_C_G0901_v359.md#statement) gives this near-two conclusion in original order when the measure-field degrees satisfy \(D_A\le D_B^{1-\epsilon}\) for a fixed \(\epsilon>0\).
-At comparable measure-field degrees, test whether the original record minimality bounds \(n h(U)/(s\log U)\), with \(n\) the relative degree over the fixed coordinate and \(s\) the number of its conjugates with identical neighbors.
-Across the exponent window, the remaining prime ideals may vary with the exponent, including different ideals over the same rational prime.
-Control their total norm or show that an additional global relation forces some of them to recur.
+At comparable measure-field degrees, [choosing one common large exponent](../claims/Yin_C_G0901_v365.md#statement) separates a growing row of small powers in an explicit subfield of the original compositum, without a radial hypothesis.
+For a [two-dimensional square of selected exponents](../claims/Yin_C_G0901_v362.md#projection), the loss after a relative norm depends on its degree ratio and the height of the small-powered measure.
+The [explicit neighborhood of the prescribed exponent](../claims/Yin_C_G0901_v366.md#statement) contains the original translate itself and separates its prime powers from all the neighbors in the compositum.
+At every retained original prime power, a growing square of monomials in the two record measures takes distinct values.
+When the earlier measure field has power-separated smaller degree, [keeping one lift of local degree one per retained prime of the later field](../claims/Yin_C_G0901_v367.md#places) preserves the allocated norm up to a total error negligible on the scale of a single cell.
+Determine whether the same rational primes can supply that total through different degree-one places, and use the original product order to test the size of their contribution at the prescribed cell.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
 [Prescribed finite lists of split local roots and depths](../claims/Yin_C_G0901_v343.md#simultaneous) can occur together in one rational irreducible factor, even at unbounded prime heights and slopes.
@@ -45,7 +48,15 @@ Across all coefficient primes, including moving ones, [the same original conjuga
 Use the [single weighted condition on the original degree](../claims/Yin_C_G0901_v361.md#finite) before reconstructing local allocations, concentrating on indices that pass the [uniform gap test](../claims/Yin_C_G0901_v357.md#statement).
 At varying composite heights the [leading coefficient and exterior count of each rational factor](../claims/Yin_C_G0901_v360.md#statement) are already forced on the two stated tower ranges.
 The [quadratic character construction](../claims/Yin_C_G0901_v353.md#statement) also gives composite heights with arbitrarily many prime factors at which the short-exponent-one reciprocal remainder is irreducible at every exponent and dilation.
-For nonconsecutive magnitudes, the [two coefficient primes in the base-31 family](../claims/Yin_C_G0901_v355.md#statement) leave a common exceptional set to test across all long exponents of that tower.
+For nonconsecutive magnitudes, the [highest occupied residue-order layer](../claims/Yin_C_G0901_v364.md#statement) eliminates every previous exceptional coefficient pair in the base-31 family even with a logarithmically growing cofactor.
+For a fixed tower prime, investigate long exponents whose prime-to-tower part exceeds the available bound, using several occupied residue layers at once.
+At short exponent two with positive middle coefficient and odd long exponent, the [nonreal pole interpolation](../claims/Yin_C_G0901_v363.md#reconstruction) forces the order of two modulo the squared coefficient sum to divide the trace degree.
+Compare this divisor and the [lower bounds for all proper trace subfield indices](../claims/Yin_C_G0901_v363.md#degree) with the degrees permitted by the same factor at the original coefficient primes.
+The [local ramification divisors in the trace degree](../claims/Yin_C_G0901_v368.md#ramification) already rule out every long exponent supported on the coefficient sum at short exponent two in this section.
+For instance at coefficients seven and eight the whole remainder after removing the endpoint is irreducible at every dilation whenever the odd long exponent greater than two has only three and five as possible prime divisors.
+Start with a prime long exponent outside \(q(q+1)(2q+1)\).
+Compare the degrees of the Frobenius orbits of the reduced parent at that prime with the required trace-degree divisor, then test the surviving allocations by integral reconstruction.
+For arbitrary short exponents and both signs, impose the [joint degree restrictions at odd primes dividing the determinant and long exponent](../claims/Yin_C_G0901_v369.md#statement) before trying to reconstruct an integer trace factor.
 For the antireciprocal sign, the [long binomial at primes of the determinant](../claims/Yin_C_G0901_v344.md#statement) excludes further unbounded families, while [irreducible dyadic towers](../claims/Yin_C_G0901_v346.md#statement) can realize many prescribed split pairs simultaneously.
 
 ### The translate norm on general adjacent records
@@ -3303,7 +3314,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Control the norm carried by prime ideals that vary with the near-target exponent, and the height condition at comparable measure-field degrees. On the construction side, compare the same original factor at all coefficient primes on directions with large Frobenius index. |
+| priority | Bound the contribution of changing rational primes to the prescribed adjacent-record translate. For the trace construction, test long exponents with a large part coprime to the coefficient sum against the simultaneous local restrictions on the original degree. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
