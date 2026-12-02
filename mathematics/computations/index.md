@@ -1,5 +1,8 @@
 # Computations Index
 
+- [J185, all signed directions at the small-degree cores](programs/Yin_J_G0185/all_ratio_small_cores.md#certificate) checks all 944 representatives, the five higher-degree thresholds and the three non-Salem examples. [Independent execution](../audits/reviews/Yin_R_G0562_v1534.md#program)
+- [J185, roots of unity of the 944 source fields](programs/Yin_J_G0185/small_core_root_fields.md#certificate) certifies the full torsion group with two to four primes per input. [Independent execution](../audits/reviews/Yin_R_G0562_v1537.md#program)
+
 - [J185, all rational signed incidences at the two Salem records](programs/Yin_J_G0185/record_salem_incidence.md#enumeration) finds none on Lehmer's number and exactly one on the preceding degree-eight record after verifying both exponent cutoffs. [Independent execution](../audits/reviews/Yin_R_G0562_v1530.md#program)
 
 - [J194, the degree-eight record with mixed-signature later sources](programs/Yin_J_G0194/record_eight_signatures.md#certificate) checks both exponents below two on fourteen measure coordinates, including nine with multiple exterior conjugates in the original source. [Independent execution](../audits/reviews/Yin_R_G0562_v1521.md#program)

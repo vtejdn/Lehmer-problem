@@ -56,8 +56,12 @@ For the [degree-eight strict record](../claims/Yin_C_G0901_v404.md#statement) ev
 The [relative norm and its inverse-coordinate conjugate](../claims/Yin_C_G0901_v405.md#ideal) measure the full common depth inside a path at every clean prime.
 On different paths the [two-endpoint multiplicative test](../claims/Yin_C_G0901_v406.md#statement) removes short relations at the common original precision throughout every Salem degree jump.
 When the residues generate a large subgroup, the [quotient of two actual products](../claims/Yin_C_G0901_v412.md#ranges) bounds the full common depth if enough of the original exterior roots cancel.
-Test pairs with large residue subgroups and few shared original roots, and estimate the ideal gcd within a path at comparable degrees.
-In the small-minor case, test whether the simultaneous integer representatives at the full surviving modulus are compatible with record minimality.
+For each fixed pair, the [power-residue sieve for a common exponent](../claims/Yin_C_G0901_v416.md#statement) excludes two positive degree-one places on a density-one set simultaneously at all indices, and gives uniqueness at all local degrees when the earlier measure is Salem.
+At large exponents in a fixed compositum the [common divisors of distinct unit translates](../claims/Yin_C_G0901_v422.md#allocation) give full weighted separation over every prime in a growing window.
+The [moving-field example](../claims/Yin_C_G0901_v422.md#varying) loses at least half the norm even for a strict Perron unit.
+At the prescribed point below two, the distinguished translate has uniquely smallest modulus.
+Estimate the norm on the exceptional primes as the fields vary, including the full depths on pairs with large residue subgroups and few shared original roots.
+The [exact kernels of lower-degree polynomials](../claims/Yin_C_G0901_v418.md#statement) identify the part of a scalar quotient which record minimality allows those polynomials to annihilate.
 On the construction route, the [mixed binary and odd prime-power exclusions](../claims/Yin_C_G0901_v340.md#statement) remove complete families of directions, including at the small coefficients.
 For \(v\in[V,2V]\), outside a [power-saving exceptional set](../claims/Yin_C_G0901_v342.md#consequence), the required large-order resultant mass is carried by primes above \(V^{3/5-\epsilon}\) for each fixed \(0<\epsilon<1/10\).
 [Prescribed finite lists of split local roots and depths](../claims/Yin_C_G0901_v343.md#simultaneous) can occur together in one rational irreducible factor, even at unbounded prime heights and slopes.
@@ -100,7 +104,11 @@ For few exterior roots apply the [stronger original-exponent test](../claims/Yin
 At even short exponents the [sum of two reflected traces](../claims/Yin_C_G0901_v407.md#statement) constrains each proposed integral factor at the original coefficients.
 For any proposed unit minimum the [four Smith forms in its original power basis](../claims/Yin_C_G0901_v414.md#sieve) restrict the reductions at primes chosen before the coefficients are known.
 The [complete two-record calculation](../claims/Yin_C_G0901_v413.md#statement) and [descent for arbitrary roots of unity](../claims/Yin_C_G0901_v415.md#statement) exhaust both known multiplicative lines, leaving only the degree-eight monic example and its signed power substitutions.
-Test substantially steeper exponents at consecutive heights and rapidly increasing coefficient ratios on uncovered directions, retaining all exterior roots of any factor recovered from the moments.
+At all coefficient pairs [each nontorsion root of the primitive parent remains distinct under powering](../claims/Yin_C_G0901_v419.md#statement), even across irreducible factors.
+Among the [944 small-degree multiplicative lines, allowing every torsion translate and radical](../claims/Yin_C_G0901_v420.md#statement), only the degree-eight monic example survives.
+The [three non-Salem degree-eight lines](../claims/Yin_C_G0901_v417.md#witness) give original unit factors with a nonreal exterior pair at two other monic parents, all above \(1.3\).
+Seek a factor in a primitive field of degree at least 56 for a strict sub-Lehmer measure, with particular attention to primitive nonmonic parents on the surviving slopes.
+The [common-factor degree estimate](../claims/Yin_C_G0901_v421.md#statement) controls repeated occurrences on nearby directions before reconstruction.
 The [two independent prime powers at heights three and five](../claims/Yin_C_G0901_v372.md#statement) already give complete irreducibility on the indicated mixed towers.
 At height eleven, the [third-, sixth- and eighth-root evaluations](../claims/Yin_C_G0901_v374.md#eleven) exclude every odd prime-to-three cofactor through 270911 in the shifted ternary family.
 For arbitrary short exponents and both signs, impose the [joint degree restrictions at odd primes dividing the determinant and long exponent](../claims/Yin_C_G0901_v369.md#statement) before trying to reconstruct an integer trace factor.
@@ -3361,7 +3369,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the depth of competing record matches with large residue subgroups. Reconstruct original unit factors on steep or high-coefficient sections that survive the degree, signature and trace tests. |
+| priority | Estimate the weighted loss at exceptional primes as the record fields vary. Seek a sub-Lehmer unit outside the 944 classified lines in a primitive parent field of degree at least 56. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

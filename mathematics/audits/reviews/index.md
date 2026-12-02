@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R562 v1539](Yin_R_G0562_v1539.md#finding) examines the all-prime weighted estimate in a fixed field, the disjoint degree-one places and the moving strict Perron example with at least half the norm lost.
+
+- [R562 v1538](Yin_R_G0562_v1538.md#finding) examines the two distinct pullback curves, their mixed area and tangent losses, and the sharp golden-ratio bound for neighboring long exponents.
+- [R562 v1537](Yin_R_G0562_v1537.md#finding) examines the 944 distinct multiplicative lines including all roots of unity and rational powers, and the bound in the primitive field degree. [Independent field certificates](Yin_R_G0562_v1537.md#program)
+- [R562 v1536](Yin_R_G0562_v1536.md#finding) examines exact power separation of every nontorsion root at every coefficient pair, including nonunit roots and dyadic coefficients.
+- [R562 v1535](Yin_R_G0562_v1535.md#finding) examines the exact cyclotomic annihilator budgets, their full Smith kernels and the degree-eight record example.
+- [R562 v1534](Yin_R_G0562_v1534.md#finding) examines the original-exponent classification of the small-degree core factors and three non-Salem units. [Independent interval and modular enumeration](Yin_R_G0562_v1534.md#program)
+- [R562 v1533](Yin_R_G0562_v1533.md#finding) examines fixed-pair prime densities for every common exponent, the two quadratic places and their actual full-depth example.
+
 - [R562 v1532](Yin_R_G0562_v1532.md#finding) examines the relative degree over the Salem field, the real cyclotomic intersection, the two local square-class tests and the classification at arbitrary torsion translates.
 
 - [R562 v1531](Yin_R_G0562_v1531.md#finding) examines the common ideal of the original powers, the four Smith forms in the power order and the exclusion by a mixed residual rank.
