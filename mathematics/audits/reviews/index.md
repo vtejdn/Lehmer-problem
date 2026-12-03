@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R562 v1713](Yin_R_G0562_v1713.md#finding) independently verifies the norm estimate on Salem powers and the full dimension and period argument from the projection inequality.
+- [R562 v1712](Yin_R_G0562_v1712.md#finding) examines cyclotomic projection, both endpoint resultants and the period and dimension consequences, with a separate [self-check of the power determinant](Yin_R_G0562_v1712.md#norm-check).
+- [R562 v1711](Yin_R_G0562_v1711.md#finding) examines relative derivative denominator ideals, retention of the exterior trace, the mixed-signature test and the relative cubic example.
+- [R562 v1710](Yin_R_G0562_v1710.md#finding) examines simultaneous residue counts for unitary divisors near any permitted choice, including arbitrary local assignments.
+- [R562 v1709](Yin_R_G0562_v1709.md#finding) examines the finite fiber symmetry, the short return on the original polynomial, and the volume and endpoint bounds.
+- [R562 v1708](Yin_R_G0562_v1708.md#finding) examines the minimum integral-vector cost in the exact Salem degree, the finite degree-ten calculation and the positive trace criterion.
+- [R562 v1707](Yin_R_G0562_v1707.md#finding) examines the simultaneous primitive orders, all prime powers in the nine-prime tower and all dilations.
 - [R562 v1706](Yin_R_G0562_v1706.md#finding) examines the joint primitive-order norm, density of the heights and the full tower at height 59.
 - [R562 v1705](Yin_R_G0562_v1705.md#finding) examines the exact two-thirds threshold for trace division and the prime separating the growing target fields.
 - [R562 v1704](Yin_R_G0562_v1704.md#finding) examines sparse coefficient classes, full multiplicities in short returns and the ten-term example.

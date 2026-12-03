@@ -37,7 +37,9 @@ Combining prime conductors [excludes almost every prime tuple](../claims/Yin_C_G
 The unitary endpoint valuations now give [density one among distinct odd powerful displacements](../claims/Yin_C_G0901_v536.md#statement), including displacements with a growing number of prime divisors.
 At split heights [two nonprincipal primes above \(q\)](../claims/Yin_C_G0901_v535.md#joint) impose simultaneous congruences that can eliminate the remaining endpoint even when each congruence admits a divisor.
 For the exponent difference \(v-u\), [one norm counts all embeddings missing a selected prime power](../claims/Yin_C_G0901_v537.md#polynomial).
-Test the surviving differences with two or more large prime divisors on the same endpoint.
+The [joint order test](../claims/Yin_C_G0901_v538.md#statement) excludes every choice of exponents on nine specified large primes at height 59, including every common dilation.
+For [almost all odd endpoint displacements](../claims/Yin_C_G0901_v539.md#statement), one can change the residue of a unitary divisor near its given size while preserving many local allocations.
+Test whether all three evaluations of the same factor can meet these assignments when its image at a nonrational root of unity is also prescribed.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
 The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
 The [unitary endpoint divisor](../claims/Yin_C_G0901_v525.md#unitary) also excludes norms with arbitrarily prescribed inert prime powers of even valuation at each fixed prime height congruent to three modulo four.
@@ -77,7 +79,10 @@ The [exact minimum above one for the full Jacobi pencil](../claims/Yin_C_G0904_v
 For a proper factor, test the [exceptional indices of the Jacobi ratio](../claims/Yin_C_G0904_v63.md#indices) and changes of the polynomial that can leave the source splitting field.
 Division by a [cyclotomic trace polynomial](../claims/Yin_C_G0904_v66.md#examples) produces smaller measures on twenty Boyd inputs.
 On a height-one Salem family the [exact two-thirds cutoff](../claims/Yin_C_G0904_v68.md#statement) produces linearly many smaller trace fields outside the source compositum.
-Seek a condition on the source coefficients that forces a quotient of smaller positive measure without prescribing its target.
+For a Salem number at most two and of sufficiently high degree, [integrality of any normalized relative trace derivative of residual degree at least two](../claims/Yin_C_G0904_v69.md#exterior) gives a smaller Salem number of lower degree.
+In the middle range the [denominator ideal](../claims/Yin_C_G0904_v69.md#energy) has exponentially large normalized norm.
+On any full-powered reciprocal input, [one integral positive trace choice](../claims/Yin_C_G0904_v71.md#size) already gives a uniform gap even if its lift is cyclotomic.
+Seek a coefficient criterion that forces bounded total absolute residue after clearing denominators, or a lower-degree positive quotient outside that construction.
 The [finite test on the trace order](../claims/Yin_C_G0904_v44.md#order) can also produce a reduction \(\bar P=H(X^{p^a})\) of the original polynomial.
 When \(\deg H\) is bounded and \(M(P)\le L\), [the full degree returns](../claims/Yin_C_G0904_v44.md#full) in linear time at a bounded prime, with the original prime available on a strict record.
 When \(\bar P\) is squarefree, the [number of trace factors](../claims/Yin_C_G0904_v45.md#statement) suffices for a short return if their average degree is within a bounded additive distance of \(\log_p(d/2)\).
@@ -527,7 +532,11 @@ The [doubling bound](../claims/Yin_C_G0904_v11.md#doubling) incorporates a retur
 Use the [first-half coefficient test](../claims/Yin_C_G0883_v15.md#prefix) when a restriction from strict minimality supplies a candidate sparse multiple.
 The [intersecting-twist examples](../claims/Yin_C_G0883_v14.md#statement) have sublinear support and linear volume in that support while avoiding returns at preassigned primes.
 Their measures exceed two.
-Defer further bundle constructions until a property of the record coefficients forces a modular return or gives a [uniform volume ceiling](../claims/Yin_C_G0883_v2.md#bounded-volume) for realizations of the full record polynomials.
+A [finite symmetry of the fiber](../claims/Yin_C_G0904_v70.md#statement) yields a return on the original homology, with its proportion bounded below in terms of the number of branch orbits.
+On the Salem branch only an involution is possible, and the [degree-ten record](../claims/Yin_C_G0904_v70.md#salem) already excludes it.
+For the arithmetic hyperbolic realization, the [distance to a vector of fixed integral norm](../claims/Yin_C_G0904_v71.md#statement) can be computed from the Salem polynomial in its exact degree.
+In larger dimension [the cyclotomic directions seen by that vector](../claims/Yin_C_G0904_v72.md#statement) must have large total degree and period to keep the cost bounded on a shrinking sequence.
+Seek a property of the record giving such a vector with controlled periods, or a [uniform volume ceiling](../claims/Yin_C_G0883_v2.md#bounded-volume) for three-manifold realizations of the entire homology polynomial.
 The other strategies retain their recorded pause conditions.
 For example, the [second-element approach](../drafts/Yin_D_G0034.md#geometry) would merit renewed work if shrinking Salem records supplied a multiplicatively independent element with the required height and relative degree.
 
@@ -3564,7 +3573,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a source coefficient condition forcing a smaller positive trace quotient or a short modular return on a strict record. Test four-term sections with several large prime divisors beyond the joint primitive-order and powerful-displacement exclusions. |
+| priority | Seek bounded total absolute trace residues, a lower-degree positive quotient, or a short modular return forced by strict minimality. On four-term sections constrain the three evaluations of the same factor beyond congruence tests on an endpoint divisor. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

@@ -291,6 +291,8 @@ Counting the displacements once each gives density one for [every fixed even mul
 For unrestricted exponents at eligible split heights, the [class group at conductor 257](../claims/Yin_C_G0901_v535.md#joint) can force incompatible choices for the same divisor at two conductors.
 The [primitive-order norm estimate](../claims/Yin_C_G0901_v537.md#statement) instead allows arbitrary exponents at all sufficiently small prime bases of \(v-u\) on a density-one set of heights.
 At \(q=59\) the [single-order degree test](../claims/Yin_C_G0901_v537.md#fixed) covers every level \(v-u=257^e\).
+The [joint primitive-order estimate](../claims/Yin_C_G0901_v538.md#orbit) excludes all exponents on another set of nine large primes together with the height prime, including after every dilation.
+For almost all ordinary odd \(n=v-2q-1\), [unitary divisors in all reduced classes](../claims/Yin_C_G0901_v539.md#statement) survive simultaneous tests of polylogarithmic combined modulus near any given eligible divisor.
 At [unbounded prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#rows), a residue calculation at 3319 instead excludes every endpoint divisor for positive displacements supported on primes congruent to one modulo seven, including all powers of 29.
 When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
 For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
@@ -458,6 +460,9 @@ Its value at \(W=\alpha^j\) can [land in a field of degree below \(d/2\)](../cla
 In the [45 fixed Boyd examples](../claims/Yin_C_G0904_v63.md#boyd) a ramified prime separates each target trace field even from the compositum of the other 44 splitting fields.
 The [quotient after division by a cyclotomic trace](../claims/Yin_C_G0904_v66.md#quotient) tests precisely a prefix of the ratio of reversed polynomials.
 On a growing Salem family this realizes [smaller trace fields of comparable degree](../claims/Yin_C_G0904_v68.md#ramification) even though their normal closures ramify at thirteen and all the selected source splitting fields are unramified there.
+For any proper trace subfield, the [relative denominator ideal](../claims/Yin_C_G0904_v69.md#energy) quantifies which normalized derivatives of the original minimum could be integral.
+Above an absolute degree, each integral output of residual degree at least two [retains a strictly smaller Salem root](../claims/Yin_C_G0904_v69.md#exterior) when the original Salem number is at most two.
+For arbitrary reciprocal signatures with all powers of full degree, [a monic integral positive trace choice](../claims/Yin_C_G0904_v71.md#size) forces \(\log M(P)\ge\log(7/4)/16\) even if its lift has zero logarithmic measure.
 
 The [known eight- and ten-degree Salem records](../claims/Yin_C_G0904_v20.md#records) illustrate the degree threshold.
 For \(A=(X+1)P\) their upper halves are \(X^4+X^3-X-2\) and \(X^5+2X^4+X^3-X^2-2X-2\).
@@ -669,6 +674,9 @@ The [closed mapping-torus construction](../claims/Yin_C_G0883_v2.md#mapping-tori
 ### The unresolved volume range
 
 The [finite-parent and torsion argument](../claims/Yin_C_G0883_v2.md#bounded-volume) gives a gap at each fixed volume ceiling, including zero intersection with filling cores.
+When the monodromy normalizes a nontrivial finite orientation-preserving symmetry group of the fiber, [the branch orbits](../claims/Yin_C_G0904_v70.md#statement) force a return on the original polynomial and \((1+V)\log M(P)\gg\log p\) for each prime dividing the group order, under the full-powered degree hypothesis.
+In the separate rational Lorentzian realization of a Salem translation, [the least distance at a fixed integral norm](../claims/Yin_C_G0904_v71.md#statement) in the exact degree is computable from the polynomial.
+At greater ambient dimension the [additional visible cyclotomic directions](../claims/Yin_C_G0904_v72.md#periods) pay a quantified degree and period cost if the norm and distance are both bounded.
 For a whole irreducible noncyclotomic polynomial the [shortened filling determinant](../claims/Yin_C_G0883_v16.md#volume) gives \(\log M(P)\ge c\exp(-C V_{\min}(P))\), independently of the genus.
 The [cyclotomic support estimate](../claims/Yin_C_G0883_v3.md#statement) bounds that minimum below, while the [coefficient positions](../claims/Yin_C_G0883_v4.md#upper-bound) give a constructive upper bound.
 In the [circle-of-handles realization](../claims/Yin_C_G0883_v5.md#positions), a common unit modulo \(g\) can move several active coefficient positions near zero.
