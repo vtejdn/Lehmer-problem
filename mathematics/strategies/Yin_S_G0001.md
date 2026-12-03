@@ -163,6 +163,9 @@ When the total measure tends to zero, [every signed quotient in that window](../
 For a strict record of bounded measure, [at most one signed quotient](../claims/Yin_C_G0904_v115.md#statement) in the whole window generates a proper subfield of the trace field.
 At a prime, [recurring drops in the degrees of the reduced quotients](../claims/Yin_C_G0904_v117.md#statement) can give a common short return even when the qualifying times and residue fields vary from one root to another.
 A fixed positive fraction of roots satisfying these conditions at a prime in a fixed list would contradict the [uniform cyclic norm bound](../claims/Yin_C_G0345_v730.md#statement) on a sequence of records whose total measure tends to zero.
+A [short relation between two powers](../claims/Yin_C_G0904_v120.md#tables) bounds the common degree at two fixed ordinary values by \(O(\sqrt N)\) throughout a window of length \(N\), including multiplicities.
+In the recurring-drop test every qualifying observation at a root of residue degree greater than \(16\sqrt2\,N^{7/12}\) must take one of the four values \(0,\infty,1,-1\), each of which already gives a binomial return.
+Intermediate residue degrees and a growing set of ordinary quotient values remain to be tested against strict degree minimality.
 At arbitrary exponents a nontorsion quotient of vanishing height forces both a [specific limiting distribution of the scaled logarithmic radii](../claims/Yin_C_G0904_v119.md#statement) and a normalized quartet product at most \(5\pi^2/(64\zeta(3))+o(1)\) on the bounded-measure record sequence.
 For other constructions the [intersection with all smaller normal fields after solvable extensions](../claims/Yin_C_G0904_v114.md#unrestricted) limits the available subfields, and [distinct four-term sections](../claims/Yin_C_G0904_v118.md#statement) of sufficiently large degree give multiplicatively independent exterior units whenever they exist.
 The Lehmer example has trivial fourth torsion, while an [irreducible family of increasing Salem numbers](../claims/Yin_C_G0904_v86.md#binary) has a cubic binary contribution.
@@ -3645,7 +3648,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether strict degree minimality forces recurring drops in the degrees of the reduced trace quotients at a prime in a fixed list, or produces a lower-degree reciprocal competitor by a different construction. For four-term sections, compare the remaining large prime-to-characteristic parts using the multiplicities and densities at the other two periods. |
+| priority | Test whether strict degree minimality forces a common short return at a prime in a fixed list. For ordinary trace quotient values, seek a growing set of residues on roots of intermediate residue degree. Also seek lower-degree reciprocal competitors outside these quotients and compare the three large prime-to-characteristic parts on four-term sections. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

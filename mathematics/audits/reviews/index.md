@@ -1,5 +1,6 @@
 # Reviews Index
 
+- [R562 v1772](Yin_R_G0562_v1772.md#finding) checks the common degrees of two ordinary quotient equations, the sharp examples at five and the residue-degree and cardinality restrictions on a short return.
 - [R562 v1771](Yin_R_G0562_v1771.md#finding) checks the forced exponent and limiting radial law for a small quotient, the finite returns at twice the exponent and the quartet constant.
 - [R562 v1770](Yin_R_G0562_v1770.md#finding) checks multiplicative independence across distinct four-term sections and exclusion from solvable extensions of the other splitting fields.
 - [R562 v1769](Yin_R_G0562_v1769.md#finding) checks the common return from recurring residue-degree drops with times and fields allowed to vary across the roots.
