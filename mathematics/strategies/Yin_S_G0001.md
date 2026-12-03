@@ -26,7 +26,8 @@ The [signed conductor norm](../claims/Yin_C_G0901_v526.md#statement) separates t
 The seventh-conductor values and all three endpoint evaluations also admit simultaneous integral interpolation at the centered degrees.
 At all conductors together, [many real and dyadic factors](../claims/Yin_C_G0901_v527.md#statement) have the same degree and allocation, with exact real signs, approximate real log norms and growing dyadic precision.
 The [value of that same factor at the seventh trace](../claims/Yin_C_G0901_v528.md#statement) must be a unit cube, with a specified real sign and thirteenth power one modulo nine.
-Test this cube condition on factors in the centered degree range, where the two places still admit separate selections.
+At height three the [exact third-root value](../claims/Yin_C_G0901_v530.md#pole) excludes the full endpoint throughout the mixed tower, including its centered degrees.
+Test the remaining proper divisors of the displacement that are two modulo three and contain an inert prime to odd order.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
 The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
 The [unitary endpoint divisor](../claims/Yin_C_G0901_v525.md#unitary) also excludes norms with arbitrarily prescribed inert prime powers of even valuation at each fixed prime height congruent to three modulo four.
@@ -57,14 +58,20 @@ Test whether an original record supplies a congruent pair with a sufficiently la
 When the positive set is empty, a [short signed trace direction](../claims/Yin_C_G0904_v35.md#statement) can still give descent.
 An [integral relative trace mean](../claims/Yin_C_G0904_v42.md#statement) gives a lower-degree competitor whenever one conjugate lies outside the real segment \([-2,2]\), even if every signed direction vanishes.
 On a strict record the full [normalized relative trace condition](../claims/Yin_C_G0904_v48.md#relative) forces bounded relative degree, even when the base field varies and the index has many different prime factors.
-At growing relative degree, seek an individual integral mean with an exterior conjugate, using the [norm bound at its own exponent](../claims/Yin_C_G0904_v46.md#energy).
+At growing relative degree a [nonzero integral individual mean](../claims/Yin_C_G0904_v51.md#statement) requires \(j\log M(P)\ge\log d-\log2-o(1)\).
+For \(j\le d\), [coefficients of integral trace combinations](../claims/Yin_C_G0904_v52.md#statement) can only vary by integers within each alternating block on large strict records.
+Seek arithmetic cancellation among the sums over entire blocks beyond the universal ellipse bound.
 The [finite test on the trace order](../claims/Yin_C_G0904_v44.md#order) can also produce a reduction \(\bar P=H(X^{p^a})\) of the original polynomial.
 When \(\deg H\) is bounded and \(M(P)\le L\), [the full degree returns](../claims/Yin_C_G0904_v44.md#full) in linear time at a bounded prime, with the original prime available on a strict record.
 When \(\bar P\) is squarefree, the [number of trace factors](../claims/Yin_C_G0904_v45.md#statement) suffices for a short return if their average degree is within a bounded additive distance of \(\log_p(d/2)\).
 A [sparse modular polynomial](../claims/Yin_C_G0904_v47.md#statement) of width \(O(d)\) sharing a positive fraction of the original degree gives a uniform gap at any prime, with an arbitrary fixed number of terms.
 Over \(\mathbb F_2\), a [four-term relation and its reversal](../claims/Yin_C_G0904_v50.md#pairs) sharing degree \(r\) with the record give a return on at least \(r/2\) degrees within the exponent width.
 For every strict record beyond degree ten, a [modular multiple in \(X^s\)](../claims/Yin_C_G0904_v48.md#records) of degree at most \(2d\) has \(s\ll1+\log(2d)/\log p\).
-Search for sparse relations with irregular exponents or for several occupied residue classes in one progression.
+A [bounded number of binomials in the numerator](../claims/Yin_C_G0904_v53.md#statement) gives a positive-fraction return at a fixed prime for a quotient of linear degree that covers a positive fraction of the record, however long the denominator periods.
+At two this includes [four terms before capping](../claims/Yin_C_G0904_v53.md#capping), even if the open degree is unbounded relative to the closed degree.
+Search for these quotients or other sparse relations in the reductions of actual records.
+On strict records the [count of distinct roots of each order](../claims/Yin_C_G0904_v54.md#statement) bounds the product of their fraction of the degree and their fraction of that primitive order at every prime.
+Seek several orders with a common large divisor whose combined primitive roots cover a fixed degree fraction at total cost \(O(d)\).
 When support grows inside a fixed number of generating steps, the [progression estimate](../claims/Yin_C_G0904_v49.md#statement) gives a lower bound inverse-linear in the number of available positions up to logarithmic factors.
 The [degree bound for integral polynomial coefficient rules](../claims/Yin_C_G0904_v30.md#statement) excludes a nonconstant universal lower-degree rule of this kind preserving all inputs with circle roots.
 Two further questions concern the original norm and a possible counterexample.
@@ -3530,7 +3537,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a modular relation of bounded support and linear width on a positive fraction of the original record. Test individual relative means for descent, and test the seventh-conductor cube on the centered degrees of the four-term family. |
+| priority | Seek short relations or quotients of products of binomials in the original reductions, and determine how much degree occurs at single multiplicative orders. Test proper endpoint divisors on the mixed tower and cancellation among entire trace blocks. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

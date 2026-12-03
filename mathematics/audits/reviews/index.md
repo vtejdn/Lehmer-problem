@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1684](Yin_R_G0562_v1684.md#finding) examines concentration at primitive orders, simultaneous power substitutions, binomial presentations and the minimum binary support of the degree-ten record.
+- [R562 v1683](Yin_R_G0562_v1683.md#finding) examines multiplicities on cyclic subgroups and the original return bound after unrestricted boundary cancellation.
+- [R562 v1682](Yin_R_G0562_v1682.md#finding) examines the integral lattice of powered trace conjugates and the range of exponents on large strict records.
+- [R562 v1681](Yin_R_G0562_v1681.md#finding) examines the denominator, exponent and signed-mixture estimates for integral relative trace means.
+- [R562 v1680](Yin_R_G0562_v1680.md#finding) examines the third-root trace and the full endpoint on the mixed tower at height three and the stated prime-height extensions.
+- [R562 v1679](Yin_R_G0562_v1679.md#finding) examines the shortened filling determinant, factorwise volume inequality and complete return for a two-term open reduction.
 - [R562 v1678](Yin_R_G0562_v1678.md#finding) examines reciprocal overlap with multiplicities, three- and four-term return bounds, and the half-degree and five-term examples.
 - [R562 v1677](Yin_R_G0562_v1677.md#finding) examines the finite characters, prime-height progressions and all-dilation irreducibility at the stated displacements.
 - [R562 v1676](Yin_R_G0562_v1676.md#finding) examines the progression support estimate, projection onto simultaneous annihilators and the boundary cofactor after capping.
