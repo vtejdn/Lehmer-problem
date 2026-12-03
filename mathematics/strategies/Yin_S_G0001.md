@@ -175,6 +175,10 @@ At arbitrary exponents a nontorsion quotient of vanishing height forces both a [
 An [absolute height gap outside one signed pair](../claims/Yin_C_G0904_v123.md#statement) applies on the entire set of exponents and includes torsion quotients.
 For a growing Salem record, [compression of its trace moments](../claims/Yin_C_G0904_v122.md#statement) would produce a smaller positive measure from an integral solution at any rank above the explicit threshold and below the trace degree.
 Strictness therefore forces a prime-power obstruction at every such rank, starting at a rank of order at most \((\log d)^4\).
+The [bordered Hankel ranks](../claims/Yin_C_G0904_v125.md#statement) count exactly which ranks fail modulo a prime, and [two successive determinants](../claims/Yin_C_G0904_v125.md#powers) bound the precision needed to detect a failure above the first power.
+For the binary reduction use [the trace of the power and one quotient](../claims/Yin_C_G0904_v126.md#binary) since the signs agree there.
+At a common linear time, [the two degree drops](../claims/Yin_C_G0904_v127.md#statement) force a return outside a set of size \(o(d)\) on trace degrees below \((2-\epsilon)\log_2 d\), or on roots of multiplicative index at most \(d^\gamma\) for fixed \(\gamma<1/7\).
+The remaining arithmetic question is whether strict minimality supplies a positive proportion of the original degree at one such time.
 For other constructions the [intersection with all smaller normal fields after solvable extensions](../claims/Yin_C_G0904_v114.md#unrestricted) limits the available subfields, and [distinct four-term sections](../claims/Yin_C_G0904_v118.md#statement) of sufficiently large degree give multiplicatively independent exterior units whenever they exist.
 The Lehmer example has trivial fourth torsion, while an [irreducible family of increasing Salem numbers](../claims/Yin_C_G0904_v86.md#binary) has a cubic binary contribution.
 The [height of the difference of the conjugate products](../claims/Yin_C_G0904_v86.md#chords) rules out that difference itself as a bounded-measure competitor on a sequence of growing Salem records.
@@ -3656,7 +3660,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | On hypothetical shrinking Salem records, seek an interlacing seed and a rank at which the compression of the trace moments is integral. Test whether a fixed prime detects the two-sign residue condition or a positive weight of places with the required quotient congruence. At prime coefficient heights compare the three remaining large prime-to-characteristic periods after the logarithmic ramification bound. |
+| priority | On a hypothetical shrinking Salem sequence, seek a rank with integral trace compression using the common prime factors of consecutive Hankel determinants. At one linear time, seek simultaneous binary degree drops on a positive fraction of original roots with eligible trace degree or small multiplicative index. At prime coefficient heights compare the three large prime-to-characteristic periods after the logarithmic ramification bound. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

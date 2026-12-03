@@ -555,6 +555,11 @@ At an unrestricted time, [at most one signed quotient](../claims/Yin_C_G0904_v12
 At the exponents of the [local congruence criterion](../claims/Yin_C_G0904_v124.md#window), the degree of the original factor in each residue disk pays for the power of the residue characteristic needed for a linear return.
 On a Salem input the [integer Hankel system](../claims/Yin_C_G0904_v122.md#hankel) tests for a lower-degree competitor directly from its Newton sums.
 A cyclotomic interlacing seed gives [an explicit successful sequence](../claims/Yin_C_G0904_v122.md#examples).
+Its lift \(X^{2m-2}+1\) cannot serve as the [boundary cofactor](../claims/Yin_C_G0883_v8.md#cycles) for \(m\ge2\).
+Its value at one forces a single boundary cycle of length two, while its degree requires \(2m-1\) boundary circles.
+For uniform trace moments, an [example of degree 70](../claims/Yin_C_G0904_v125.md#salem) first obstructs rank 29 at the prime three modulo 27, and the [consecutive Hankel determinants](../claims/Yin_C_G0904_v125.md#powers) bound the precision required for any input.
+In characteristic two the [additive subfield criterion](../claims/Yin_C_G0904_v126.md#binary) uses the powered trace as the second observation.
+For one common time the [character sum on the split or nonsplit torus](../claims/Yin_C_G0904_v127.md#characters) and the [coefficient count](../claims/Yin_C_G0904_v127.md#coefficients) bound the number of nonreturning roots passing both tests.
 The [actual differences of the products](../claims/Yin_C_G0904_v86.md#chords) have limiting positive absolute height, even when those differences are units.
 On any strict record the [pure characteristic powers](../claims/Yin_C_G0904_v65.md#loss) bound how much of the original degree can be carried by multiplicities far above the discriminant loss.
 For a multiple of linear degree, [one small exponent class](../claims/Yin_C_G0904_v65.md#classes) controls short returns at high-multiplicity roots and is testable even when the total support grows.

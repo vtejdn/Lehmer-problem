@@ -7,6 +7,7 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept group | Contents |
 | --- | --- |
+| [Additive and multiplicative characters of a finite field](../audits/literature/MSW24/Yin_U001.md#characters) | Absolute-trace parametrization, character order, extension at zero and omitted poles for rational functions. |
 | [Mapping torus](../audits/literature/Hat02/Yin_U001.md#mapping-torus) | End identifications for a continuous map and orientation convention for a homeomorphism. |
 | [Alexander polynomials of a Laurent module](../audits/literature/Le14/Yin_U001.md#alexander) | Minors of a finite presentation, the first nonzero polynomial and the logarithmic Mahler convention. |
 | [Tensor product of linear codes](../audits/literature/BV09/Yin_U001.md#bv09-u001) | Row and column spaces over a finite field and the Hamming distance convention. |

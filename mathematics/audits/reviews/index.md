@@ -1,5 +1,8 @@
 # Reviews Index
 
+- [R562 v1781](Yin_R_G0562_v1781.md#finding) checks the common-time binary estimate across both tori, its small-index consequence and the conditional Mahler bound.
+- [R562 v1780](Yin_R_G0562_v1780.md#finding) checks the binary subfield criterion, the sharp variable-time examples and the stronger common-time bound on the specified split layers.
+- [R562 v1779](Yin_R_G0562_v1779.md#finding) checks the first-level Hankel rank counts, the prime-power precision bound and the examples requiring higher powers.
 - [R562 v1778](Yin_R_G0562_v1778.md#finding) checks the full linear return under the bounds on the prime parts of the local data and the irreducible reciprocal example.
 - [R562 v1777](Yin_R_G0562_v1777.md#finding) checks the return under bounded residue degrees and bounded local valuations, including the torsion specialization.
 - [R562 v1776](Yin_R_G0562_v1776.md#finding) checks the absolute height gap outside one unrestricted signed time, its finite norm and the example attaining the exception.
