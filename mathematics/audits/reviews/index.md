@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1778](Yin_R_G0562_v1778.md#finding) checks the full linear return under the bounds on the prime parts of the local data and the irreducible reciprocal example.
+- [R562 v1777](Yin_R_G0562_v1777.md#finding) checks the return under bounded residue degrees and bounded local valuations, including the torsion specialization.
+- [R562 v1776](Yin_R_G0562_v1776.md#finding) checks the absolute height gap outside one unrestricted signed time, its finite norm and the example attaining the exception.
+- [R562 v1775](Yin_R_G0562_v1775.md#finding) checks descent by integral compression of trace moments and its realization from a cyclotomic seed on an infinite Salem family.
+- [R562 v1774](Yin_R_G0562_v1774.md#finding) checks the two-sign subfield criterion, the number of exceptions and the irreducible examples for a prescribed finite prime set.
+- [R562 v1773](Yin_R_G0562_v1773.md#finding) checks the three ramification bounds from the two complementary quartet products and both unbounded exclusion families.
 - [R562 v1772](Yin_R_G0562_v1772.md#finding) checks the common degrees of two ordinary quotient equations, the sharp examples at five and the residue-degree and cardinality restrictions on a short return.
 - [R562 v1771](Yin_R_G0562_v1771.md#finding) checks the forced exponent and limiting radial law for a small quotient, the finite returns at twice the exponent and the quartet constant.
 - [R562 v1770](Yin_R_G0562_v1770.md#finding) checks multiplicative independence across distinct four-term sections and exclusion from solvable extensions of the other splitting fields.

@@ -307,6 +307,7 @@ The [dyadic cofactor estimate](../claims/Yin_C_G0904_v110.md#family) also exclud
 In the remaining range, [agreement of the primitive densities on different conductor divisors](../claims/Yin_C_G0904_v110.md#joint) tests the denominators at several coefficient primes together.
 The [square-root bound on each prime-to-characteristic part](../claims/Yin_C_G0901_v546.md#statement) applies at every height and also at ramified coefficient primes.
 The resulting [three-period exclusions](../claims/Yin_C_G0901_v546.md#families) include families with growing prime factors outside every fixed list.
+At prime heights the [joint estimate for the two complementary factors](../claims/Yin_C_G0901_v547.md#statement) leaves at most a polylogarithmic characteristic part at each of the three periods.
 At [unbounded prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#rows), a residue calculation at 3319 instead excludes every endpoint divisor for positive displacements supported on primes congruent to one modulo seven, including all powers of 29.
 When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
 For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
@@ -549,6 +550,11 @@ For a short return in finite characteristic it suffices to find [enough roots wi
 A root of residue degree \(f\) that returns at time \(j\) and has a quotient value of degree \(e\) outside \(0,\infty,\pm1\) satisfies [the degree bound \(f\le2e\sqrt j\)](../claims/Yin_C_G0904_v120.md#lattice).
 Consequently the recurring-drop test can use such a value only at residue degrees \(O(N^{7/12})\) in a window ending at \(N\).
 At five, the [common trace factor at two times](../claims/Yin_C_G0904_v120.md#statement) has degree \(O(\sqrt N)\), including all multiplicities, and [four roots of the degree-ten Lehmer polynomial](../claims/Yin_C_G0904_v120.md#examples) return at time 26.
+For opposite signs at one time the [two proper-subfield test](../claims/Yin_C_G0904_v121.md#product) determines an explicit exceptional set even when the two residue fields differ.
+At an unrestricted time, [at most one signed quotient](../claims/Yin_C_G0904_v123.md#statement) can have sufficiently small height on a reciprocal unit of sufficiently small height.
+At the exponents of the [local congruence criterion](../claims/Yin_C_G0904_v124.md#window), the degree of the original factor in each residue disk pays for the power of the residue characteristic needed for a linear return.
+On a Salem input the [integer Hankel system](../claims/Yin_C_G0904_v122.md#hankel) tests for a lower-degree competitor directly from its Newton sums.
+A cyclotomic interlacing seed gives [an explicit successful sequence](../claims/Yin_C_G0904_v122.md#examples).
 The [actual differences of the products](../claims/Yin_C_G0904_v86.md#chords) have limiting positive absolute height, even when those differences are units.
 On any strict record the [pure characteristic powers](../claims/Yin_C_G0904_v65.md#loss) bound how much of the original degree can be carried by multiplicities far above the discriminant loss.
 For a multiple of linear degree, [one small exponent class](../claims/Yin_C_G0904_v65.md#classes) controls short returns at high-multiplicity roots and is testable even when the total support grows.
