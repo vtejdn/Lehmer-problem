@@ -224,6 +224,39 @@ At height two the [remaining unit exponents](../claims/Yin_C_G0901_v242.md#latti
 Their [combined endpoint test](../claims/Yin_C_G0901_v243.md#statement) leaves \(v=1\bmod50\) and prescribes the five-adic unit class of the integer \((v-1)/(2P(-2))\).
 To test a surviving unit at further places, evaluate the graph polynomial at primitive sixth, fourth and third roots of unity and compare its divisibility by \(P(1),P(0),P(-1)\), respectively, for the same \(v\) and trace degree.
 
+<a id="three-values-degree"></a>
+### Testing the three cofactor values on one integer polynomial
+
+In the [three-evaluation criterion](../claims/Yin_C_G0901_v509.md#statement) write \(c=2q+1\), \(M=q(q+1)\), \(e=\deg F\), with odd prime \(q\), \(c\) not three times a square and even \(v>c\).
+For fixed \(e\), any two monic integral solutions to the three evaluation equations differ by \(X(4X+1)(X-M)Q(X)\) with integral \(Q\) of degree at most \(e-4\), allowing \(Q=0\).
+Indeed the difference has degree at most \(e-1\) and vanishes at the three points.
+The indicated divisor is primitive, so divisibility over the rationals gives divisibility over the integers.
+Every such change preserves the three values.
+The root-location condition and the coefficient bounds of the criterion still apply to the resulting affine lattice.
+
+Two degree tests precede any lattice search.
+The monic term of \(F\) gives \(c=4^eF(-1/4)\equiv(-1)^e\bmod4\), forcing \(e\) odd.
+Since \(4M+1=c^2\), clearing the powers of four in the evaluations gives \(4^eF(M)\equiv4^eF(-1/4)\bmod c^2\).
+Inserting the exact values gives \(4^e q^v\equiv1\bmod c\).
+As \(2q\equiv-1\bmod c\) and \(v\) is even, \(\operatorname{ord}_c(2)\mid v-2e\).
+The complementary Salem factor has degree \(v-2e\), so the same degree must be a sum of factor degrees in the reduction of the endpoint-deleted polynomial at each prime away from \(q\).
+
+For example take \(q=19,\ c=39,\ v=39+47=86\).
+Here \(\operatorname{ord}_{39^2}(4)=78\), so every unit on this prime-displacement row obeys the endpoint equality.
+The [degree interval](../claims/Yin_C_G0901_v512.md#statement) permits precisely \(35\le e\le42\), as checked by the integer inequalities \(39\cdot19^{85}<39^{2e}\) and \(1521^e<4^e\cdot39\cdot19^{86}\).
+Odd parity and \(\operatorname{ord}_{39}(2)=12\) leave only \(e=37\) and hence unit degree \(12\).
+At two the endpoint-deleted polynomial is \((X^{87}-1)/(X-1)\).
+The roots have orders \(3,29,87\), whose binary residue degrees are \(2,28,28\), giving irreducible degrees \(2,28,28,28\).
+No subset has total degree twelve.
+This finite exclusion tests the arithmetic and residue-degree constraints together.
+An unbounded range would require showing that the same incompatibility persists, or excluding the integer points left by all the degree tests.
+
+On the remaining rows one can combine the three values with [auxiliary-polynomial inequalities on conjugates](../ledger/Yin_L_G0454_v1.md#source-editions-and-inspection).
+For the conjugates \(x_i>1/4\) of \(\theta\) from the criterion, their products of \(x_i,4x_i-1,M+x_i\) are respectively \(q,c,cq^v\).
+A polynomial \(U\in\mathbb Z[X]\) with \(U(\theta)\ne0\) contributes the lower bound \(\sum_i\log|U(x_i)|\ge0\) by its integer norm.
+A finite-degree obstruction would need a verified inequality on the entire half-line that contradicts these three specified products for every remaining degree in the proposed range.
+Weak convergence of a sequence of conjugate distributions supplies no such finite-degree inequality on its own.
+
 ### Prime divisors of the required order on the original degree progression
 
 The [rank-two trace test](../claims/Yin_C_G0901_v218.md#trace) gives \(\operatorname{ord}_{2q+1}(2)\mid 2D-1\) on any surviving row with \(u=2\), where \(p=q+1=3^\nu\) and \(D\) is the original half-degree.
@@ -336,6 +369,10 @@ For strict records it suffices to find a fixed positive fraction of the full deg
 For Lehmer's \(P=X^{10}+X^9-X^7-X^6-X^5-X^4-X^3+X+1\), reduction modulo two gives \(\bar P\mid X^{31}-1\).
 One can check this by multiplying \(\bar P\) by the sum of monomials with exponents \(0,1,2,5,7,9,10,11,12,14,16,19,20,21\) over \(\mathbb F_2\).
 The return inequality at \(a=1\) gives \(\log M(P)\ge(5/31)\log 2\) directly from this congruence.
+For the [degree-eight record](../claims/Yin_C_G0904_v11.md#degree-eight) at time seventeen and this degree-ten record at time thirty-one, the respective absolute resultants with \(X^j-1\) are exactly \(2^8\) and \(2^{10}\).
+These integers can be computed by reducing \(X^j-1\) modulo the given monic record, dividing the remainder by two and taking its resultant with the record, which is \(-1\) in each case.
+Consequently the single estimate \(\log|\operatorname{Res}(P,X^j-1)|\le d\log 2+j\log M(P)\) gives zero lower bound on both rows.
+The already proved [return inequality](../claims/Yin_C_G0904_v2.md#return-ranks) also counts the next binary cyclotomic factor and gives \(d\log 2/(2j)>0\).
 For the growing [Salem family with \(s=d+1\)](../claims/Yin_C_G0904_v2.md#statement), the same calculation gives \(\log M(F_d)\ge d\log2/(2(d+1))\).
 If the polynomial consists of two end blocks of width \(r+1\) with \(r=o(d)\), the [coefficient reversal test](../claims/Yin_C_G0904_v3.md#statement) characterizes exactly when a fixed list of primes works.
 For the whole irreducible polynomial, [signed reversal at even one prime forces \(M(P)>\sqrt{3/2}\)](../claims/Yin_C_G0904_v5.md#binomial).
