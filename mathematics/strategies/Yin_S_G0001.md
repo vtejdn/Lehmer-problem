@@ -22,7 +22,10 @@ The [quadratic character at the height prime](../claims/Yin_C_G0901_v520.md#stat
 The [norm condition on the displacement](../claims/Yin_C_G0901_v521.md#splitting) excludes all positive targets at two degrees on each prime height congruent to eleven modulo twenty-four and on towers at fixed heights.
 At a [prime dividing the adjacent coefficient](../claims/Yin_C_G0901_v522.md#statement), the two endpoint evaluations can exclude units even when the orders at the height prime are mixed.
 At two, the [forced orbit of order seven](../claims/Yin_C_G0901_v523.md#seven) makes the complementary resultant a unit on any exact endpoint of the growing-precision family.
-Test whether that unit resultant and the signed evaluations can hold for the same global factor.
+The [signed conductor norm](../claims/Yin_C_G0901_v526.md#statement) separates two modular divisors that meet the same three endpoint tests.
+The seventh-conductor values and all three endpoint evaluations also admit simultaneous integral interpolation at the centered degrees.
+At all conductors together, [many real and dyadic factors](../claims/Yin_C_G0901_v527.md#statement) have the same degree and allocation, with exact real signs, approximate real log norms and growing dyadic precision.
+Determine whether the two sets of factors can be distinguished by a constraint on the same rational divisor at both places.
 The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
 The [unitary endpoint divisor](../claims/Yin_C_G0901_v525.md#unitary) also excludes norms with arbitrarily prescribed inert prime powers of even valuation at each fixed prime height congruent to three modulo four.
 For strict records repeated first-layer returns on a [long arithmetic progression](../claims/Yin_C_G0904_v19.md#statement) have bounded certificate size tending to zero at fixed primes.
@@ -35,14 +38,26 @@ The [completion by one boundary root](../claims/Yin_C_G0904_v26.md#statement) ex
 On a separated input the [angular sign tests](../claims/Yin_C_G0904_v24.md#mesh) give two sufficient conditions for a smaller full measure.
 On the completion, the [signs at the original circle roots](../claims/Yin_C_G0904_v27.md#statement) require a short arc containing an uninterrupted run of positive marks between negative neighbors on a strict record.
 The [signed gap count](../claims/Yin_C_G0904_v32.md#poles) also allows a missed run when compensated by extra grid points, or two runs merged by a shared pole.
-Seek a delay at which this count leaves one exterior root in a putative record below Lehmer's number.
+The [common-delay test](../claims/Yin_C_G0904_v36.md#statement) can hit short gaps in a shared progression and compensate for other missed gaps.
+Its [average over consecutive delays](../claims/Yin_C_G0904_v36.md#reciprocal) bounds the proportion of nonreciprocal lower minima in terms of the actual marked lengths.
+Seek an arithmetic constraint on the remaining exterior conjugates in the reciprocal minima.
 The [discriminant of clustered minimal polynomials](../claims/Yin_C_G0904_v29.md#statement) forces all but at most one candidate in the proportional range to have degree exceeding \(d^{3/4-\epsilon}\) for each fixed \(\epsilon>0\) at sufficiently large \(d\).
 Across reciprocal signatures the [normalized trace derivatives](../claims/Yin_C_G0904_v28.md#statement) strictly lower the full Mahler measure.
 The [trace-one lattice of the individual input](../claims/Yin_C_G0904_v31.md#arithmetic) parameterizes the positive weighted first derivatives with integral coefficients.
 An [integral principal minor](../claims/Yin_C_G0904_v33.md#matrix) retains two exterior traces on a degree-twenty-six input of subplastic measure with unequal exterior moduli.
 The [symmetric integer matrix gap](../audits/literature/MS12/Yin_U001.md#ms12-u001) bounds how far such characteristic-polynomial examples can reach.
 At a strict record the [number of positive integral trace derivatives](../claims/Yin_C_G0904_v34.md#statement) is at most exponential in the square root of the trace degree.
-Seek a lower bound on the number of positive points in the actual trace order, or an integral factor retaining an exterior trace when the order has few such points, as on the [five-term family](../claims/Yin_C_G0904_v31.md#obstruction).
+Two distinct positive integral choices in one ternary residue class already give descent for [subplastic Salem inputs of degree at least six](../claims/Yin_C_G0904_v37.md#three).
+For mixed traces the [four choices on their segment](../claims/Yin_C_G0904_v40.md#statement) suffice when the number of nonreal pairs is at most the stated nearly linear threshold.
+For arbitrary signatures the [radial argument on the same arcs](../claims/Yin_C_G0904_v41.md#statement) instead uses the degree left after cancelling the shared factors of the two choices.
+The [relative-degree test](../claims/Yin_C_G0904_v39.md#statement) gives a separate two-endpoint criterion, with a power substitution at equality.
+Test whether an original record supplies a congruent pair with a sufficiently large common factor.
+When the positive set is empty, a [short signed trace direction](../claims/Yin_C_G0904_v35.md#statement) can still give descent.
+An [integral relative trace mean](../claims/Yin_C_G0904_v42.md#statement) gives a lower-degree competitor whenever one conjugate lies outside the real segment \([-2,2]\), even if every signed direction vanishes.
+When the largest totally real subfield is rational, the [relative different condition](../claims/Yin_C_G0904_v43.md#trace-ideal) makes all power means integral and forces an increasing run of zero coefficients on a strict record as the relative degree grows.
+The [finite test on the trace order](../claims/Yin_C_G0904_v44.md#order) can also produce a reduction \(\bar P=H(X^{p^a})\) of the original polynomial.
+When \(\deg H\) is bounded and \(M(P)\le L\), [the full degree returns](../claims/Yin_C_G0904_v44.md#full) in linear time at a bounded prime, with the original prime available on a strict record.
+For growing \(\deg H\), the [estimate at the actual conjugates](../claims/Yin_C_G0904_v44.md#records) restricts the primes that can support a prescribed fraction of repeated factors.
 The [degree bound for integral polynomial coefficient rules](../claims/Yin_C_G0904_v30.md#statement) excludes a nonconstant universal lower-degree rule of this kind preserving all inputs with circle roots.
 Two further questions concern the original norm and a possible counterexample.
 At the prescribed exponent, how much norm is carried by additional primes above the same rational prime after one cyclic prime power is retained?
@@ -3507,7 +3522,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the order-seven unit resultant against the signed endpoints of the same factor. Seek a surviving exterior trace or a descending signed grid on a strict record, and retain the original-norm and local-depth investigations. |
+| priority | Seek a bounded prime and a time linear in the degree at which the modular gcd has degree proportional to the record degree, including records with primitive derivative. Test for descending ternary choices or integral relative means, and compare all conductor norms on the same rational four-term factor. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

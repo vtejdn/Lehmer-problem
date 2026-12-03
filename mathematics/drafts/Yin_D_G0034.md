@@ -270,7 +270,9 @@ The [height-prime sign](../claims/Yin_C_G0901_v520.md#orders) does this for the 
 The [imaginary quadratic norm identity](../claims/Yin_C_G0901_v521.md#splitting) forces the wrong character for every divisor on explicit rows of linear and quadratic degree in the height, including composite displacements, and on towers at heights three and eleven.
 At height twenty-three the [character of both endpoints at three](../claims/Yin_C_G0901_v522.md#mixed) excludes units on an infinite family with two different order types at the height prime.
 On the growing-precision dyadic family an exact endpoint would force the [resultant of the exterior minimum with the seventh cyclotomic polynomial](../claims/Yin_C_G0901_v523.md#seven) to have absolute value one.
-Can it satisfy that condition and the three original evaluations simultaneously?
+The [seventh-conductor sign](../claims/Yin_C_G0901_v526.md#ternary) distinguishes two modular candidates although the three original evaluations and even the full seventh-conductor residue admit simultaneous integral interpolation.
+The [real root selections and dyadic factors](../claims/Yin_C_G0901_v527.md#statement) can share a centered degree and the complete conductor allocation while satisfying the separate sign and approximation tests.
+Which arithmetic condition can detect whether those data belong to one rational divisor?
 When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
 For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
 
@@ -398,7 +400,8 @@ If two proportional delays each miss fewer than \(d^{3/4-\epsilon}-1\) runs for 
 Equivalently, for all but at most one nonreciprocal lower minimum in that range, the grid misses at least \(d^{3/4-\epsilon}-1\) separate runs whenever the coincidence condition holds.
 Each missed run and its two adjacent negative marks occupy an arc no longer than the grid spacing.
 After counting [surplus grid points and signed residues at coincidences](../claims/Yin_C_G0904_v32.md#poles), two missed gaps can still allow descent on the same grid.
-Can the arithmetic of the original conjugates force such compensation on at least one eligible grid?
+The [common-denominator criterion](../claims/Yin_C_G0904_v36.md#statement) can select a grid from consecutive delays even when some marked gaps are smaller than its spacing.
+The average estimate bounds the frequency of nonreciprocal minima, leaving the other exterior roots of the reciprocal minima to control.
 
 For a general reciprocal input, all the [normalized derivatives of its trace polynomial](../claims/Yin_C_G0904_v28.md#statement) give strictly smaller full measure.
 The remaining requirements are integrality of a factor and survival of a trace outside the segment.
@@ -408,7 +411,17 @@ On a different [five-term family below the plastic number](../claims/Yin_C_G0904
 An [irreducible degree-twenty-six input](../claims/Yin_C_G0904_v33.md#statement) admits a smaller full measure obtained by retaining two exterior traces simultaneously.
 Its larger-degree substitutions have the same measure as their base.
 Every positive integral choice on a strict record instead belongs to a [finite list of products of cyclotomic trace polynomials](../claims/Yin_C_G0904_v34.md#trace) whose logarithmic size is at most a constant times the square root of the trace degree.
-Can one produce more lattice points than this list permits, or exclude the list using the conjugate residues of the individual input?
+On the [degree-eight and degree-ten records](../claims/Yin_C_G0904_v37.md#records), three consecutive choices attain the ternary line bound.
+When there are few nonreal trace pairs, [cancelling the common factor](../claims/Yin_C_G0904_v38.md#cancellation) limits the residual degrees in any ternary collision between measure-one lifts.
+The [two intermediate fibers](../claims/Yin_C_G0904_v40.md#fibers) yield many disjoint arcs where the ratio of the endpoint choices is negative.
+At every trace of the original input the ratio is positive, which gives a [radial cost](../claims/Yin_C_G0904_v41.md#radial) even for nonreal traces.
+Can the original trace order produce two congruent positive choices that differ on few trace factors?
+When there are no positive choices, a [signed trace direction](../claims/Yin_C_G0904_v35.md#empty) can still give an integral factor retaining a trace outside the segment.
+If the trace field has a proper subfield, [taking the mean over each fiber](../claims/Yin_C_G0904_v42.md#ellipse) strictly contracts the total logarithmic measure.
+An integral mean with one conjugate outside \([-2,2]\) then gives a competitor even when there are no signed directions.
+The [explicit cubic example](../claims/Yin_C_G0904_v42.md#family) has this property at arbitrarily large relative degree, with the input measures tending to infinity.
+For a strict record with \(M(P)\le L\) whose largest totally real trace subfield is rational, a proper subfield of relative degree \(k\) satisfying the [trace ideal condition](../claims/Yin_C_G0904_v43.md#trace-ideal) forces the first \(\lfloor c_L\log(2k)\rfloor\) coefficients after the leading term to vanish for sufficiently large \(k\).
+If \(\sqrt{k}\log M(P)\) is bounded the [range grows to a constant times \(\sqrt{k}\)](../claims/Yin_C_G0904_v43.md#windows), including in each relative block.
 
 The [known eight- and ten-degree Salem records](../claims/Yin_C_G0904_v20.md#records) illustrate the degree threshold.
 For \(A=(X+1)P\) their upper halves are \(X^4+X^3-X-2\) and \(X^5+2X^4+X^3-X^2-2X-2\).
@@ -420,6 +433,10 @@ One can check this by multiplying \(\bar P\) by the sum of monomials with expone
 The return inequality at \(a=1\) gives \(\log M(P)\ge(5/31)\log 2\) directly from this congruence.
 For the [degree-eight record](../claims/Yin_C_G0904_v11.md#degree-eight) at time seventeen and this degree-ten record at time thirty-one, the respective absolute resultants with \(X^j-1\) are exactly \(2^8\) and \(2^{10}\).
 These integers can be computed by reducing \(X^j-1\) modulo the given monic record, dividing the remainder by two and taking its resultant with the record, which is \(-1\) in each case.
+Both derivatives have content one, from the exponents \(8,5,4,3\) of the first polynomial and the two leading exponents \(10,9\) of the second.
+For a strict record of degree \(d\) with \(M(P)\le L\), every prime dividing the content of \(P'\) satisfies the [bound \(p\le d^{1/3+o(1)}\)](../claims/Yin_C_G0904_v44.md#records) as \(d\to\infty\).
+A prime-power trace congruence that leaves a bounded-degree polynomial in \(X^{p^a}\) gives a [linear-time return of the full original degree](../claims/Yin_C_G0904_v44.md#full).
+At a fixed prime it also suffices that the quotient relative degree stays bounded and a [positive proportion of the base degree](../claims/Yin_C_G0904_v44.md#partial) lies at places of bounded residue degree, under the same trace congruence.
 Consequently the single estimate \(\log|\operatorname{Res}(P,X^j-1)|\le d\log 2+j\log M(P)\) gives zero lower bound on both rows.
 The already proved [return inequality](../claims/Yin_C_G0904_v2.md#return-ranks) also counts the next binary cyclotomic factor and gives \(d\log 2/(2j)>0\).
 For the growing [Salem family with \(s=d+1\)](../claims/Yin_C_G0904_v2.md#statement), the same calculation gives \(\log M(F_d)\ge d\log2/(2(d+1))\).

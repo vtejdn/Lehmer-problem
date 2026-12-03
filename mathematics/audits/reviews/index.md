@@ -1,5 +1,17 @@
 # Reviews Index
 
+- [R562 v1670](Yin_R_G0562_v1670.md#finding) examines the trace-order test, finite-prime returns, both observation windows and prime divisors of derivatives on strict records.
+- [R562 v1669](Yin_R_G0562_v1669.md#finding) examines the relative different condition, vanishing power traces and the two ranges of zero coefficients or strict descent.
+- [R562 v1668](Yin_R_G0562_v1668.md#finding) examines the relative trace contraction, the vanishing absolute mean and the unbounded-degree cubic example.
+- [R562 v1667](Yin_R_G0562_v1667.md#finding) examines the radial cost of encounters with these arcs and the residual-degree criterion in arbitrary signature.
+- [R562 v1666](Yin_R_G0562_v1666.md#finding) examines the two intermediate fibers, their missing arcs and ternary descent with nonreal traces.
+- [R562 v1665](Yin_R_G0562_v1665.md#finding) examines the relative degree of the ratio and the forced Chebyshev form at equality.
+- [R562 v1664](Yin_R_G0562_v1664.md#finding) examines the real signs and logarithmic weights together with simultaneous dyadic conductor and endpoint data.
+- [R562 v1663](Yin_R_G0562_v1663.md#finding) examines the degree remaining after cancelling common torsion trace factors of ternary-congruent choices.
+- [R562 v1662](Yin_R_G0562_v1662.md#finding) examines ternary descent for Salem records and the sharp line bound at degrees eight and ten.
+- [R562 v1661](Yin_R_G0562_v1661.md#finding) examines the signed gap count, the degree-twenty-four example and averaging over consecutive delays.
+- [R562 v1660](Yin_R_G0562_v1660.md#finding) examines the signed residue inequality and a lower-degree competitor when the positive trace lattice is empty.
+- [R562 v1659](Yin_R_G0562_v1659.md#finding) examines the signs of the conductor resultants, the ternary factors at order seven and exact integral interpolation.
 - [R562 v1658](Yin_R_G0562_v1658.md#finding) examines the cyclotomic count of positive trace derivatives on a strict record and the criterion on trace-zero directions.
 - [R562 v1657](Yin_R_G0562_v1657.md#finding) examines the unitary divisor test and both prime-counting bounds with prescribed inert valuations.
 - [R562 v1656](Yin_R_G0562_v1656.md#finding) examines the two conditional prime moments and all-dilation irreducibility at almost every prime height in the progression.
