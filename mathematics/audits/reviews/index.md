@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R562 v1644](Yin_R_G0562_v1644.md#completed-salem-closures) examines the one-factor completion, lower-degree units and midpoint signs for every positive Salem minimum in the stated range.
+- [R562 v1643](Yin_R_G0562_v1643.md#angular-descent) examines the angular descent tests, exterior-root counts and exact examples for shorter closures.
+- [R562 v1642](Yin_R_G0562_v1642.md#finding) examines large modular overlaps in linear windows, multiplicities and the identities for pairs of closures.
+- [R562 v1641](Yin_R_G0562_v1641.md#finding) examines the centered dyadic selections, their simultaneous precision in three evaluations and the coefficientwise integral interpolants.
 - [R562 v1640](Yin_R_G0562_v1640.md#shorter-salem-closures) examines both dominant roots at every sufficiently long shorter delay and the exterior conjugates forced by strict minimality.
 - [R562 v1639](Yin_R_G0562_v1639.md#separated-end-block-root) examines the house of a separated end block, the Salem root localization and the exterior-root count in each irreducible factor.
 - [R562 v1638](Yin_R_G0562_v1638.md#finding) examines the positive rational endpoint product, its sign under conjugacy and sufficient finite precision at two.

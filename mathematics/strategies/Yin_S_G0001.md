@@ -17,13 +17,17 @@ The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-tr
 On the four-term branch the [integer interpolation and binary orbit test](../claims/Yin_C_G0901_v516.md#statement) and the [irreducible sections at every odd prime height](../claims/Yin_C_G0901_v515.md#statement) give discrete restrictions.
 The [continuous models](../claims/Yin_C_G0901_v514.md#statement) pass all integral logarithmic tests and the three exact log norms together.
 The [modulo-four lift](../claims/Yin_C_G0901_v517.md#statement) separates equal-degree selections, with exponentially many examples on either side of the test.
-On the remaining selections estimate the depth at which their [single endpoint product](../claims/Yin_C_G0901_v518.md#finite) separates from every positive divisor target, or establish equality for an original row at increasing height.
+The [growing dyadic precision examples](../claims/Yin_C_G0901_v519.md#statement) retain exponentially many actual local selections at one degree through all three evaluations at height three.
+Seek an additional place or a real signature of their [single endpoint product](../claims/Yin_C_G0901_v518.md#signature) that distinguishes global factors among them.
 For strict records repeated first-layer returns on a [long arithmetic progression](../claims/Yin_C_G0904_v19.md#statement) have bounded certificate size tending to zero at fixed primes.
 For arbitrary observation times the [bound on pairs in one residue class](../claims/Yin_C_G0904_v20.md#statement) also rules out a uniform first-layer certificate when the number of times grows faster than the square root of the degree.
-Seek a record-specific gain at one time or from higher local valuations.
+The [bound on large modular overlaps](../claims/Yin_C_G0904_v25.md#count) leaves only boundedly many candidate exponents at each prime in a degree-linear window.
+Seek an arithmetic reason that selects one such time on an actual record or gives a gain from higher valuations.
 On the separated Salem branch, the [real-exterior test](../claims/Yin_C_G0904_v21.md#real-exterior) supplies a gap for an entire class.
 The [end-block localization](../claims/Yin_C_G0904_v22.md#statement) and [ordered shorter closures](../claims/Yin_C_G0904_v23.md#statement) put a lower-degree Perron unit below the record for every sufficiently long shorter delay.
-Determine whether its own irreducible factor can keep additional exterior conjugates in the shrinking annulus at every delay, as strict minimality requires.
+The [completion by one boundary root](../claims/Yin_C_G0904_v26.md#statement) extends these lower-degree units and the shrinking annulus to every sufficiently high-degree positive Salem minimum under a fixed ceiling below the plastic number.
+On a separated input the [angular sign tests](../claims/Yin_C_G0904_v24.md#mesh) give two sufficient conditions for a smaller full measure.
+For the completion, determine whether the [midpoint crossings](../claims/Yin_C_G0904_v26.md#mesh) can supply all missing roots at one delay, or whether the smaller unit's own irreducible factor loses the additional exterior conjugates there.
 Two further questions concern the original norm and a possible counterexample.
 At the prescribed exponent, how much norm is carried by additional primes above the same rational prime after one cyclic prime power is retained?
 Can the rational moments of the original four-term polynomial recover an algebraic unit at a sequence of increasing coefficient heights?
@@ -3487,7 +3491,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Control the additional exterior conjugates of the lower-degree Perron units from shorter Salem closures. Test dyadic endpoint products on the remaining inverse-pair selections. Continue the strict-record local-depth, original-norm and square-displacement investigations. |
+| priority | Test the midpoint signs and the additional exterior conjugates after completing every positive Salem minimum. Combine dyadic selections with another place or a real signature. Continue the strict-record local-depth, original-norm and square-displacement investigations. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

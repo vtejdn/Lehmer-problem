@@ -265,7 +265,8 @@ The [modulo-four test](../claims/Yin_C_G0901_v517.md#statement) separates local 
 A unit occurs precisely when the [normalized endpoint product](../claims/Yin_C_G0901_v518.md#statement) is a positive rational number for some nonempty proper subset of the original inverse pairs.
 Every positive rational success lies among the inverse pairs of the nonmonic factor, and its entire set of pairs succeeds, so the largest successful half-degree equals the cofactor half-degree.
 The general precision bound grows exponentially in the trace degree near middle-sized selections.
-Use the unitary divisor restrictions on the targets and Frobenius orbit lengths to seek a shorter bound on surviving rows, or a proof of equality at increasing height.
+At height three on [a sequence of growing exponents](../claims/Yin_C_G0901_v519.md#statement), logarithmically many dyadic digits still leave exponentially many genuine local factors at one centered degree, and at most one meets the exact target one.
+Which other place or real Galois signature can separate these selections before computing the full endpoint product?
 
 ### Prime divisors of the required order on the original degree progression
 
@@ -379,9 +380,18 @@ For strict records it suffices to find a fixed positive fraction of the full deg
 The [multiple-time estimate](../claims/Yin_C_G0904_v19.md#statement) bounds the gain obtained from all differences between selected times.
 For a fixed prime set its first-layer certificate on arithmetic progressions of growing length is at most \(O(1/\log s)\) for \(s\) times, including after separate counts for every cyclotomic factor.
 For [arbitrary times](../claims/Yin_C_G0904_v20.md#statement) the same first-layer certificate is \(O_S(\sqrt d/s)\); the dyadic valuations at the two finite records saturate their first-layer contributions at every time.
-On the positive Salem branch the [ordered shorter closures](../claims/Yin_C_G0904_v23.md#statement) give lower-degree algebraic units whose unique dominant root is smaller than the record.
-For each fixed positive fraction of the original delay the additional exterior conjugates in the same minimum occur in \(1<|z|\le\exp(C\log d/\sqrt d)\).
-Assess their full measure or use shared reductions between two distinct shorter minima to constrain a return at the delay difference.
+At a fixed prime the [large common factors of shorter closures](../claims/Yin_C_G0904_v25.md#count) can occur at only boundedly many delays per base closure in a linear window, after the fixed common divisor is removed.
+On the separated Salem branch the [ordered shorter closures](../claims/Yin_C_G0904_v23.md#statement) give lower-degree algebraic units whose unique dominant root is smaller than the record.
+The [one-factor completion](../claims/Yin_C_G0904_v26.md#completion) gives this conclusion for every positive Salem minimum at sufficiently large degree and fixed ceiling below the plastic number.
+For each fixed positive fraction of its delay all additional exterior conjugates in the smaller unit's minimum occur in \(1<|z|\le\exp(C\log d/\sqrt d)\).
+The [endpoint signs](../claims/Yin_C_G0904_v24.md#mesh) can give an exact descent on a separated input, while the [midpoint signs](../claims/Yin_C_G0904_v26.md#mesh) on the canonical completion must supply at least \(j-1\) further pairs to exhaust the degree.
+Can one control these signs from the circle conjugates of the actual strict record?
+
+The [known eight- and ten-degree Salem records](../claims/Yin_C_G0904_v20.md#records) illustrate the degree threshold.
+For \(A=(X+1)P\) their upper halves are \(X^4+X^3-X-2\) and \(X^5+2X^4+X^3-X^2-2X-2\).
+In each case \(P(7/6)<0<Q(7/6)\), and \(Q(1+X)\) has positive coefficients except for its constant, so \(Q(\lambda)>0\).
+For every integer \(1\le j\le n-2\), coefficientwise division of \(X^jQ-Q^*\) by \(X-1\) gives a polynomial whose least coefficient is one, with \(n=5,6\) respectively.
+Thus the selected sign gives no positive root greater than one in either of these finite ranges.
 For Lehmer's \(P=X^{10}+X^9-X^7-X^6-X^5-X^4-X^3+X+1\), reduction modulo two gives \(\bar P\mid X^{31}-1\).
 One can check this by multiplying \(\bar P\) by the sum of monomials with exponents \(0,1,2,5,7,9,10,11,12,14,16,19,20,21\) over \(\mathbb F_2\).
 The return inequality at \(a=1\) gives \(\log M(P)\ge(5/31)\log 2\) directly from this congruence.
