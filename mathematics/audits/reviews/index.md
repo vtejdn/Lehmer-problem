@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R562 v1771](Yin_R_G0562_v1771.md#finding) checks the forced exponent and limiting radial law for a small quotient, the finite returns at twice the exponent and the quartet constant.
+- [R562 v1770](Yin_R_G0562_v1770.md#finding) checks multiplicative independence across distinct four-term sections and exclusion from solvable extensions of the other splitting fields.
+- [R562 v1769](Yin_R_G0562_v1769.md#finding) checks the common return from recurring residue-degree drops with times and fields allowed to vary across the roots.
+- [R562 v1768](Yin_R_G0562_v1768.md#finding) checks the uniform signed height estimates and the finite-place contribution throughout a window of vanishing powered height.
+- [R562 v1767](Yin_R_G0562_v1767.md#finding) checks how often signed quotients can generate proper subfields of the trace field and the corresponding finite-field test.
+- [R562 v1766](Yin_R_G0562_v1766.md#finding) checks the intersection with smaller fields after solvable extensions, the sums of elements from individual root fields and the external quadratic cases.
+- [R562 v1765](Yin_R_G0562_v1765.md#finding) checks the finite norm estimate outside a logarithmic set of times, the exact denominator and the typical Salem quotient height.
+- [R562 v1764](Yin_R_G0562_v1764.md#finding) checks the square-root bound on the prime-to-characteristic parts of all three periods and the exclusions at growing complementary primes.
 - [R562 v1763](Yin_R_G0562_v1763.md#finding) checks irreducibility, all-prime returns including multiplicities, the exact first full return and the trace-quotient test.
 - [R562 v1762](Yin_R_G0562_v1762.md#finding) checks the distinguished power-image coset and the height-dependent support and volume bounds.
 - [R562 v1761](Yin_R_G0562_v1761.md#finding) checks the exact and additive label counts for solvable access to smaller records from block fields.

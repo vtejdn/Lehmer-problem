@@ -305,6 +305,8 @@ Thus the reduced polynomial is irreducible at every level and every common dilat
 At fixed prime heights, [two adjacent ramified slots](../claims/Yin_C_G0901_v545.md#degree) constrain the original factor degree to four classes modulo twice the product of the prescribed prime powers.
 The [dyadic cofactor estimate](../claims/Yin_C_G0904_v110.md#family) also excludes sections having a large full Frobenius index and growing primes outside the list.
 In the remaining range, [agreement of the primitive densities on different conductor divisors](../claims/Yin_C_G0904_v110.md#joint) tests the denominators at several coefficient primes together.
+The [square-root bound on each prime-to-characteristic part](../claims/Yin_C_G0901_v546.md#statement) applies at every height and also at ramified coefficient primes.
+The resulting [three-period exclusions](../claims/Yin_C_G0901_v546.md#families) include families with growing prime factors outside every fixed list.
 At [unbounded prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#rows), a residue calculation at 3319 instead excludes every endpoint divisor for positive displacements supported on primes congruent to one modulo seven, including all powers of 29.
 When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
 For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
@@ -540,6 +542,10 @@ A different [Salem family with coefficients from the golden-ratio field](../clai
 On its Frobenius subsequences the [first full return](../claims/Yin_C_G0904_v112.md#quadratic) is exactly \(n^2-1\) at degree \(2(n+1)\).
 For actual low Salem records, valuation of the [denominator of the trace quotient](../claims/Yin_C_G0904_v112.md#competitor) detects prime ideals at a specified period.
 A degree-proportional total log norm need not be carried by a positive degree fraction at a prime in a fixed list.
+At bounded total measure a [finite norm estimate for both signs](../claims/Yin_C_G0904_v113.md#statement) restricts the times of large returns.
+For a hypothetical sequence of strict records with total measure tending to zero, [every signed quotient in a linear window](../claims/Yin_C_G0904_v116.md#statement) has absolute height at least \(1/4-o(1)\), and [all but at most one](../claims/Yin_C_G0904_v115.md#statement) generate the full trace field.
+At an unrestricted exponent, a nontorsion quotient of vanishing height forces the [scaled conjugate radii and the exponent](../claims/Yin_C_G0904_v119.md#statement) to have prescribed limits and the proportion of roots on the circle to tend to zero.
+For a short return in finite characteristic it suffices to find [enough roots with repeated drops in the residue degrees of their quotients](../claims/Yin_C_G0904_v117.md#statement) at one prime.
 The [actual differences of the products](../claims/Yin_C_G0904_v86.md#chords) have limiting positive absolute height, even when those differences are units.
 On any strict record the [pure characteristic powers](../claims/Yin_C_G0904_v65.md#loss) bound how much of the original degree can be carried by multiplicities far above the discriminant loss.
 For a multiple of linear degree, [one small exponent class](../claims/Yin_C_G0904_v65.md#classes) controls short returns at high-multiplicity roots and is testable even when the total support grows.
