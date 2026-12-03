@@ -576,6 +576,12 @@ Imposing full real interlacing and the prescribed residue modulo thirty [determi
 In the partially interlacing case the [weighted prime-power estimate](../claims/Yin_C_G0904_v140.md#local) compares the common period with the largest individual order even when the neutral roots omitted from the chain are numerous.
 For any complex signature, [integer shifts of the exact periodic sequence](../claims/Yin_C_G0904_v141.md#period) prove the corresponding common-period bound for a prescribed original divisor.
 The [mass on prime-order components](../claims/Yin_C_G0904_v141.md#cost) illustrates the linear expense when the periods are independent, in agreement with the [cyclotomic resultant formula](../audits/literature/Lou97/Yin_U001.md#lou97-u001).
+The [actual products of pairs of residual roots](../claims/Yin_C_G0904_v142.md#products) control the nonexceptional quotient values even when the multiplicative orders greatly exceed the degree.
+A [finite difference on primitive points](../claims/Yin_C_G0904_v143.md#cube) assigns each densely occupied order to one difference of exponents from a chosen term.
+At the square-root time scale [the available primitive multiplicities](../claims/Yin_C_G0904_v144.md#capacity) imply enough density to perform that assignment across orders.
+Combining the complete prime layers with [binomial shortening of the geometric determinant](../claims/Yin_C_G0904_v144.md#multiples) gives a closed volume lower bound of order the logarithm of the degree on an explicit family.
+Changing the sign of the exterior trace in the [second prime-order construction](../claims/Yin_C_G0904_v145.md#trace) gives many fixed points by the Lefschetz formula.
+Puncturing the chosen points [realizes the sparse polynomial](../claims/Yin_C_G0904_v145.md#support) while capping recovers the dense whole polynomial of the original monodromy.
 The [actual differences of the products](../claims/Yin_C_G0904_v86.md#chords) have limiting positive absolute height, even when those differences are units.
 On any strict record the [pure characteristic powers](../claims/Yin_C_G0904_v65.md#loss) bound how much of the original degree can be carried by multiplicities far above the discriminant loss.
 For a multiple of linear degree, [one small exponent class](../claims/Yin_C_G0904_v65.md#classes) controls short returns at high-multiplicity roots and is testable even when the total support grows.

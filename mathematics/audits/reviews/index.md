@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1806](Yin_R_G0562_v1806.md#finding) checks the dense irreducible family, the sparsity of its punctured polynomial and exact capping using the available fixed points.
+- [R562 v1805](Yin_R_G0562_v1805.md#finding) checks the square-root synchronization theorem, the support bounds and the full volume argument including the orientation covers.
+- [R562 v1804](Yin_R_G0562_v1804.md#finding) checks the square-root return capacity, synchronization including repeated roots and support obstructions, and identifies the orientation scope of the cited determinant.
+- [R562 v1803](Yin_R_G0562_v1803.md#finding) checks the actual product and quotient sets, the orbit exclusions and the irreducible Salem example with very large residual orders.
+- [R562 v1802](Yin_R_G0562_v1802.md#finding) checks the two exclusions at height three, the complete local degree lists and their pairwise and triple intersections.
+- [R562 v1801](Yin_R_G0562_v1801.md#finding) checks the primitive density test, the finite differences, and the common-time assembly including original multiplicities.
 - [R562 v1800](Yin_R_G0562_v1800.md#finding) checks the common-period bound at any signature, the original return, the prime-order estimates and the effect of unrestricted multipliers.
 - [R562 v1799](Yin_R_G0562_v1799.md#finding) checks the integral totally real domain, the record argument below two, the signed-unit counts and the full Salem family.
 - [R562 v1798](Yin_R_G0562_v1798.md#finding) checks the repaired prime-order graph and the full common omitted degree theorem, including the individual numerical witnesses.
