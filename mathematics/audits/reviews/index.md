@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1733](Yin_R_G0562_v1733.md#finding) examines the exact integral cancellation of the trace discriminant and the trace-quartet square at all primes.
+- [R562 v1732](Yin_R_G0562_v1732.md#finding) examines the fourth exterior fixed space and mod-prime Betti jump as tests of linear-time return with multiplicities.
+- [R562 v1731](Yin_R_G0562_v1731.md#finding) examines the fourth integral homology of the base toral mapping torus and the fixed-polynomial cyclic-cover growth.
+- [R562 v1730](Yin_R_G0562_v1730.md#finding) examines the joint dyadic trace-unit and norm exclusions at a relative density-one set of prime heights.
+- [R562 v1729](Yin_R_G0562_v1729.md#finding) examines the actual degrees and heights of product differences and the full binary return on a growing Salem family.
+- [R562 v1728](Yin_R_G0562_v1728.md#finding) examines the sufficient short-chord condition for a smaller integral expansive index and the two Lehmer realizations.
 - [R562 v1727](Yin_R_G0562_v1727.md#finding) examines the all-signature denominator and the reduction to norms from four distinct conjugates.
 - [R562 v1726](Yin_R_G0562_v1726.md#finding) examines the bad-prime loss and the cubic-scale reduction to one Salem product discriminant.
 - [R562 v1725](Yin_R_G0562_v1725.md#finding) examines the characteristic-zero energy of the conjugate logarithms and the summed Smith bound at every signature.

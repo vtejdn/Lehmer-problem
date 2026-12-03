@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Hat02](Hat02/readme.md) | [Homology of the mapping torus and its coefficient conventions](Hat02/Yin_U001.md#hat02-u001) |
+| [Le14](Le14/readme.md) | [Integral torsion growth in rank-one cyclic covers](Le14/Yin_U001.md#le14-u001) |
 | [Wil74](Wil74/readme.md) | [Prime product at a fixed modulus](Wil74/Yin_U001.md#prime-product) |
 | [FHV93](FHV93/readme.md) | Author edition and the field of totally real algebraic numbers. |
 | [ABR01](ABR01/readme.md) | Source and edition notes |
