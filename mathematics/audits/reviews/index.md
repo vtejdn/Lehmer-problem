@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1792](Yin_R_G0562_v1792.md#finding) checks the eight-term Frobenius lift, the resonant and independent phase limits, and the exact moment bounds over every finite field.
+- [R562 v1791](Yin_R_G0562_v1791.md#finding) checks the single-observation thresholds at two and five, the joint norm with three prime contributions, and the two integral evaluations.
+- [R562 v1790](Yin_R_G0562_v1790.md#finding) checks the relative Frobenius index on coprime parts of all three periods, the simultaneous approximations and the irreducible families at all dilations.
+- [R562 v1789](Yin_R_G0562_v1789.md#finding) checks the interlacer bounds in each square class and the family with many lower-degree Salem competitors in one class.
+- [R562 v1788](Yin_R_G0562_v1788.md#finding) checks the discriminant inequality for projective disks at several primes, the height thresholds and recovery of a rational quadratic.
+- [R562 v1787](Yin_R_G0562_v1787.md#finding) checks the real-rooted auxiliary cost, the one-level projective tests and the optimal golden cost in the specified auxiliary class.
 - [R562 v1786](Yin_R_G0562_v1786.md#finding) checks the Salem parameter estimates on individual factors, irreducibility and descent ranges, and the global exceptional signed pair on strict records.
 - [R562 v1785](Yin_R_G0562_v1785.md#finding) checks the simultaneous content and denominator bounds, the orthogonal-direction descent and the dimension of a symmetric realization.
 - [R562 v1784](Yin_R_G0562_v1784.md#finding) checks the exact first observation and return times on the irreducible Salem family, including the two affine lines and the quartic character estimate.

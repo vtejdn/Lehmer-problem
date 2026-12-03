@@ -564,6 +564,12 @@ On the [golden-ratio Salem family](../claims/Yin_C_G0904_v129.md#statement), the
 An [interlacing fiber at a torsion parameter](../claims/Yin_C_G0904_v130.md#factors) has exact trace degree, so the multiplicity calculation gives a linear return whenever the squared parameter has prime-power order.
 For a Salem parameter the [relative trace difference](../claims/Yin_C_G0904_v131.md#places) is integral and its norm couples the circle embeddings to the two real embeddings on each original factor.
 For positive trace pairings, the [uniform cofactor content bound](../claims/Yin_C_G0904_v128.md#arithmetic) gives a finite test on every rational direction, and sufficiently many mutually orthogonal successful directions produce a smaller positive measure.
+A [square class of units of the trace order](../claims/Yin_C_G0904_v132.md#classes) supplies that orthogonality for integral interlacers with unit resultant.
+For one observation of the signed quotient, [projective disks of sufficient depth](../claims/Yin_C_G0904_v133.md#energy) bound the degree in characteristic zero even when the residue labels vary across primes.
+At the first residue level, the [real-rooted lift](../claims/Yin_C_G0904_v134.md#cost) evaluates its archimedean cost by two applications of Jensen’s formula.
+A [lift in the original variables](../claims/Yin_C_G0904_v135.md#lifts) has smaller cost at two and five and retains the original gcd multiplicities.
+At five its cost is the [conductor-fifteen elliptic value](../audits/literature/RZ14/Yin_U001.md#rz14-u001), while the positive-gap threshold of one sixth already follows from the [real integral](../claims/Yin_C_G0904_v135.md#five).
+For a varying field size \(q\), the [four phases with exponents \(1,n,q,nq\)](../claims/Yin_C_G0904_v136.md#norm) carry the same modular degree into a single integer norm under the stronger window \(nq\le Cd\).
 The [actual differences of the products](../claims/Yin_C_G0904_v86.md#chords) have limiting positive absolute height, even when those differences are units.
 On any strict record the [pure characteristic powers](../claims/Yin_C_G0904_v65.md#loss) bound how much of the original degree can be carried by multiplicities far above the discriminant loss.
 For a multiple of linear degree, [one small exponent class](../claims/Yin_C_G0904_v65.md#classes) controls short returns at high-multiplicity roots and is testable even when the total support grows.

@@ -291,6 +291,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [RT87](RT87/readme.md) | Source and edition notes |
 | [RW01](RW01/readme.md) | [Yin_U001](RW01/Yin_U001.md) |
 | [RY26](RY26/readme.md) | [Yin_U001](RY26/Yin_U001.md) |
+| [RZ14](RZ14/readme.md) | [Five-term logarithmic Mahler measure and the conductor-15 elliptic value](RZ14/Yin_U001.md#rz14-u001) |
 | [Reu96](Reu96/readme.md) | [Yin_U001](Reu96/Yin_U001.md), [Yin_U002](Reu96/Yin_U002.md), [Yin_U003](Reu96/Yin_U003.md), [Yin_U004](Reu96/Yin_U004.md), [Yin_U005](Reu96/Yin_U005.md), [Yin_U006](Reu96/Yin_U006.md) |
 | [Rib12](Rib12/readme.md) | [Yin_U001](Rib12/Yin_U001.md) |
 | [Rum13](Rum13/readme.md) | [Yin_U001](Rum13/Yin_U001.md) |
