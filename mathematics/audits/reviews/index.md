@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R562 v1688](Yin_R_G0562_v1688.md#finding) examines the exclusion at five for a height-three endpoint, the fifth and tenth trace units and the degree certificate on the mixed row with exponent 115.
+- [R562 v1687](Yin_R_G0562_v1687.md#finding) examines every local Smith layer of a powered order, the simultaneous discriminant bound and examples attaining the index estimate.
+- [R562 v1686](Yin_R_G0562_v1686.md#finding) examines the classification and simultaneous realization of bounded-measure integral single-power averages on the Salem branch.
+- [R562 v1685](Yin_R_G0562_v1685.md#finding) examines the multi-prime order coverage estimates and the irreducible examples with diffuse orders and small linear-time returns.
 - [R562 v1684](Yin_R_G0562_v1684.md#finding) examines concentration at primitive orders, simultaneous power substitutions, binomial presentations and the minimum binary support of the degree-ten record.
 - [R562 v1683](Yin_R_G0562_v1683.md#finding) examines multiplicities on cyclic subgroups and the original return bound after unrestricted boundary cancellation.
 - [R562 v1682](Yin_R_G0562_v1682.md#finding) examines the integral lattice of powered trace conjugates and the range of exponents on large strict records.
