@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R562 v1786](Yin_R_G0562_v1786.md#finding) checks the Salem parameter estimates on individual factors, irreducibility and descent ranges, and the global exceptional signed pair on strict records.
+- [R562 v1785](Yin_R_G0562_v1785.md#finding) checks the simultaneous content and denominator bounds, the orthogonal-direction descent and the dimension of a symmetric realization.
+- [R562 v1784](Yin_R_G0562_v1784.md#finding) checks the exact first observation and return times on the irreducible Salem family, including the two affine lines and the quartic character estimate.
+- [R562 v1783](Yin_R_G0562_v1783.md#finding) checks the weighted congruence-class bound across three periods, the Frobenius kernel condition and the irreducible families at every dilation.
+- [R562 v1782](Yin_R_G0562_v1782.md#finding) checks the CM factor count, all four trace pencils, the unrestricted-time torsion return and the exact moving-prime full-return example.
 - [R562 v1781](Yin_R_G0562_v1781.md#finding) checks the common-time binary estimate across both tori, its small-index consequence and the conditional Mahler bound.
 - [R562 v1780](Yin_R_G0562_v1780.md#finding) checks the binary subfield criterion, the sharp variable-time examples and the stronger common-time bound on the specified split layers.
 - [R562 v1779](Yin_R_G0562_v1779.md#finding) checks the first-level Hankel rank counts, the prime-power precision bound and the examples requiring higher powers.
