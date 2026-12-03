@@ -67,6 +67,7 @@ This [excludes unit factors at all dilations](../claims/Yin_C_G0901_v549.md#fami
 The [exact comparison of omitted degrees](../claims/Yin_C_G0901_v550.md#degree) forces one integer in the intersection of the allowed residual degree sets across coefficient primes.
 At height 29 the [finite example](../claims/Yin_C_G0901_v550.md#example) passes all three local tests separately and fails their intersection.
 At height three and exponent 358100, [every pair of complete degree lists](../claims/Yin_C_G0901_v551.md#statement) intersects even with the independent degree divisibility, while all three lists have no common degree.
+The [pole congruence for an individual residue selection](../claims/Yin_C_G0901_v552.md#statement) now excludes whole coset patterns at centered degrees before the three lists are intersected.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
 The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
 The [unitary endpoint divisor](../claims/Yin_C_G0901_v525.md#unitary) also excludes norms with arbitrarily prescribed inert prime powers of even valuation at each fixed prime height congruent to three modulo four.
@@ -197,7 +198,11 @@ If a positive proportion of the primitive points of each selected order satisfie
 In particular, a [positive degree returning individually by a square-root time](../claims/Yin_C_G0904_v144.md#capacity) suffices in the presence of a bounded-term modular multiple of linear span.
 The [prime-order Salem family](../claims/Yin_C_G0904_v144.md#multiples) imposes a growing lower bound on the support of every admissible open multiple and a logarithmic lower bound on closed realization volume.
 On a [different family of dense irreducible inputs](../claims/Yin_C_G0904_v145.md#statement), the closed monodromy has enough actual fixed points to produce a punctured polynomial with subpower support when the prime orders grow sufficiently fast.
-The volume cost of this construction remains open.
+The [marked prime-arm construction](../claims/Yin_C_G0883_v19.md#diagram) realizes these polynomials at a cost linear in the number of arms.
+For clustered orders the [prescribed pair has minimum volume of order \(k^{1/3}\)](../claims/Yin_C_G0883_v20.md#statement) at support \(k\), while the largest common return fraction at two, three or five tends to zero.
+The missing application to records is to derive a short realization from the trace coefficients or an endpoint equality in a [bounded integral interlacing direction](../claims/Yin_C_G0904_v147.md#statement).
+For a product of two multitwists a [symmetric integral trace matrix](../claims/Yin_C_G0883_v21.md#matrix) gives the strong Lehmer bound whenever each component of the algebraic intersection graph has one side with common twist sign.
+To realize a smaller complete record with two multitwists, at least one component must mix signs on both sides.
 The [eight-term Frobenius lift](../claims/Yin_C_G0904_v136.md#statement) covers fields of growing size \(q\) when \(nq\le Cd\), at a higher sufficient coverage threshold than the fixed-field estimates at two and five.
 If an observation is known to higher precision, the [projective discriminant bound](../claims/Yin_C_G0904_v133.md#quadratic) can instead determine the rational quadratic from two disks at two under the stated height and residue conditions.
 For [nonreal torsion parameters](../claims/Yin_C_G0904_v130.md#statement), the exponent is bounded by the original degree divided by the parameter degree up to an absolute factor, and prime-power order of the squared parameter yields a positive-fraction return without a restriction on the exponent.
@@ -3693,7 +3698,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | On strict records measure the original degrees returning before the square root of the degree, and test whether a sparse modular multiple of linear span can coexist with those returns. When the orders are large, use the actual products of the residual conjugates to convert one quotient observation to a genuine return. For the three-period sieve at height three, seek an unbounded family where all pairwise degree lists intersect but the three lists have empty intersection. For the dense negative Salem family, seek a volume upper bound for the punctured realization in terms of its number of terms. |
+| priority | On strict records seek a common linear-time return or an integral endpoint direction of bounded mass and time from the trace coefficients. In the three-period sieve intersect remaining residue selections across slots after imposing the pole congruence. For two-multitwist realizations of smaller whole Salem records, examine the components that mix twist signs on both sides. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

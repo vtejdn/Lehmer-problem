@@ -294,6 +294,8 @@ At \(q=59\) the [single-order degree test](../claims/Yin_C_G0901_v537.md#fixed) 
 The [joint primitive-order estimate](../claims/Yin_C_G0901_v538.md#orbit) excludes all exponents on another set of nine large primes together with the height prime, including after every dilation.
 For almost all ordinary odd \(n=v-2q-1\), [unitary divisors in all reduced classes](../claims/Yin_C_G0901_v539.md#statement) survive simultaneous tests of polylogarithmic combined modulus near any given eligible divisor.
 The [irreducible three-norm model](../claims/Yin_C_G0901_v540.md#signature) also realizes prescribed units in a fixed list of cyclotomic trace orders and has exactly two negative exterior roots in addition to the required positive one.
+For the actual four-term section, [lifting the roots selected at the height prime](../claims/Yin_C_G0901_v552.md#pole) uses the pole norm to bound the first differing power sum.
+At height three it [excludes centered selections of fifth-power cosets](../claims/Yin_C_G0901_v552.md#schedules) on an unbounded sequence of exponents.
 For the actual section, a [count with the correct exterior roots](../claims/Yin_C_G0901_v541.md#statement) permits very few real selections at a prescribed vector of three evaluations, although an exponentially large starting set can leave many survivors.
 For a relative density-one set of prime heights congruent to one modulo four, [the forced dyadic trace unit](../claims/Yin_C_G0901_v542.md#squares) gives irreducibility at every dilation for all the prescribed odd norm displacements.
 At height 977 the [local trace-degree test](../claims/Yin_C_G0901_v543.md#statement) includes odd displacements obtained by multiplying such a norm by arbitrary powers of 5 and 23.
@@ -565,6 +567,8 @@ An [interlacing fiber at a torsion parameter](../claims/Yin_C_G0904_v130.md#fact
 For a Salem parameter the [relative trace difference](../claims/Yin_C_G0904_v131.md#places) is integral and its norm couples the circle embeddings to the two real embeddings on each original factor.
 For positive trace pairings, the [uniform cofactor content bound](../claims/Yin_C_G0904_v128.md#arithmetic) gives a finite test on every rational direction, and sufficiently many mutually orthogonal successful directions produce a smaller positive measure.
 A [square class of units of the trace order](../claims/Yin_C_G0904_v132.md#classes) supplies that orthogonality for integral interlacers with unit resultant.
+For one interlacer an [integer variance at the upper endpoint](../claims/Yin_C_G0904_v147.md#variance) restricts its weighted Chebyshev moments to three values while \(h\log\lambda\le\operatorname{arcosh}(9/8)\).
+Finding integral directions of bounded mass that attain the endpoint at bounded times would give a uniform Salem gap in that class.
 For one observation of the signed quotient, [projective disks of sufficient depth](../claims/Yin_C_G0904_v133.md#energy) bound the degree in characteristic zero even when the residue labels vary across primes.
 At the first residue level, the [real-rooted lift](../claims/Yin_C_G0904_v134.md#cost) evaluates its archimedean cost by two applications of Jensen’s formula.
 A [lift in the original variables](../claims/Yin_C_G0904_v135.md#lifts) has smaller cost at two and five and retains the original gcd multiplicities.
@@ -591,11 +595,11 @@ For \(r=2\) with prime orders \(a<b\), the same formula gives the eight distinct
 Containment in two residue classes modulo \(s>2\) would force translation by both \(a\) and \(b\) to preserve the pair \(\{0,1\}\) modulo \(s\), which would imply \(s\mid\gcd(a,b)=1\).
 Thus even with two punctures the known support conditions for those volume bounds fail on this family.
 
-One possible realization of the [prime-order trace polynomial](../claims/Yin_C_G0904_v145.md#trace) starts from a weighted bipartite tree.
-In its incidence matrix \(N\) between the two vertex colors, take one central row of degree \(r\), and for each \(\ell_i\) attach a path with \((\ell_i-1)/2\) row vertices, successive rows sharing one column.
-Each nonterminal arm row has degree two, and each terminal row has two additional leaf columns and degree three.
-For the diagonal matrix \(D\) with central entry thirty and all other entries one, \(2I-DNN^{\mathsf T}\) has central entry \(2-30r\), central-to-arm off-diagonal products thirty and diagonal entries \(0,\ldots,0,-1\) along each arm.
-This candidate still needs a topological realization with the specified capped polynomial and a volume bound uniform in the arm lengths.
+The [weighted bipartite tree](../claims/Yin_C_G0883_v19.md#tree) realizes the full trace determinant on a surface made from positive Hopf annuli.
+A [marked surgery link](../claims/Yin_C_G0883_v19.md#diagram) separates each variable-length arm from the central twist and gives volume \(O(r)\).
+The [open volume infimum with both polynomials prescribed](../claims/Yin_C_G0883_v20.md#statement) is of order \(r\) because the cofactor forces \(r+1\) cusps.
+For clustered prime progressions the [exact support formula](../claims/Yin_C_G0904_v146.md#clusters) is cubic in \(r\), and the maximal linear-time return fraction on the original polynomial at each of two, three and five is of order \(1/r\).
+It remains to deduce an economical realization or a common return from strict record minimality.
 A different attempt starts from a homological direct sum of a two-dimensional identity block and the prime-order rotations, then applies a single Dehn twist.
 The rank-one change leaves a nonzero fixed vector from that identity block, whereas the required \(P\) has \(P(1)>0\).
 
@@ -816,6 +820,8 @@ Over any fixed coefficient alphabet, only \(\exp(o(d))\) reciprocal polynomials 
 A [sequence using intersecting twists](../claims/Yin_C_G0883_v14.md#statement) has full closed support, sublinear open support, linear open volume in that support, and negligible linear-time returns at every prime of a prescribed finite set.
 Its measure exceeds two.
 Finding a comparably short twist word for a dense strict record requires exploiting the record coefficients.
+In two multitwists, [one common sign on one side of each intersection component](../claims/Yin_C_G0883_v21.md#statement) already forces the whole homological measure to be one or at least Lehmer's number.
+The incidence matrix for a smaller whole record must therefore couple positive and negative exponents on both sides of the same component, even when cyclotomic factors are allowed.
 For the short-one candidate sections a [Hasse derivative](../claims/Yin_C_G0883_v17.md#hasse) removes all common cyclotomic multiplicities on the same primitive dyadic order.
 [Compression on the coset of a missing primitive root](../claims/Yin_C_G0883_v18.md#power) shows that any admissible multiple has at least order \(\log d/\log(2N/d)\) odd coefficients, where \(N\) is the assigned dyadic period.
 This still leaves open the construction of admissible multiples with \(o(d)\) terms.

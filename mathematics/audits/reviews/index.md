@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R562 v1812](Yin_R_G0562_v1812.md#finding) checks the strong whole-polynomial gap for two multitwists with a common sign on one side of each component.
+- [R562 v1811](Yin_R_G0562_v1811.md#finding) checks the prescribed-pair volume infimum and the sharp return fraction on prime progressions.
+- [R562 v1810](Yin_R_G0562_v1810.md#finding) checks endpoint equality and the integral variance of individual and mixed Salem interlacer directions.
+- [R562 v1809](Yin_R_G0562_v1809.md#finding) checks the weighted tree, its marked surgery link, capped monodromy and uniform volume bound.
+- [R562 v1808](Yin_R_G0562_v1808.md#finding) checks the pole congruence on power sums and the centered residue factors it excludes.
+- [R562 v1807](Yin_R_G0562_v1807.md#finding) checks the exact prime-arm support, the sharp clustered term count and the linear-window return bound.
+
 - [R562 v1806](Yin_R_G0562_v1806.md#finding) checks the dense irreducible family, the sparsity of its punctured polynomial and exact capping using the available fixed points.
 - [R562 v1805](Yin_R_G0562_v1805.md#finding) checks the square-root synchronization theorem, the support bounds and the full volume argument including the orientation covers.
 - [R562 v1804](Yin_R_G0562_v1804.md#finding) checks the square-root return capacity, synchronization including repeated roots and support obstructions, and identifies the orientation scope of the cited determinant.
