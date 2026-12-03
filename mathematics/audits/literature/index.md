@@ -375,3 +375,5 @@ The source notes and units own their editions, inspected passages and actual ins
 | [EFG17](EFG17/readme.md) | [Common invariant sizes of four independent permutations](EFG17/Yin_U001.md#efg17-u001) |
 | [Sut23](Sut23/readme.md) | [The elliptic group law and the degree of Frobenius minus identity](Sut23/Yin_U001.md#sut23-u001) |
 | [CD26](CD26/readme.md) | [Freeness and bounded division over a saturation field](CD26/Yin_U001.md#cd26-u001) |
+| [GT12](GT12/readme.md) | [Irrational rotations at prime times](GT12/Yin_U001.md#gt12-u001) |
+| [Iwa74](Iwa74/readme.md) | [Primes represented by a binary quadratic polynomial](Iwa74/Yin_U001.md#iwa74-u001) |

@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R562 v1634](Yin_R_G0562_v1634.md#finding) examines integral interpolation, its exact binary image and both coefficient conditions on the same inverse-pair selection.
+- [R562 v1633](Yin_R_G0562_v1633.md#finding) examines the multiple-time resultant bound and the limit of the arithmetic-progression certificate.
+- [R562 v1632](Yin_R_G0562_v1632.md#finding) examines the binary parity obstruction, represented primes and simultaneous irreducibility under all power substitutions.
+- [R562 v1631](Yin_R_G0562_v1631.md#finding) examines continuous models for the three complementary norms, all integral logarithmic tests and the choice of prime displacements.
 - [R562 v1630](Yin_R_G0562_v1630.md#finding) examines the finite sets of congruences, the uniformity over height-dependent exponent lists and both prime-count limits.
 - [R562 v1629](Yin_R_G0562_v1629.md#finding) examines the complementary factor degree, the two types of residual inverse pairs and their Frobenius degrees.
 - [R562 v1628](Yin_R_G0562_v1628.md#finding) examines cyclotomic unit residues, the exclusions on prime pairs and the density limits at fixed exponent.

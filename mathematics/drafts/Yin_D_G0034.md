@@ -249,13 +249,19 @@ At two the endpoint-deleted polynomial is \((X^{87}-1)/(X-1)\).
 The roots have orders \(3,29,87\), whose binary residue degrees are \(2,28,28\), giving irreducible degrees \(2,28,28,28\).
 No subset has total degree twelve.
 This finite exclusion tests the arithmetic and residue-degree constraints together.
-An unbounded range would require showing that the same incompatibility persists, or excluding the integer points left by all the degree tests.
+The [exact integral lifting test](../claims/Yin_C_G0901_v516.md#lift) also gives two binary coefficient constraints on one selection of inverse pairs.
+For example, at \(q=5,\ v=630\), the prime \(631=v+1\) has \(\operatorname{ord}_{631}(2)=45\), since the residues of \(2^9,2^{15},2^{45}\) are \(512,587,1\).
+There are seven inverse-pair orbits of size \(45\) on the \(315\) inverse pairs.
+Selecting five would give \(e=225\), which meets the degree interval by \(11\cdot5^{629}<11^{450}\) and \(121^{225}<4^{225}\cdot11\cdot5^{630}\), and meets the degree congruence since \(10\mid630-2e\).
+Every selected orbit splits into two reciprocal factors.
+Their self-reciprocal factor count is zero, whereas the coefficient of \(X^{e-1}\) must equal \(3\bmod2\).
+This excludes the full endpoint for this row at every degree.
 
 On the remaining rows one can combine the three values with [auxiliary-polynomial inequalities on conjugates](../ledger/Yin_L_G0454_v1.md#source-editions-and-inspection).
 For the conjugates \(x_i>1/4\) of \(\theta\) from the criterion, their products of \(x_i,4x_i-1,M+x_i\) are respectively \(q,c,cq^v\).
 A polynomial \(U\in\mathbb Z[X]\) with \(U(\theta)\ne0\) contributes the lower bound \(\sum_i\log|U(x_i)|\ge0\) by its integer norm.
-A finite-degree obstruction would need a verified inequality on the entire half-line that contradicts these three specified products for every remaining degree in the proposed range.
-Weak convergence of a sequence of conjugate distributions supplies no such finite-degree inequality on its own.
+The [continuous measure construction](../claims/Yin_C_G0901_v514.md#statement) satisfies these three logarithmic identities and every integral logarithmic test at the same degree parameter on infinitely many prime displacements.
+On those rows investigate finite sets of distinct conjugates, their actual discriminant, and whether the same integer polynomial can couple the binary orbit conditions to real-rootedness.
 
 ### Prime divisors of the required order on the original degree progression
 
@@ -366,6 +372,9 @@ A remaining question is whether arithmetic information about the individual neut
 The [periodic median](../claims/Yin_C_G0904_v1.md#finite-time-dynamics) at times of order \(d(\log(2d))^4\) and the [Gaussian estimate at one time](../claims/Yin_C_G0904_v1.md#deterministic) of order \(d^2(\log(2d))^4\) approximate total logarithmic measure as \(d\to\infty\).
 The [modular criterion](../claims/Yin_C_G0904_v2.md#statement) gives such a constant on a class detected from the polynomial.
 For strict records it suffices to find a fixed positive fraction of the full degree in a [cyclic mod-\(p\) homology return](../claims/Yin_C_G0904_v2.md#return-ranks) at an order \(O(d)\).
+The [multiple-time estimate](../claims/Yin_C_G0904_v19.md#statement) bounds the gain obtained from all differences between selected times.
+For a fixed prime set its first-layer certificate on arithmetic progressions of growing length is at most \(O(1/\log s)\) for \(s\) times, including after separate counts for every cyclotomic factor.
+Use record extremality to seek a single large return, a higher valuation at a specified difference, or a shorter competing polynomial.
 For Lehmer's \(P=X^{10}+X^9-X^7-X^6-X^5-X^4-X^3+X+1\), reduction modulo two gives \(\bar P\mid X^{31}-1\).
 One can check this by multiplying \(\bar P\) by the sum of monomials with exponents \(0,1,2,5,7,9,10,11,12,14,16,19,20,21\) over \(\mathbb F_2\).
 The return inequality at \(a=1\) gives \(\log M(P)\ge(5/31)\log 2\) directly from this congruence.
