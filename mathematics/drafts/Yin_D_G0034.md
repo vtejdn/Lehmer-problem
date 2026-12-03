@@ -261,7 +261,11 @@ On the remaining rows one can combine the three values with [auxiliary-polynomia
 For the conjugates \(x_i>1/4\) of \(\theta\) from the criterion, their products of \(x_i,4x_i-1,M+x_i\) are respectively \(q,c,cq^v\).
 A polynomial \(U\in\mathbb Z[X]\) with \(U(\theta)\ne0\) contributes the lower bound \(\sum_i\log|U(x_i)|\ge0\) by its integer norm.
 The [continuous measure construction](../claims/Yin_C_G0901_v514.md#statement) satisfies these three logarithmic identities and every integral logarithmic test at the same degree parameter on infinitely many prime displacements.
-On those rows investigate finite sets of distinct conjugates, their actual discriminant, and whether the same integer polynomial can couple the binary orbit conditions to real-rootedness.
+The [modulo-four test](../claims/Yin_C_G0901_v517.md#statement) separates local selections even at the same admissible degree and leaves exponentially many choices on the mixed rows studied there.
+A unit occurs precisely when the [normalized endpoint product](../claims/Yin_C_G0901_v518.md#statement) is a positive rational number for some nonempty proper subset of the original inverse pairs.
+Every positive rational success lies among the inverse pairs of the nonmonic factor, and its entire set of pairs succeeds, so the largest successful half-degree equals the cofactor half-degree.
+The general precision bound grows exponentially in the trace degree near middle-sized selections.
+Use the unitary divisor restrictions on the targets and Frobenius orbit lengths to seek a shorter bound on surviving rows, or a proof of equality at increasing height.
 
 ### Prime divisors of the required order on the original degree progression
 
@@ -374,7 +378,10 @@ The [modular criterion](../claims/Yin_C_G0904_v2.md#statement) gives such a cons
 For strict records it suffices to find a fixed positive fraction of the full degree in a [cyclic mod-\(p\) homology return](../claims/Yin_C_G0904_v2.md#return-ranks) at an order \(O(d)\).
 The [multiple-time estimate](../claims/Yin_C_G0904_v19.md#statement) bounds the gain obtained from all differences between selected times.
 For a fixed prime set its first-layer certificate on arithmetic progressions of growing length is at most \(O(1/\log s)\) for \(s\) times, including after separate counts for every cyclotomic factor.
-Use record extremality to seek a single large return, a higher valuation at a specified difference, or a shorter competing polynomial.
+For [arbitrary times](../claims/Yin_C_G0904_v20.md#statement) the same first-layer certificate is \(O_S(\sqrt d/s)\); the dyadic valuations at the two finite records saturate their first-layer contributions at every time.
+On the positive Salem branch the [ordered shorter closures](../claims/Yin_C_G0904_v23.md#statement) give lower-degree algebraic units whose unique dominant root is smaller than the record.
+For each fixed positive fraction of the original delay the additional exterior conjugates in the same minimum occur in \(1<|z|\le\exp(C\log d/\sqrt d)\).
+Assess their full measure or use shared reductions between two distinct shorter minima to constrain a return at the delay difference.
 For Lehmer's \(P=X^{10}+X^9-X^7-X^6-X^5-X^4-X^3+X+1\), reduction modulo two gives \(\bar P\mid X^{31}-1\).
 One can check this by multiplying \(\bar P\) by the sum of monomials with exponents \(0,1,2,5,7,9,10,11,12,14,16,19,20,21\) over \(\mathbb F_2\).
 The return inequality at \(a=1\) gives \(\log M(P)\ge(5/31)\log 2\) directly from this congruence.

@@ -16,9 +16,14 @@ author: Yin
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 On the four-term branch the [integer interpolation and binary orbit test](../claims/Yin_C_G0901_v516.md#statement) and the [irreducible sections at every odd prime height](../claims/Yin_C_G0901_v515.md#statement) give discrete restrictions.
 The [continuous models](../claims/Yin_C_G0901_v514.md#statement) pass all integral logarithmic tests and the three exact log norms together.
-Test the finite discriminant or the shared coefficients of the actual complement on the remaining orbit selections.
+The [modulo-four lift](../claims/Yin_C_G0901_v517.md#statement) separates equal-degree selections, with exponentially many examples on either side of the test.
+On the remaining selections estimate the depth at which their [single endpoint product](../claims/Yin_C_G0901_v518.md#finite) separates from every positive divisor target, or establish equality for an original row at increasing height.
 For strict records repeated first-layer returns on a [long arithmetic progression](../claims/Yin_C_G0904_v19.md#statement) have bounded certificate size tending to zero at fixed primes.
-Seek a record-specific implication forcing a single large return in linear time, greater local depth, or a lower-degree competitor.
+For arbitrary observation times the [bound on pairs in one residue class](../claims/Yin_C_G0904_v20.md#statement) also rules out a uniform first-layer certificate when the number of times grows faster than the square root of the degree.
+Seek a record-specific gain at one time or from higher local valuations.
+On the separated Salem branch, the [real-exterior test](../claims/Yin_C_G0904_v21.md#real-exterior) supplies a gap for an entire class.
+The [end-block localization](../claims/Yin_C_G0904_v22.md#statement) and [ordered shorter closures](../claims/Yin_C_G0904_v23.md#statement) put a lower-degree Perron unit below the record for every sufficiently long shorter delay.
+Determine whether its own irreducible factor can keep additional exterior conjugates in the shrinking annulus at every delay, as strict minimality requires.
 Two further questions concern the original norm and a possible counterexample.
 At the prescribed exponent, how much norm is carried by additional primes above the same rational prime after one cyclic prime power is retained?
 Can the rational moments of the original four-term polynomial recover an algebraic unit at a sequence of increasing coefficient heights?
@@ -3482,7 +3487,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Couple the exact three-value lattice and its binary orbit restrictions to real-rootedness on surviving rows. Use strict record extremality to force an original short return, extra local depth, or a lower-degree competitor. Continue the original-norm and square-displacement investigations. |
+| priority | Control the additional exterior conjugates of the lower-degree Perron units from shorter Salem closures. Test dyadic endpoint products on the remaining inverse-pair selections. Continue the strict-record local-depth, original-norm and square-displacement investigations. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

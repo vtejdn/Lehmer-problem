@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1640](Yin_R_G0562_v1640.md#shorter-salem-closures) examines both dominant roots at every sufficiently long shorter delay and the exterior conjugates forced by strict minimality.
+- [R562 v1639](Yin_R_G0562_v1639.md#separated-end-block-root) examines the house of a separated end block, the Salem root localization and the exterior-root count in each irreducible factor.
+- [R562 v1638](Yin_R_G0562_v1638.md#finding) examines the positive rational endpoint product, its sign under conjugacy and sufficient finite precision at two.
+- [R562 v1637](Yin_R_G0562_v1637.md#finding) examines the integral image modulo four, the local lift, the matched orbit selections and all coefficient-prime degrees in the numerical example.
+- [R562 v1636](Yin_R_G0562_v1636.md#finding) examines the all-degree bound for real exterior block roots and the full Mahler measure of a shorter signed competitor.
+- [R562 v1635](Yin_R_G0562_v1635.md#finding) examines the sharp pair count for arbitrary times, local valuation contributions and the two exact dyadic record computations.
 - [R562 v1634](Yin_R_G0562_v1634.md#finding) examines integral interpolation, its exact binary image and both coefficient conditions on the same inverse-pair selection.
 - [R562 v1633](Yin_R_G0562_v1633.md#finding) examines the multiple-time resultant bound and the limit of the arithmetic-progression certificate.
 - [R562 v1632](Yin_R_G0562_v1632.md#finding) examines the binary parity obstruction, represented primes and simultaneous irreducibility under all power substitutions.
