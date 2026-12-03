@@ -279,6 +279,9 @@ On the entire height-three mixed tower, the [third-root value of the same ration
 A proper endpoint must have \(-B(2)\equiv2\bmod3\), and at every even exponent \(v>7\) its [valuation at five is zero](../claims/Yin_C_G0901_v531.md#five).
 Writing \(n=v-7\), this proves irreducibility for all dilations when every prime \(p\equiv2\bmod3\) other than five has even valuation in \(n\), including all \(n=5^a13^b\).
 Even when a proper endpoint survives both tests, the [degree restriction at the ternary conductor](../claims/Yin_C_G0901_v531.md#prime) excludes every dilation on the mixed row \(k=115\).
+The [eighth-root evaluation](../claims/Yin_C_G0901_v532.md#eighth) gives \(h\equiv23\bmod24\) and \(1260\mid D\) for \(v\equiv6\bmod8\) at height three.
+This excludes all dilations throughout \(n=11^{2i+1}29^{2j+1}\).
+At an [unbounded progression of prime heights](../claims/Yin_C_G0901_v532.md#seventh) the same seventh-root scalar test excludes every dilation on \(n=11^{3j+1}\).
 At [unbounded prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#rows), a residue calculation at 3319 instead excludes every endpoint divisor for positive displacements supported on primes congruent to one modulo seven, including all powers of 29.
 When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
 For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
@@ -435,6 +438,11 @@ At all \(j\le d\), the [integral lattice of rational combinations of powered tra
 For large Salem sources and fixed source and target measure ceilings, the [single-power signed rational combinations](../claims/Yin_C_G0904_v56.md#statement) with coefficient absolute sum at most one, apart from the signed vertices, give exactly the eligible algebraic integers in the largest Galois subfield of the trace field.
 One exponent \(j\log\alpha=\log d+O(1)\) realizes every eligible element.
 Does that subfield contain a trace whose lift has positive logarithmic measure below the record?
+For several powers the [weighted exponent bound](../claims/Yin_C_G0904_v59.md#fixed) is linear in \(d\) if an automorphism moves the integral target but a positive fraction of its conjugates fix all blocks containing exterior roots, under the stated degree and house bounds.
+For a family over a nonnormal cubic field, [the first attainable horizon](../claims/Yin_C_G0904_v61.md#statement) for a fixed smaller Salem trace is \(d/3+2\).
+At that horizon the last two fiber moments give the target by rational interpolation.
+Every earlier mixture fails the absolute-sum bound.
+These source measures exceed the degree-ten record ceiling.
 
 The [known eight- and ten-degree Salem records](../claims/Yin_C_G0904_v20.md#records) illustrate the degree threshold.
 For \(A=(X+1)P\) their upper halves are \(X^4+X^3-X-2\) and \(X^5+2X^4+X^3-X^2-2X-2\).
@@ -456,6 +464,10 @@ For growing \(\Delta\), [different unions of orders at different primes](../clai
 At each such prime the selected orders must account for at least \(\eta d\) distinct original roots and have total totient at most \(Ld\).
 For a fixed power, [the local Jordan blocks on all original root multiplicities](../claims/Yin_C_G0904_v57.md#layers) also contribute to one index bound, including at ramified primes.
 What property of a strict record forces either enough distinct-root coverage or a large enough contribution from those multiplicities?
+For each residue \(z\), the [integer depth \(v_p(P([z]))\)](../claims/Yin_C_G0904_v58.md#depth) at its prime-to-\(p\) root-of-unity lift weights the contribution of the whole original residue class, even under ramification.
+A single fixed prime now suffices if the selected roots satisfy the total totient bound and reach common depth of order \(\sqrt{\Delta\log(2+\Delta)}\) or greater.
+Under the [common curve condition](../claims/Yin_C_G0904_v60.md#statement), degree-linear total totient already forces a proportional same-prime return in linear time.
+Height, Salem signature and small discriminant loss alone admit [examples with cost at least of order \(d^{4/3}\) at all primes](../claims/Yin_C_G0904_v60.md#sharpness).
 There are integral examples of bounded measure with primitive derivative whose first binary return on half the degree takes quadratic time.
 More generally, a modular relation of bounded support and width \(O(d)\) that shares a positive fraction of the original degree gives a [uniform lower bound for the two observables](../claims/Yin_C_G0904_v47.md#statement).
 For four nonzero terms modulo two, the [identities for reciprocal pairs](../claims/Yin_C_G0904_v50.md#pairs) give \(b_2(j)\ge r/2\) for some \(j\) at most the exponent width, where \(r\) is the degree shared by the original polynomial, the relation and its reversal.

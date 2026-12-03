@@ -29,7 +29,9 @@ The [value of that same factor at the seventh trace](../claims/Yin_C_G0901_v528.
 At height three the [exact third-root value](../claims/Yin_C_G0901_v530.md#pole) excludes the full endpoint throughout the mixed tower, including its centered degrees.
 At height three the [fifth-root evaluation](../claims/Yin_C_G0901_v531.md#five) excludes five from the endpoint at every even exponent \(v>7\).
 On the mixed tower the [degree condition at \(v-1\)](../claims/Yin_C_G0901_v531.md#prime) excludes all endpoint divisors on the row \(k=115\).
-Test whether other real cyclotomic evaluations exclude an inert prime of odd valuation from the same proper endpoint.
+The [eighth-root value](../claims/Yin_C_G0901_v532.md#eighth) forces \(h\equiv23\bmod24\) and \(1260\mid D\) at height three when \(v\equiv6\bmod8\).
+On the mixed tower the cofactor endpoint is \(17\bmod24\).
+Test its remaining pairs of divisors against the [evaluations at roots of orders seven and fourteen](../claims/Yin_C_G0901_v532.md#seventh) on the same factor.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
 The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
 The [unitary endpoint divisor](../claims/Yin_C_G0901_v525.md#unitary) also excludes norms with arbitrarily prescribed inert prime powers of even valuation at each fixed prime height congruent to three modulo four.
@@ -63,7 +65,9 @@ On a strict record the full [normalized relative trace condition](../claims/Yin_
 At growing relative degree a [nonzero integral individual mean](../claims/Yin_C_G0904_v51.md#statement) requires \(j\log M(P)\ge\log d-\log2-o(1)\).
 For \(j\le d\), [coefficients of integral trace combinations](../claims/Yin_C_G0904_v52.md#statement) can only vary by integers within each alternating block on large strict records.
 For large Salem sources, [all bounded-measure integral outputs of single-power signed rational averages](../claims/Yin_C_G0904_v56.md#statement), apart from the signed vertices, are exactly the eligible integers in the largest Galois subfield of the trace field.
-Seek an element in that subfield whose reciprocal lift has positive measure below the record, and test mixtures of different powers when the subfield is trivial.
+With several powers, the [cost of leaving the marked field's largest Galois subfield](../claims/Yin_C_G0904_v59.md#normal) depends on the degree and the action on the blocks carrying exterior roots.
+On an explicit Salem family [two consecutive powers give a smaller trace](../claims/Yin_C_G0904_v61.md#statement) at the smallest possible observation horizon \(d/3+2\).
+Seek integral targets of smaller positive measure in the subplastic range and use the original fiber moments there to test when they can first occur.
 The [finite test on the trace order](../claims/Yin_C_G0904_v44.md#order) can also produce a reduction \(\bar P=H(X^{p^a})\) of the original polynomial.
 When \(\deg H\) is bounded and \(M(P)\le L\), [the full degree returns](../claims/Yin_C_G0904_v44.md#full) in linear time at a bounded prime, with the original prime available on a strict record.
 When \(\bar P\) is squarefree, the [number of trace factors](../claims/Yin_C_G0904_v45.md#statement) suffices for a short return if their average degree is within a bounded additive distance of \(\log_p(d/2)\).
@@ -75,7 +79,10 @@ At two this includes [four terms before capping](../claims/Yin_C_G0904_v53.md#ca
 Search for these quotients or other sparse relations in the reductions of actual records.
 On strict records the [count of distinct roots of each order](../claims/Yin_C_G0904_v54.md#statement) bounds the product of their fraction of the degree and their fraction of that primitive order at every prime.
 At each prime, [a union of orders](../claims/Yin_C_G0904_v55.md#statement) may account for at least \(\eta d\) distinct roots of the original reduction at total totient \(O(d)\), even when the orders have no shared factor.
-Determine whether strict minimality forces enough such primes compared with the discriminant loss when that loss grows.
+The [depth of the original polynomial at a root-of-unity lift](../claims/Yin_C_G0904_v58.md#statement) allows a fixed prime to contribute several layers when the discriminant loss grows.
+If the covered roots also lie on a [bounded-degree torus curve with primitive, linear-width specialization](../claims/Yin_C_G0904_v60.md#curves), a positive fraction must lie on a binomial component and returns at the same prime in linear time.
+The [height-one Salem family](../claims/Yin_C_G0904_v60.md#sharpness) needs total totient at least of order \(d^{4/3}\) at every prime to cover a fixed positive fraction of its degree.
+Determine which consequence of strict minimality would force coverage or depth on a sequence of growing discriminant loss.
 Use the [index of the order generated by a single power](../claims/Yin_C_G0904_v57.md#statement) to count contributions from repeated roots at different primes against the same discriminant.
 When support grows inside a fixed number of generating steps, the [progression estimate](../claims/Yin_C_G0904_v49.md#statement) gives a lower bound inverse-linear in the number of available positions up to logarithmic factors.
 The [degree bound for integral polynomial coefficient rules](../claims/Yin_C_G0904_v30.md#statement) excludes a nonconstant universal lower-degree rule of this kind preserving all inputs with circle roots.
@@ -3542,7 +3549,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine whether strict records have unions of orders of linear total totient at enough primes relative to their discriminant loss. Test the remaining inert prime divisors of the endpoint at height three and seek positive competitors in the Galois subfield of the Salem trace field. |
+| priority | Seek a lower bound from strict minimality on coverage or depth at roots of unity when the discriminant loss grows. Test surviving endpoint pairs at unbounded parameters and look for a lower-degree trace in the subplastic range using the original fiber moments. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

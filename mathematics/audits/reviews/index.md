@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1694](Yin_R_G0562_v1694.md#finding) examines the exact first horizon for the smaller cubic trace, all earlier mixtures and the two consecutive powers attaining it.
+- [R562 v1693](Yin_R_G0562_v1693.md#finding) examines the final deep-congruence construction, including its unique conjugate of largest modulus and full powered degrees.
+- [R562 v1692](Yin_R_G0562_v1692.md#finding) examines the seventh-root allocation, endpoint modulo twenty-four and the families at fixed and growing prime heights.
+- [R562 v1691](Yin_R_G0562_v1691.md#finding) examines the totient packing estimate, binomial components forcing an original-prime return, and the simultaneous obstruction on Salem polynomials.
+- [R562 v1690](Yin_R_G0562_v1690.md#finding) examines the cost of mixing powers, the fixed-block condition and the two-power descent in a nonnormal cubic trace field.
+- [R562 v1689](Yin_R_G0562_v1689.md#finding) examines local depth, power images and primitive orders, with a [separate finding on the example repair](Yin_R_G0562_v1689.md#example-repair).
 - [R562 v1688](Yin_R_G0562_v1688.md#finding) examines the exclusion at five for a height-three endpoint, the fifth and tenth trace units and the degree certificate on the mixed row with exponent 115.
 - [R562 v1687](Yin_R_G0562_v1687.md#finding) examines every local Smith layer of a powered order, the simultaneous discriminant bound and examples attaining the index estimate.
 - [R562 v1686](Yin_R_G0562_v1686.md#finding) examines the classification and simultaneous realization of bounded-measure integral single-power averages on the Salem branch.
