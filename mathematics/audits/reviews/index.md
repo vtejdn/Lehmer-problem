@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R562 v1658](Yin_R_G0562_v1658.md#finding) examines the cyclotomic count of positive trace derivatives on a strict record and the criterion on trace-zero directions.
+- [R562 v1657](Yin_R_G0562_v1657.md#finding) examines the unitary divisor test and both prime-counting bounds with prescribed inert valuations.
+- [R562 v1656](Yin_R_G0562_v1656.md#finding) examines the two conditional prime moments and all-dilation irreducibility at almost every prime height in the progression.
+- [R562 v1655](Yin_R_G0562_v1655.md#finding) examines both dyadic endpoint characters, two irreducibility towers and the order-seven resultant.
+- [R562 v1654](Yin_R_G0562_v1654.md#finding) examines the degree-twenty-six interlacer, its two exterior traces and its power substitutions.
+- [R562 v1653](Yin_R_G0562_v1653.md#finding) examines signed grid gaps, coincident poles and the exact subplastic degree-twenty descent.
+- [R562 v1652](Yin_R_G0562_v1652.md#finding) examines the endpoint characters at a prime dividing the adjacent coefficient and the mixed-order tower at height twenty-three.
 - [R562 v1651](Yin_R_G0562_v1651.md#finding) examines exclusion of every endpoint divisor on two families of growing heights and on the fixed-height towers.
 - [R562 v1650](Yin_R_G0562_v1650.md#weighted-descent) examines weighted trace contraction, the trace-dual lattice, integral competitors and the five-term obstruction.
 - [R562 v1649](Yin_R_G0562_v1649.md#degree-and-equality) examines the degree of a universal integral coefficient rule and its form at equality.

@@ -268,7 +268,11 @@ The general precision bound grows exponentially in the trace degree near middle-
 At height three on [a sequence of growing exponents](../claims/Yin_C_G0901_v519.md#statement), logarithmically many dyadic digits still leave exponentially many genuine local factors at one centered degree, and at most one meets the exact target one.
 The [height-prime sign](../claims/Yin_C_G0901_v520.md#orders) does this for the full endpoint on two families of residue orders and restricts every other positive divisor target.
 The [imaginary quadratic norm identity](../claims/Yin_C_G0901_v521.md#splitting) forces the wrong character for every divisor on explicit rows of linear and quadratic degree in the height, including composite displacements, and on towers at heights three and eleven.
-When the prime divisors of \(v-1\) have different order types, which products of Frobenius signs are still compatible with a single global factor?
+At height twenty-three the [character of both endpoints at three](../claims/Yin_C_G0901_v522.md#mixed) excludes units on an infinite family with two different order types at the height prime.
+On the growing-precision dyadic family an exact endpoint would force the [resultant of the exterior minimum with the seventh cyclotomic polynomial](../claims/Yin_C_G0901_v523.md#seven) to have absolute value one.
+Can it satisfy that condition and the three original evaluations simultaneously?
+When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
+For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
 
 ### Prime divisors of the required order on the original degree progression
 
@@ -393,14 +397,18 @@ On every sufficiently large strict Salem record a positive run and its two negat
 If two proportional delays each miss fewer than \(d^{3/4-\epsilon}-1\) runs for fixed \(\epsilon>0\) at sufficiently large degree, the [discriminant estimate](../claims/Yin_C_G0904_v29.md#degree) forces at least one of their distinguished minima to be reciprocal.
 Equivalently, for all but at most one nonreciprocal lower minimum in that range, the grid misses at least \(d^{3/4-\epsilon}-1\) separate runs whenever the coincidence condition holds.
 Each missed run and its two adjacent negative marks occupy an arc no longer than the grid spacing.
-Can the arithmetic of the original conjugates prevent a miss on every eligible grid?
+After counting [surplus grid points and signed residues at coincidences](../claims/Yin_C_G0904_v32.md#poles), two missed gaps can still allow descent on the same grid.
+Can the arithmetic of the original conjugates force such compensation on at least one eligible grid?
 
 For a general reciprocal input, all the [normalized derivatives of its trace polynomial](../claims/Yin_C_G0904_v28.md#statement) give strictly smaller full measure.
 The remaining requirements are integrality of a factor and survival of a trace outside the segment.
 The [trace-one elements in the dual of the trace order](../claims/Yin_C_G0904_v31.md#arithmetic) enumerate every positive first-order choice with integral coefficients.
 They give [integral competitors at unbounded degree](../claims/Yin_C_G0904_v31.md#family) when the ordinary derivative has a denominator.
 On a different [five-term family below the plastic number](../claims/Yin_C_G0904_v31.md#obstruction) every normalized derivative and every rational first-order choice with positive residues loses all exterior traces.
-Do strict records with nonreal traces impose a local condition or a restriction on the trace order that rules out this simultaneous loss?
+An [irreducible degree-twenty-six input](../claims/Yin_C_G0904_v33.md#statement) admits a smaller full measure obtained by retaining two exterior traces simultaneously.
+Its larger-degree substitutions have the same measure as their base.
+Every positive integral choice on a strict record instead belongs to a [finite list of products of cyclotomic trace polynomials](../claims/Yin_C_G0904_v34.md#trace) whose logarithmic size is at most a constant times the square root of the trace degree.
+Can one produce more lattice points than this list permits, or exclude the list using the conjugate residues of the individual input?
 
 The [known eight- and ten-degree Salem records](../claims/Yin_C_G0904_v20.md#records) illustrate the degree threshold.
 For \(A=(X+1)P\) their upper halves are \(X^4+X^3-X-2\) and \(X^5+2X^4+X^3-X^2-2X-2\).

@@ -20,7 +20,11 @@ The [modulo-four lift](../claims/Yin_C_G0901_v517.md#statement) separates equal-
 The [growing dyadic precision examples](../claims/Yin_C_G0901_v519.md#statement) retain exponentially many actual local selections at one degree through all three evaluations at height three.
 The [quadratic character at the height prime](../claims/Yin_C_G0901_v520.md#statement) excludes the full endpoint on prime-power towers of unbounded height and exponent by acting on the same rational factor.
 The [norm condition on the displacement](../claims/Yin_C_G0901_v521.md#splitting) excludes all positive targets at two degrees on each prime height congruent to eleven modulo twenty-four and on towers at fixed heights.
-Determine which mixed Frobenius orders or inert prime factors of the displacement can still carry the [rational endpoint product](../claims/Yin_C_G0901_v518.md#signature) on the remaining rows.
+At a [prime dividing the adjacent coefficient](../claims/Yin_C_G0901_v522.md#statement), the two endpoint evaluations can exclude units even when the orders at the height prime are mixed.
+At two, the [forced orbit of order seven](../claims/Yin_C_G0901_v523.md#seven) makes the complementary resultant a unit on any exact endpoint of the growing-precision family.
+Test whether that unit resultant and the signed evaluations can hold for the same global factor.
+The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
+The [unitary endpoint divisor](../claims/Yin_C_G0901_v525.md#unitary) also excludes norms with arbitrarily prescribed inert prime powers of even valuation at each fixed prime height congruent to three modulo four.
 For strict records repeated first-layer returns on a [long arithmetic progression](../claims/Yin_C_G0904_v19.md#statement) have bounded certificate size tending to zero at fixed primes.
 For arbitrary observation times the [bound on pairs in one residue class](../claims/Yin_C_G0904_v20.md#statement) also rules out a uniform first-layer certificate when the number of times grows faster than the square root of the degree.
 The [bound on large modular overlaps](../claims/Yin_C_G0904_v25.md#count) leaves only boundedly many candidate exponents at each prime in a degree-linear window.
@@ -30,11 +34,15 @@ The [end-block localization](../claims/Yin_C_G0904_v22.md#statement) and [ordere
 The [completion by one boundary root](../claims/Yin_C_G0904_v26.md#statement) extends these lower-degree units and the shrinking annulus to every sufficiently high-degree positive Salem minimum under a fixed ceiling below the plastic number.
 On a separated input the [angular sign tests](../claims/Yin_C_G0904_v24.md#mesh) give two sufficient conditions for a smaller full measure.
 On the completion, the [signs at the original circle roots](../claims/Yin_C_G0904_v27.md#statement) require a short arc containing an uninterrupted run of positive marks between negative neighbors on a strict record.
-Determine whether one delay can meet all such runs, including the shortest ones.
+The [signed gap count](../claims/Yin_C_G0904_v32.md#poles) also allows a missed run when compensated by extra grid points, or two runs merged by a shared pole.
+Seek a delay at which this count leaves one exterior root in a putative record below Lehmer's number.
 The [discriminant of clustered minimal polynomials](../claims/Yin_C_G0904_v29.md#statement) forces all but at most one candidate in the proportional range to have degree exceeding \(d^{3/4-\epsilon}\) for each fixed \(\epsilon>0\) at sufficiently large \(d\).
 Across reciprocal signatures the [normalized trace derivatives](../claims/Yin_C_G0904_v28.md#statement) strictly lower the full Mahler measure.
 The [trace-one lattice of the individual input](../claims/Yin_C_G0904_v31.md#arithmetic) parameterizes the positive weighted first derivatives with integral coefficients.
-Determine whether another integral factor or a different shortening is forced when every rational positive choice loses the exterior traces, as on the [five-term family](../claims/Yin_C_G0904_v31.md#obstruction).
+An [integral principal minor](../claims/Yin_C_G0904_v33.md#matrix) retains two exterior traces on a degree-twenty-six input of subplastic measure with unequal exterior moduli.
+The [symmetric integer matrix gap](../audits/literature/MS12/Yin_U001.md#ms12-u001) bounds how far such characteristic-polynomial examples can reach.
+At a strict record the [number of positive integral trace derivatives](../claims/Yin_C_G0904_v34.md#statement) is at most exponential in the square root of the trace degree.
+Seek a lower bound on the number of positive points in the actual trace order, or an integral factor retaining an exterior trace when the order has few such points, as on the [five-term family](../claims/Yin_C_G0904_v31.md#obstruction).
 The [degree bound for integral polynomial coefficient rules](../claims/Yin_C_G0904_v30.md#statement) excludes a nonconstant universal lower-degree rule of this kind preserving all inputs with circle roots.
 Two further questions concern the original norm and a possible counterexample.
 At the prescribed exponent, how much norm is carried by additional primes above the same rational prime after one cyclic prime power is retained?
@@ -3499,7 +3507,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an integral trace factor retaining a root off the segment and test the signed arcs of a possible Salem record. Determine how mixed Frobenius orders affect the surviving endpoint divisors. Continue the original-norm and local-depth investigations. |
+| priority | Test the order-seven unit resultant against the signed endpoints of the same factor. Seek a surviving exterior trace or a descending signed grid on a strict record, and retain the original-norm and local-depth investigations. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
