@@ -42,3 +42,10 @@ The later association theorem with imposed even degree and positive constant ter
 This examination checked the statement and its source conventions in the published Guichard–Verger-Gaugry paper.
 The authors explicitly attribute it to [Bertin and Boyd, Theorem A](../BB95/readme.md#edition).
 The original 1995 proof has not been checked here.
+
+<a id="cone-algorithm"></a>
+## The algorithm for a specified irreducible Salem polynomial
+
+Section 2.4.5 begins with an irreducible Salem polynomial \(T\) of degree \(m\ge4\) and uses the face hyperplanes of its admissible cone in \(\mathbb R^{m/2}\) to find expansive associates.
+The degree and the cone in this search are fixed by the input \(T\).
+Deciding absence of witnesses after multiplication by auxiliary cyclotomic products of arbitrary degree requires an additional argument. [Section 2.4.5, pp. 788–790](../../../literature/pdf/GV15--journal.pdf#page=21)

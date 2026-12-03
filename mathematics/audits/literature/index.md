@@ -306,6 +306,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Sch01](Sch01/readme.md) | [Yin_U001](Sch01/Yin_U001.md) |
 | [Sch09](Sch09/readme.md) | [Yin_U001](Sch09/Yin_U001.md), [Yin_U002](Sch09/Yin_U002.md) |
 | [Sch14](Sch14/readme.md) | [Yin_U001](Sch14/Yin_U001.md) |
+| [Sch25](Sch25/readme.md) | [Sumsets of progression-free integer sets](Sch25/Yin_U001.md#sumsets) and [order-two models](Sch25/Yin_U001.md#modelling) |
 | [Sel56](Sel56/readme.md) | [Irreducibility of \(x^n-x-1\) in every degree \(n\ge2\)](Sel56/Yin_U001.md#sel56-u001) |
 | [Sha23](Sha23/readme.md) | [Yin_U001](Sha23/Yin_U001.md#sha23-u001): disk Rouche theorem with multiplicity |
 | [Sha74](Sha74/readme.md) | [Yin_U001](Sha74/Yin_U001.md) |
@@ -383,3 +384,4 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Tao10b](Tao10b/readme.md) | [Proper coset progressions in abelian groups](Tao10b/Yin_U001.md#proper-progression) |
 | [Mat15](Mat15/readme.md) | [Inverse intersection of equal-sized finite-field subspaces](Mat15/Yin_U001.md#intersection) |
 | [Ber86](Ber86/readme.md) | [Limit points of fixed classes and the four separation cases at index two](Ber86/Yin_U001.md#fixed-classes) |
+| [Tao08](Tao08/readme.md) | [Extracting a large set with small doubling from multiplicative energy](Tao08/Yin_U001.md#energy) |

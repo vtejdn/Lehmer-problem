@@ -294,6 +294,7 @@ At \(q=59\) the [single-order degree test](../claims/Yin_C_G0901_v537.md#fixed) 
 The [joint primitive-order estimate](../claims/Yin_C_G0901_v538.md#orbit) excludes all exponents on another set of nine large primes together with the height prime, including after every dilation.
 For almost all ordinary odd \(n=v-2q-1\), [unitary divisors in all reduced classes](../claims/Yin_C_G0901_v539.md#statement) survive simultaneous tests of polylogarithmic combined modulus near any given eligible divisor.
 The [irreducible three-norm model](../claims/Yin_C_G0901_v540.md#signature) also realizes prescribed units in a fixed list of cyclotomic trace orders and has exactly two negative exterior roots in addition to the required positive one.
+For the actual section, a [count with the correct exterior roots](../claims/Yin_C_G0901_v541.md#statement) permits very few real selections at a prescribed vector of three evaluations, although an exponentially large starting set can leave many survivors.
 At [unbounded prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#rows), a residue calculation at 3319 instead excludes every endpoint divisor for positive displacements supported on primes congruent to one modulo seven, including all powers of 29.
 When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
 For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
@@ -496,6 +497,10 @@ A [sequence with growing discriminant loss](../claims/Yin_C_G0904_v64.md#stateme
 Even with multiplicities there are only \(o(d)\) proportional return times in a linear window on any fixed list of primes.
 The total logarithmic measure grows to infinity in that sequence.
 At a fixed prime the [tensor-square minimal degree](../claims/Yin_C_G0904_v74.md#statement) is linear in the retained factor degree exactly when its full period is linear, including at repeated roots.
+The [full commutant criterion](../claims/Yin_C_G0904_v79.md#statement) detects a positive-proportion return on the original polynomial by one matrix nullity.
+The logarithm of the product of all nonzero Smith factors of that commutator is bounded in terms of the total Mahler measure, with [exact spectral multiplicities for Salem numbers](../claims/Yin_C_G0904_v81.md#spectrum) and a [uniform vanishing normalized remainder for strict records of every signature](../claims/Yin_C_G0904_v82.md#statement).
+For a bounded-measure strict record its cubic-scale contribution reduces to [norms of one minus nontorsion ratios of four distinct conjugates](../claims/Yin_C_G0904_v84.md#norms), each ratio of degree greater than one fourth of the original degree.
+On Salem inputs [one discriminant of unordered pair products](../claims/Yin_C_G0904_v83.md#statement) gives the same comparison and an explicit error term.
 On any strict record the [pure characteristic powers](../claims/Yin_C_G0904_v65.md#loss) bound how much of the original degree can be carried by multiplicities far above the discriminant loss.
 For a multiple of linear degree, [one small exponent class](../claims/Yin_C_G0904_v65.md#classes) controls short returns at high-multiplicity roots and is testable even when the total support grows.
 The [ramified conductor test](../claims/Yin_C_G0904_v67.md#ramified) counts whole local branches divisible at prime-power precision, including cases where evaluation at the unramified lift has valuation one.
@@ -684,6 +689,8 @@ Allowing a fixed line yields the [exact expansive-class interpretation of one-st
 At expansive index two, composing the Salem isometry with a [reflection in a vector of square two](../claims/Yin_C_G0904_v76.md#finite) gives a finite-order isometry whose integral correlations yield a uniform Mahler gap.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
+The [positive moment criterion](../claims/Yin_C_G0904_v78.md#statement) provides a terminating decision at any specified index, allowing all stabilizations.
+The [first positive integral pairing](../claims/Yin_C_G0904_v80.md#positive) occurs within an inverse-translation-length window, the same order as an explicit feasible prefix with zero interior pairings.
 For a whole irreducible noncyclotomic polynomial the [shortened filling determinant](../claims/Yin_C_G0883_v16.md#volume) gives \(\log M(P)\ge c\exp(-C V_{\min}(P))\), independently of the genus.
 The [cyclotomic support estimate](../claims/Yin_C_G0883_v3.md#statement) bounds that minimum below, while the [coefficient positions](../claims/Yin_C_G0883_v4.md#upper-bound) give a constructive upper bound.
 In the [circle-of-handles realization](../claims/Yin_C_G0883_v5.md#positions), a common unit modulo \(g\) can move several active coefficient positions near zero.

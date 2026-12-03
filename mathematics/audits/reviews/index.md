@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R562 v1727](Yin_R_G0562_v1727.md#finding) examines the all-signature denominator and the reduction to norms from four distinct conjugates.
+- [R562 v1726](Yin_R_G0562_v1726.md#finding) examines the bad-prime loss and the cubic-scale reduction to one Salem product discriminant.
+- [R562 v1725](Yin_R_G0562_v1725.md#finding) examines the characteristic-zero energy of the conjugate logarithms and the summed Smith bound at every signature.
+- [R562 v1724](Yin_R_G0562_v1724.md#finding) examines the Salem tensor discriminant, its exact good-prime valuations and the all-prime measure bound.
+- [R562 v1723](Yin_R_G0562_v1723.md#finding) examines three-norm concentration within each actual section, prescribed cyclotomic values and the paired signs.
+- [R562 v1722](Yin_R_G0562_v1722.md#finding) examines the exact affine moment prefix and the first positive integral chord correlation.
+- [R562 v1721](Yin_R_G0562_v1721.md#finding) examines the full modular commutant criterion, including multiplicities, the rational Salem baseline and the Smith test.
+- [R562 v1720](Yin_R_G0562_v1720.md#finding) examines the decision of the least expansive index using moments and arbitrary cyclotomic stabilization.
 - [R562 v1719](Yin_R_G0562_v1719.md#finding) examines the integer periodic filter, the sparse multiple after scalar removal, and the growing-degree index-three family.
 - [R562 v1718](Yin_R_G0562_v1718.md#finding) examines the index-two class gap, integrality of the reflection, both determinant identities, and the bounded-support cyclotomic multiple.
 - [R562 v1717](Yin_R_G0562_v1717.md#finding) examines the fixed-prime tensor-square period criterion on modular factors including their full multiplicities.
