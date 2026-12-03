@@ -18,7 +18,9 @@ On the four-term branch the [integer interpolation and binary orbit test](../cla
 The [continuous models](../claims/Yin_C_G0901_v514.md#statement) pass all integral logarithmic tests and the three exact log norms together.
 The [modulo-four lift](../claims/Yin_C_G0901_v517.md#statement) separates equal-degree selections, with exponentially many examples on either side of the test.
 The [growing dyadic precision examples](../claims/Yin_C_G0901_v519.md#statement) retain exponentially many actual local selections at one degree through all three evaluations at height three.
-Seek an additional place or a real signature of their [single endpoint product](../claims/Yin_C_G0901_v518.md#signature) that distinguishes global factors among them.
+The [quadratic character at the height prime](../claims/Yin_C_G0901_v520.md#statement) excludes the full endpoint on prime-power towers of unbounded height and exponent by acting on the same rational factor.
+The [norm condition on the displacement](../claims/Yin_C_G0901_v521.md#splitting) excludes all positive targets at two degrees on each prime height congruent to eleven modulo twenty-four and on towers at fixed heights.
+Determine which mixed Frobenius orders or inert prime factors of the displacement can still carry the [rational endpoint product](../claims/Yin_C_G0901_v518.md#signature) on the remaining rows.
 For strict records repeated first-layer returns on a [long arithmetic progression](../claims/Yin_C_G0904_v19.md#statement) have bounded certificate size tending to zero at fixed primes.
 For arbitrary observation times the [bound on pairs in one residue class](../claims/Yin_C_G0904_v20.md#statement) also rules out a uniform first-layer certificate when the number of times grows faster than the square root of the degree.
 The [bound on large modular overlaps](../claims/Yin_C_G0904_v25.md#count) leaves only boundedly many candidate exponents at each prime in a degree-linear window.
@@ -27,7 +29,13 @@ On the separated Salem branch, the [real-exterior test](../claims/Yin_C_G0904_v2
 The [end-block localization](../claims/Yin_C_G0904_v22.md#statement) and [ordered shorter closures](../claims/Yin_C_G0904_v23.md#statement) put a lower-degree Perron unit below the record for every sufficiently long shorter delay.
 The [completion by one boundary root](../claims/Yin_C_G0904_v26.md#statement) extends these lower-degree units and the shrinking annulus to every sufficiently high-degree positive Salem minimum under a fixed ceiling below the plastic number.
 On a separated input the [angular sign tests](../claims/Yin_C_G0904_v24.md#mesh) give two sufficient conditions for a smaller full measure.
-For the completion, determine whether the [midpoint crossings](../claims/Yin_C_G0904_v26.md#mesh) can supply all missing roots at one delay, or whether the smaller unit's own irreducible factor loses the additional exterior conjugates there.
+On the completion, the [signs at the original circle roots](../claims/Yin_C_G0904_v27.md#statement) require a short arc containing an uninterrupted run of positive marks between negative neighbors on a strict record.
+Determine whether one delay can meet all such runs, including the shortest ones.
+The [discriminant of clustered minimal polynomials](../claims/Yin_C_G0904_v29.md#statement) forces all but at most one candidate in the proportional range to have degree exceeding \(d^{3/4-\epsilon}\) for each fixed \(\epsilon>0\) at sufficiently large \(d\).
+Across reciprocal signatures the [normalized trace derivatives](../claims/Yin_C_G0904_v28.md#statement) strictly lower the full Mahler measure.
+The [trace-one lattice of the individual input](../claims/Yin_C_G0904_v31.md#arithmetic) parameterizes the positive weighted first derivatives with integral coefficients.
+Determine whether another integral factor or a different shortening is forced when every rational positive choice loses the exterior traces, as on the [five-term family](../claims/Yin_C_G0904_v31.md#obstruction).
+The [degree bound for integral polynomial coefficient rules](../claims/Yin_C_G0904_v30.md#statement) excludes a nonconstant universal lower-degree rule of this kind preserving all inputs with circle roots.
 Two further questions concern the original norm and a possible counterexample.
 At the prescribed exponent, how much norm is carried by additional primes above the same rational prime after one cyclic prime power is retained?
 Can the rational moments of the original four-term polynomial recover an algebraic unit at a sequence of increasing coefficient heights?
@@ -3491,7 +3499,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the midpoint signs and the additional exterior conjugates after completing every positive Salem minimum. Combine dyadic selections with another place or a real signature. Continue the strict-record local-depth, original-norm and square-displacement investigations. |
+| priority | Seek an integral trace factor retaining a root off the segment and test the signed arcs of a possible Salem record. Determine how mixed Frobenius orders affect the surviving endpoint divisors. Continue the original-norm and local-depth investigations. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

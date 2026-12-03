@@ -266,7 +266,9 @@ A unit occurs precisely when the [normalized endpoint product](../claims/Yin_C_G
 Every positive rational success lies among the inverse pairs of the nonmonic factor, and its entire set of pairs succeeds, so the largest successful half-degree equals the cofactor half-degree.
 The general precision bound grows exponentially in the trace degree near middle-sized selections.
 At height three on [a sequence of growing exponents](../claims/Yin_C_G0901_v519.md#statement), logarithmically many dyadic digits still leave exponentially many genuine local factors at one centered degree, and at most one meets the exact target one.
-Which other place or real Galois signature can separate these selections before computing the full endpoint product?
+The [height-prime sign](../claims/Yin_C_G0901_v520.md#orders) does this for the full endpoint on two families of residue orders and restricts every other positive divisor target.
+The [imaginary quadratic norm identity](../claims/Yin_C_G0901_v521.md#splitting) forces the wrong character for every divisor on explicit rows of linear and quadratic degree in the height, including composite displacements, and on towers at heights three and eleven.
+When the prime divisors of \(v-1\) have different order types, which products of Frobenius signs are still compatible with a single global factor?
 
 ### Prime divisors of the required order on the original degree progression
 
@@ -385,7 +387,20 @@ On the separated Salem branch the [ordered shorter closures](../claims/Yin_C_G09
 The [one-factor completion](../claims/Yin_C_G0904_v26.md#completion) gives this conclusion for every positive Salem minimum at sufficiently large degree and fixed ceiling below the plastic number.
 For each fixed positive fraction of its delay all additional exterior conjugates in the smaller unit's minimum occur in \(1<|z|\le\exp(C\log d/\sqrt d)\).
 The [endpoint signs](../claims/Yin_C_G0904_v24.md#mesh) can give an exact descent on a separated input, while the [midpoint signs](../claims/Yin_C_G0904_v26.md#mesh) on the canonical completion must supply at least \(j-1\) further pairs to exhaust the degree.
-Can one control these signs from the circle conjugates of the actual strict record?
+The [original signed residues](../claims/Yin_C_G0904_v27.md#poles) instead bound extra exterior roots by the number of positive runs whose enclosing arcs miss a grid point.
+Their exact eighteen-degree example descends to the Lehmer polynomial.
+On every sufficiently large strict Salem record a positive run and its two negative neighbors must fit in an arc of length at most \((4\pi+o(1))/d\).
+If two proportional delays each miss fewer than \(d^{3/4-\epsilon}-1\) runs for fixed \(\epsilon>0\) at sufficiently large degree, the [discriminant estimate](../claims/Yin_C_G0904_v29.md#degree) forces at least one of their distinguished minima to be reciprocal.
+Equivalently, for all but at most one nonreciprocal lower minimum in that range, the grid misses at least \(d^{3/4-\epsilon}-1\) separate runs whenever the coincidence condition holds.
+Each missed run and its two adjacent negative marks occupy an arc no longer than the grid spacing.
+Can the arithmetic of the original conjugates prevent a miss on every eligible grid?
+
+For a general reciprocal input, all the [normalized derivatives of its trace polynomial](../claims/Yin_C_G0904_v28.md#statement) give strictly smaller full measure.
+The remaining requirements are integrality of a factor and survival of a trace outside the segment.
+The [trace-one elements in the dual of the trace order](../claims/Yin_C_G0904_v31.md#arithmetic) enumerate every positive first-order choice with integral coefficients.
+They give [integral competitors at unbounded degree](../claims/Yin_C_G0904_v31.md#family) when the ordinary derivative has a denominator.
+On a different [five-term family below the plastic number](../claims/Yin_C_G0904_v31.md#obstruction) every normalized derivative and every rational first-order choice with positive residues loses all exterior traces.
+Do strict records with nonreal traces impose a local condition or a restriction on the trace order that rules out this simultaneous loss?
 
 The [known eight- and ten-degree Salem records](../claims/Yin_C_G0904_v20.md#records) illustrate the degree threshold.
 For \(A=(X+1)P\) their upper halves are \(X^4+X^3-X-2\) and \(X^5+2X^4+X^3-X^2-2X-2\).

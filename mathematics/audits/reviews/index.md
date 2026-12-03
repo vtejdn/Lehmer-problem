@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R562 v1651](Yin_R_G0562_v1651.md#finding) examines exclusion of every endpoint divisor on two families of growing heights and on the fixed-height towers.
+- [R562 v1650](Yin_R_G0562_v1650.md#weighted-descent) examines weighted trace contraction, the trace-dual lattice, integral competitors and the five-term obstruction.
+- [R562 v1649](Yin_R_G0562_v1649.md#degree-and-equality) examines the degree of a universal integral coefficient rule and its form at equality.
+- [R562 v1648](Yin_R_G0562_v1648.md#clustered-unit-degrees) examines the degrees of the two sequences of Perron units using their joint discriminant.
+- [R562 v1647](Yin_R_G0562_v1647.md#signed-node-descent) examines the signed residues, the short arc required at a strict record and the eighteen-degree descent.
+- [R562 v1646](Yin_R_G0562_v1646.md#finding) examines the height-prime character of a positive endpoint and the restrictions on prime-power exponents.
+- [R562 v1645](Yin_R_G0562_v1645.md#trace-derivative-contraction) examines full measure contraction under trace differentiation and the conditions retaining an exterior trace.
 - [R562 v1644](Yin_R_G0562_v1644.md#completed-salem-closures) examines the one-factor completion, lower-degree units and midpoint signs for every positive Salem minimum in the stated range.
 - [R562 v1643](Yin_R_G0562_v1643.md#angular-descent) examines the angular descent tests, exterior-root counts and exact examples for shorter closures.
 - [R562 v1642](Yin_R_G0562_v1642.md#finding) examines large modular overlaps in linear windows, multiplicities and the identities for pairs of closures.
