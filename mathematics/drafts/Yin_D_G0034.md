@@ -582,6 +582,23 @@ At the square-root time scale [the available primitive multiplicities](../claims
 Combining the complete prime layers with [binomial shortening of the geometric determinant](../claims/Yin_C_G0904_v144.md#multiples) gives a closed volume lower bound of order the logarithm of the degree on an explicit family.
 Changing the sign of the exterior trace in the [second prime-order construction](../claims/Yin_C_G0904_v145.md#trace) gives many fixed points by the Lefschetz formula.
 Puncturing the chosen points [realizes the sparse polynomial](../claims/Yin_C_G0904_v145.md#support) while capping recovers the dense whole polynomial of the original monodromy.
+The known [four-term realization](../claims/Yin_C_G0883_v10.md#four) and [two-twist family](../claims/Yin_C_G0883_v14.md#choices) each have two fixed punctures, with boundary factor \(X-1\).
+The prime-order construction uses \(r+1\) fixed punctures, with factor \((X-1)^r\).
+Choosing only two fixed punctures gives, up to sign, \(G=(1-X)P\).
+Writing \(a=\min_i\ell_i\), the [closed polynomial formula](../claims/Yin_C_G0904_v145.md#support) gives \(G\equiv(1-X)^{3-r}+30rX(1-X)^{2-r}\pmod{X^a}\) by expanding at zero.
+For \(r\ge3\), every coefficient through degree \(a-1\) is positive, so the support has more than four terms and meets at least three residue classes modulo every \(s>2\).
+For \(r=2\) with prime orders \(a<b\), the same formula gives the eight distinct exponents in \(\{0,1\}+\{0,a,b,a+b\}\).
+Containment in two residue classes modulo \(s>2\) would force translation by both \(a\) and \(b\) to preserve the pair \(\{0,1\}\) modulo \(s\), which would imply \(s\mid\gcd(a,b)=1\).
+Thus even with two punctures the known support conditions for those volume bounds fail on this family.
+
+One possible realization of the [prime-order trace polynomial](../claims/Yin_C_G0904_v145.md#trace) starts from a weighted bipartite tree.
+In its incidence matrix \(N\) between the two vertex colors, take one central row of degree \(r\), and for each \(\ell_i\) attach a path with \((\ell_i-1)/2\) row vertices, successive rows sharing one column.
+Each nonterminal arm row has degree two, and each terminal row has two additional leaf columns and degree three.
+For the diagonal matrix \(D\) with central entry thirty and all other entries one, \(2I-DNN^{\mathsf T}\) has central entry \(2-30r\), central-to-arm off-diagonal products thirty and diagonal entries \(0,\ldots,0,-1\) along each arm.
+This candidate still needs a topological realization with the specified capped polynomial and a volume bound uniform in the arm lengths.
+A different attempt starts from a homological direct sum of a two-dimensional identity block and the prime-order rotations, then applies a single Dehn twist.
+The rank-one change leaves a nonzero fixed vector from that identity block, whereas the required \(P\) has \(P(1)>0\).
+
 The [actual differences of the products](../claims/Yin_C_G0904_v86.md#chords) have limiting positive absolute height, even when those differences are units.
 On any strict record the [pure characteristic powers](../claims/Yin_C_G0904_v65.md#loss) bound how much of the original degree can be carried by multiplicities far above the discriminant loss.
 For a multiple of linear degree, [one small exponent class](../claims/Yin_C_G0904_v65.md#classes) controls short returns at high-multiplicity roots and is testable even when the total support grows.
