@@ -27,6 +27,11 @@ For Yin's comparison of cyclotomic polynomial counts, obtain Boyd and Montgomery
 The publisher lists the chapter and the public PDF request did not yield the body. [Publisher](https://doi.org/10.1515/9783110848632-004)
 Check the count, constants and relative error directly against the published restatement and the counting comparison. [MPV98](audits/literature/MPV98/Yin_U002.md#unrestricted-cyclotomic-products) · [Smy08](audits/literature/Smy08/Yin_U003.md#smy08-bounded-measure-count)
 
+## Original 1995 proof of the expansive-class certificate
+
+Obtain the Bertin–Boyd article, pp. 309–317, to compare Theorem A and its proof with the endpoint and interlacing conventions in the inspected published restatement.
+The journal's PDF returned an access-denied HTML page and the article API returned a rate-limit response. [1995 edition and author sources](audits/literature/BB95/readme.md#edition) · [Inspected restatement](audits/literature/GV15/Yin_U001.md#interlacing)
+
 <a id="stochastic-search-originals"></a>
 ## Selected stochastic-search sources: original and visual preparation
 

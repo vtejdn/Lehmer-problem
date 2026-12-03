@@ -378,3 +378,8 @@ The source notes and units own their editions, inspected passages and actual ins
 | [GT12](GT12/readme.md) | [Irrational rotations at prime times](GT12/Yin_U001.md#gt12-u001) |
 | [GT10](GT10/readme.md) | [Simultaneous prime values of affine-linear forms of complexity at most two](GT10/Yin_U001.md#gt10-u001) |
 | [Iwa74](Iwa74/readme.md) | [Primes represented by a binary quadratic polynomial](Iwa74/Yin_U001.md#iwa74-u001) |
+| [BB95](BB95/readme.md) | [Bertin–Boyd Theorem A in Guichard and Verger-Gaugry's restatement](GV15/Yin_U001.md#interlacing) |
+| [GV15](GV15/readme.md) | [The expansive class, interlacing and endpoint conventions](GV15/Yin_U001.md#gv15-u001) |
+| [Tao10b](Tao10b/readme.md) | [Proper coset progressions in abelian groups](Tao10b/Yin_U001.md#proper-progression) |
+| [Mat15](Mat15/readme.md) | [Inverse intersection of equal-sized finite-field subspaces](Mat15/Yin_U001.md#intersection) |
+| [Ber86](Ber86/readme.md) | [Limit points of fixed classes and the four separation cases at index two](Ber86/Yin_U001.md#fixed-classes) |

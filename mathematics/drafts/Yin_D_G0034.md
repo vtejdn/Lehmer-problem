@@ -293,6 +293,7 @@ The [primitive-order norm estimate](../claims/Yin_C_G0901_v537.md#statement) ins
 At \(q=59\) the [single-order degree test](../claims/Yin_C_G0901_v537.md#fixed) covers every level \(v-u=257^e\).
 The [joint primitive-order estimate](../claims/Yin_C_G0901_v538.md#orbit) excludes all exponents on another set of nine large primes together with the height prime, including after every dilation.
 For almost all ordinary odd \(n=v-2q-1\), [unitary divisors in all reduced classes](../claims/Yin_C_G0901_v539.md#statement) survive simultaneous tests of polylogarithmic combined modulus near any given eligible divisor.
+The [irreducible three-norm model](../claims/Yin_C_G0901_v540.md#signature) also realizes prescribed units in a fixed list of cyclotomic trace orders and has exactly two negative exterior roots in addition to the required positive one.
 At [unbounded prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#rows), a residue calculation at 3319 instead excludes every endpoint divisor for positive displacements supported on primes congruent to one modulo seven, including all powers of 29.
 When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
 For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
@@ -463,6 +464,7 @@ On a growing Salem family this realizes [smaller trace fields of comparable degr
 For any proper trace subfield, the [relative denominator ideal](../claims/Yin_C_G0904_v69.md#energy) quantifies which normalized derivatives of the original minimum could be integral.
 Above an absolute degree, each integral output of residual degree at least two [retains a strictly smaller Salem root](../claims/Yin_C_G0904_v69.md#exterior) when the original Salem number is at most two.
 For arbitrary reciprocal signatures with all powers of full degree, [a monic integral positive trace choice](../claims/Yin_C_G0904_v71.md#size) forces \(\log M(P)\ge\log(7/4)/16\) even if its lift has zero logarithmic measure.
+Unboundedly many prime divisors of a real cyclotomic conductor [force unbounded signed variation](../claims/Yin_C_G0904_v73.md#fourier), and the [suborder transfer](../claims/Yin_C_G0904_v73.md#transfer) specifies the additional order index and leading degree deficit needed on nontorsion inputs.
 
 The [known eight- and ten-degree Salem records](../claims/Yin_C_G0904_v20.md#records) illustrate the degree threshold.
 For \(A=(X+1)P\) their upper halves are \(X^4+X^3-X-2\) and \(X^5+2X^4+X^3-X^2-2X-2\).
@@ -493,6 +495,7 @@ On a shrinking strict record the [concentration at any single order](../claims/Y
 A [sequence with growing discriminant loss](../claims/Yin_C_G0904_v64.md#statement) has vanishing absolute height and a vanishing fraction of exterior conjugates, yet each fixed prime sees only \(o(d)\) distinct roots.
 Even with multiplicities there are only \(o(d)\) proportional return times in a linear window on any fixed list of primes.
 The total logarithmic measure grows to infinity in that sequence.
+At a fixed prime the [tensor-square minimal degree](../claims/Yin_C_G0904_v74.md#statement) is linear in the retained factor degree exactly when its full period is linear, including at repeated roots.
 On any strict record the [pure characteristic powers](../claims/Yin_C_G0904_v65.md#loss) bound how much of the original degree can be carried by multiplicities far above the discriminant loss.
 For a multiple of linear degree, [one small exponent class](../claims/Yin_C_G0904_v65.md#classes) controls short returns at high-multiplicity roots and is testable even when the total support grows.
 The [ramified conductor test](../claims/Yin_C_G0904_v67.md#ramified) counts whole local branches divisible at prime-power precision, including cases where evaluation at the unramified lift has valuation one.
@@ -677,6 +680,10 @@ The [finite-parent and torsion argument](../claims/Yin_C_G0883_v2.md#bounded-vol
 When the monodromy normalizes a nontrivial finite orientation-preserving symmetry group of the fiber, [the branch orbits](../claims/Yin_C_G0904_v70.md#statement) force a return on the original polynomial and \((1+V)\log M(P)\gg\log p\) for each prime dividing the group order, under the full-powered degree hypothesis.
 In the separate rational Lorentzian realization of a Salem translation, [the least distance at a fixed integral norm](../claims/Yin_C_G0904_v71.md#statement) in the exact degree is computable from the polynomial.
 At greater ambient dimension the [additional visible cyclotomic directions](../claims/Yin_C_G0904_v72.md#periods) pay a quantified degree and period cost if the norm and distance are both bounded.
+Allowing a fixed line yields the [exact expansive-class interpretation of one-step displacement](../claims/Yin_C_G0904_v75.md#isometry), including the least possible rank eleven at displacement cosine two for the Lehmer number.
+At expansive index two, composing the Salem isometry with a [reflection in a vector of square two](../claims/Yin_C_G0904_v76.md#finite) gives a finite-order isometry whose integral correlations yield a uniform Mahler gap.
+[Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
+At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
 For a whole irreducible noncyclotomic polynomial the [shortened filling determinant](../claims/Yin_C_G0883_v16.md#volume) gives \(\log M(P)\ge c\exp(-C V_{\min}(P))\), independently of the genus.
 The [cyclotomic support estimate](../claims/Yin_C_G0883_v3.md#statement) bounds that minimum below, while the [coefficient positions](../claims/Yin_C_G0883_v4.md#upper-bound) give a constructive upper bound.
 In the [circle-of-handles realization](../claims/Yin_C_G0883_v5.md#positions), a common unit modulo \(g\) can move several active coefficient positions near zero.

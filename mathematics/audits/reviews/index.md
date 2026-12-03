@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1719](Yin_R_G0562_v1719.md#finding) examines the integer periodic filter, the sparse multiple after scalar removal, and the growing-degree index-three family.
+- [R562 v1718](Yin_R_G0562_v1718.md#finding) examines the index-two class gap, integrality of the reflection, both determinant identities, and the bounded-support cyclotomic multiple.
+- [R562 v1717](Yin_R_G0562_v1717.md#finding) examines the fixed-prime tensor-square period criterion on modular factors including their full multiplicities.
+- [R562 v1716](Yin_R_G0562_v1716.md#finding) examines the expansive-class criterion, its geometric realization, effective conductors and the rank-eleven Lehmer example.
+- [R562 v1715](Yin_R_G0562_v1715.md#finding) examines signed variation on primitive cyclotomic trace orbits and its transfer to the noncyclotomic controls.
+- [R562 v1714](Yin_R_G0562_v1714.md#finding) examines the simultaneous three norms and fixed cyclotomic evaluations on one irreducible unit with three exterior conjugates.
 - [R562 v1713](Yin_R_G0562_v1713.md#finding) independently verifies the norm estimate on Salem powers and the full dimension and period argument from the projection inequality.
 - [R562 v1712](Yin_R_G0562_v1712.md#finding) examines cyclotomic projection, both endpoint resultants and the period and dimension consequences, with a separate [self-check of the power determinant](Yin_R_G0562_v1712.md#norm-check).
 - [R562 v1711](Yin_R_G0562_v1711.md#finding) examines relative derivative denominator ideals, retention of the exterior trace, the mixed-signature test and the relative cubic example.
