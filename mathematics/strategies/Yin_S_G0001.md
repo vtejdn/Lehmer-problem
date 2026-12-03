@@ -45,6 +45,9 @@ Among real choices having the true exterior signature, [joint concentration of t
 At growing conductor the fraction is smaller than any fixed inverse power for a prescribed cyclotomic value in the stated height range.
 Use the [paired signs at neighboring orders](../claims/Yin_C_G0901_v541.md#primitive) to constrain which units an integral factor can take at the conductor.
 At almost every prime height congruent to one modulo four, [the dyadic cyclotomic unit and the endpoint divisor](../claims/Yin_C_G0901_v542.md#statement) exclude every dilation simultaneously for the specified odd norms from the field of square root minus two.
+For a prime occurring exactly once in a coefficient slot, the [local trace degree](../claims/Yin_C_G0901_v543.md#local) determines whether that prime occurs in the actual endpoint divisor.
+At prime height 977 this allows arbitrary independent powers of 5 and 23 in the odd norm displacements.
+The [divisibilities forced by two adjacent periods](../claims/Yin_C_G0901_v544.md#statement) rule out further infinite families at that height and on a progression of prime heights, since the same trace degree must be smaller than half the long exponent.
 The complementary displacements can have an inert prime to odd valuation or an inert divisor in the exceptional coefficient primes.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
 The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
@@ -125,6 +128,15 @@ Use the [local counts of trace quartets](../claims/Yin_C_G0904_v92.md#local) to 
 For imprimitive Salem traces of bounded measure [the intermediate trace fields](../claims/Yin_C_G0904_v93.md#blocks) give a lower bound of order \(g^2/(\log(3d))^{212}\), where \(d=2g\).
 Their field discriminants alone pay at most \(O(d^2\log d)\) at that measure ceiling, even along an entire tower.
 A larger contribution from one [coefficient order](../claims/Yin_C_G0904_v93.md#ceilings) would require distinct trace blocks agreeing on a long initial string of coefficients.
+The [first unequal trace moment](../claims/Yin_C_G0904_v95.md#statement) bounds the length of this agreement and the total contribution from all coefficient contents.
+For \(k\) blocks, [averaging the quartet product over independent block signs](../claims/Yin_C_G0904_v98.md#blocks) bounds the contribution of the entire tower by \((3k-2)/k^3+o(1)\) after normalization by \(d^3\log M(P)/12\).
+On primitive signed four-term sections, [every base quartet prime](../claims/Yin_C_G0904_v96.md#support) divides a coefficient or the difference of the squares of the two coefficients.
+In the short-one sections the [individual primary groups](../claims/Yin_C_G0904_v97.md#statement) give a lower bound of \(3/4-o(1)\) in that normalization when the coefficient height grows and all coefficient primes are prime to their respective periods.
+For a quadratic trace subfield this forces contributions from quartets with three labels in one block and one in the other.
+For every coefficient slot, [integrating collisions in the cyclotomic disks](../claims/Yin_C_G0904_v100.md#sections) gives the same leading lower bound when a prime divides the assigned period.
+On the circle, powers at multiples of the long exponent give [a matching upper bound for every Galois-stable sign selection](../claims/Yin_C_G0904_v101.md#statement).
+Thus a positive excess on the \(d^3\log M(P)\) scale at the three slots of one growing-height candidate would exclude it.
+At one period alone a [sparse cyclotomic orbit with a real quadratic trace subfield](../claims/Yin_C_G0904_v99.md#statement) can approach the required leading energy for either Frobenius action at two.
 For [unit quartet products](../claims/Yin_C_G0904_v90.md#inertia) the trace group contains \(A_g\), and [the two explicit quadratic characters](../claims/Yin_C_G0904_v94.md#quotient) bound its common field with all smaller reciprocal splitting fields.
 In this branch a competitor of shrinking measure must introduce a nonsolvable extension over the original splitting field.
 The Lehmer example has trivial fourth torsion, while an [irreducible family of increasing Salem numbers](../claims/Yin_C_G0904_v86.md#binary) has a cubic binary contribution.
@@ -3607,7 +3619,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a cubic logarithmic contribution from mixed trace quartets on large reciprocal strict records. Test whether agreement of trace-block coefficients supplies a smaller polynomial in a new field, and whether the dyadic trace-unit sieve excludes the remaining four-term displacements. |
+| priority | Test whether the three periods of one four-term unit factor force a positive Fourier excess at the scale of its degree cubed times its logarithmic measure. Combine the local constraints on the same trace degree, and seek a lower-degree competitor or cubic quartet growth on arbitrary strict records. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

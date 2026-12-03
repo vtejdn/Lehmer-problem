@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R562 v1749](Yin_R_G0562_v1749.md#finding) checks every leading term, the full local energy estimate and the two-block application on the revised proof.
+- [R562 v1748](Yin_R_G0562_v1748.md#finding) checks the neutral harmonic contribution and saturation of the local zero frequencies, with a separate [self-check of the two-block repair](Yin_R_G0562_v1748.md#two-block).
+- [R562 v1747](Yin_R_G0562_v1747.md#finding) checks the root-of-unity disk filtration, the valuation bound on local factors and the three-slot inequality at ramified periods.
+- [R562 v1746](Yin_R_G0562_v1746.md#finding) checks the coupled trace-degree divisibilities and two infinite families outside the earlier displacement exclusions.
+- [R562 v1745](Yin_R_G0562_v1745.md#finding) checks the two-color Fourier bound and the sparse quadratic cyclotomic models at both Frobenius actions.
+- [R562 v1744](Yin_R_G0562_v1744.md#finding) checks the uniform bound on whole quartet products selected by stable binary sign conditions and the weight left outside a proper block partition.
+- [R562 v1743](Yin_R_G0562_v1743.md#finding) checks the exact fourth primary groups at coefficient primes prime to their assigned periods and the relative energy bound.
+- [R562 v1742](Yin_R_G0562_v1742.md#finding) checks the support of fourth torsion on primitive signed sections and the two cubic valuations of a decreasing Salem family.
+- [R562 v1741](Yin_R_G0562_v1741.md#finding) checks the first differing trace moment and the bound on the total contribution from coefficient orders.
+- [R562 v1740](Yin_R_G0562_v1740.md#finding) checks the trace-degree test at ramified coefficient primes and its irreducibility consequences.
 - [R562 v1739](Yin_R_G0562_v1739.md#finding) checks the 45 exact Boyd quartet products, including the source coefficients and a separate integer determinant for seven rows.
 - [R562 v1738](Yin_R_G0562_v1738.md#finding) examines the two quadratic sign characters, common normal subfield and degree cost of adjoining a smaller reciprocal competitor.
 - [R562 v1737](Yin_R_G0562_v1737.md#finding) examines the simultaneous powers of trace-field discriminants and the cost of distinguishing coefficient orders.
