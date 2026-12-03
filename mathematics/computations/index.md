@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J195, exact trace-quartet products for Boyd's 45 Salem inputs](programs/Yin_J_G0195/readme.md#boyd-quartets) identifies the five unit values and determines which fourth torsion orders have a prime factor among two, three and five. [Independent computation](../audits/reviews/Yin_R_G0562_v1739.md#finding)
+
 - [J185, octic Salem inputs through the golden ratio at short exponent two](programs/Yin_J_G0185/octic_short_square.md#certificate) enumerates the trace minima, checks both signs at every odd index class and verifies the surviving first differences. [Independent execution](../audits/reviews/Yin_R_G0562_v1581.md#program)
 
 - [J185, sextic Salem inputs through the golden ratio at short exponent two](programs/Yin_J_G0185/readme.md#sextic-short-two) checks all odd exponent classes at the two split primes and the four nonzero first differences. [Independent execution](../audits/reviews/Yin_R_G0562_v1579.md#program)

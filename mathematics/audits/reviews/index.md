@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1739](Yin_R_G0562_v1739.md#finding) checks the 45 exact Boyd quartet products, including the source coefficients and a separate integer determinant for seven rows.
+- [R562 v1738](Yin_R_G0562_v1738.md#finding) examines the two quadratic sign characters, common normal subfield and degree cost of adjoining a smaller reciprocal competitor.
+- [R562 v1737](Yin_R_G0562_v1737.md#finding) examines the simultaneous powers of trace-field discriminants and the cost of distinguishing coefficient orders.
+- [R562 v1736](Yin_R_G0562_v1736.md#finding) examines the congruence contributions of mixed residue quartets at ramified and unramified primes.
+- [R562 v1735](Yin_R_G0562_v1735.md#finding) examines the original-lattice formulas in the cyclic covers of every large reciprocal strict record and the quartet orbit degrees.
+- [R562 v1734](Yin_R_G0562_v1734.md#finding) examines the forced alternating trace group at a unit quartet product and the common field of smaller-degree elements.
 - [R562 v1733](Yin_R_G0562_v1733.md#finding) examines the exact integral cancellation of the trace discriminant and the trace-quartet square at all primes.
 - [R562 v1732](Yin_R_G0562_v1732.md#finding) examines the fourth exterior fixed space and mod-prime Betti jump as tests of linear-time return with multiplicities.
 - [R562 v1731](Yin_R_G0562_v1731.md#finding) examines the fourth integral homology of the base toral mapping torus and the fixed-polynomial cyclic-cover growth.
