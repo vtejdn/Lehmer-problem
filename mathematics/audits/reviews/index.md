@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R562 v1800](Yin_R_G0562_v1800.md#finding) checks the common-period bound at any signature, the original return, the prime-order estimates and the effect of unrestricted multipliers.
+- [R562 v1799](Yin_R_G0562_v1799.md#finding) checks the integral totally real domain, the record argument below two, the signed-unit counts and the full Salem family.
+- [R562 v1798](Yin_R_G0562_v1798.md#finding) checks the repaired prime-order graph and the full common omitted degree theorem, including the individual numerical witnesses.
+- [R562 v1797](Yin_R_G0562_v1797.md#finding) checks the common-period bound from interlacing, the gap at modulus thirty and the omitted-angle estimate.
+- [R562 v1796](Yin_R_G0562_v1796.md#finding) gives counterexamples outside the integral power-order and small Salem record hypotheses and checks the signed-unit counts.
+- [R562 v1795](Yin_R_G0562_v1795.md#finding) checks the common omitted degree, the finite example and the sieve estimates, and locates the missing vertex coverage in the seven-prime argument.
+- [R562 v1794](Yin_R_G0562_v1794.md#finding) checks short returns from a single observation on the measured order support and the irreducible examples with asynchronous individual returns.
+- [R562 v1793](Yin_R_G0562_v1793.md#finding) checks the integral masses of cyclotomic nodes, both real chains, the discrepancy bound and the near-minimum Salem realizations.
 - [R562 v1792](Yin_R_G0562_v1792.md#finding) checks the eight-term Frobenius lift, the resonant and independent phase limits, and the exact moment bounds over every finite field.
 - [R562 v1791](Yin_R_G0562_v1791.md#finding) checks the single-observation thresholds at two and five, the joint norm with three prime contributions, and the two integral evaluations.
 - [R562 v1790](Yin_R_G0562_v1790.md#finding) checks the relative Frobenius index on coprime parts of all three periods, the simultaneous approximations and the irreducible families at all dilations.

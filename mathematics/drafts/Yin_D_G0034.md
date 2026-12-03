@@ -570,6 +570,12 @@ At the first residue level, the [real-rooted lift](../claims/Yin_C_G0904_v134.md
 A [lift in the original variables](../claims/Yin_C_G0904_v135.md#lifts) has smaller cost at two and five and retains the original gcd multiplicities.
 At five its cost is the [conductor-fifteen elliptic value](../audits/literature/RZ14/Yin_U001.md#rz14-u001), while the positive-gap threshold of one sixth already follows from the [real integral](../claims/Yin_C_G0904_v135.md#five).
 For a varying field size \(q\), the [four phases with exponents \(1,n,q,nq\)](../claims/Yin_C_G0904_v136.md#norm) carry the same modular degree into a single integer norm under the stronger window \(nq\le Cd\).
+A [bound on the actual order support](../claims/Yin_C_G0904_v137.md#projective) reduces any positive linear-time observation to the binomials with exponents \(n,n-1,n+1\) and the two endpoint factors.
+The [examples with asynchronous orders](../claims/Yin_C_G0904_v137.md#orders) give irreducible Salem minima with fast individual returns and vanishing common coverage.
+Imposing full real interlacing and the prescribed residue modulo thirty [determines the least exterior trace](../claims/Yin_C_G0904_v139.md#construction) to within \(5/(30r+5)\) on any \(r\) distinct prime orders greater than five.
+In the partially interlacing case the [weighted prime-power estimate](../claims/Yin_C_G0904_v140.md#local) compares the common period with the largest individual order even when the neutral roots omitted from the chain are numerous.
+For any complex signature, [integer shifts of the exact periodic sequence](../claims/Yin_C_G0904_v141.md#period) prove the corresponding common-period bound for a prescribed original divisor.
+The [mass on prime-order components](../claims/Yin_C_G0904_v141.md#cost) illustrates the linear expense when the periods are independent, in agreement with the [cyclotomic resultant formula](../audits/literature/Lou97/Yin_U001.md#lou97-u001).
 The [actual differences of the products](../claims/Yin_C_G0904_v86.md#chords) have limiting positive absolute height, even when those differences are units.
 On any strict record the [pure characteristic powers](../claims/Yin_C_G0904_v65.md#loss) bound how much of the original degree can be carried by multiplicities far above the discriminant loss.
 For a multiple of linear degree, [one small exponent class](../claims/Yin_C_G0904_v65.md#classes) controls short returns at high-multiplicity roots and is testable even when the total support grows.
