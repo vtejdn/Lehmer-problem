@@ -34,7 +34,10 @@ On the mixed tower the cofactor endpoint is \(17\bmod24\).
 Test its remaining pairs of divisors against the [evaluations at roots of orders seven and fourteen](../claims/Yin_C_G0901_v532.md#seventh) on the same factor.
 At a density-one set of prime heights for each fixed odd \(N\), the [endpoint congruence \(h\equiv-1\bmod N\)](../claims/Yin_C_G0901_v533.md#statement) holds on the specified generator classes when \(v\equiv1\bmod N\).
 Combining prime conductors [excludes almost every prime tuple](../claims/Yin_C_G0901_v534.md#statement) for displacements with a fixed number of prime factors, even with the permitted growing exponents.
-Seek control for a single exceptional row or for integers with a growing number of distinct displacement primes.
+The unitary endpoint valuations now give [density one among distinct odd powerful displacements](../claims/Yin_C_G0901_v536.md#statement), including displacements with a growing number of prime divisors.
+At split heights [two nonprincipal primes above \(q\)](../claims/Yin_C_G0901_v535.md#joint) impose simultaneous congruences that can eliminate the remaining endpoint even when each congruence admits a divisor.
+For the exponent difference \(v-u\), [one norm counts all embeddings missing a selected prime power](../claims/Yin_C_G0901_v537.md#polynomial).
+Test the surviving differences with two or more large prime divisors on the same endpoint.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
 The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
 The [unitary endpoint divisor](../claims/Yin_C_G0901_v525.md#unitary) also excludes norms with arbitrarily prescribed inert prime powers of even valuation at each fixed prime height congruent to three modulo four.
@@ -72,6 +75,9 @@ With several powers, the [cost of leaving the marked field's largest Galois subf
 On an explicit Salem family [two consecutive powers give a smaller trace](../claims/Yin_C_G0904_v61.md#statement) at the smallest possible observation horizon \(d/3+2\).
 The [exact minimum above one for the full Jacobi pencil](../claims/Yin_C_G0904_v63.md#sharp) exceeds the plastic number.
 For a proper factor, test the [exceptional indices of the Jacobi ratio](../claims/Yin_C_G0904_v63.md#indices) and changes of the polynomial that can leave the source splitting field.
+Division by a [cyclotomic trace polynomial](../claims/Yin_C_G0904_v66.md#examples) produces smaller measures on twenty Boyd inputs.
+On a height-one Salem family the [exact two-thirds cutoff](../claims/Yin_C_G0904_v68.md#statement) produces linearly many smaller trace fields outside the source compositum.
+Seek a condition on the source coefficients that forces a quotient of smaller positive measure without prescribing its target.
 The [finite test on the trace order](../claims/Yin_C_G0904_v44.md#order) can also produce a reduction \(\bar P=H(X^{p^a})\) of the original polynomial.
 When \(\deg H\) is bounded and \(M(P)\le L\), [the full degree returns](../claims/Yin_C_G0904_v44.md#full) in linear time at a bounded prime, with the original prime available on a strict record.
 When \(\bar P\) is squarefree, the [number of trace factors](../claims/Yin_C_G0904_v45.md#statement) suffices for a short return if their average degree is within a bounded additive distance of \(\log_p(d/2)\).
@@ -89,6 +95,9 @@ The [height-one Salem family](../claims/Yin_C_G0904_v60.md#sharpness) needs tota
 The [cyclotomic gcd bound](../claims/Yin_C_G0904_v62.md#statement) counts the original multiplicities at every prime and restricts concentration even at a single order of arbitrary thickness.
 For growing discriminant loss, a [small-height family](../claims/Yin_C_G0904_v64.md#returns) has only \(o(d)\) possible proportional return times in each linear window on any fixed prime list, while its total logarithmic measure diverges.
 Determine whether small total measure and strict minimality force a cyclotomic gcd of linear degree on enough prime weight, or force enough Taylor coefficients to vanish at higher precision.
+The [primitive resultant estimate](../claims/Yin_C_G0904_v67.md#bounds) bounds the entire contribution of unramified primes of large residue degree, including all their valuations.
+A [sparse exponent class](../claims/Yin_C_G0904_v65.md#classes) in a multiple of linear degree at a fixed prime can give a linear-time return when a positive fraction of the original degree is at roots of sufficiently high multiplicity.
+Test whether a shrinking record with concentrated multiplicities has such a class, and whether the other records must exhibit large primitive resultants at primes of large residue degree.
 Use the [index of the order generated by a single power](../claims/Yin_C_G0904_v57.md#statement) to count contributions from repeated roots at different primes against the same discriminant.
 When support grows inside a fixed number of generating steps, the [progression estimate](../claims/Yin_C_G0904_v49.md#statement) gives a lower bound inverse-linear in the number of available positions up to logarithmic factors.
 The [degree bound for integral polynomial coefficient rules](../claims/Yin_C_G0904_v30.md#statement) excludes a nonconstant universal lower-degree rule of this kind preserving all inputs with circle roots.
@@ -3555,7 +3564,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek sufficient cyclotomic overlap with multiplicities on shrinking strict records. Test exceptional height and displacement pairs beyond the density theorem, and examine the exceptional indices or changes of polynomial that could yield a subplastic competitor. |
+| priority | Seek a source coefficient condition forcing a smaller positive trace quotient or a short modular return on a strict record. Test four-term sections with several large prime divisors beyond the joint primitive-order and powerful-displacement exclusions. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

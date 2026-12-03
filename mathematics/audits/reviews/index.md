@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R562 v1706](Yin_R_G0562_v1706.md#finding) examines the joint primitive-order norm, density of the heights and the full tower at height 59.
+- [R562 v1705](Yin_R_G0562_v1705.md#finding) examines the exact two-thirds threshold for trace division and the prime separating the growing target fields.
+- [R562 v1704](Yin_R_G0562_v1704.md#finding) examines sparse coefficient classes, full multiplicities in short returns and the ten-term example.
+- [R562 v1703](Yin_R_G0562_v1703.md#finding) examines the unitary divisor sieve and density among distinct powerful displacements.
+- [R562 v1702](Yin_R_G0562_v1702.md#finding) examines the split height ideals, the cubic class character and the simultaneous endpoint congruences.
+- [R562 v1701](Yin_R_G0562_v1701.md#finding) examines the cost of cyclotomic trace division and the smaller measures in the finite and infinite examples.
+- [R562 v1700](Yin_R_G0562_v1700.md#finding) examines the local deformation, higher-precision ramified divisors and the primitive resultant bound.
 - [R562 v1699](Yin_R_G0562_v1699.md#finding) examines density-one irreducibility with several displacement primes, unbounded exponent assignments and a free prime in each fiber.
 - [R562 v1698](Yin_R_G0562_v1698.md#finding) examines arbitrary fixed odd endpoint moduli, totally positive unit powers and irreducible fifth-power progressions.
 - [R562 v1697](Yin_R_G0562_v1697.md#finding) examines cyclotomic trace fibers with growing discriminant loss, few distinct residues and sparse return times.
