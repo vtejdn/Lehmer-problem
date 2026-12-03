@@ -298,6 +298,10 @@ For the actual section, a [count with the correct exterior roots](../claims/Yin_
 For a relative density-one set of prime heights congruent to one modulo four, [the forced dyadic trace unit](../claims/Yin_C_G0901_v542.md#squares) gives irreducibility at every dilation for all the prescribed odd norm displacements.
 At height 977 the [local trace-degree test](../claims/Yin_C_G0901_v543.md#statement) includes odd displacements obtained by multiplying such a norm by arbitrary powers of 5 and 23.
 The [adjacent periods](../claims/Yin_C_G0901_v544.md#statement) force distinct prime powers to divide the same original degree and exclude infinite additional families with unbounded cofactors.
+The [distribution of exact orders](../claims/Yin_C_G0904_v104.md#statement) excludes whole conductor towers at growing prime heights, including every dyadic period supported on a fixed finite set of odd primes.
+At fixed or growing height the [two-logarithm bound](../claims/Yin_C_G0904_v105.md#forms) forces a large denominator in the measured primitive-root density.
+For \(q=59\) and \(v=257^a+1\) an [explicit estimate using the real roots and the circle-root discriminant](../claims/Yin_C_G0904_v106.md#moment) excludes every exponent beyond the seven previously checked.
+Thus the reduced polynomial is irreducible at every level and every common dilation in this tower.
 At [unbounded prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#rows), a residue calculation at 3319 instead excludes every endpoint divisor for positive displacements supported on primes congruent to one modulo seven, including all powers of 29.
 When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
 For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
@@ -521,6 +525,8 @@ At each coefficient prime prime to its assigned period, [the exact fourth torsio
 The [local disk counts](../claims/Yin_C_G0904_v100.md#disks) give the weighted collision lower bound also at primes dividing their period.
 For these unit factors at growing coefficient height, [the circle-root sums at multiples of the long exponent](../claims/Yin_C_G0904_v101.md#harmonics) force \(48\log|D_4|/(d^3\log M(P))\to3\).
 For every Galois-stable sign selection the normalized leading term is three times its fraction of trace quartets, with uniform additive error \(o(1)\).
+The [endpoint estimate](../claims/Yin_C_G0904_v102.md#statement) reduces this error to \(O(1/\log q)\).
+Sampling the [neighboring frequencies of the Möbius map](../claims/Yin_C_G0904_v103.md#sampling) determines the three coefficient contributions in aggregate up to an absolute error \(O((d^4/v)d^{-1/100})\) in the unnormalized logarithm.
 At a single cyclic period, [sparse quadratic trace orbits](../claims/Yin_C_G0904_v99.md#sparse) can attain the limiting fraction one half of collisions with a three-and-one block split.
 A [unit quartet product](../claims/Yin_C_G0904_v90.md#statement) forces an alternating trace group and excludes smaller low-measure units in the source field.
 A [lower-degree reciprocal splitting field](../claims/Yin_C_G0904_v94.md#smaller) can meet that source splitting field only in a specified field of degree at most four, and a solvable adjunction over the source gives a degree-independent positive gap for any candidate.

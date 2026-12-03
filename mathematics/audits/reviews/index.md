@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R562 v1754](Yin_R_G0562_v1754.md#finding) checks the explicit norm and circle-root comparison and both alternatives at the top conductor at every level of the height-59 tower.
+- [R562 v1753](Yin_R_G0562_v1753.md#finding) checks the reduced denominator and Frobenius index estimates at fixed and moving heights.
+- [R562 v1752](Yin_R_G0562_v1752.md#finding) checks the distribution of exact residual orders and the period exclusions at the dyadic, height and determinant primes.
+- [R562 v1751](Yin_R_G0562_v1751.md#finding) checks the Möbius Fourier identity, sampling at the shifted frequencies and the power-saving bound on all three coefficient periods.
+- [R562 v1750](Yin_R_G0562_v1750.md#finding) checks the absolute harmonic error from the nonzero endpoint and the associated bound on integrated local energy.
 - [R562 v1749](Yin_R_G0562_v1749.md#finding) checks every leading term, the full local energy estimate and the two-block application on the revised proof.
 - [R562 v1748](Yin_R_G0562_v1748.md#finding) checks the neutral harmonic contribution and saturation of the local zero frequencies, with a separate [self-check of the two-block repair](Yin_R_G0562_v1748.md#two-block).
 - [R562 v1747](Yin_R_G0562_v1747.md#finding) checks the root-of-unity disk filtration, the valuation bound on local factors and the three-slot inequality at ramified periods.

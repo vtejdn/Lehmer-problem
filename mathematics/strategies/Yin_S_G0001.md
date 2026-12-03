@@ -48,6 +48,11 @@ At almost every prime height congruent to one modulo four, [the dyadic cyclotomi
 For a prime occurring exactly once in a coefficient slot, the [local trace degree](../claims/Yin_C_G0901_v543.md#local) determines whether that prime occurs in the actual endpoint divisor.
 At prime height 977 this allows arbitrary independent powers of 5 and 23 in the odd norm displacements.
 The [divisibilities forced by two adjacent periods](../claims/Yin_C_G0901_v544.md#statement) rule out further infinite families at that height and on a progression of prime heights, since the same trace degree must be smaller than half the long exponent.
+At growing prime height, [the residual order distribution](../claims/Yin_C_G0904_v104.md#orders) forces a root of maximal prime-to-characteristic order in each of the three coefficient slots.
+The [dyadic orbit length](../claims/Yin_C_G0904_v104.md#smooth) therefore excludes all periods \(v+1\) supported on any prescribed finite set of primes and gives a lower bound of order \(q\log q\) for the complementary part.
+At primes dividing \(2q+1\), [the absent minus-one class](../claims/Yin_C_G0904_v104.md#missing) excludes periods whose prime-to-characteristic part is at most \(v^{1/400}\).
+The [linear form in the logarithms of the adjacent coefficients](../claims/Yin_C_G0904_v105.md#forms) forces the Frobenius subgroup to have index at least a positive power of the degree at every fixed height and every prime prime to its period.
+At \(q=59,\ v=257^a+1\), [the explicit degree interval](../claims/Yin_C_G0904_v106.md#digits) and the all-or-none primitive classes give irreducibility at every level and every dilation.
 The complementary displacements can have an inert prime to odd valuation or an inert divisor in the exceptional coefficient primes.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
 The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
@@ -135,7 +140,9 @@ In the short-one sections the [individual primary groups](../claims/Yin_C_G0904_
 For a quadratic trace subfield this forces contributions from quartets with three labels in one block and one in the other.
 For every coefficient slot, [integrating collisions in the cyclotomic disks](../claims/Yin_C_G0904_v100.md#sections) gives the same leading lower bound when a prime divides the assigned period.
 On the circle, powers at multiples of the long exponent give [a matching upper bound for every Galois-stable sign selection](../claims/Yin_C_G0904_v101.md#statement).
-Thus a positive excess on the \(d^3\log M(P)\) scale at the three slots of one growing-height candidate would exclude it.
+The [nonzero integer endpoint](../claims/Yin_C_G0904_v102.md#statement) bounds the error at all multiples \(jv\) through \(j=q\).
+Using neighboring frequencies \(jv-\ell\) and [the exact fourth Fourier sum of the Möbius map](../claims/Yin_C_G0904_v103.md#haar) reduces the upper bound on the excess to \(O((d^4/v)d^{-1/100})\).
+At two the [exact-order estimate](../claims/Yin_C_G0904_v104.md#orders) implies that the largest returned fraction by time \(Cd\) tends to zero for every fixed \(C\) on a hypothetical sequence of these units.
 At one period alone a [sparse cyclotomic orbit with a real quadratic trace subfield](../claims/Yin_C_G0904_v99.md#statement) can approach the required leading energy for either Frobenius action at two.
 For [unit quartet products](../claims/Yin_C_G0904_v90.md#inertia) the trace group contains \(A_g\), and [the two explicit quadratic characters](../claims/Yin_C_G0904_v94.md#quotient) bound its common field with all smaller reciprocal splitting fields.
 In this branch a competitor of shrinking measure must introduce a nonsolvable extension over the original splitting field.
@@ -3619,7 +3626,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the three periods of one four-term unit factor force a positive Fourier excess at the scale of its degree cubed times its logarithmic measure. Combine the local constraints on the same trace degree, and seek a lower-degree competitor or cubic quartet growth on arbitrary strict records. |
+| priority | Test the required large Frobenius indices and exact-order counts at the three adjacent periods of one unit factor, including periods with large prime divisors. Seek a lower-degree competitor or cubic quartet growth on strict records beyond this four-term family. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
