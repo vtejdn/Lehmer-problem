@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R562 v1678](Yin_R_G0562_v1678.md#finding) examines reciprocal overlap with multiplicities, three- and four-term return bounds, and the half-degree and five-term examples.
+- [R562 v1677](Yin_R_G0562_v1677.md#finding) examines the finite characters, prime-height progressions and all-dilation irreducibility at the stated displacements.
+- [R562 v1676](Yin_R_G0562_v1676.md#finding) examines the progression support estimate, projection onto simultaneous annihilators and the boundary cofactor after capping.
+- [R562 v1675](Yin_R_G0562_v1675.md#finding) examines the higher congruence orders, derivative content, modular substitutions and bounded relative trace index.
+- [R562 v1674](Yin_R_G0562_v1674.md#finding) examines the exceptional relative coefficient, norms of power sums and the degree bounds under ideal divisibility.
+- [R562 v1673](Yin_R_G0562_v1673.md#finding) examines short returns from the number of trace factors and integral examples with a quadratic first half-return.
+- [R562 v1672](Yin_R_G0562_v1672.md#finding) examines the unit cube at the seventh trace, its individual real sign and the ternary examples at growing degrees.
+- [R562 v1671](Yin_R_G0562_v1671.md#finding) examines the uniform Mahler bound from a sparse modular relation sharing a positive fraction of the original degree.
 - [R562 v1670](Yin_R_G0562_v1670.md#finding) examines the trace-order test, finite-prime returns, both observation windows and prime divisors of derivatives on strict records.
 - [R562 v1669](Yin_R_G0562_v1669.md#finding) examines the relative different condition, vanishing power traces and the two ranges of zero coefficients or strict descent.
 - [R562 v1668](Yin_R_G0562_v1668.md#finding) examines the relative trace contraction, the vanishing absolute mean and the unbounded-degree cubic example.

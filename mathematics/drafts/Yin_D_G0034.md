@@ -272,7 +272,10 @@ At height twenty-three the [character of both endpoints at three](../claims/Yin_
 On the growing-precision dyadic family an exact endpoint would force the [resultant of the exterior minimum with the seventh cyclotomic polynomial](../claims/Yin_C_G0901_v523.md#seven) to have absolute value one.
 The [seventh-conductor sign](../claims/Yin_C_G0901_v526.md#ternary) distinguishes two modular candidates although the three original evaluations and even the full seventh-conductor residue admit simultaneous integral interpolation.
 The [real root selections and dyadic factors](../claims/Yin_C_G0901_v527.md#statement) can share a centered degree and the complete conductor allocation while satisfying the separate sign and approximation tests.
-Which arithmetic condition can detect whether those data belong to one rational divisor?
+A single integral factor must give a [unit cube in the real seventh cyclotomic field](../claims/Yin_C_G0901_v528.md#statement).
+Its thirteenth power is one modulo nine, which excludes a growing ternary family passing the earlier norm and interpolation tests.
+That family's degrees lie below the real center, leaving open the same test at the center.
+At [unbounded prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#rows), a residue calculation at 3319 instead excludes every endpoint divisor for positive displacements supported on primes congruent to one modulo seven, including all powers of 29.
 When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
 For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
 
@@ -420,8 +423,9 @@ When there are no positive choices, a [signed trace direction](../claims/Yin_C_G
 If the trace field has a proper subfield, [taking the mean over each fiber](../claims/Yin_C_G0904_v42.md#ellipse) strictly contracts the total logarithmic measure.
 An integral mean with one conjugate outside \([-2,2]\) then gives a competitor even when there are no signed directions.
 The [explicit cubic example](../claims/Yin_C_G0904_v42.md#family) has this property at arbitrarily large relative degree, with the input measures tending to infinity.
-For a strict record with \(M(P)\le L\) whose largest totally real trace subfield is rational, a proper subfield of relative degree \(k\) satisfying the [trace ideal condition](../claims/Yin_C_G0904_v43.md#trace-ideal) forces the first \(\lfloor c_L\log(2k)\rfloor\) coefficients after the leading term to vanish for sufficiently large \(k\).
-If \(\sqrt{k}\log M(P)\) is bounded the [range grows to a constant times \(\sqrt{k}\)](../claims/Yin_C_G0904_v43.md#windows), including in each relative block.
+The [full relative trace ideal condition](../claims/Yin_C_G0904_v43.md#trace-ideal) makes all normalized power means integral.
+The [higher-order congruence and power-sum bound](../claims/Yin_C_G0904_v48.md#relative) rules out arbitrarily large relative degree under this condition on strict records.
+Whether an individual mean can supply descent in an extension of growing relative degree is still open.
 
 The [known eight- and ten-degree Salem records](../claims/Yin_C_G0904_v20.md#records) illustrate the degree threshold.
 For \(A=(X+1)P\) their upper halves are \(X^4+X^3-X-2\) and \(X^5+2X^4+X^3-X^2-2X-2\).
@@ -434,7 +438,13 @@ The return inequality at \(a=1\) gives \(\log M(P)\ge(5/31)\log 2\) directly fro
 For the [degree-eight record](../claims/Yin_C_G0904_v11.md#degree-eight) at time seventeen and this degree-ten record at time thirty-one, the respective absolute resultants with \(X^j-1\) are exactly \(2^8\) and \(2^{10}\).
 These integers can be computed by reducing \(X^j-1\) modulo the given monic record, dividing the remainder by two and taking its resultant with the record, which is \(-1\) in each case.
 Both derivatives have content one, from the exponents \(8,5,4,3\) of the first polynomial and the two leading exponents \(10,9\) of the second.
-For a strict record of degree \(d\) with \(M(P)\le L\), every prime dividing the content of \(P'\) satisfies the [bound \(p\le d^{1/3+o(1)}\)](../claims/Yin_C_G0904_v44.md#records) as \(d\to\infty\).
+For squarefree reduction at fixed \(p\), at least \(m/(\log_p m+A)\) distinct irreducible factors of the trace polynomial of degree \(m=d/2\) suffice for [positive-fraction return in linear time](../claims/Yin_C_G0904_v45.md#statement) when \(A\) is fixed.
+There are integral examples of bounded measure with primitive derivative whose first binary return on half the degree takes quadratic time.
+More generally, a modular relation of bounded support and width \(O(d)\) that shares a positive fraction of the original degree gives a [uniform lower bound for the two observables](../claims/Yin_C_G0904_v47.md#statement).
+For four nonzero terms modulo two, the [identities for reciprocal pairs](../claims/Yin_C_G0904_v50.md#pairs) give \(b_2(j)\ge r/2\) for some \(j\) at most the exponent width, where \(r\) is the degree shared by the original polynomial, the relation and its reversal.
+An [integral family with three terms in the test](../claims/Yin_C_G0904_v50.md#half) shows that sharing exactly half the original degree with the test can leave \(r=0\) and the linear-time returned fraction tending to zero.
+For a strict record of degree \(d\), every prime dividing the content of \(P'\) satisfies the [bound \(p\le(1+o(1))\log d/\log\log d\)](../claims/Yin_C_G0904_v48.md#content).
+The estimate uses several congruence orders at the same powered conjugates, sharpening the [first-order determinant bound](../claims/Yin_C_G0904_v44.md#records).
 A prime-power trace congruence that leaves a bounded-degree polynomial in \(X^{p^a}\) gives a [linear-time return of the full original degree](../claims/Yin_C_G0904_v44.md#full).
 At a fixed prime it also suffices that the quotient relative degree stays bounded and a [positive proportion of the base degree](../claims/Yin_C_G0904_v44.md#partial) lies at places of bounded residue degree, under the same trace congruence.
 Consequently the single estimate \(\log|\operatorname{Res}(P,X^j-1)|\le d\log 2+j\log M(P)\) gives zero lower bound on both rows.
@@ -631,4 +641,6 @@ Over any fixed coefficient alphabet, only \(\exp(o(d))\) reciprocal polynomials 
 A [sequence using intersecting twists](../claims/Yin_C_G0883_v14.md#statement) has full closed support, sublinear open support, linear open volume in that support, and negligible linear-time returns at every prime of a prescribed finite set.
 Its measure exceeds two.
 Finding a comparably short twist word for a dense strict record requires exploiting the record coefficients.
+When the open homological polynomial has growing support in a fixed number of coefficient blocks, a [lower bound in terms of their lengths](../claims/Yin_C_G0904_v49.md#blocks) applies to the measure of the capped polynomial.
+For a test sharing only part of the open degree, the overlap with the boundary cofactor must also be subtracted.
 A lift can have arbitrarily large volume with every homology group in the original tower fixed.

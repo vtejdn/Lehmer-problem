@@ -25,7 +25,9 @@ At two, the [forced orbit of order seven](../claims/Yin_C_G0901_v523.md#seven) m
 The [signed conductor norm](../claims/Yin_C_G0901_v526.md#statement) separates two modular divisors that meet the same three endpoint tests.
 The seventh-conductor values and all three endpoint evaluations also admit simultaneous integral interpolation at the centered degrees.
 At all conductors together, [many real and dyadic factors](../claims/Yin_C_G0901_v527.md#statement) have the same degree and allocation, with exact real signs, approximate real log norms and growing dyadic precision.
-Determine whether the two sets of factors can be distinguished by a constraint on the same rational divisor at both places.
+The [value of that same factor at the seventh trace](../claims/Yin_C_G0901_v528.md#statement) must be a unit cube, with a specified real sign and thirteenth power one modulo nine.
+Test this cube condition on factors in the centered degree range, where the two places still admit separate selections.
+At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
 The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
 The [unitary endpoint divisor](../claims/Yin_C_G0901_v525.md#unitary) also excludes norms with arbitrarily prescribed inert prime powers of even valuation at each fixed prime height congruent to three modulo four.
 For strict records repeated first-layer returns on a [long arithmetic progression](../claims/Yin_C_G0904_v19.md#statement) have bounded certificate size tending to zero at fixed primes.
@@ -54,10 +56,16 @@ The [relative-degree test](../claims/Yin_C_G0904_v39.md#statement) gives a separ
 Test whether an original record supplies a congruent pair with a sufficiently large common factor.
 When the positive set is empty, a [short signed trace direction](../claims/Yin_C_G0904_v35.md#statement) can still give descent.
 An [integral relative trace mean](../claims/Yin_C_G0904_v42.md#statement) gives a lower-degree competitor whenever one conjugate lies outside the real segment \([-2,2]\), even if every signed direction vanishes.
-When the largest totally real subfield is rational, the [relative different condition](../claims/Yin_C_G0904_v43.md#trace-ideal) makes all power means integral and forces an increasing run of zero coefficients on a strict record as the relative degree grows.
+On a strict record the full [normalized relative trace condition](../claims/Yin_C_G0904_v48.md#relative) forces bounded relative degree, even when the base field varies and the index has many different prime factors.
+At growing relative degree, seek an individual integral mean with an exterior conjugate, using the [norm bound at its own exponent](../claims/Yin_C_G0904_v46.md#energy).
 The [finite test on the trace order](../claims/Yin_C_G0904_v44.md#order) can also produce a reduction \(\bar P=H(X^{p^a})\) of the original polynomial.
 When \(\deg H\) is bounded and \(M(P)\le L\), [the full degree returns](../claims/Yin_C_G0904_v44.md#full) in linear time at a bounded prime, with the original prime available on a strict record.
-For growing \(\deg H\), the [estimate at the actual conjugates](../claims/Yin_C_G0904_v44.md#records) restricts the primes that can support a prescribed fraction of repeated factors.
+When \(\bar P\) is squarefree, the [number of trace factors](../claims/Yin_C_G0904_v45.md#statement) suffices for a short return if their average degree is within a bounded additive distance of \(\log_p(d/2)\).
+A [sparse modular polynomial](../claims/Yin_C_G0904_v47.md#statement) of width \(O(d)\) sharing a positive fraction of the original degree gives a uniform gap at any prime, with an arbitrary fixed number of terms.
+Over \(\mathbb F_2\), a [four-term relation and its reversal](../claims/Yin_C_G0904_v50.md#pairs) sharing degree \(r\) with the record give a return on at least \(r/2\) degrees within the exponent width.
+For every strict record beyond degree ten, a [modular multiple in \(X^s\)](../claims/Yin_C_G0904_v48.md#records) of degree at most \(2d\) has \(s\ll1+\log(2d)/\log p\).
+Search for sparse relations with irregular exponents or for several occupied residue classes in one progression.
+When support grows inside a fixed number of generating steps, the [progression estimate](../claims/Yin_C_G0904_v49.md#statement) gives a lower bound inverse-linear in the number of available positions up to logarithmic factors.
 The [degree bound for integral polynomial coefficient rules](../claims/Yin_C_G0904_v30.md#statement) excludes a nonconstant universal lower-degree rule of this kind preserving all inputs with circle roots.
 Two further questions concern the original norm and a possible counterexample.
 At the prescribed exponent, how much norm is carried by additional primes above the same rational prime after one cyclic prime power is retained?
@@ -3522,7 +3530,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a bounded prime and a time linear in the degree at which the modular gcd has degree proportional to the record degree, including records with primitive derivative. Test for descending ternary choices or integral relative means, and compare all conductor norms on the same rational four-term factor. |
+| priority | Seek a modular relation of bounded support and linear width on a positive fraction of the original record. Test individual relative means for descent, and test the seventh-conductor cube on the centered degrees of the four-term family. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
