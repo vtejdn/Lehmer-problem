@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R562 v1763](Yin_R_G0562_v1763.md#finding) checks irreducibility, all-prime returns including multiplicities, the exact first full return and the trace-quotient test.
+- [R562 v1762](Yin_R_G0562_v1762.md#finding) checks the distinguished power-image coset and the height-dependent support and volume bounds.
+- [R562 v1761](Yin_R_G0562_v1761.md#finding) checks the exact and additive label counts for solvable access to smaller records from block fields.
+- [R562 v1760](Yin_R_G0562_v1760.md#finding) checks primitive roots in distinguished cosets, Hasse derivatives and the lower volume bound for whole closed realizations.
+- [R562 v1759](Yin_R_G0562_v1759.md#finding) checks the proper-order density, the power on the complementary dyadic factor and the shared-denominator constraint.
+- [R562 v1758](Yin_R_G0562_v1758.md#finding) checks the signed radial moment bound at all signatures and the consequence of nearly maximal quartet growth.
+- [R562 v1757](Yin_R_G0562_v1757.md#finding) checks simultaneous concentration of every intermediate exterior degree and the example with small middle eigenspaces.
+- [R562 v1756](Yin_R_G0562_v1756.md#finding) checks the whole chief factor in a single source, its degree cost and the intersection with smaller fields.
+- [R562 v1755](Yin_R_G0562_v1755.md#finding) checks common degree classes, separation in a block and prescribed growing prime factors at all three periods.
 - [R562 v1754](Yin_R_G0562_v1754.md#finding) checks the explicit norm and circle-root comparison and both alternatives at the top conductor at every level of the height-59 tower.
 - [R562 v1753](Yin_R_G0562_v1753.md#finding) checks the reduced denominator and Frobenius index estimates at fixed and moving heights.
 - [R562 v1752](Yin_R_G0562_v1752.md#finding) checks the distribution of exact residual orders and the period exclusions at the dyadic, height and determinant primes.

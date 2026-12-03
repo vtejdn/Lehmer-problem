@@ -204,6 +204,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Kar26](Kar26/readme.md) | Source and edition notes |
 | [Ked07](Ked07/readme.md) | [Uniform absolute error for prime counts in a reduced residue class](Ked07/Yin_U001.md#siegel-walfisz) |
 | [Keh25](Keh25/readme.md) | [Yin_U001](Keh25/Yin_U001.md) |
+| [Kel16](Kel16/readme.md) | Sparse polynomials over a finite field, exponent partners on a multiplicative coset and the distinct-root bound. |
 | [Kou11](Kou11/readme.md) | Square-root Cayley attribution and exact v2 recurrence limitations |
 | [LL10](LL10/readme.md) | Source and edition notes |
 | [LL25](LL25/readme.md) | Source and edition notes |

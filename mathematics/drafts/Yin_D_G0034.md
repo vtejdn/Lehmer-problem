@@ -302,6 +302,9 @@ The [distribution of exact orders](../claims/Yin_C_G0904_v104.md#statement) excl
 At fixed or growing height the [two-logarithm bound](../claims/Yin_C_G0904_v105.md#forms) forces a large denominator in the measured primitive-root density.
 For \(q=59\) and \(v=257^a+1\) an [explicit estimate using the real roots and the circle-root discriminant](../claims/Yin_C_G0904_v106.md#moment) excludes every exponent beyond the seven previously checked.
 Thus the reduced polynomial is irreducible at every level and every common dilation in this tower.
+At fixed prime heights, [two adjacent ramified slots](../claims/Yin_C_G0901_v545.md#degree) constrain the original factor degree to four classes modulo twice the product of the prescribed prime powers.
+The [dyadic cofactor estimate](../claims/Yin_C_G0904_v110.md#family) also excludes sections having a large full Frobenius index and growing primes outside the list.
+In the remaining range, [agreement of the primitive densities on different conductor divisors](../claims/Yin_C_G0904_v110.md#joint) tests the denominators at several coefficient primes together.
 At [unbounded prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#rows), a residue calculation at 3319 instead excludes every endpoint divisor for positive displacements supported on primes congruent to one modulo seven, including all powers of 29.
 When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
 For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
@@ -514,6 +517,8 @@ At a fixed prime, [the fourth Betti jump](../claims/Yin_C_G0904_v88.md#statement
 For every Salem minimum the entire [trace discriminant factor cancels integrally](../claims/Yin_C_G0904_v89.md#index), so only four mutually different trace labels contribute to the base torsion order.
 The [strict-record block structure](../claims/Yin_C_G0904_v91.md#statement) now gives the exact trace-quartet square also for arbitrary sufficiently large reciprocal strict records of bounded measure.
 In the powered mapping torus the index of the powered trace order contributes a separate explicit factor on the original lattice.
+For general signatures, the [signed radial estimate](../claims/Yin_C_G0904_v109.md#kernel) retains the individual exterior logarithms and a nonnegative angular term.
+A [Salem example in middle exterior degree](../claims/Yin_C_G0904_v108.md#example) has a positive degree fraction returning in linear time at two while every central eigenspace is exponentially sparse relative to its dimension.
 The [mixed residue multiset bound](../claims/Yin_C_G0904_v92.md#statement) and the [higher-depth count](../claims/Yin_C_G0904_v92.md#depth) allow contributions from many residue classes or primes without selecting any single return time.
 The [finite Boyd calculation](../computations/programs/Yin_J_G0195/readme.md#boyd-quartets) gives five unit products in 45 inputs, and 30 of the other 40 products are relatively prime to 30.
 On the Salem branch [the field discriminants of a trace tower](../claims/Yin_C_G0904_v93.md#ceilings) supply at most subcubic logarithmic weight at bounded measure.
@@ -531,6 +536,10 @@ At a single cyclic period, [sparse quadratic trace orbits](../claims/Yin_C_G0904
 A [unit quartet product](../claims/Yin_C_G0904_v90.md#statement) forces an alternating trace group and excludes smaller low-measure units in the source field.
 A [lower-degree reciprocal splitting field](../claims/Yin_C_G0904_v94.md#smaller) can meet that source splitting field only in a specified field of degree at most four, and a solvable adjunction over the source gives a degree-independent positive gap for any candidate.
 The [binary Salem family](../claims/Yin_C_G0904_v88.md#binary) realizes a fourth Betti jump asymptotic to one twenty-fourth of the degree cubed.
+A different [Salem family with coefficients from the golden-ratio field](../claims/Yin_C_G0904_v112.md#local) avoids positive-fraction returns at every prime throughout every subquadratic window.
+On its Frobenius subsequences the [first full return](../claims/Yin_C_G0904_v112.md#quadratic) is exactly \(n^2-1\) at degree \(2(n+1)\).
+For actual low Salem records, valuation of the [denominator of the trace quotient](../claims/Yin_C_G0904_v112.md#competitor) detects prime ideals at a specified period.
+A degree-proportional total log norm need not be carried by a positive degree fraction at a prime in a fixed list.
 The [actual differences of the products](../claims/Yin_C_G0904_v86.md#chords) have limiting positive absolute height, even when those differences are units.
 On any strict record the [pure characteristic powers](../claims/Yin_C_G0904_v65.md#loss) bound how much of the original degree can be carried by multiplicities far above the discriminant loss.
 For a multiple of linear degree, [one small exponent class](../claims/Yin_C_G0904_v65.md#classes) controls short returns at high-multiplicity roots and is testable even when the total support grows.
@@ -748,6 +757,9 @@ Over any fixed coefficient alphabet, only \(\exp(o(d))\) reciprocal polynomials 
 A [sequence using intersecting twists](../claims/Yin_C_G0883_v14.md#statement) has full closed support, sublinear open support, linear open volume in that support, and negligible linear-time returns at every prime of a prescribed finite set.
 Its measure exceeds two.
 Finding a comparably short twist word for a dense strict record requires exploiting the record coefficients.
+For the short-one candidate sections a [Hasse derivative](../claims/Yin_C_G0883_v17.md#hasse) removes all common cyclotomic multiplicities on the same primitive dyadic order.
+[Compression on the coset of a missing primitive root](../claims/Yin_C_G0883_v18.md#power) shows that any admissible multiple has at least order \(\log d/\log(2N/d)\) odd coefficients, where \(N\) is the assigned dyadic period.
+This still leaves open the construction of admissible multiples with \(o(d)\) terms.
 If the admissible open polynomial has at most four binary terms, the [multiplicity estimate on cyclic subgroups](../claims/Yin_C_G0904_v53.md#capping) makes at least \(d/7\) of the closed degree return by time \(12d\), regardless of the number of boundary cycles and their lengths.
 When the open homological polynomial has growing support in a fixed number of coefficient blocks, a [lower bound in terms of their lengths](../claims/Yin_C_G0904_v49.md#blocks) applies to the measure of the capped polynomial.
 For a test sharing only part of the open degree, the overlap with the boundary cofactor must also be subtracted.
