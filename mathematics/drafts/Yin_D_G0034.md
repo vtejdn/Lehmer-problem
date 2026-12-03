@@ -282,6 +282,10 @@ Even when a proper endpoint survives both tests, the [degree restriction at the 
 The [eighth-root evaluation](../claims/Yin_C_G0901_v532.md#eighth) gives \(h\equiv23\bmod24\) and \(1260\mid D\) for \(v\equiv6\bmod8\) at height three.
 This excludes all dilations throughout \(n=11^{2i+1}29^{2j+1}\).
 At an [unbounded progression of prime heights](../claims/Yin_C_G0901_v532.md#seventh) the same seventh-root scalar test excludes every dilation on \(n=11^{3j+1}\).
+For [any fixed odd modulus](../claims/Yin_C_G0901_v533.md#statement), simultaneous conductor evaluations force \(h\equiv-1\bmod N\) at the eligible heights and exponents.
+A [sieve over several such conductors](../claims/Yin_C_G0901_v534.md#density) gives density-one irreducibility under every dilation for a displacement written as a product of a fixed number of prime powers.
+The exponents may be unbounded and depend on the height and all displacement primes except one, whose exponent must have its prime divisors in a fixed finite set.
+The density counts prime tuples in independently growing boxes.
 At [unbounded prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#rows), a residue calculation at 3319 instead excludes every endpoint divisor for positive displacements supported on primes congruent to one modulo seven, including all powers of 29.
 When the prime height and the displacement are comparable, [conditional prime moments](../claims/Yin_C_G0901_v524.md#uniform) give many irreducible sections for almost every prime height congruent to three modulo eight.
 For each fixed prime height congruent to three modulo four the [unitary divisor character](../claims/Yin_C_G0901_v525.md#unitary) allows specified inert primes in a norm displacement at any prescribed positive even valuations.
@@ -443,6 +447,10 @@ For a family over a nonnormal cubic field, [the first attainable horizon](../cla
 At that horizon the last two fiber moments give the target by rational interpolation.
 Every earlier mixture fails the absolute-sum bound.
 These source measures exceed the degree-ten record ceiling.
+The [sharp full-pencil minimum](../claims/Yin_C_G0904_v63.md#sharp) shows that every factor in this construction of measure strictly between one and the plastic number requires a complementary polynomial of positive logarithmic measure.
+On a large reciprocal strict record, take a rational function \(R(\alpha,W)\) nonconstant in \(W\) with fixed support size in that variable.
+Its value at \(W=\alpha^j\) can [land in a field of degree below \(d/2\)](../claims/Yin_C_G0904_v63.md#indices) at only boundedly many indices where it is defined.
+In the [45 fixed Boyd examples](../claims/Yin_C_G0904_v63.md#boyd) a ramified prime separates each target trace field even from the compositum of the other 44 splitting fields.
 
 The [known eight- and ten-degree Salem records](../claims/Yin_C_G0904_v20.md#records) illustrate the degree threshold.
 For \(A=(X+1)P\) their upper halves are \(X^4+X^3-X-2\) and \(X^5+2X^4+X^3-X^2-2X-2\).
@@ -468,6 +476,11 @@ For each residue \(z\), the [integer depth \(v_p(P([z]))\)](../claims/Yin_C_G090
 A single fixed prime now suffices if the selected roots satisfy the total totient bound and reach common depth of order \(\sqrt{\Delta\log(2+\Delta)}\) or greater.
 Under the [common curve condition](../claims/Yin_C_G0904_v60.md#statement), degree-linear total totient already forces a proportional same-prime return in linear time.
 Height, Salem signature and small discriminant loss alone admit [examples with cost at least of order \(d^{4/3}\) at all primes](../claims/Yin_C_G0904_v60.md#sharpness).
+The [Taylor coefficient test](../claims/Yin_C_G0904_v62.md#flags) also counts multiplicities in an ordinary modular gcd with a degree-linear cyclotomic product.
+On a shrinking strict record the [concentration at any single order](../claims/Yin_C_G0904_v62.md#single) tends to zero in the normalization \(b^2/(d t\varphi(a))\), where \(b=\deg\gcd(\bar P,\bar\Phi_a^t)\) includes the selected thickness \(t\).
+A [sequence with growing discriminant loss](../claims/Yin_C_G0904_v64.md#statement) has vanishing absolute height and a vanishing fraction of exterior conjugates, yet each fixed prime sees only \(o(d)\) distinct roots.
+Even with multiplicities there are only \(o(d)\) proportional return times in a linear window on any fixed list of primes.
+The total logarithmic measure grows to infinity in that sequence.
 There are integral examples of bounded measure with primitive derivative whose first binary return on half the degree takes quadratic time.
 More generally, a modular relation of bounded support and width \(O(d)\) that shares a positive fraction of the original degree gives a [uniform lower bound for the two observables](../claims/Yin_C_G0904_v47.md#statement).
 For four nonzero terms modulo two, the [identities for reciprocal pairs](../claims/Yin_C_G0904_v50.md#pairs) give \(b_2(j)\ge r/2\) for some \(j\) at most the exponent width, where \(r\) is the degree shared by the original polynomial, the relation and its reversal.

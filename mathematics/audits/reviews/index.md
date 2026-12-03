@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R562 v1699](Yin_R_G0562_v1699.md#finding) examines density-one irreducibility with several displacement primes, unbounded exponent assignments and a free prime in each fiber.
+- [R562 v1698](Yin_R_G0562_v1698.md#finding) examines arbitrary fixed odd endpoint moduli, totally positive unit powers and irreducible fifth-power progressions.
+- [R562 v1697](Yin_R_G0562_v1697.md#finding) examines cyclotomic trace fibers with growing discriminant loss, few distinct residues and sparse return times.
+- [R562 v1696](Yin_R_G0562_v1696.md#finding) examines the minimum of the full Jacobi pencil, the exceptional proper-field indices and the ramification witnesses for 45 Salem polynomials.
+- [R562 v1695](Yin_R_G0562_v1695.md#finding) examines cyclotomic gcds with multiplicities, Taylor coefficients at each precision and uniform concentration bounds for strict records.
 - [R562 v1694](Yin_R_G0562_v1694.md#finding) examines the exact first horizon for the smaller cubic trace, all earlier mixtures and the two consecutive powers attaining it.
 - [R562 v1693](Yin_R_G0562_v1693.md#finding) examines the final deep-congruence construction, including its unique conjugate of largest modulus and full powered degrees.
 - [R562 v1692](Yin_R_G0562_v1692.md#finding) examines the seventh-root allocation, endpoint modulo twenty-four and the families at fixed and growing prime heights.
