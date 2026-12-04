@@ -789,6 +789,8 @@ With arbitrary cyclotomic summands, [strict integral interlacing](../claims/Yin_
 Every positive-time cusp moment diverges along a shrinking Salem sequence, so a uniform upper bound on even one of them would exclude such a sequence.
 An [ordinary integral interlacer](../claims/Yin_C_G0904_v211.md#transfer) of leading coefficient \(a\) supplies a first cusp moment at most \(40a\) when \(\lambda\le2\), allowing a visible fixed line.
 For an optimal realization with visible torsion poles, the [resultant graph](../claims/Yin_C_G0904_v211.md#statement) connects every such factor to the original Salem factor through primes.
+A [unique optimal pole with an arbitrarily large edge prime](../claims/Yin_C_G0904_v215.md#statement) can still return at most two degrees on every linear window, even at arbitrarily large resultant valuation.
+These inputs have an explicit lower-degree Salem competitor, so this use of the graph must account for strict minimality.
 A [constant-area family](../claims/Yin_C_G0904_v204.md#area) isolates the extra arithmetic input needed to pass from that displacement to covolume.
 For several positive real expanding rates the [integer-moment test](../claims/Yin_C_G0904_v199.md#statement) permits unboundedly many distinct rates.
 The [complex contour estimate](../claims/Yin_C_G0904_v200.md#statement) permits arbitrarily many modes in a narrowing angular sector under bounds on the neutral variation and each exterior weight.
@@ -801,7 +803,14 @@ On a shrinking Salem sequence a weak observation over \(Cd\) steps forces [nearb
 For a [near-minimizer of signed variation](../claims/Yin_C_G0904_v207.md#statement) with sufficiently few sign changes, the energy on that same window is at least a positive constant times \(\mu^{-2}\), where \(\mu=\log M(P)\).
 For sufficiently small \(\mu\), [one numerator on the original orbit](../claims/Yin_C_G0904_v213.md#statement) of variation at most \(1.4v(S)\) has an integer observation of magnitude at least \(v(S)\) at time \(\lceil8/\mu\rceil\), for any number of sign changes.
 Even [prescribing its entire sequence modulo a fixed integer](../claims/Yin_C_G0904_v214.md#statement) permits such growth at a larger fixed variation cost.
-For a prescribed minimizer with weak observations, use the [resultant loss](../claims/Yin_C_G0904_v213.md#deficit) and [separated narrow gaps with a degree budget for competing factors](../claims/Yin_C_G0904_v212.md#statement) to obtain a bounded numerator or a strict descent.
+For a fixed numerator on a shrinking Salem sequence, [the half-degree threshold](../claims/Yin_C_G0904_v217.md#statement) determines the exponential growth even when its variation is large.
+A prescribed near-minimizer whose window is weak a fixed positive fraction of the degree past its degree deficit must have a zero closer to the exterior trace than every inverse power of the degree.
+On strict records, combine its side and the other roots of its irreducible factor with the [degree budget](../claims/Yin_C_G0904_v212.md#roots).
+In particular a monic near-minimizer attaining equality in the sign-degree bound on a strict record has all roots in the compact interval, so its window energy satisfies the exponential law with zero interior-root correction.
+A [weak exact minimizer](../claims/Yin_C_G0904_v216.md#statement) also forces a positive proportion of independent short numerators with small exterior residues.
+On arbitrary reciprocal unit minima, a [weak constant-numerator window](../claims/Yin_C_G0904_v218.md#statement) requires many expanding conjugates, with a stronger count for small coefficient sums.
+The [degree-length scalar observation](../claims/Yin_C_G0904_v219.md#recover) recovers the original modular return problem on the cyclic lattice.
+The [family tending to the plastic number](../claims/Yin_C_G0901_v583.md#statement) permits bounded energy for other prescribed numerators even when almost all modular dimensions are visible.
 Pointwise contraction by a [trace-field multiplier](../claims/Yin_C_G0904_v214.md#contraction) costs exponentially at the exterior place, so any inexpensive construction must use the actual weights at the compact places.
 Every Salem number admits type IV representations, and the uniform three-type exclusion concerns which other representations remain possible close to one.
 Throughout index two [periodic integral correlations](../claims/Yin_C_G0904_v76.md#periodic) give a cyclotomic completion of bounded support and hence a uniform gap.
@@ -3848,7 +3857,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use the resultant and the separated gaps of a fixed least-variation numerator to construct a lower-degree competitor or bound its variation. Seek compatible primitive residue grids on a surviving factor and a bounded ordinary interlacer on strict records. |
+| priority | Determine when the lower-degree zero forced by a weak minimizer gives a smaller unit, using its side, conjugates and leading coefficient. For general reciprocal records, combine the expanding-root count with coefficient bounds and test which original period ranks strict minimality can force. Seek a bounded ordinary interlacer on strict Salem records. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

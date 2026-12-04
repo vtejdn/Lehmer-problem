@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1934](Yin_R_G0562_v1934.md#finding) checks the coordinate formula, all residue rings and Smith factors, the ambient-lattice qualifications and the shorter-prefix example.
+- [R562 v1933](Yin_R_G0562_v1933.md#finding) checks the cutoff for the actual multiple, the reflected discriminant estimate, the general energy asymptotic and the expanding-count consequence.
+- [R562 v1932](Yin_R_G0562_v1932.md#finding) checks the first nonpolynomial block, bounded variation and energy, recurrence degrees and the original modular difference ranks.
+- [R562 v1931](Yin_R_G0562_v1931.md#finding) checks the early-shift count, sparse-shift rank, the simultaneous inherited inequalities and the scope of the strong observers.
+- [R562 v1930](Yin_R_G0562_v1930.md#finding) verifies the unique optimum, the target prime and depth, finite-field orders, the lower-degree Salem competitor and the degree-eight example.
+- [R562 v1929](Yin_R_G0562_v1929.md#finding) verifies the neutral logarithmic energy, contour coefficient estimate, disk correction and localization of a possibly nonreal zero.
 - [R562 v1928](Yin_R_G0562_v1928.md#finding) checks preservation of all moments modulo the chosen integer, the norm obstruction, the convex body and the subfield qualification.
 - [R562 v1927](Yin_R_G0562_v1927.md#finding) checks the primitive grids, the logarithmic form, the growing indices through the endpoint and the single-period comparisons.
 - [R562 v1926](Yin_R_G0562_v1926.md#finding) verifies the two endpoint cost bounds, integral denominator cuts, the sextic family and its smaller degree-four competitor.

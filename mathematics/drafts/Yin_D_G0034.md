@@ -884,6 +884,12 @@ The [computations at the degree-eight and degree-ten strict records](../claims/Y
 For a prescribed near-minimizer, the [few-sign energy bound](../claims/Yin_C_G0904_v207.md#linear) and the [packing of opposite-sign gaps](../claims/Yin_C_G0904_v212.md#packing) narrow the cases in which the original window can be weak.
 When the observer may be chosen, [bounded relative variation](../claims/Yin_C_G0904_v213.md#statement) already suffices for an observation comparable to the least variation at time of order \(1/\mu\).
 This large observation can occur in [every prescribed congruence class](../claims/Yin_C_G0904_v214.md#statement) at an explicit cost, so a return on the original factor needs further arithmetic information.
+The [fixed constant numerator](../claims/Yin_C_G0904_v217.md#pole) has an exponential last observation beyond half the degree on a shrinking Salem sequence, without an upper bound on its variation.
+If the window exceeds the degree deficit by a fixed positive fraction of the degree and a prescribed near-minimizer remains weak, [an actual zero of its numerator](../claims/Yin_C_G0904_v217.md#near) approaches the exterior trace faster than any inverse power of the degree.
+For a weak exact minimizer, [many independent elements](../claims/Yin_C_G0904_v216.md#short) of its principal ideal retain small variation and weak observations on shorter windows.
+With several nonreal expanding conjugates, the [convolution estimate](../claims/Yin_C_G0904_v218.md#tail) bounds the energy even if phases cancel at an individual time.
+The [midpoint input on the companion torus](../claims/Yin_C_G0904_v219.md#statement) observes all integral period Smith factors and recovers the reciprocal polynomial in its first degree-length prefix.
+On the [nonrecord family with eight nonzero observations](../claims/Yin_C_G0901_v583.md#variation), even full visibility at any prescribed finite set of primes permits vanishing proportions of short returns.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
 The [positive moment criterion](../claims/Yin_C_G0904_v78.md#statement) provides a terminating decision at any specified index, allowing all stabilizations.
@@ -948,6 +954,7 @@ The [integer trace at time one](../claims/Yin_C_G0904_v209.md#statement) has a s
 It equals two in both record examples and must diverge on a shrinking Salem sequence.
 Passing from the cusp displacement along the axis to a minimum-volume bound requires an additional arithmetic estimate.
 An [ordinary trace interlacer and its integral cuts](../claims/Yin_C_G0904_v211.md#statement) now give first cusp moment bounds and constrain which torsion factors can occur together in a least-cost realization.
+The [uniquely optimal single-pole family](../claims/Yin_C_G0904_v215.md#statement) shows how an unbounded resultant valuation can be concentrated on a vanishing returned degree at its only edge prime.
 The [prime-discriminant star lattices](../claims/Yin_C_G0904_v192.md#lattice) carry such a comparison on the original cyclic module with only one returned degree in the discriminant characteristic at the comparison order for all sufficiently large primes in the progression.
 Conversely the [inverse angular comparison](../claims/Yin_C_G0904_v187.md#statement) constructs real isometries with integral characteristic polynomials from two finite cyclotomic products.
 Their [optimal signed angular discrepancy](../claims/Yin_C_G0904_v188.md#finite) can be tested at an arbitrary rational threshold.
