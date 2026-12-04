@@ -316,6 +316,7 @@ On the [section with \(v=509268\)](../claims/Yin_C_G0901_v579.md#orbits) the two
 On [two infinite fifth-power towers](../claims/Yin_C_G0901_v580.md#statement) a quadratic character of the endpoint at seven decides the exact primitive degree at 127, which is either zero or two.
 All sufficiently high levels of both towers already have no unit factor by the [bounded-index criterion](../claims/Yin_C_G0901_v547.md#statement).
 The [primitive residue average](../claims/Yin_C_G0901_v581.md#family) gives exclusions with growing complementary factors where earlier single-slot component tests are inconclusive.
+The [relative index can grow](../claims/Yin_C_G0901_v582.md#statement) as a prescribed power of the logarithmic period up to exponent one third on an unconditional family at fixed height.
 At a [positive density of split prime heights](../claims/Yin_C_G0901_v567.md#statement), the derivative at minus one is divisible by three under every prime-ideal allocation, leaving just two endpoint classes modulo 36.
 The [arbitrary splitting-type argument](../claims/Yin_C_G0901_v570.md#density) excludes nonempty allocations at every prescribed odd conductor for almost all prime heights.
 For a fixed odd \(N\mid v-1\) at these heights, the [integral fixed-subgroup calculation](../claims/Yin_C_G0901_v572.md#statement) shows that every divisor time gives the very same subgroup on any lattice torus with the indicated minimal polynomial.
@@ -880,7 +881,9 @@ For boundedly many expanding roots, the [integer moment argument on the disk](..
 On strict records the [earlier signed discriminant bound](../claims/Yin_C_G0904_v71.md#size) applies at arbitrary expanding count.
 On an unreduced orbit the [one-prime transport](../claims/Yin_C_G0904_v205.md#transport) preserves a bound for a nonzero integral numerator through all the required degree drops.
 The [computations at the degree-eight and degree-ten strict records](../claims/Yin_C_G0904_v203.md#records) distinguish the signed optima from the best possible positive variation.
-Determine how many times the signs can change for a near-minimizer on a shrinking record, given the [lower bound in its original observation window](../claims/Yin_C_G0904_v207.md#linear).
+For a prescribed near-minimizer, the [few-sign energy bound](../claims/Yin_C_G0904_v207.md#linear) and the [packing of opposite-sign gaps](../claims/Yin_C_G0904_v212.md#packing) narrow the cases in which the original window can be weak.
+When the observer may be chosen, [bounded relative variation](../claims/Yin_C_G0904_v213.md#statement) already suffices for an observation comparable to the least variation at time of order \(1/\mu\).
+This large observation can occur in [every prescribed congruence class](../claims/Yin_C_G0904_v214.md#statement) at an explicit cost, so a return on the original factor needs further arithmetic information.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
 The [positive moment criterion](../claims/Yin_C_G0904_v78.md#statement) provides a terminating decision at any specified index, allowing all stabilizations.
@@ -944,6 +947,7 @@ For cusp null lines in the rational Salem space, the [exact displacement minimum
 The [integer trace at time one](../claims/Yin_C_G0904_v209.md#statement) has a separate characterization by interlacing after allowing arbitrary cyclotomic summands.
 It equals two in both record examples and must diverge on a shrinking Salem sequence.
 Passing from the cusp displacement along the axis to a minimum-volume bound requires an additional arithmetic estimate.
+An [ordinary trace interlacer and its integral cuts](../claims/Yin_C_G0904_v211.md#statement) now give first cusp moment bounds and constrain which torsion factors can occur together in a least-cost realization.
 The [prime-discriminant star lattices](../claims/Yin_C_G0904_v192.md#lattice) carry such a comparison on the original cyclic module with only one returned degree in the discriminant characteristic at the comparison order for all sufficiently large primes in the progression.
 Conversely the [inverse angular comparison](../claims/Yin_C_G0904_v187.md#statement) constructs real isometries with integral characteristic polynomials from two finite cyclotomic products.
 Their [optimal signed angular discrepancy](../claims/Yin_C_G0904_v188.md#finite) can be tested at an arbitrary rational threshold.

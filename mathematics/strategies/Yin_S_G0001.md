@@ -99,7 +99,8 @@ On the [two fifth-power towers](../claims/Yin_C_G0901_v580.md#statement), the en
 The full endpoint forces a pair on the specified progressions whenever a unit factor occurs, and the earlier bounded-index estimate excludes such a factor at every sufficiently high level of either tower.
 For periods with growing cofactors, [averaging over primitive classes of a composite divisor](../claims/Yin_C_G0901_v581.md#primitive) bounds two coprime components jointly.
 This excludes a new [infinite family of sections](../claims/Yin_C_G0901_v581.md#family) where the separate bounds for each component still allow its size at the selected coefficient prime.
-Seek a joint restriction when the index of the Frobenius and inversion subgroup also grows, or simultaneous returns on one surviving original factor.
+The [joint denominator estimate](../claims/Yin_C_G0901_v582.md#denominators) now allows growing relative indices, and an [unconditional family](../claims/Yin_C_G0901_v582.md#index) reaches exponents up to one third on the logarithmic period scale.
+For a surviving original factor, seek agreement between primitive averages at different coefficient primes when their denominator grids permit different rational values.
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
 The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
@@ -786,6 +787,8 @@ For a cusp null line in the rational Salem space, [twice this minimum](../claims
 The original degree already attains it at the eight- and ten-degree records.
 With arbitrary cyclotomic summands, [strict integral interlacing](../claims/Yin_C_G0904_v209.md#statement) characterizes the possible first cusp moments.
 Every positive-time cusp moment diverges along a shrinking Salem sequence, so a uniform upper bound on even one of them would exclude such a sequence.
+An [ordinary integral interlacer](../claims/Yin_C_G0904_v211.md#transfer) of leading coefficient \(a\) supplies a first cusp moment at most \(40a\) when \(\lambda\le2\), allowing a visible fixed line.
+For an optimal realization with visible torsion poles, the [resultant graph](../claims/Yin_C_G0904_v211.md#statement) connects every such factor to the original Salem factor through primes.
 A [constant-area family](../claims/Yin_C_G0904_v204.md#area) isolates the extra arithmetic input needed to pass from that displacement to covolume.
 For several positive real expanding rates the [integer-moment test](../claims/Yin_C_G0904_v199.md#statement) permits unboundedly many distinct rates.
 The [complex contour estimate](../claims/Yin_C_G0904_v200.md#statement) permits arbitrarily many modes in a narrowing angular sector under bounds on the neutral variation and each exterior weight.
@@ -796,7 +799,10 @@ The [power-fiber argument](../claims/Yin_C_G0904_v205.md#statement) extends a qu
 At the [strict records of degrees eight and ten](../claims/Yin_C_G0904_v203.md#records), signed numerators of lowest variation are respectively \(T\) and \(T+1\), uniquely up to sign.
 On a shrinking Salem sequence a weak observation over \(Cd\) steps forces [nearby opposite-sign compact residues](../claims/Yin_C_G0904_v206.md#statement) to match in most of their mass.
 For a [near-minimizer of signed variation](../claims/Yin_C_G0904_v207.md#statement) with sufficiently few sign changes, the energy on that same window is at least a positive constant times \(\mu^{-2}\), where \(\mu=\log M(P)\).
-Seek either a bound on the required variation or a descent that uses the many sign changes necessary to defeat the window estimate.
+For sufficiently small \(\mu\), [one numerator on the original orbit](../claims/Yin_C_G0904_v213.md#statement) of variation at most \(1.4v(S)\) has an integer observation of magnitude at least \(v(S)\) at time \(\lceil8/\mu\rceil\), for any number of sign changes.
+Even [prescribing its entire sequence modulo a fixed integer](../claims/Yin_C_G0904_v214.md#statement) permits such growth at a larger fixed variation cost.
+For a prescribed minimizer with weak observations, use the [resultant loss](../claims/Yin_C_G0904_v213.md#deficit) and [separated narrow gaps with a degree budget for competing factors](../claims/Yin_C_G0904_v212.md#statement) to obtain a bounded numerator or a strict descent.
+Pointwise contraction by a [trace-field multiplier](../claims/Yin_C_G0904_v214.md#contraction) costs exponentially at the exterior place, so any inexpensive construction must use the actual weights at the compact places.
 Every Salem number admits type IV representations, and the uniform three-type exclusion concerns which other representations remain possible close to one.
 Throughout index two [periodic integral correlations](../claims/Yin_C_G0904_v76.md#periodic) give a cyclotomic completion of bounded support and hence a uniform gap.
 [Bertin's 1986 announcement](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already implies the qualitative gap at index two and exhibits Salem numbers outside that class.
@@ -3842,7 +3848,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a bounded signed numerator or strict descent on the original record, using the observed energy and sign changes of near-minimal residues. Apply joint primitive-class averages where the cofactor and relative index grow. Test whether cusp displacement bounds and the original coefficient arithmetic together control realization volume. |
+| priority | Use the resultant and the separated gaps of a fixed least-variation numerator to construct a lower-degree competitor or bound its variation. Seek compatible primitive residue grids on a surviving factor and a bounded ordinary interlacer on strict records. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

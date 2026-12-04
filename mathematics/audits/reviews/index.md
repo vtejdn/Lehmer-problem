@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R562 v1928](Yin_R_G0562_v1928.md#finding) checks preservation of all moments modulo the chosen integer, the norm obstruction, the convex body and the subfield qualification.
+- [R562 v1927](Yin_R_G0562_v1927.md#finding) checks the primitive grids, the logarithmic form, the growing indices through the endpoint and the single-period comparisons.
+- [R562 v1926](Yin_R_G0562_v1926.md#finding) verifies the two endpoint cost bounds, integral denominator cuts, the sextic family and its smaller degree-four competitor.
+- [R562 v1925](Yin_R_G0562_v1925.md#finding) checks the degree budget, the descent, the packing of separated gaps and the Salem examples.
+- [R562 v1924](Yin_R_G0562_v1924.md#finding) verifies both compact rotation averages, the exterior crossing, all observation times and the loss estimate for fixed numerators.
 - [R562 v1923](Yin_R_G0562_v1923.md#finding) records the self-review of the zero-residue attainment test and its degree-eight counterexample, with [two exact calculations](Yin_R_G0562_v1923.md#catalogue) of the finite gap on 72 targets.
 - [R562 v1922](Yin_R_G0562_v1922.md#finding) verifies the inverse cusp construction, the endpoint cases, the record examples and the bounds for all positive observation times.
 - [R562 v1921](Yin_R_G0562_v1921.md#finding) checks the parity identity, the support condition, the norm-two vectors and both exact record minima.
