@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1954](Yin_R_G0562_v1954.md#finding) checks the three period slots, the exceptional-prime exponents and the earlier coverage of the simultaneous factor count.
+- [R562 v1953](Yin_R_G0562_v1953.md#finding) checks both extremal integral lattices, good and ramified primes, all twists and the relative Smith groups.
+- [R562 v1952](Yin_R_G0562_v1952.md#finding) checks the Poisson truncation identity, the folded radius costs, the first-coefficient quantifiers and the joint companion bound.
+- [R562 v1951](Yin_R_G0562_v1951.md#finding) checks collective factor repulsion, the integral ideal and congruence construction, the marked roots and the costs of the other conjugates.
+- [R562 v1950](Yin_R_G0562_v1950.md#finding) checks the filling determinants, the number of extra cusps and both realized families with two fixed boundary circles.
+
 - [R562 v1949](Yin_R_G0562_v1949.md#finding) checks relative cyclic-cover homology, the fixed-topology restriction, the accumulation volume and both realized families.
 - [R562 v1948](Yin_R_G0562_v1948.md#finding) checks monicity in the primitive trace ideal, both sides of the approximation, coprimality and the measure of the other conjugates.
 - [R562 v1947](Yin_R_G0562_v1947.md#finding) checks the simultaneous height and dilation quantifiers, the Fouvry estimate, the cofactor averages and both lower density statements.

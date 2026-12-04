@@ -104,8 +104,11 @@ Using [primitive fibers for divisors sharing a prime](../claims/Yin_C_G0901_v584
 For an untested period, compare the indices of its partially retained prime powers across all three coefficient slots.
 The [reduced degree fraction](../claims/Yin_C_G0901_v585.md#packing) excludes periods with one dominant prime at almost every such prime, simultaneously over all permitted heights and the stated cofactors.
 At three prime divisors in the same coefficient slot the [agreement of omitted degrees](../claims/Yin_C_G0901_v585.md#three) yields a positive lower density of even exponents at fixed height.
-The [cofactor average](../claims/Yin_C_G0901_v586.md#density) gives a single positive lower density set of even exponents good at all eligible prime heights and all dilations.
-For any fixed triple dividing the chosen coefficient, the simultaneous lower density is at least \(\log(7/6)\).
+The [cofactor average](../claims/Yin_C_G0901_v586.md#density) gives a finite-prime proof of positive lower density at all eligible prime heights and all dilations, with lower bound \(\log(7/6)\) for a fixed triple in one coefficient slot.
+For these exponents the [earlier repulsion of rational slopes](../claims/Yin_C_G0901_v389.md#statement) already gives density one and a polylogarithmic exceptional count.
+The [prime-divisor count](../claims/Yin_C_G0901_v588.md#divisors) also excludes exponentially growing cofactors at almost every large prime, for all three adjacent periods and arbitrary primitive short exponent in the large-slope range.
+For a surviving actual unit factor of the four-term section, the [extremal integral lattices](../claims/Yin_C_G0901_v587.md#extrema) leave its linear-time twisted return fraction \(O_C(1/\log(q+1))\) at every prime.
+The remaining route through this family must rule out the factor on strict records or extract a different arithmetic observation.
 Test composite periods whose large prime divisors provide distinct approximate fractions for the same degree.
 For a surviving original factor, seek agreement between primitive averages at different coefficient primes when their denominator grids permit different rational values.
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
@@ -302,6 +305,8 @@ The [positive degree-ten record and a dense subplastic family](../claims/Yin_C_G
 For two cusp orbits, the [relative homology in cyclic covers](../claims/Yin_C_G0904_v231.md#relative) reads off the capped return away from the boundary periods.
 At fixed cover index, divergence of the period product times the cyclic resultant forces the [minimum open volumes](../claims/Yin_C_G0904_v231.md#topology) to accumulate at or above the infimum for at least three cusps.
 Use this test before seeking a common unfilled two-cusped realization.
+At bounded first relative order, cyclic resultants that [eventually escape every polynomial relation](../claims/Yin_C_G0904_v233.md#dimension) force additional cusps in every bounded-volume limit and a lower bound linear in the number of independent observations.
+The [sparse examples](../claims/Yin_C_G0904_v233.md#sparse) attain this order with two fixed boundary circles; for the [fully dense capped examples](../claims/Yin_C_G0904_v233.md#dense) the matching upper bound remains open.
 [Angular counts after boundary cancellation](../claims/Yin_C_G0904_v222.md#angles) force the least closed volume to grow at least logarithmically in the inverse logarithmic measure on a shrinking Salem sequence.
 Even with arbitrary cyclotomic factors on either side, [the finite interval of integral Euler exponents](../claims/Yin_C_G0904_v223.md#crossing) forces support of order at least \(1/\sqrt{\log\lambda}\) on the Salem branch.
 Compare the least admissible support to this lower bound when seeking a volume upper bound in terms of support.
@@ -829,6 +834,8 @@ The [pencil in the original ideal](../claims/Yin_C_G0904_v226.md#pencil) creates
 At most one near zero can lie below the [almost-linear degree bound](../claims/Yin_C_G0904_v226.md#separation).
 For a primitive weak numerator, the [two coprime families](../claims/Yin_C_G0904_v229.md#pencil) give monic lower-degree candidates in its own trace ideal on both sides of the exterior trace.
 On the lower side a strict Salem record forces another conjugate outside the compact interval; bound its [remaining logarithmic measure](../claims/Yin_C_G0904_v229.md#records) in the same irreducible factor.
+The [collective determinant](../claims/Yin_C_G0904_v232.md#collective) limits how many low-cost factors can have exponentially accurate marked roots when the approximation exponent exceeds \(d\mu\).
+An [irreducible family in the prescribed ideal](../claims/Yin_C_G0904_v232.md#pencil) can place a large second root on the very same orbit; isolate one low-cost factor by controlling its other conjugates.
 Use the [drop from the preceding record](../claims/Yin_C_G0904_v226.md#records) on the same input when comparing the remaining exterior conjugates.
 In particular a monic near-minimizer attaining equality in the sign-degree bound on a strict record has all roots in the compact interval, so its window energy satisfies the exponential law with zero interior-root correction.
 A [weak exact minimizer](../claims/Yin_C_G0904_v216.md#statement) also forces a positive proportion of independent short numerators with small exterior residues.
@@ -840,6 +847,9 @@ Weakness at the radial crossing requires [mass on indices with intermediate angu
 For the original polynomial a [weak half-degree angular observation](../claims/Yin_C_G0904_v230.md#statement) already forces the radial crossing before the first occupied coefficient.
 Seek an integral restriction on the mass of the resulting intermediate-angle pairs.
 The [one-denominator construction](../claims/Yin_C_G0904_v230.md#realization) preserves a long exact prefix, a full conjugacy orbit and absence of short returns at every prime up to the degree.
+For the integral original polynomial, the [Poisson estimate](../claims/Yin_C_G0904_v234.md#weights) forces its envelope at the first occupied exponent to exceed \(\exp(K/\mu)\) eventually for every fixed \(K\) on a shrinking sequence with weak angular observations.
+The [joint companion estimate](../claims/Yin_C_G0904_v234.md#companion) controls all angles when the original first gap, the coefficient sum and the logarithmic measure meet its explicit bound.
+Test whether strict extremality controls this envelope, or the total squared radial sizes of a cover of the actual folded arguments.
 The [degree-length scalar observation](../claims/Yin_C_G0904_v219.md#recover) recovers the original modular return problem on the cyclic lattice.
 The [family tending to the plastic number](../claims/Yin_C_G0901_v583.md#statement) permits bounded energy for other prescribed numerators even when almost all modular dimensions are visible.
 Pointwise contraction by a [trace-field multiplier](../claims/Yin_C_G0904_v214.md#contraction) costs exponentially at the exterior place, so any inexpensive construction must use the actual weights at the compact places.
@@ -3888,7 +3898,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the other exterior conjugates of the monic lower-side factors in a prescribed weak trace ideal. On general reciprocal records use global integrality to control intermediate-angle cancellation before the first occupied coefficient. Test surviving composite periods and use relative cyclic-cover homology to select feasible two-cusped realizations. |
+| priority | Isolate an individual low-cost lower-side Salem factor among the exceptions allowed by the collective determinant. For a general strict record, control the weighted radial envelope at the first occupied coefficient using the trace ideal or a sparse boundary completion. Test occurrence of the surviving four-term unit factor and arithmetic independence of cyclic resultants on two-cusped realizations. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

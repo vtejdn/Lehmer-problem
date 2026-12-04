@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Sim05](Sim05/readme.md#edition) | Positive circle measures and the Carathéodory integral on the disk. |
 | [Thu80](Thu80/readme.md) | [Bounded-volume subsequences and cusp number in the geometric limit](Thu80/Yin_U001.md#cusp-limit) |
 | [Fou85](Fou85/readme.md#edition) | [Positive lower proportion of primes with a large prime factor of \(p-1\)](Fou85/Yin_U001.md#fou85-u001) |
 | [Fou87](Fou87/readme.md#edition) | Fouvry's subsequent account of the shifted-prime exponent. |

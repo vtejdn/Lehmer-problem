@@ -320,6 +320,8 @@ The [relative index can grow](../claims/Yin_C_G0901_v582.md#statement) as a pres
 Which surviving period has large relative index even after [allowing shared prime powers in the retained divisor](../claims/Yin_C_G0901_v584.md#statement) in each coefficient slot?
 For periods outside the [density-one prime-divisor exclusion](../claims/Yin_C_G0901_v585.md#degree), can several reduced denominator conditions still force a contradiction at the common original degree?
 The [cofactor average](../claims/Yin_C_G0901_v586.md#rotation) handles polynomial cofactor intervals; which individual composite periods defeat both this averaging argument and the simultaneous degree constraints?
+The [slope count and its prime-divisor consequence](../claims/Yin_C_G0901_v588.md#comparison) already control the number of exceptional periods more strongly.
+If a specific section survives, its [maximal-order return bound](../claims/Yin_C_G0901_v587.md#statement) persists on every integral lattice with the same rational minimum.
 At a [positive density of split prime heights](../claims/Yin_C_G0901_v567.md#statement), the derivative at minus one is divisible by three under every prime-ideal allocation, leaving just two endpoint classes modulo 36.
 The [arbitrary splitting-type argument](../claims/Yin_C_G0901_v570.md#density) excludes nonempty allocations at every prescribed odd conductor for almost all prime heights.
 For a fixed odd \(N\mid v-1\) at these heights, the [integral fixed-subgroup calculation](../claims/Yin_C_G0901_v572.md#statement) shows that every divisor time gives the very same subgroup on any lattice torus with the indicated minimal polynomial.
@@ -893,6 +895,8 @@ The [full-measure inequality for the irreducible factor](../claims/Yin_C_G0904_v
 Can the principal ideal of a weak minimizer supply a growing-degree factor whose other lifted conjugates have small total positive logarithmic modulus?
 The [pencil and its factor separation](../claims/Yin_C_G0904_v226.md#separation) yield large-degree factors with distinct zeros near the exterior trace.
 The [monic lower-side family](../claims/Yin_C_G0904_v229.md#records) reduces the test to the contribution from the other conjugates of the same irreducible factor, especially at record degrees with a large drop.
+The [family determinant](../claims/Yin_C_G0904_v232.md#collective) allows an isolated cheap factor while forcing a large mean cost in the stated regime.
+What distinguishes such a factor inside a prescribed weak ideal when a different choice of congruence in that same ideal can force a large conjugate?
 For a weak exact minimizer, [many independent elements](../claims/Yin_C_G0904_v216.md#short) of its principal ideal retain small variation and weak observations on shorter windows.
 With several nonreal expanding conjugates, the [convolution estimate](../claims/Yin_C_G0904_v218.md#tail) bounds the energy even if phases cancel at an individual time.
 The [midpoint input on the companion torus](../claims/Yin_C_G0904_v219.md#statement) observes all integral period Smith factors and recovers the reciprocal polynomial in its first degree-length prefix.
@@ -904,6 +908,8 @@ Which Galois orbits of quotients of expanding conjugates can supply the necessar
 On a weak original half-degree window the crossing [precedes the first occupied coefficient](../claims/Yin_C_G0904_v230.md#statement).
 Allowing a single denominator prime gives [irreducible orbits with the required cancellation](../claims/Yin_C_G0904_v230.md#model) even with an exact moment gap and no short return at any prime up to the degree.
 Can the product formula for integral units exclude the concentrated radial mass at the intermediate spacings in that window?
+The [positive masses on the expanding radii](../claims/Yin_C_G0904_v234.md#weights) bound the original observations on each progression ending at the first occupied index.
+Does record minimality give a bounded product of \(\mu\) and the logarithm of the radial envelope there, even when arguments cluster?
 On the [nonrecord family with eight nonzero observations](../claims/Yin_C_G0901_v583.md#variation), even full visibility at any prescribed finite set of primes permits vanishing proportions of short returns.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
