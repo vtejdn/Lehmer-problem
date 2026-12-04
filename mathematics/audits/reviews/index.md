@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R562 v1990](Yin_R_G0562_v1990.md#finding) examines the proposed short returns at two and uniqueness of the noncyclotomic factor for the six-term families.
+- [R562 v1988](Yin_R_G0562_v1988.md#finding) checks the weighted resultant, residue degrees and large factor at linearly growing endpoint widths.
+- [R562 v1987](Yin_R_G0562_v1987.md#finding) checks the integral coincidence ideals and the fixed group at time m.
+- [R562 v1986](Yin_R_G0562_v1986.md#finding) examines the nonreciprocal family, effective measure comparison and all-prime return estimates.
+- [R562 v1985](Yin_R_G0562_v1985.md#finding) checks irreducibility, square descent and binary returns for the reciprocal family with two exterior roots.
+- [R562 v1984](Yin_R_G0562_v1984.md#plastic-binary-traces) checks the three binary trace densities and original returns on the plastic Salem family.
+- [R562 v1983](Yin_R_G0562_v1983.md#finding) checks the common cubic endpoint condition, seven-block sharpness and the fixed-height count.
+- [R562 v1982](Yin_R_G0562_v1982.md#finding) checks the necessary width on the integral inverse direction for arbitrarily many twists.
+
 - [R562 v1981](Yin_R_G0562_v1981.md#finding) checks primitivity in both unit groups, irreducible dilations, the integral unit difference and the exact binary returns.
 - [R562 v1980](Yin_R_G0562_v1980.md#finding) checks the smallest descending Salem input through degree 44, the independent finite census and the fixed-closure obstruction.
 - [R562 v1979](Yin_R_G0562_v1979.md#finding) checks last exponents with unrestricted expanding radii and the rounded tests at the house of an individual candidate.

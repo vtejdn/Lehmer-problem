@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Sto10](Sto10/readme.md) | [Source unit](Sto10/Yin_U001.md#sto10-u001) · Individual fibered knots realizing normalized monic Alexander polynomials. |
+| [Tur01](Tur01/readme.md) | [Source unit](Tur01/Yin_U001.md#tur01-u001) · Solid-torus filling and the Alexander deletion formula. |
 | [Sim05](Sim05/readme.md#edition) | Positive circle measures and the Carathéodory integral on the disk. |
 | [Thu80](Thu80/readme.md) | [Bounded-volume subsequences and cusp number in the geometric limit](Thu80/Yin_U001.md#cusp-limit) |
 | [Fou85](Fou85/readme.md#edition) | [Positive lower proportion of primes with a large prime factor of \(p-1\)](Fou85/Yin_U001.md#fou85-u001) |
@@ -294,6 +296,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Paz14](Paz14/readme.md) | [Yin_U001](Paz14/Yin_U001.md) |
 | [Pet20](Pet20/readme.md) | [Yin_U001](Pet20/Yin_U001.md) |
 | [Pol20](Pol20/readme.md) | [Yin_U001](Pol20/Yin_U001.md) |
+| [Pon05](Pon05/readme.md) | [Yin_U001](Pon05/Yin_U001.md) on the height of each nontorsion point of a plane torus curve |
 | [Pri08](Pri08/readme.md) | Source and access limits; [L461](../../ledger/Yin_L_G0461_v1.md#sources-and-scope): selected composition and normalized-derivative estimates |
 | [Pri11](Pri11/readme.md) | [Yin_U001](Pri11/Yin_U001.md), [Yin_U002](Pri11/Yin_U002.md) |
 | [QY26](QY26/readme.md) | [Yin_U001](QY26/Yin_U001.md), [Yin_U002](QY26/Yin_U002.md) |

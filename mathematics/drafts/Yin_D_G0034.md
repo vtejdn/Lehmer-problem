@@ -323,6 +323,8 @@ The [cofactor average](../claims/Yin_C_G0901_v586.md#rotation) handles polynomia
 The [slope count and its prime-divisor consequence](../claims/Yin_C_G0901_v588.md#comparison) already control the number of exceptional periods more strongly.
 Where the modulo-three and modulo-eight tests pass separately, [the simultaneous test](../claims/Yin_C_G0901_v591.md#count) can still rule out every endpoint, with order \(X/\sqrt{\log X}\) such displacements at each eligible fixed height.
 For rows with a common witness modulo 24, [the next simultaneous obstruction](../claims/Yin_C_G0901_v592.md#statement) uses quadratic characters of discriminants \(-84\) and \(-168\) at the same divisor.
+The [cubic part of the seventh-root test](../claims/Yin_C_G0901_v593.md#statement) also excludes rows with a common quadratic witness, including examples with seven freely growing exponents.
+Which further integral norm tests the same divisor on rows passing this cubic condition?
 If a specific section survives, its [maximal-order return bound](../claims/Yin_C_G0901_v587.md#statement) persists on every integral lattice with the same rational minimum.
 At a [positive density of split prime heights](../claims/Yin_C_G0901_v567.md#statement), the derivative at minus one is divisible by three under every prime-ideal allocation, leaving just two endpoint classes modulo 36.
 The [arbitrary splitting-type argument](../claims/Yin_C_G0901_v570.md#density) excludes nonempty allocations at every prescribed odd conductor for almost all prime heights.
@@ -930,7 +932,11 @@ What further restriction on a sequence with total measure tending to one would y
 With unequal expanding radii, [each proposed factor beyond the initial window](../claims/Yin_C_G0904_v254.md#radii) must have its house matched by a power of a specific exterior conjugate.
 The [first positive descent](../claims/Yin_C_G0904_v255.md#first) in the complete starting-degree range through 44 comes from squaring at degree 24.
 Its primitive difference is a unit on the original integral lattice, and its [dilations](../claims/Yin_C_G0904_v256.md#orders) also carry an exact binary return formula.
-Which of these properties can survive after excluding root-of-unity quotients between conjugates at growing degrees?
+A [two-exterior-root reciprocal unit](../claims/Yin_C_G0904_v259.md#statement) realizes both effects without torsion quotients and has an [exact fixed group](../claims/Yin_C_G0904_v261.md#fixed) at the short time.
+Its Salem child has [positive trace density with small single-time returns](../claims/Yin_C_G0904_v258.md#statement), while a [Perron unit](../claims/Yin_C_G0904_v260.md#statement) admits strict descent under the same small-return condition.
+Which arithmetic restriction replaces the [balanced endpoint estimate](../claims/Yin_C_G0904_v262.md#binary) on a general strict record?
+For the [proposed six-term factorization](../claims/Yin_C_G0904_v264.md#statement), assess the [existing review](../audits/reviews/Yin_R_G0562_v1990.md#finding) before using it beyond the proved endpoint estimate.
+On the geometric branch, independently check the [Alexander specialization and meridian conditions](../claims/Yin_C_G0904_v263.md#statement) on the same polynomials.
 On the [nonrecord family with eight nonzero observations](../claims/Yin_C_G0901_v583.md#variation), even full visibility at any prescribed finite set of primes permits vanishing proportions of short returns.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
@@ -944,7 +950,8 @@ Can integral curves with nonzero mixed orbit intersections realize those residue
 On these very blocks, the [total edge support of the projected curves](../claims/Yin_C_G0904_v247.md#statement) diverges for a fixed number of twists.
 Which simple curves on a fixed filling parent can induce such growing supports on its varying fibers?
 A [fixed knot crossing the joining torus](../claims/Yin_C_G0904_v252.md#parent) already has linear minimum support after capping and gives a common drilled parent for its page twists.
-Can its integral inverse relation supply the required residue signs in a product of twists?
+The [width condition for any number of twists](../claims/Yin_C_G0904_v257.md#statement) forces at least three times the fixed prime in the permitted rotation interval.
+Can the required integral endpoint pairing occur at that width on the same filling parent?
 In the [circle-of-handles realization](../claims/Yin_C_G0883_v5.md#positions), a common unit modulo \(g\) can move several active coefficient positions near zero.
 For a single active position, compression makes its residue invertible and this removes the entire logarithmic cost.
 There are [irreducible two-position controls](../claims/Yin_C_G0883_v6.md#positions) with each index invertible and a complete return modulo two whose least sum of cyclic distances is exactly \(\sqrt g\).

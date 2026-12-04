@@ -114,8 +114,8 @@ It removes order \(X/\sqrt{\log X}\) displacements per dyadic interval at each e
 Apply the next integral norm to divisors surviving both characters on the same row.
 On displacements already admitting a witness modulo 24, [two additional quadratic characters](../claims/Yin_C_G0901_v592.md#separation) decide whether that same divisor can be a nonsquare modulo seven.
 The jointly excluded rows include all \(263^{6i+1}41^{2j+1}\) on a common unbounded set of heights.
-For the surviving rows distinguish the two permitted individual residues modulo seven from the full nonsquare class.
-Test the signed character restriction on displacements having a complete prime-power factor in the other residue class.
+On the surviving quadratic classes the [cubic character of the same divisor](../claims/Yin_C_G0901_v593.md#statement) distinguishes the two allowed residues, with a sharp bound of seven exceptional prime-power blocks and a two-sided count at fixed height.
+Test the next integral endpoint on rows where that common divisor exists.
 For a surviving actual unit factor of the four-term section, the [extremal integral lattices](../claims/Yin_C_G0901_v587.md#extrema) leave its linear-time twisted return fraction \(O_C(1/\log(q+1))\) at every prime.
 The remaining route through this family must rule out the factor on strict records or extract a different arithmetic observation.
 Test composite periods whose large prime divisors provide distinct approximate fractions for the same degree.
@@ -326,7 +326,8 @@ A realization by two integral transvections would need mixed intersections along
 For [any fixed number of twists](../claims/Yin_C_G0904_v247.md#statement) the actual curves must use a growing number of edges on the largest periodic block.
 Seek a bounded-volume filling parent whose growing fibers carry curves meeting this support bound and the residue equations.
 A [single fixed knot on a marked parent](../claims/Yin_C_G0904_v252.md#inverse) has linearly growing edge support and realizes the inverse of \(Z^{p+\ell}-I\) on the specified integral class.
-Test whether several such actual curves satisfy the two-direction determinant or its higher-rank version while preserving the full coupled polynomial.
+For arbitrarily many twists along translates of this inverse direction on one block, the [leading determinant coefficient](../claims/Yin_C_G0904_v257.md#coefficient) forces width at least three times the fixed prime.
+Test integral curve pairings at and beyond this width on an actual filling parent.
 Examine how the residues of two interacting twists depend on the relative phases of their attaching curves.
 [Angular counts after boundary cancellation](../claims/Yin_C_G0904_v222.md#angles) force the least closed volume to grow at least logarithmically in the inverse logarithmic measure on a shrinking Salem sequence.
 Even with arbitrary cyclotomic factors on either side, [the finite interval of integral Euler exponents](../claims/Yin_C_G0904_v223.md#crossing) forces support of order at least \(1/\sqrt{\log\lambda}\) on the Salem branch.
@@ -895,7 +896,14 @@ Within that finite window, seek a reason specific to a shrinking total measure f
 For unequal expanding radii there is an [effective last exponent](../claims/Yin_C_G0904_v254.md#general); after the shorter initial window each proposed small unit factor has at most one exponent to test per distinct exterior radius.
 The [degree-24 Salem example](../claims/Yin_C_G0904_v255.md#first) produces a smaller degree-20 factor as its entire primitive square difference.
 Its [irreducible dilations](../claims/Yin_C_G0904_v256.md#statement) retain descent and unbounded returned degree at the prime two, with torsion quotients between conjugates when the dilation exceeds one.
-Seek a source of comparably small factors or a sparse normalized trace window on orbits with no such torsion quotients and total measure tending to one.
+A [reciprocal family without torsion quotients](../claims/Yin_C_G0904_v259.md#statement) now has strict square descent and returns all but four degrees at time three less than the input degree.
+The [integral fixed group at that time](../claims/Yin_C_G0904_v261.md#fixed) determines its exact point count.
+The descended [plastic Salem factors](../claims/Yin_C_G0904_v258.md#statement) have positive binary trace density and return only square-root order in any single linear time at any prime.
+A [nonreciprocal family](../claims/Yin_C_G0904_v260.md#statement) has an actual lower-measure cubic in the square difference under the same all-prime upper bound.
+Test the [weighted endpoint resultant](../claims/Yin_C_G0904_v262.md#local) on the original factors of a shrinking record candidate, using the same residual degrees in the archimedean and local estimates.
+The [proposed short-return theorem for these six terms](../claims/Yin_C_G0904_v264.md#statement) compares the two actual binary return times and compresses the time on a prime-power orbit.
+Its [independent report](../audits/reviews/Yin_R_G0562_v1990.md#finding) is available for the next assessment.
+The [proposed peripheral restrictions for the same parent and child](../claims/Yin_C_G0904_v263.md#statement) still require independent examination before using them in the volume problem.
 The [degree-length scalar observation](../claims/Yin_C_G0904_v219.md#recover) recovers the original modular return problem on the cyclic lattice.
 The [family tending to the plastic number](../claims/Yin_C_G0901_v583.md#statement) permits bounded energy for other prescribed numerators even when almost all modular dimensions are visible.
 Pointwise contraction by a [trace-field multiplier](../claims/Yin_C_G0904_v214.md#contraction) costs exponentially at the exterior place, so any inexpensive construction must use the actual weights at the compact places.
