@@ -307,7 +307,9 @@ For imperfect cosets the [two local averages](../claims/Yin_C_G0901_v559.md#ambi
 Its [monic determinant](../claims/Yin_C_G0901_v560.md#monic) detects exact rational densities, and [independent shifts of the denominator](../claims/Yin_C_G0901_v561.md#rank) make the fixed-height width bound linear in the total number of exceptions.
 The [fourth-moment comparison](../claims/Yin_C_G0901_v562.md#scope) already rules out the 36-exception example at width comparable to \(d^{1/6}\).
 The logarithmic-width construction still distinguishes arbitrarily late pole digits at centered degrees.
-At height seven the [five integer trace evaluations](../claims/Yin_C_G0901_v563.md#pole) force the original degree to be a multiple of 5460 and the same endpoint divisor to equal eleven modulo twelve.
+At height seven the [twelfth-root specialization](../claims/Yin_C_G0901_v564.md#twelve) doubles the degree divisor from 5460 to 10920 and fixes the endpoint divisor at 23 modulo 24.
+For a displacement \(n=\ell^a\) with prime \(\ell>15\), the [two cubic characters at the ninth-root trace](../claims/Yin_C_G0901_v565.md#characters) give \(n\equiv71\bmod72\) and make \(\Phi_9(\alpha)\) a unit on every surviving row.
+For a single prime only the class 71 remains, whereas a base prime equal to 23 or 47 modulo 72 can still occur with an odd exponent divisible by three.
 At exponent 594032 the [twelve nonperiodic dyadic selections](../claims/Yin_C_G0901_v563.md#selections) all miss the required first power sum modulo 64, after the candidate degree passes the four local degree tests.
 For the actual section, a [count with the correct exterior roots](../claims/Yin_C_G0901_v541.md#statement) permits very few real selections at a prescribed vector of three evaluations, although an exponentially large starting set can leave many survivors.
 For a relative density-one set of prime heights congruent to one modulo four, [the forced dyadic trace unit](../claims/Yin_C_G0901_v542.md#squares) gives irreducibility at every dilation for all the prescribed odd norm displacements.
@@ -628,8 +630,14 @@ For Lehmer's trace this yields [ten monic interlacers](../claims/Yin_C_G0904_v15
 For a fixed least leading coefficient the [constant-window argument](../claims/Yin_C_G0904_v155.md#statement) and the [two far shifts](../claims/Yin_C_G0904_v157.md#modulate) give individual mod-three return bounds in the stated small cases.
 On a [subplastic progression](../claims/Yin_C_G0904_v158.md#family) the endpoint denominator at three is attainable on the same trace but excluded for every monic interlacer.
 More generally the [integer moments on all powers](../claims/Yin_C_G0904_v159.md#statement) rule out any bounded positive interlacer leading coefficient along a Salem sequence tending to one.
-The [exact gcd of the endpoint moment differences](../claims/Yin_C_G0904_v160.md#statement) is \(o(a)\) when \(b\log\lambda\to0\), even for growing leading coefficient \(a\).
-This weighted gcd is computable at one powered trace and leaves the returned degree of the original polynomial to be determined.
+The [endpoint moment gcd](../claims/Yin_C_G0904_v163.md#statement) satisfies \(\limsup g_b/(a b\log\lambda)\le8e\) when \(b\log\lambda\to0\).
+For unweighted Newton sums each fixed prime then contributes [at most \(O_p(\log d)\)](../claims/Yin_C_G0904_v164.md#displacement) to the prime-power divisor, and the individual fiber multiplicities give an explicit time returning half the original degree.
+For weighted sums the [difference between two length-\(2d-1\) windows](../claims/Yin_C_G0904_v165.md#ranks) gives an observed rank, with the loss across primes bounded by one integer resultant.
+At time 82 modulo three, [two minimizing interlacers of Lehmer's trace](../claims/Yin_C_G0904_v165.md#record) produce ranks zero and two on the same return of degree eight.
+On the [degree-eight strict record](../claims/Yin_C_G0904_v166.md#records), all minimizing cosine observations together lose an endpoint dimension at three, while the second-kind observation from a single minimizing interlacer recovers the returned degree exactly at every prime and time.
+For horizontal shifts the [critical values and the two endpoints](../claims/Yin_C_G0904_v167.md#levels) decide which integer levels can yield a lower-degree competitor after removing all cyclotomic factors.
+For integral shifts by a strict interlacer, the [total length of the disjoint root displacements](../claims/Yin_C_G0904_v167.md#displacement) instead forces the measure of the whole output to diverge as the input approaches one.
+With auxiliary neutral frequencies, a [bound on the total variation of the signed measure](../claims/Yin_C_G0904_v162.md#tests) excludes shrinking translations on integral Lorentz lattices at bounded \(N\cosh(2r)\).
 For [several real exterior pairs](../claims/Yin_C_G0904_v161.md#interval) a common interval of weighted exterior amplitudes gives the same obstruction when the number of pairs is bounded.
 Related bounds for integer polynomials on compact sets are studied by [Pritsker](https://doi.org/10.1007/BF02787827) and by [Borwein and Pritsker in several variables](https://doi.org/10.1007/s00365-008-9029-8).
 A different attempt starts from a homological direct sum of a two-dimensional identity block and the prime-order rotations, then applies a single Dehn twist.
@@ -864,6 +872,8 @@ These examples have \(M(P)>2\), and the [unit-endpoint calculation](../claims/Yi
 The [fixed-core construction](../claims/Yin_C_G0883_v26.md#salem) realizes the positive Lehmer polynomial at the least open support of six and has uniformly bounded volume on dense positive Salem polynomials tending in measure to the plastic number.
 In a mixed-sign realization, a [positive definite polynomial multiplier](../claims/Yin_C_G0883_v27.md#interlacer) turns a coordinate resolvent into an integral strict interlacer.
 For common-sign arms on a fixed core, bounded rational separators between adjacent compact eigenlines of opposite signs give a leading coefficient bound independent of the arm lengths.
+The [signed first Newton sum](../claims/Yin_C_G0883_v28.md#powers) must tend to minus infinity on a shrinking sequence in this class, while the arm count and the largest absolute core power must diverge.
+For the [four-vertex path](../claims/Yin_C_G0883_v29.md#path) the arm determinant excludes all rates of simultaneous growth when the whole closed polynomial is the Salem minimum.
 On the short-one sections of increasing prime height, the [twisted return bounds](../claims/Yin_C_G0901_v562.md#statement) limit how much of a degree-linear binomial can come from the closed polynomial.
 If such a binomial divides the open polynomial, the [compatible boundary periods](../claims/Yin_C_G0901_v562.md#boundary) must provide its length up to \(o(d)\).
 For the short-one candidate sections a [Hasse derivative](../claims/Yin_C_G0883_v17.md#hasse) removes all common cyclotomic multiplicities on the same primitive dyadic order.

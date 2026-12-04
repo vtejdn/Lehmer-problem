@@ -1,5 +1,16 @@
 # Reviews Index
 
+- [R562 v1853](Yin_R_G0562_v1853.md#finding) checks the critical-level descent test and the growth of the whole measure after an integer interlacer shift.
+- [R562 v1852](Yin_R_G0562_v1852.md#finding) checks the two moment windows, the joint trace ideal and the removal of an endpoint loss on the degree-eight record.
+- [R562 v1851](Yin_R_G0562_v1851.md#finding) verifies the uniform Salem gap for four core vertices with arbitrary core powers and common-sign arms.
+- [R562 v1850](Yin_R_G0562_v1850.md#finding) checks the ninth-root derivative and the last necessary prime-displacement class at height seven.
+- [R562 v1849](Yin_R_G0562_v1849.md#finding) verifies the full-orbit period cost and the common resultant bound for short observations at several primes.
+- [R562 v1848](Yin_R_G0562_v1848.md#finding) checks prime-power divisibility of the unweighted Newton sums and the return time for half of the original degree.
+- [R562 v1847](Yin_R_G0562_v1847.md#finding) checks the explicit discriminant gap and the weighted moment bounds on a powered Salem trace.
+- [R562 v1846](Yin_R_G0562_v1846.md#finding) verifies the signed neutral-measure obstruction and its consequence for integral Lorentz lattices.
+- [R562 v1845](Yin_R_G0562_v1845.md#finding) checks the twelfth-root evaluation at height seven and the exclusions at four prime-height classes.
+- [R562 v1844](Yin_R_G0562_v1844.md#finding) verifies the Newton-sum and arm-count exclusions for a fixed mixed-sign core.
+
 - [R562 v1843](Yin_R_G0562_v1843.md#finding) verifies the house gap for bounded interlacer trace and finitely many real exterior pairs of unrelated rates.
 - [R562 v1842](Yin_R_G0562_v1842.md#finding) verifies the finite powered moment gcd and the leading coefficient cost of a periodic correction.
 - [R562 v1841](Yin_R_G0562_v1841.md#finding) checks mixed-sign coordinate interlacers and the required compact spectral collision on common-sign tree arms.

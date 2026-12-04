@@ -75,7 +75,8 @@ When consecutive local moments force [an integer coefficient prefix](../claims/Y
 At height seven the [first failed transfer can occur arbitrarily late](../claims/Yin_C_G0901_v558.md#statement) even inside the prescribed real degree interval.
 For a union of order-\(h\) residue cosets with \(e\) insertions or deletions, the [shifted-denominator determinant](../claims/Yin_C_G0901_v561.md#rank) gives \(h\ll_q(e+1)\log(2d)\) at fixed prime height.
 At superlogarithmic widths the [fourth Fourier sum](../claims/Yin_C_G0901_v562.md#averages) already forces the nearest complete union to differ from the unramified root set in \(d-o(d)\) places.
-At height seven the [common degree and signed endpoint](../claims/Yin_C_G0901_v563.md#statement) exclude all good prime-power displacements except odd powers of primes equal to eleven modulo twelve.
+At height seven the [twelfth-root evaluation](../claims/Yin_C_G0901_v564.md#statement) forces the exterior degree to be divisible by 10920 and its signed endpoint divisor to be 23 modulo 24.
+The [ninth-root derivative](../claims/Yin_C_G0901_v565.md#statement) leaves only displacements \(n\equiv71\bmod72\) when \(n\) is a power of a prime greater than 15, with \(\Phi_9(\alpha)\) a unit on the surviving rows.
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
 The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
@@ -222,10 +223,17 @@ For an exact minimizer with a linear residual denominator at three, the [signed 
 At every fixed depth of a [rational Jacobi tail](../claims/Yin_C_G0904_v154.md#statement), strict record minimality forces the total nonmonic degree to grow.
 At varying depth, seek a cut with few nonzero Chebyshev coefficients in its quotient and bounded total absolute residue at its torsion poles, which would give a uniform Mahler gap by the [exact multiple](../claims/Yin_C_G0904_v154.md#certificate).
 The [complete list of possible torsion divisors](../claims/Yin_C_G0904_v156.md#statement) is determined by the gaps of the original trace, and its optimum over all cuts is attained at depth one.
-The [bounded interlacer theorem](../claims/Yin_C_G0904_v159.md#statement) forces the least trace of a totally positive element in the power-order codifferent to diverge on any Salem sequence tending to one.
+For a Salem number with positive interlacer leading coefficient \(a\), the [discriminant estimate](../claims/Yin_C_G0904_v163.md#statement) gives \(\log\lambda\ge\log(p/(4a))/(2(p+1))\) at every prime \(p>4a\).
+The [integer moment argument](../claims/Yin_C_G0904_v162.md#statement) also excludes shrinking real exterior pairs with bounded positive weight and uniformly bounded signed neutral measures.
 For any positive integral interlacing numerator, the [gcd of its first powered endpoint moment differences](../claims/Yin_C_G0904_v160.md#powered) can be compared directly with its leading coefficient and the least trace on the powered order.
 The [several-pair extension](../claims/Yin_C_G0904_v161.md#statement) gives a house gap under joint bounds on this least trace and the number of real exterior pairs when all trace conjugates are real.
-For strict records with growing minimum trace, seek an integral compression yielding a smaller positive-measure unit or a common short modular return retaining a positive proportion of the original degree.
+At powered height \(\eta=b\log\lambda\to0\), a weighted moment period modulo an integer comparable to \(a\) must have [length at least \(d(\log(1/\eta)-O(1))/\eta\)](../claims/Yin_C_G0904_v165.md#statement).
+For short observations at fixed small primes, use the [rank of the difference of the moment matrices](../claims/Yin_C_G0904_v165.md#ranks) and the norm of the same numerator to bound the portion of the original degree that returns.
+The [second-kind Chebyshev moments](../claims/Yin_C_G0904_v166.md#short) remove the common endpoint factor.
+If the chosen interlacers generate the trace order locally at \(p\), two identical length-\(d\) cosine windows modulo \(p\) at displacement \(L\) imply a full original return at \(pL\).
+Strict record minimality must still force these bounds at a time of order \(d\), or supply a lower-degree unit of no greater positive measure.
+For a [single integral perturbation by a strict interlacer](../claims/Yin_C_G0904_v167.md#displacement), the measure of the whole output grows at least inversely with \(\log\lambda\) as the Salem input tends to one.
+This leaves the selection of a proper noncyclotomic factor or a move whose full trace roots do not alternate with the original ones.
 For a product of two multitwists a [symmetric integral trace matrix](../claims/Yin_C_G0883_v21.md#matrix) gives the strong Lehmer bound whenever each component of the algebraic intersection graph has one side with common twist sign.
 [Two multicurves in genus half the degree](../claims/Yin_C_G0883_v22.md#statement) realize every monic reciprocal input of even degree with constant term one.
 Their [integral homology action](../claims/Yin_C_G0883_v23.md#cyclic) retains all original modular return dimensions.
@@ -235,7 +243,10 @@ Along a signed chain, [constant-sign intervals](../claims/Yin_C_G0883_v25.md#geo
 The [single-cusp family](../claims/Yin_C_G0883_v25.md#endpoint) has dense closed homology and a multiple of sublinear support with volume linear in that support, at measure above two.
 The [positive degree-ten record and a dense subplastic family](../claims/Yin_C_G0883_v26.md#salem) admit six-term open polynomials of least possible support with volume bounded independently of degree.
 For fixed-core trees with common-sign arms, a shrinking Salem sequence forces [adjacent compact eigenlines of opposite signs](../claims/Yin_C_G0883_v27.md#collision) whose eigenvalue gap contains no rational of bounded denominator along a subsequence.
-For unknown strict records seek a low-volume realization that still detects either these signs or an interlacer of bounded positive leading coefficient.
+The [Newton sums and arm counts](../claims/Yin_C_G0883_v28.md#statement) give a uniform gap for fixed cores with bounded powers or a lower bound on the signed first sum.
+The [four-vertex path](../claims/Yin_C_G0883_v29.md#statement) has a uniform gap with arbitrary core powers and common-sign unit arms when the closed polynomial is the whole Salem minimum.
+On a larger fixed core a shrinking sequence requires at least two vertices with diverging arm counts whose deletion leaves a forest without a perfect matching.
+Seek low-volume realizations of growing strict records outside these exclusions.
 To realize a smaller complete record with two multitwists, at least one component must mix signs on both sides.
 The [eight-term Frobenius lift](../claims/Yin_C_G0904_v136.md#statement) covers fields of growing size \(q\) when \(nq\le Cd\), at a higher sufficient coverage threshold than the fixed-field estimates at two and five.
 If an observation is known to higher precision, the [projective discriminant bound](../claims/Yin_C_G0904_v133.md#quadratic) can instead determine the rational quadratic from two disks at two under the stated height and residue conditions.
@@ -3732,7 +3743,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use strict degree minimality to bound the least trace of a totally positive element of the power-order codifferent or produce a lower-degree competitor as that trace grows. Test the weighted moment content against actual finite-field returns, the surviving height-seven endpoint classes, and compact gaps between opposite-sign eigenlines in fixed-core realizations. |
+| priority | Use strict degree minimality to bound the ranks of short moment differences and their common loss of original return degree, or produce a lower-degree competitor when the least positive codifferent trace grows. Test the surviving height-seven displacement class and fixed cores with several unbounded arm counts and unmatched complement. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
