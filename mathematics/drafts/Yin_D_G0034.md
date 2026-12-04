@@ -311,6 +311,7 @@ At height seven the [twelfth-root specialization](../claims/Yin_C_G0901_v564.md#
 For a displacement \(n=\ell^a\) with prime \(\ell>15\), the [two cubic characters at the ninth-root trace](../claims/Yin_C_G0901_v565.md#characters) give \(n\equiv71\bmod72\) and make \(\Phi_9(\alpha)\) a unit on every surviving row.
 For a single prime only the class 71 remains, whereas a base prime equal to 23 or 47 modulo 72 can still occur with an odd exponent divisible by three.
 At height seven the [common pole and conductor-27 allocations](../claims/Yin_C_G0901_v566.md#statement) force \(32760\mid d\).
+The [two split places for the eighth-root trace](../claims/Yin_C_G0901_v578.md#places) give a fixed real sign and a discrete set of possible logarithms at \(\sqrt2\).
 At a [positive density of split prime heights](../claims/Yin_C_G0901_v567.md#statement), the derivative at minus one is divisible by three under every prime-ideal allocation, leaving just two endpoint classes modulo 36.
 The [arbitrary splitting-type argument](../claims/Yin_C_G0901_v570.md#density) excludes nonempty allocations at every prescribed odd conductor for almost all prime heights.
 For a fixed odd \(N\mid v-1\) at these heights, the [integral fixed-subgroup calculation](../claims/Yin_C_G0901_v572.md#statement) shows that every divisor time gives the very same subgroup on any lattice torus with the indicated minimal polynomial.
@@ -865,6 +866,9 @@ The [paired Euler crossing](../claims/Yin_C_G0901_v574.md#crossing) also compare
 It gives a [uniform gap on the first three McKee–Smyth types](../claims/Yin_C_G0901_v575.md#radii), leaving type IV for any hypothetical sequence of Salem numbers tending to one.
 For every type IV witness the [Pisot extraction and endpoint inequalities](../claims/Yin_C_G0904_v189.md#statement) constrain the larger input radii and the endpoint data of the smaller Salem output.
 For a Salem target below the plastic number, [all its positive-sign Boyd representatives](../claims/Yin_C_G0901_v576.md#statement) have a nonzero endpoint difference fixed by the target, whereas their endpoint slopes have no upper bound even for that same target.
+The [integer rays](../claims/Yin_C_G0901_v577.md#statement) and [fixed-target decision](../claims/Yin_C_G0904_v191.md#statement) identify the least normalized endpoint ratio and distinguish minima from limits.
+At growing bounded-measure degree the [discriminant estimate](../claims/Yin_C_G0904_v193.md#statement) forces the optimized ratio to equal \(2/t\) up to relative error \(O(\log d/d)\).
+The [conjugate bounds](../claims/Yin_C_G0904_v194.md#statement) locate a real conjugate of the actual Pisot input, while [bounded-input examples](../claims/Yin_C_G0904_v195.md#statement) realize very small positive conjugate distances with targets bounded away from one.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
 The [positive moment criterion](../claims/Yin_C_G0904_v78.md#statement) provides a terminating decision at any specified index, allowing all stabilizations.
@@ -921,6 +925,7 @@ With arbitrary padding multiplicity the [comparison with the separate arm polygo
 The [common conductor of all arms](../claims/Yin_C_G0883_v37.md#common) clears every matching denominator using only as many regular grids as there are core vertices.
 This removes all dependence on the arm multiplicities from the gap, including with a cyclotomic cofactor of unbounded degree.
 For a Lorentz lattice there is a related [rank test using a finite-order comparison](../claims/Yin_C_G0904_v185.md#cayley), which bounds the length of a Salem translation in terms of the rank of the correction.
+The [prime-discriminant star lattices](../claims/Yin_C_G0904_v192.md#lattice) carry such a comparison on the original cyclic module with only one returned degree in the discriminant characteristic at the comparison order for all sufficiently large primes in the progression.
 Conversely the [inverse angular comparison](../claims/Yin_C_G0904_v187.md#statement) constructs real isometries with integral characteristic polynomials from two finite cyclotomic products.
 Their [optimal signed angular discrepancy](../claims/Yin_C_G0904_v188.md#finite) can be tested at an arbitrary rational threshold.
 In mixed-sign trees, [residue cancellation](../claims/Yin_C_G0883_v38.md#signatures) can keep the gap uniform even with unboundedly many arms of both signs.

@@ -396,3 +396,4 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Mat15](Mat15/readme.md) | [Inverse intersection of equal-sized finite-field subspaces](Mat15/Yin_U001.md#intersection) |
 | [Ber86](Ber86/readme.md) | [Limit points of fixed classes and the four separation cases at index two](Ber86/Yin_U001.md#fixed-classes) |
 | [Tao08](Tao08/readme.md) | [Extracting a large set with small doubling from multiplicative energy](Tao08/Yin_U001.md#energy) |
+| [Zai12](Zai12/readme.md) | [Strong Pisot inputs with a positive real conjugate](Zai12/Yin_U001.md#zai12-u001) |

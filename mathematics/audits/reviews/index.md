@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R562 v1904](Yin_R_G0562_v1904.md#finding) checks both genuine Boyd counterfamilies and the simultaneous limits for the conjugate and the endpoint cost.
+- [R562 v1903](Yin_R_G0562_v1903.md#finding) checks the strict finite gap at degree ten, both limits for a true Pisot conjugate and its degree bound.
+- [R562 v1902](Yin_R_G0562_v1902.md#finding) verifies the discriminant exponent and the quantitative residue concentration at the negative endpoint.
+- [R562 v1901](Yin_R_G0562_v1901.md#finding) verifies the positive residues, lattice criterion and attainment decision for the optimized Boyd endpoint.
+- [R562 v1900](Yin_R_G0562_v1900.md#finding) verifies the signed eighth-root test, discrete logarithms and actual returning degrees at height seven.
+- [R562 v1899](Yin_R_G0562_v1899.md#finding) checks the integral Coxeter comparison and return degrees in all characteristics, including the exact discriminant-prime cases.
+- [R562 v1898](Yin_R_G0562_v1898.md#finding) checks the integral Boyd directions and the finite construction at prescribed accuracy.
+
 - [R562 v1897](Yin_R_G0562_v1897.md#finding) verifies which positive Boyd representatives give type IV and why their endpoint slopes are unbounded at each fixed target.
 - [R562 v1896](Yin_R_G0562_v1896.md#finding) verifies the type IV proof and the conjugate of the extracted Pisot number in the noncritical case.
 - [R562 v1895](Yin_R_G0562_v1895.md#finding) checks the pole ordering, integer Pisot reduction, endpoint cases and critical type IV example.

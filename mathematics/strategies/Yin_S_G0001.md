@@ -92,6 +92,7 @@ The [pole bound in terms of empty trace gaps](../claims/Yin_C_G0901_v569.md#stat
 At displacement \(10887090191\), any actual factor already needs at least 6288 empty gaps.
 On two of the three remaining full-endpoint classes it forces a fixed prime to return exactly two original degrees of primitive order 27.
 If two sufficiently large exponents \(v<w\) at height seven both have a unit factor, the [paired pole test](../claims/Yin_C_G0901_v574.md#seven) gives a Möbius trace inequality at an explicit integer between \(v+5\) and \(v+16\).
+At height seven the [two split places over the rational pole](../claims/Yin_C_G0901_v578.md#places) fix the sign at \(-\sqrt2\) and the permitted logarithms at \(+\sqrt2\), and a primitive eighth-root return can recover at most two degrees, only at 127.
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
 The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
@@ -256,6 +257,8 @@ The [coefficient rows of a strict record](../claims/Yin_C_G0904_v183.md#statemen
 On height-one strict records the [first occupied coefficient exponent](../claims/Yin_C_G0904_v184.md#ends) bounds the visible degree from below at every prime and every precision simultaneously.
 The [vanishing initial power sums](../claims/Yin_C_G0904_v190.md#positive) bound that exponent by \(O(1+\log^4(3d))\) on Salem minima, so this route to proportional visibility applies only in bounded degree on the Salem branch.
 The [shortest monic recurrences at successive prime precisions](../claims/Yin_C_G0904_v186.md#image) give the exact image length from the original traces and recover six of eight degrees at time 43 modulo seven on the degree-eight record.
+The [integral Coxeter comparison](../claims/Yin_C_G0904_v192.md#statement) has rank difference one, period linear in the degree and a cyclic discriminant group, yet returns at most \(O_C(\sqrt d)\) original degrees anywhere up to \(Cd\) at any prime.
+At its prime discriminant it returns just one degree at the comparison period for all sufficiently large primes in the indicated progression.
 For growing records, seek a short recurrence and a large visible degree by using the other occupied rows or a lower-degree competitor.
 A [subplastic Salem family](../claims/Yin_C_G0904_v177.md#statement) has exactly three even Chebyshev gaps and at most \(4\lceil\sqrt{L}\rceil\) returned degrees at every prime and time \(L\).
 Its measures increase, so the lower-degree members already prevent the subsequent polynomials from being strict records.
@@ -758,7 +761,12 @@ Applied to the original output and each input in [McKee and Smyth's four types](
 In every type IV witness the [integer Pisot reduction](../claims/Yin_C_G0904_v189.md#pisot) has full measure strictly larger than the target, with a real conjugate between the inverse target and one in the noncritical case.
 Test whether strict minimality bounds the integer endpoint magnitude in the [noncritical inequality](../claims/Yin_C_G0904_v189.md#endpoint), or gives a different low-degree factor when a compact pole approaches the endpoint in the critical case.
 For a Salem target below the plastic number, the [canonical endpoint calculation](../claims/Yin_C_G0901_v576.md#ordering) fixes the endpoint difference at \(-R(1)>0\) for every positive-sign Boyd representative.
-Even for one fixed target, the endpoint magnitudes of its representatives are unbounded, so a strategy using an upper bound must select a representative or minimize over them.
+The [integer interlacing directions](../claims/Yin_C_G0901_v577.md#finite) construct representatives up to any stated error, and the [lattice test](../claims/Yin_C_G0904_v191.md#decision) computes the infimum of \(J=N/(ha)\) and decides attainment for each fixed target.
+Across bounded-measure Salem minima of growing degree, the [trace discriminant](../claims/Yin_C_G0904_v193.md#disc) gives \(t\inf J=2+O(\log d/d)\), where \(t=\tau+\tau^{-1}-2\).
+At the [degree-ten record](../claims/Yin_C_G0904_v194.md#record) no finite representative takes the infimum, and the true Pisot input must grow at least inversely with the error.
+For representatives on a shrinking target with \(tJ\to2\), a [true Pisot conjugate](../claims/Yin_C_G0904_v194.md#conjugate) satisfies \(a(1-\gamma)/t\to1\) and the positive residues concentrate at the target's negative trace endpoint.
+The [two explicit positive-sign families](../claims/Yin_C_G0904_v195.md#statement) show why this scale must be tested together with the target and its extremality, even when the endpoint magnitude is one or two.
+Seek an integer polynomial of lower degree from the concentrated residues or the Pisot factor whose full measure lies above one and at or below the strict record's measure.
 Every Salem number admits type IV representations, and the uniform three-type exclusion concerns which other representations remain possible close to one.
 Throughout index two [periodic integral correlations](../claims/Yin_C_G0904_v76.md#periodic) give a cyclotomic completion of bounded support and hence a uniform gap.
 [Bertin's 1986 announcement](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already implies the qualitative gap at index two and exhibits Salem numbers outside that class.
@@ -3804,7 +3812,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | For Salem records, use the type IV integer endpoints and the Pisot representatives to seek a lower-degree competitor. Test rigorously which sparse recurrences occur on the original trace orbit and exclude the remaining unit factors at unbounded heights and displacements. For general reciprocal inputs, control many expanding arguments beyond the long initial gap and signed-residue tests. |
+| priority | Use strict minimality to convert the near-optimal Boyd residues and their true Pisot conjugate into a lower-degree competitor. Test short recurrences on the original trace orbit beyond rank-one periodic comparisons, and enforce the signed norm conditions at unbounded displacements and heights. Control the phases of multiple expanding conjugates for general reciprocal units. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
