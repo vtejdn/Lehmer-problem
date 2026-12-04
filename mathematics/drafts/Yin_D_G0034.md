@@ -314,7 +314,8 @@ At height seven the [common pole and conductor-27 allocations](../claims/Yin_C_G
 The [two split places for the eighth-root trace](../claims/Yin_C_G0901_v578.md#places) give a fixed real sign and a discrete set of possible logarithms at \(\sqrt2\).
 On the [section with \(v=509268\)](../claims/Yin_C_G0901_v579.md#orbits) the two residual orbit selections surviving the five integer evaluations both fail this sign test.
 On [two infinite fifth-power towers](../claims/Yin_C_G0901_v580.md#statement) a quadratic character of the endpoint at seven decides the exact primitive degree at 127, which is either zero or two.
-To obtain a positive proportion one needs further simultaneous returns on the same original factor.
+All sufficiently high levels of both towers already have no unit factor by the [bounded-index criterion](../claims/Yin_C_G0901_v547.md#statement).
+The [primitive residue average](../claims/Yin_C_G0901_v581.md#family) gives exclusions with growing complementary factors where earlier single-slot component tests are inconclusive.
 At a [positive density of split prime heights](../claims/Yin_C_G0901_v567.md#statement), the derivative at minus one is divisible by three under every prime-ideal allocation, leaving just two endpoint classes modulo 36.
 The [arbitrary splitting-type argument](../claims/Yin_C_G0901_v570.md#density) excludes nonempty allocations at every prescribed odd conductor for almost all prime heights.
 For a fixed odd \(N\mid v-1\) at these heights, the [integral fixed-subgroup calculation](../claims/Yin_C_G0901_v572.md#statement) shows that every divisor time gives the very same subgroup on any lattice torus with the indicated minimal polynomial.
@@ -876,7 +877,10 @@ For genuinely efficient representatives of bounded targets, the [Pisot input div
 Their integer remainder polynomials can attain strict descent after division by content, as in the [quartic example](../claims/Yin_C_G0904_v196.md#example).
 At every fixed representative the primitive leading coefficient tends to infinity along the high-power tail.
 For boundedly many expanding roots, the [integer moment argument on the disk](../claims/Yin_C_G0904_v202.md#statement) handles arbitrary exterior angles and radial ratios.
-To apply it on a strict record, find a nonzero integral numerator below the trace degree whose absolute residue sum stays bounded as the original degree grows.
+On strict records the [earlier signed discriminant bound](../claims/Yin_C_G0904_v71.md#size) applies at arbitrary expanding count.
+On an unreduced orbit the [one-prime transport](../claims/Yin_C_G0904_v205.md#transport) preserves a bound for a nonzero integral numerator through all the required degree drops.
+The [computations at the degree-eight and degree-ten strict records](../claims/Yin_C_G0904_v203.md#records) distinguish the signed optima from the best possible positive variation.
+Determine how many times the signs can change for a near-minimizer on a shrinking record, given the [lower bound in its original observation window](../claims/Yin_C_G0904_v207.md#linear).
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
 The [positive moment criterion](../claims/Yin_C_G0904_v78.md#statement) provides a terminating decision at any specified index, allowing all stabilizations.
@@ -935,6 +939,11 @@ This removes all dependence on the arm multiplicities from the gap, including wi
 For a Lorentz lattice there is a related [rank test using a finite-order comparison](../claims/Yin_C_G0904_v185.md#cayley), which bounds the length of a Salem translation in terms of the rank of the correction.
 In exact degree the [single-reflection descent test](../claims/Yin_C_G0904_v197.md#correction) uses the sign of the fixed line.
 In arbitrary ambient rank, a [short integral translation](../claims/Yin_C_G0904_v198.md#chamber) projects to an infinite-order class in the quotient by hyperplane reflections.
+The [integral cusp construction](../claims/Yin_C_G0904_v204.md#realization) applies to each individual Salem minimum with no assumption about mirrors.
+For cusp null lines in the rational Salem space, the [exact displacement minimum](../claims/Yin_C_G0904_v208.md#statement) is attained after adding a fixed line and already in the original degree at the eight- and ten-degree records.
+The [integer trace at time one](../claims/Yin_C_G0904_v209.md#statement) has a separate characterization by interlacing after allowing arbitrary cyclotomic summands.
+It equals two in both record examples and must diverge on a shrinking Salem sequence.
+Passing from the cusp displacement along the axis to a minimum-volume bound requires an additional arithmetic estimate.
 The [prime-discriminant star lattices](../claims/Yin_C_G0904_v192.md#lattice) carry such a comparison on the original cyclic module with only one returned degree in the discriminant characteristic at the comparison order for all sufficiently large primes in the progression.
 Conversely the [inverse angular comparison](../claims/Yin_C_G0904_v187.md#statement) constructs real isometries with integral characteristic polynomials from two finite cyclotomic products.
 Their [optimal signed angular discrepancy](../claims/Yin_C_G0904_v188.md#finite) can be tested at an arbitrary rational threshold.

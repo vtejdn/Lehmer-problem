@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R562 v1922](Yin_R_G0562_v1922.md#finding) verifies the inverse cusp construction, the endpoint cases, the record examples and the bounds for all positive observation times.
+- [R562 v1921](Yin_R_G0562_v1921.md#finding) checks the parity identity, the support condition, the norm-two vectors and both exact record minima.
+- [R562 v1920](Yin_R_G0562_v1920.md#finding) checks the multiplier argument, short moments, signs, degree-linear limits and the improved constants.
+- [R562 v1919](Yin_R_G0562_v1919.md#finding) checks the finite-window cancellation, the partial matching estimate and the constants at the degree-linear scale.
+- [R562 v1918](Yin_R_G0562_v1918.md#finding) checks primitive averaging, the relative index, the unconditional family and the scope of the earlier tower exclusions.
+- [R562 v1917](Yin_R_G0562_v1917.md#finding) checks the signed spectrum, the original-degree integral realization, the displacement bounds and the surface comparison.
+- [R562 v1916](Yin_R_G0562_v1916.md#finding) verifies the residue lattice, the complete rational enumeration at both records and the sign-change descent criteria.
+- [R562 v1915](Yin_R_G0562_v1915.md#finding) verifies the affine group argument on prime-power fibers, the selected offset, the discriminant inequality and the Mahler bound.
 - [R562 v1914](Yin_R_G0562_v1914.md#finding) verifies the derivative estimate, disk approximation, powered first differences and the noncyclotomic reciprocal application.
 - [R562 v1913](Yin_R_G0562_v1913.md#finding) checks the subgroup limit, simultaneous angular returns, collisions of powers and the effective conjugate-pair specialization.
 - [R562 v1912](Yin_R_G0562_v1912.md#finding) checks the complex contour, finite measure feasibility, first crossing, real-algebraic decision process and precise finite-list scope.

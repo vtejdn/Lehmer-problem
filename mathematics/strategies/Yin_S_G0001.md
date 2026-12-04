@@ -96,8 +96,10 @@ At height seven the [two split places over the rational pole](../claims/Yin_C_G0
 The [joint trace-orbit calculation](../claims/Yin_C_G0901_v579.md#statement) proves irreducibility at every positive dilation for the two exponents 509268 and 1018458.
 Only the first of these requires the new split sign after the original five evaluations.
 On the [two fifth-power towers](../claims/Yin_C_G0901_v580.md#statement), the endpoint character at seven determines exactly how many original degrees return at order eight modulo 127.
-Two infinite progressions force a pair at the full endpoint whenever a unit factor occurs.
-The next arithmetic test is to combine distinct conductors on one candidate factor with a gain increasing with its degree.
+The full endpoint forces a pair on the specified progressions whenever a unit factor occurs, and the earlier bounded-index estimate excludes such a factor at every sufficiently high level of either tower.
+For periods with growing cofactors, [averaging over primitive classes of a composite divisor](../claims/Yin_C_G0901_v581.md#primitive) bounds two coprime components jointly.
+This excludes a new [infinite family of sections](../claims/Yin_C_G0901_v581.md#family) where the separate bounds for each component still allow its size at the selected coefficient prime.
+Seek a joint restriction when the index of the Frobenius and inversion subgroup also grows, or simultaneous returns on one surviving original factor.
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
 The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
@@ -777,12 +779,22 @@ Seek a different integral numerator whose content gives a monic competitor while
 In exact Lorentz degree a [reflection correction](../claims/Yin_C_G0904_v197.md#statement) gives a lower-degree competitor when the mirror crosses the axis and the fixed line has positive squared norm.
 Even after cyclotomic stabilization, [bounded distance to an active mirror](../claims/Yin_C_G0904_v198.md#statement) gives an absolute-in-rank gap, including when the isometry has finite order in the reflection quotient.
 Constructing such a mirror or controlling the volume of a fibered realization from the original record remains open.
+For every Salem polynomial the [signed trace minimum with one exterior positive weight](../claims/Yin_C_G0904_v204.md#coefficients) controls a genuine cusp translation on an integral lattice of the original degree.
+For a cusp null line in the rational Salem space, [twice this minimum](../claims/Yin_C_G0904_v208.md#statement) equals the least displacement measured by the hyperbolic cosine along the axis after adding one fixed positive line.
+The original degree already attains it at the eight- and ten-degree records.
+With arbitrary cyclotomic summands, [strict integral interlacing](../claims/Yin_C_G0904_v209.md#statement) characterizes the possible first cusp moments.
+Every positive-time cusp moment diverges along a shrinking Salem sequence, so a uniform upper bound on even one of them would exclude such a sequence.
+A [constant-area family](../claims/Yin_C_G0904_v204.md#area) isolates the extra arithmetic input needed to pass from that displacement to covolume.
 For several positive real expanding rates the [integer-moment test](../claims/Yin_C_G0904_v199.md#statement) permits unboundedly many distinct rates.
 The [complex contour estimate](../claims/Yin_C_G0904_v200.md#statement) permits arbitrarily many modes in a narrowing angular sector under bounds on the neutral variation and each exterior weight.
 For bounded exterior count and comparable rates, [short simultaneous angular returns](../claims/Yin_C_G0904_v201.md#returns) remove the sector hypothesis.
 For arbitrary angles and radial rates at bounded exterior count, the [finite-order differential equation and disk-moment test](../claims/Yin_C_G0904_v202.md#statement) give a computable gap.
-On this branch it now suffices to construct one integral trace numerator with bounded total absolute residues on the original orbit.
-The integer moment window in that proof is centered at an input-dependent time, whose size relative to the original degree remains uncontrolled.
+For the total Mahler measure of any strict reciprocal record, the [signed discriminant inequality](../claims/Yin_C_G0904_v71.md#size) already applies to any bounded-variation numerator, whatever the number of exterior roots.
+The [power-fiber argument](../claims/Yin_C_G0904_v205.md#statement) extends a quantitative bound to unreduced irreducible orbits.
+At the [strict records of degrees eight and ten](../claims/Yin_C_G0904_v203.md#records), signed numerators of lowest variation are respectively \(T\) and \(T+1\), uniquely up to sign.
+On a shrinking Salem sequence a weak observation over \(Cd\) steps forces [nearby opposite-sign compact residues](../claims/Yin_C_G0904_v206.md#statement) to match in most of their mass.
+For a [near-minimizer of signed variation](../claims/Yin_C_G0904_v207.md#statement) with sufficiently few sign changes, the energy on that same window is at least a positive constant times \(\mu^{-2}\), where \(\mu=\log M(P)\).
+Seek either a bound on the required variation or a descent that uses the many sign changes necessary to defeat the window estimate.
 Every Salem number admits type IV representations, and the uniform three-type exclusion concerns which other representations remain possible close to one.
 Throughout index two [periodic integral correlations](../claims/Yin_C_G0904_v76.md#periodic) give a cyclotomic completion of bounded support and hence a uniform gap.
 [Bertin's 1986 announcement](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already implies the qualitative gap at index two and exhibits Salem numbers outside that class.
@@ -3828,7 +3840,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use strict minimality to construct an integral trace numerator with bounded total absolute residues, or a monic lower-degree competitor on the original orbit. Seek simultaneous conductor returns on the height-seven towers and at varying height. Test geometric constructions for an active integral mirror near the axis or a volume bound from the original coefficients. |
+| priority | Seek a bounded signed numerator or strict descent on the original record, using the observed energy and sign changes of near-minimal residues. Apply joint primitive-class averages where the cofactor and relative index grow. Test whether cusp displacement bounds and the original coefficient arithmetic together control realization volume. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

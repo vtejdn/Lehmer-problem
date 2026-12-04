@@ -252,7 +252,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [MV25](MV25/readme.md) | [Turán’s second main theorem for power sums](MV25/Yin_U001.md#mv25-u001) |
 | [Mas05](Mas05/readme.md) | Source and edition notes |
 | [Mas12](Mas12/readme.md) | Source and edition notes |
-| [Mat96](Mat96/readme.md) | [Yin_U001](Mat96/Yin_U001.md) |
+| [Mat96](Mat96/readme.md) | [Finite determinant](Mat96/Yin_U001.md#mat96-finite-multiprime-formula) and [degree reduction](Mat96/Yin_U001.md#reductions) |
 | [McM02](McM02/readme.md) | [Yin_U001](McM02/Yin_U001.md); [Yin_U002](McM02/Yin_U002.md#mcm02-u002): accepted canonical gap, exact conventions, the six-value small-spectrum classification and the separately inspected degree-18 diagram recipe |
 | [McM11](McM11/readme.md) | [Yin_U001](McM11/Yin_U001.md) |
 | [Mer13](Mer13/readme.md) | [Yin_U001](Mer13/Yin_U001.md) |

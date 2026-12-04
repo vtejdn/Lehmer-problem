@@ -35,3 +35,21 @@ The [three full moduli](../../../claims/Yin_C_G0901_v377.md#statement) for \((1,
 The [two local lifting matrices](../../../claims/Yin_C_G0901_v377.md#lift) have determinants 35 and 3 modulo 59.
 The original program and an independent computation on the full tensor basis were checked in [R1494](../../../audits/reviews/Yin_R_G0562_v1494.md#finding).
 The result for these two records is finite; the local lifting argument allows exponents beyond the real interval.
+
+<a id="residue-minima"></a>
+## The two shortest signed trace numerators at each record
+
+The [signed residue calculation](../../../claims/Yin_C_G0904_v203.md#records) uses the same two record polynomials and minimizes over every nonzero integral numerator below the trace degree, identifying opposite signs.
+The [verifier](record_residue_minima.py) builds the moment matrix by monic division and compares rational enclosures of the absolute residues at each isolated real root.
+It separates both of the first two values from every later candidate, using 13 representatives at degree eight and 40 at degree ten.
+The bounds outside the two enumerated moment boxes are also tested.
+Run from the repository root with a standard Python interpreter.
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_G0194/record_residue_minima.py
+~~~
+
+| Reciprocal degree | First numerator | Second numerator | Integer parts of the two variations multiplied by \(10^8\) |
+| ---: | --- | --- | --- |
+| 8 | \(T\) | \(T+1\) | 63379890, 71211349 |
+| 10 | \(T+1\) | \(T^2+T-1\) | 64161179, 68647992 |

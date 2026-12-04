@@ -246,3 +246,16 @@ It found no mathematical gap at the stated scope.
 The coordinator supplied the Theorem 2 torsion correction; its check of that portion is coauthor self-review, while the assigned author independently inspected the original and checked the counterexample and absence of a standing exclusion.
 The coordinator's remaining proof-interface checks are independent review of the author's account.
 No human or formal verification, full-paper audit, or original-reference proof audit is asserted.
+
+<a id="reductions"></a>
+## The two degree-reduction operations
+
+On 2026-12-04 an agent for Yin separately inspected printed pages 418–420 in the [Russian original](../../../literature/pdf/Mat96.pdf#page=4).
+On page 418 a prime \(p\) with \(1<e=[\mathbb Q(\alpha):\mathbb Q(\alpha^p)]\le p\) gives two operations.
+At \(e=p\) the replacement is \(\alpha^p\), and at \(e<p\) it is a twist \(\zeta\alpha\in\mathbb Q(\alpha^p)\) with \(\zeta^p=1\).
+Lemma 5 preserves the normalized discriminant parameter \(d/|\operatorname{disc}P|^{1/d}\) under full-degree radical extensions of algebraic units.
+Printed page 419 explicitly leaves the discriminant change in the twist case unresolved.
+Lemma 6(ii)–(iii) on the same page restricts repetition and ordering of the two operations at a single prime in that reduction algorithm.
+The second operation there selects the twist, so a proof using the actual powers in both cases must justify its degree assertions for those powers.
+This reading locates the statements and their distinction from transporting an integer linear functional on a subsequence.
+This later reading supplements the earlier finite-determinant inspection.
