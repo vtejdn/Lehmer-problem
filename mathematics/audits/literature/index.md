@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [LR17b](LR17b/readme.md) | [Spectral norm of the gcd matrix on arbitrary indices](LR17b/Yin_U001.md#lr17b-u001) |
+| [AW15](AW15/readme.md#edition) | Boole's level-set identity at finitely many real atoms. |
+| [AB19](AB19/readme.md#edition) | Vandermonde estimates on separated arguments and the retained author manuscript. |
 | [Hat02](Hat02/readme.md) | [Homology of the mapping torus and its coefficient conventions](Hat02/Yin_U001.md#hat02-u001) |
 | [Le14](Le14/readme.md) | [Integral torsion growth in rank-one cyclic covers](Le14/Yin_U001.md#le14-u001) |
 | [Wil74](Wil74/readme.md) | [Prime product at a fixed modulus](Wil74/Yin_U001.md#prime-product) |

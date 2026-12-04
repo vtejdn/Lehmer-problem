@@ -102,6 +102,9 @@ This excludes a new [infinite family of sections](../claims/Yin_C_G0901_v581.md#
 The [joint denominator estimate](../claims/Yin_C_G0901_v582.md#denominators) now allows growing relative indices, and an [unconditional family](../claims/Yin_C_G0901_v582.md#index) reaches exponents up to one third on the logarithmic period scale.
 Using [primitive fibers for divisors sharing a prime](../claims/Yin_C_G0901_v584.md#fibers) extends the constructed fixed-height exclusions through every exponent below one and gives a simultaneous family with unbounded prime height.
 For an untested period, compare the indices of its partially retained prime powers across all three coefficient slots.
+The [reduced degree fraction](../claims/Yin_C_G0901_v585.md#packing) excludes periods with one dominant prime at almost every such prime, simultaneously over all permitted heights and the stated cofactors.
+At three prime divisors in the same coefficient slot the [agreement of omitted degrees](../claims/Yin_C_G0901_v585.md#three) yields a positive lower density of even exponents at fixed height.
+Test composite periods whose large prime divisors provide distinct approximate fractions for the same degree.
 For a surviving original factor, seek agreement between primitive averages at different coefficient primes when their denominator grids permit different rational values.
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
 The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
@@ -797,6 +800,8 @@ For an optimal realization with visible torsion poles, the [resultant graph](../
 A [unique optimal pole with an arbitrarily large edge prime](../claims/Yin_C_G0904_v215.md#statement) can still return at most two degrees on every linear window, even at arbitrarily large resultant valuation.
 On monic certificates with a pole at two, [deletion from the reverse quotient](../claims/Yin_C_G0904_v220.md#delete) gives a lower-degree competitor when the integer cut class vanishes and the removed degree exceeds the padding.
 Seek such a vanishing class on growing records, or use the [denominator and residue mass test](../claims/Yin_C_G0904_v220.md#mass) when the integral split fails.
+The [adjustable residue at trace two](../claims/Yin_C_G0904_v225.md#construction) permits a smaller unit even when all unchanged cuts are obstructed.
+Determine which endpoint norms and which products of component values can occur together in a certificate of a strict record.
 These inputs have an explicit lower-degree Salem competitor, so this use of the graph must account for strict minimality.
 A [constant-area family](../claims/Yin_C_G0904_v204.md#area) isolates the extra arithmetic input needed to pass from that displacement to covolume.
 For several positive real expanding rates the [integer-moment test](../claims/Yin_C_G0904_v199.md#statement) permits unboundedly many distinct rates.
@@ -815,12 +820,17 @@ A prescribed near-minimizer whose window is weak a fixed positive fraction of th
 On strict records, combine its side and the other roots of its irreducible factor with the [degree budget](../claims/Yin_C_G0904_v212.md#roots).
 For the near root of a weak near-minimizer [the factor has degree at least three](../claims/Yin_C_G0904_v221.md#statement), and at degree three a different real conjugate escapes.
 Test whether strict minimality bounds the full measure of a growing-degree factor with a root on the required side of the exterior trace.
+The [pencil in the original ideal](../claims/Yin_C_G0904_v226.md#pencil) creates distinct near factors with a degree-independent bound on the lift measure in terms of variation.
+At most one near zero can lie below the [almost-linear degree bound](../claims/Yin_C_G0904_v226.md#separation).
+Use the [drop from the preceding record](../claims/Yin_C_G0904_v226.md#records) on the same input when comparing the remaining exterior conjugates.
 In particular a monic near-minimizer attaining equality in the sign-degree bound on a strict record has all roots in the compact interval, so its window energy satisfies the exponential law with zero interior-root correction.
 A [weak exact minimizer](../claims/Yin_C_G0904_v216.md#statement) also forces a positive proportion of independent short numerators with small exterior residues.
 On arbitrary reciprocal unit minima, a [weak constant-numerator window](../claims/Yin_C_G0904_v218.md#statement) requires many expanding conjugates, with a stronger count for small coefficient sums.
 The [half-degree boundary-period count](../claims/Yin_C_G0904_v222.md#periods) forces at least \(d^{1-o(1)}\) expanding directions if such a weak record has an admissible polynomial of support \(d^{o(1)}\).
 On the [original frequencies near a radial crossing](../claims/Yin_C_G0904_v224.md#aligned), a positive fraction of aligned times still forces a support lower bound after arbitrary cyclotomic cancellation.
-The remaining dispersed case needs arithmetic control of phases carrying most of the radial weight on those times.
+When expanding phases are [separated at the scale of the log house](../claims/Yin_C_G0904_v227.md#statement), the radial envelope bounds the energy even on a specified degree-linear window.
+Weakness at the radial crossing requires [mass on indices with intermediate angular spacings](../claims/Yin_C_G0904_v228.md#groups), allowing arbitrary multiplicities at nearly identical arguments.
+Seek an integral obstruction for these particular conjugate pairs and a lower bound on the radial envelope at the actual observation cutoff.
 The [degree-length scalar observation](../claims/Yin_C_G0904_v219.md#recover) recovers the original modular return problem on the cyclic lattice.
 The [family tending to the plastic number](../claims/Yin_C_G0901_v583.md#statement) permits bounded energy for other prescribed numerators even when almost all modular dimensions are visible.
 Pointwise contraction by a [trace-field multiplier](../claims/Yin_C_G0904_v214.md#contraction) costs exponentially at the exterior place, so any inexpensive construction must use the actual weights at the compact places.
@@ -3869,7 +3879,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use the integral cut class at trace two and the conjugates of a growing-degree weak numerator to seek a lower-degree competitor on strict Salem records. For general reciprocal records, test whether primitive residue averages or the angular distribution of expanding roots force a return of positive relative degree in a linear window. |
+| priority | Test the simultaneous endpoint congruences and the full measures of distinct near factors on the same strict record. At residual composite periods combine degree congruences on several large divisors. For general reciprocal records, seek arithmetic control of the intermediate expanding-angle spacings or a positive original return in a linear window. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

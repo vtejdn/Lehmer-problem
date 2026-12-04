@@ -318,6 +318,7 @@ All sufficiently high levels of both towers already have no unit factor by the [
 The [primitive residue average](../claims/Yin_C_G0901_v581.md#family) gives exclusions with growing complementary factors where earlier single-slot component tests are inconclusive.
 The [relative index can grow](../claims/Yin_C_G0901_v582.md#statement) as a prescribed power of the logarithmic period up to exponent one third on an unconditional family at fixed height.
 Which surviving period has large relative index even after [allowing shared prime powers in the retained divisor](../claims/Yin_C_G0901_v584.md#statement) in each coefficient slot?
+For periods outside the [density-one prime-divisor exclusion](../claims/Yin_C_G0901_v585.md#degree), can several reduced denominator conditions still force a contradiction at the common original degree?
 At a [positive density of split prime heights](../claims/Yin_C_G0901_v567.md#statement), the derivative at minus one is divisible by three under every prime-ideal allocation, leaving just two endpoint classes modulo 36.
 The [arbitrary splitting-type argument](../claims/Yin_C_G0901_v570.md#density) excludes nonempty allocations at every prescribed odd conductor for almost all prime heights.
 For a fixed odd \(N\mid v-1\) at these heights, the [integral fixed-subgroup calculation](../claims/Yin_C_G0901_v572.md#statement) shows that every divisor time gives the very same subgroup on any lattice torus with the indicated minimal polynomial.
@@ -889,12 +890,16 @@ The [fixed constant numerator](../claims/Yin_C_G0904_v217.md#pole) has an expone
 If the window exceeds the degree deficit by a fixed positive fraction of the degree and a prescribed near-minimizer remains weak, [an actual zero of its numerator](../claims/Yin_C_G0904_v217.md#near) approaches the exterior trace faster than any inverse power of the degree.
 The [full-measure inequality for the irreducible factor](../claims/Yin_C_G0904_v221.md#measure) forces divergent measure at bounded factor degree, even for nearby roots on the smaller side.
 Can the principal ideal of a weak minimizer supply a growing-degree factor whose other lifted conjugates have small total positive logarithmic modulus?
+The [pencil and its factor separation](../claims/Yin_C_G0904_v226.md#separation) yield large-degree factors with distinct zeros near the exterior trace.
+The remaining test concerns their other conjugates and leading coefficients, especially at record degrees with a large drop.
 For a weak exact minimizer, [many independent elements](../claims/Yin_C_G0904_v216.md#short) of its principal ideal retain small variation and weak observations on shorter windows.
 With several nonreal expanding conjugates, the [convolution estimate](../claims/Yin_C_G0904_v218.md#tail) bounds the energy even if phases cancel at an individual time.
 The [midpoint input on the companion torus](../claims/Yin_C_G0904_v219.md#statement) observes all integral period Smith factors and recovers the reciprocal polynomial in its first degree-length prefix.
 For a weak original window, [expanding directions and boundary periods](../claims/Yin_C_G0904_v222.md#periods) also constrain the numerator support and the volume of any realization.
 The [phase test on an arithmetic progression](../claims/Yin_C_G0904_v224.md#rows) permits an unbounded number of expanding conjugates when their weighted phases align on enough original indices.
 Can the strict degree record force such indices when the normalized squared radial sum is large and the phases have unbounded order?
+The [radial energy at a specified cutoff](../claims/Yin_C_G0904_v227.md#angles) and [intermediate spacings after taking powers](../claims/Yin_C_G0904_v228.md#powers) give a separate test on dispersed arguments.
+Which Galois orbits of quotients of expanding conjugates can supply the necessary spacings at those cutoffs?
 On the [nonrecord family with eight nonzero observations](../claims/Yin_C_G0901_v583.md#variation), even full visibility at any prescribed finite set of primes permits vanishing proportions of short returns.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
@@ -961,6 +966,7 @@ It equals two in both record examples and must diverge on a shrinking Salem sequ
 Passing from the cusp displacement along the axis to a minimum-volume bound requires an additional arithmetic estimate.
 An [ordinary trace interlacer and its integral cuts](../claims/Yin_C_G0904_v211.md#statement) now give first cusp moment bounds and constrain which torsion factors can occur together in a least-cost realization.
 In the [reverse secular equation](../claims/Yin_C_G0904_v220.md#delete), can strict minimality force a certificate whose degree lost on deletion exceeds the padding and whose cut has trivial additive class?
+Adjusting only the [endpoint residue](../claims/Yin_C_G0904_v225.md#deletion) reduces this question on comaximal components to congruences for the endpoint mass together with an integer interval for the head.
 For hyperbolic bundles whose capped monodromy also gives a closed hyperbolic realization, [the volume decrease under filling](../claims/Yin_C_G0883_v5.md#hironaka) transfers the [closed lower bound](../claims/Yin_C_G0904_v222.md#angles) to the volume before capping.
 The [support cost that persists under signed cyclotomic corrections](../claims/Yin_C_G0904_v223.md#statement) applies regardless of boundary admissibility.
 The [uniquely optimal single-pole family](../claims/Yin_C_G0904_v215.md#statement) shows how an unbounded resultant valuation can be concentrated on a vanishing returned degree at its only edge prime.
