@@ -40,6 +40,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [BGMP24](BGMP24/readme.md) | [Yin_U001](BGMP24/Yin_U001.md) |
 | [BIR08](BIR08/readme.md) | [Logarithmic averages over roots of unity at a complex embedding](BIR08/Yin_U001.md#torsion-logarithm) |
 | [BK21](BK21/readme.md) | [Yin_U001](BK21/Yin_U001.md) |
+| [BKL98](BKL98/readme.md) | [The successive-generator word for the fundamental braid](BKL98/Yin_U001.md#word) |
 | [BKT04](BKT04/readme.md) | [Yin_U001](BKT04/Yin_U001.md) |
 | [BL02](BL02/readme.md) | [Yin_U001](BL02/Yin_U001.md) |
 | [BL96](BL96/readme.md) | [Two powers of independent local units](BL96/Yin_U001.md#bl96-u001) |
@@ -165,6 +166,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [GMR18](GMR18/readme.md) | [Yin_U001](GMR18/Yin_U001.md) |
 | [GO08](GO08/readme.md) | [Yin_U001](GO08/Yin_U001.md) |
 | [GS20](GS20/readme.md) | [Irreducibles with leading coefficients and a finite congruence](GS20/Yin_U001.md#prescribed-irreducibles) |
+| [GW04](GW04/readme.md) | [One-step rotation of regularly spaced punctures](GW04/Yin_U001.md#rotation) |
 | [GW21](GW21/readme.md) | [Yin_U001](GW21/Yin_U001.md), [Yin_U002](GW21/Yin_U002.md) |
 | [GW96](GW96/readme.md) | Source and edition notes; [L460](../../ledger/Yin_L_G0460_v1.md#hadamard-variant): selected Hadamard real-rootedness input and signed adaptation |
 | [Gar07](Gar07/readme.md) | [Height as a function of the proportion of real conjugates](Gar07/Yin_U001.md#real-conjugates) |

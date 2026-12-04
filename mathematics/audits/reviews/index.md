@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R562 v1833](Yin_R_G0562_v1833.md#finding) checks the whole coset distance, the original degree captured by a twisted binomial at each prime and the minimum time at two.
+- [R562 v1832](Yin_R_G0562_v1832.md#finding) checks the all-depth rank-one cut, exact cyclotomic quotient and quantitative strict-record tail obstruction.
+- [R562 v1831](Yin_R_G0562_v1831.md#finding) checks the independent denominator shifts, amplified local divisibility and linear dependence on coset errors.
+- [R562 v1830](Yin_R_G0562_v1830.md#finding) checks the monic density determinant and the varying-height bounds on its exact zeros and nonzero values.
+- [R562 v1829](Yin_R_G0562_v1829.md#finding) checks the rational recurrence for inserted and deleted residue roots and the centered dyadic example.
+- [R562 v1828](Yin_R_G0562_v1828.md#finding) checks the transfer to raw residue rank, the signed return at three and the strict-record second remainder.
+- [R562 v1827](Yin_R_G0562_v1827.md#finding) checks the bounded cost of signed unit intervals, the single exchanged boundary orbit and the endpoint restrictions.
+- [R562 v1826](Yin_R_G0562_v1826.md#finding) checks the height-seven dyadic divisors at centered degrees with an unbounded first failed prefix test.
+
 - [R562 v1825](Yin_R_G0562_v1825.md#finding) checks the integer trace prefix, transferred degree divisibility, smaller coset width and the unbounded index of the first failing test.
 - [R562 v1824](Yin_R_G0562_v1824.md#finding) checks the shared integer trace, the four-characteristic finite example and genuine dyadic selections at growing index.
 - [R562 v1823](Yin_R_G0562_v1823.md#finding) checks the simultaneous two-multitwist drawing, its explicit intersection count, volume estimate and sharp crossing lower bound.

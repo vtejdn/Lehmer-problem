@@ -72,6 +72,9 @@ At two, the [pole and endpoint constraints](../claims/Yin_C_G0901_v553.md#statem
 They give an [explicit whole-row certificate](../claims/Yin_C_G0901_v555.md#layers) on a mixed period whose large-height exclusions were already known.
 The [same bounded integer trace](../claims/Yin_C_G0901_v556.md#choices) can exclude a choice even when four residue characteristics allow its precise degree.
 When consecutive local moments force [an integer coefficient prefix](../claims/Yin_C_G0901_v557.md#statement), the pole transfers it to powers of both \(q\) and \(q+1\).
+At height seven the [first failed transfer can occur arbitrarily late](../claims/Yin_C_G0901_v558.md#statement) even inside the prescribed real degree interval.
+For a union of order-\(h\) residue cosets with \(e\) insertions or deletions, the [shifted-denominator determinant](../claims/Yin_C_G0901_v561.md#rank) gives \(h\ll_q(e+1)\log(2d)\) at fixed prime height.
+At superlogarithmic widths the [fourth Fourier sum](../claims/Yin_C_G0901_v562.md#averages) already forces the nearest complete union to differ from the unramified root set in \(d-o(d)\) places.
 The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
 The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
@@ -80,6 +83,8 @@ For strict records repeated first-layer returns on a [long arithmetic progressio
 For arbitrary observation times the [bound on pairs in one residue class](../claims/Yin_C_G0904_v20.md#statement) also rules out a uniform first-layer certificate when the number of times grows faster than the square root of the degree.
 The [bound on large modular overlaps](../claims/Yin_C_G0904_v25.md#count) leaves only boundedly many candidate exponents at each prime in a degree-linear window.
 Seek an arithmetic reason that selects one such time on an actual record or gives a gain from higher valuations.
+On the short-one sections at increasing prime height \(q\), [the first time at two](../claims/Yin_C_G0901_v562.md#window) that can capture a fixed positive fraction has order \(dq\log(q+1)\).
+In a degree-linear window at any prime, a binomial of length comparable to \(d\) dividing the open polynomial must obtain [nearly its entire degree from the compatible boundary cycles](../claims/Yin_C_G0901_v562.md#boundary).
 On the separated Salem branch, the [real-exterior test](../claims/Yin_C_G0904_v21.md#real-exterior) supplies a gap for an entire class.
 The [end-block localization](../claims/Yin_C_G0904_v22.md#statement) and [ordered shorter closures](../claims/Yin_C_G0904_v23.md#statement) put a lower-degree Perron unit below the record for every sufficiently long shorter delay.
 The [completion by one boundary root](../claims/Yin_C_G0904_v26.md#statement) extends these lower-degree units and the shrinking annulus to every sufficiently high-degree positive Salem minimum under a fixed ceiling below the plastic number.
@@ -210,13 +215,18 @@ The [endpoint measure](../claims/Yin_C_G0904_v150.md#statement) attains the boun
 A [remainder divisible by at least five at two bounded return times](../claims/Yin_C_G0904_v149.md#statement) forces a uniform gap, as can endpoint equality in a [bounded integral interlacing direction](../claims/Yin_C_G0904_v147.md#statement).
 At two and three the [sum of the first two Smith layers](../claims/Yin_C_G0904_v151.md#statement) must grow along a shrinking sequence.
 The [powered neutral weights](../claims/Yin_C_G0904_v152.md#statement) reach every open set of independent phases at bounded exterior displacement, including when the least interlacer leading coefficient diverges.
-It remains to use strict record minimality to bound the number of Smith factors of valuation one, force a common positive-proportion return or construct a smaller competitor.
+Changing the interlacer [transfers large rank to the original residue field](../claims/Yin_C_G0904_v153.md#switch) with a controlled increase in leading coefficient.
+For an exact minimizer with a linear residual denominator at three, the [signed return](../claims/Yin_C_G0904_v153.md#signed) leaves only \(T+1\) along a shrinking sequence.
+At every fixed depth of a [rational Jacobi tail](../claims/Yin_C_G0904_v154.md#statement), strict record minimality forces the total nonmonic degree to grow.
+At varying depth, seek a cut with few nonzero Chebyshev coefficients in its quotient and bounded total absolute residue at its torsion poles, which would give a uniform Mahler gap by the [exact multiple](../claims/Yin_C_G0904_v154.md#certificate).
 For a product of two multitwists a [symmetric integral trace matrix](../claims/Yin_C_G0883_v21.md#matrix) gives the strong Lehmer bound whenever each component of the algebraic intersection graph has one side with common twist sign.
 [Two multicurves in genus half the degree](../claims/Yin_C_G0883_v22.md#statement) realize every monic reciprocal input of even degree with constant term one.
 Their [integral homology action](../claims/Yin_C_G0883_v23.md#cyclic) retains all original modular return dimensions.
 The [adjacent-handle construction](../claims/Yin_C_G0883_v24.md#drawing) uses at most \(4g-4\) geometric crossings and gives volume \(O(g)\) for its pseudo-Anosov monodromy.
 Every two-multitwist realization of irreducible whole homology needs [at least \(2g-1\) crossings](../claims/Yin_C_G0883_v24.md#lower).
-To bound the volume by the number of terms of a sublinear-support multiple, one must control the joint volume cost of many crossings or use another monodromy.
+Along a signed chain, [constant-sign intervals](../claims/Yin_C_G0883_v25.md#geometry) have bounded joint cost regardless of their length.
+The [single-cusp family](../claims/Yin_C_G0883_v25.md#endpoint) has dense closed homology and a multiple of sublinear support with volume linear in that support, at measure above two.
+For strict records it remains to obtain suitable coefficient relations for this construction or a different monodromy.
 To realize a smaller complete record with two multitwists, at least one component must mix signs on both sides.
 The [eight-term Frobenius lift](../claims/Yin_C_G0904_v136.md#statement) covers fields of growing size \(q\) when \(nq\le Cd\), at a higher sufficient coverage threshold than the fixed-field estimates at two and five.
 If an observation is known to higher precision, the [projective discriminant bound](../claims/Yin_C_G0904_v133.md#quadratic) can instead determine the rational quadratic from two disks at two under the stated height and residue conditions.
@@ -3713,7 +3723,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use strict record minimality to force a common linear-time return or a smaller competitor, with particular attention to the valuation-one Smith factors at two and three. Test a common integer trace prefix across coefficient primes and all remaining residue selections. For sparse geometric realizations seek a way to group the intersections of two multitwists or use a different monodromy. |
+| priority | On strict Salem records test the residual denominator T+1 at three and the simultaneous Chebyshev support and torsion residues of rational tails. For the three norms, test a common integer trace prefix on the remaining nonperiodic residue selections. For volume, seek a chain or other monodromy with bounded joint cost that realizes the coefficients of an actual record. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

@@ -302,6 +302,11 @@ A [mixed-period certificate](../claims/Yin_C_G0901_v555.md#layers) excludes ever
 At a period with many Frobenius orbits, [the first integer trace](../claims/Yin_C_G0901_v556.md#choices) distinguishes choices that agree on the original degree.
 A [prefix of equal integer traces](../claims/Yin_C_G0901_v557.md#prefix) determines the first coefficients at both ends of the original polynomial, imposing increasing powers of both pole coefficients on the degree minus the trace.
 At fixed height the resulting [width bound](../claims/Yin_C_G0901_v557.md#width) has a smaller coefficient of \(\log d\) for full cosets at either of the two slots.
+The [centered dyadic construction](../claims/Yin_C_G0901_v558.md#statement) shows why the transfer can need an unbounded prefix even after imposing the real degree interval.
+For imperfect cosets the [two local averages](../claims/Yin_C_G0901_v559.md#ambient) leave a rational series for the inserted and deleted roots.
+Its [monic determinant](../claims/Yin_C_G0901_v560.md#monic) detects exact rational densities, and [independent shifts of the denominator](../claims/Yin_C_G0901_v561.md#rank) make the fixed-height width bound linear in the total number of exceptions.
+The [fourth-moment comparison](../claims/Yin_C_G0901_v562.md#scope) already rules out the 36-exception example at width comparable to \(d^{1/6}\).
+The logarithmic-width construction still distinguishes arbitrarily late pole digits at centered degrees.
 For the actual section, a [count with the correct exterior roots](../claims/Yin_C_G0901_v541.md#statement) permits very few real selections at a prescribed vector of three evaluations, although an exponentially large starting set can leave many survivors.
 For a relative density-one set of prime heights congruent to one modulo four, [the forced dyadic trace unit](../claims/Yin_C_G0901_v542.md#squares) gives irreducibility at every dilation for all the prescribed odd norm displacements.
 At height 977 the [local trace-degree test](../claims/Yin_C_G0901_v543.md#statement) includes odd displacements obtained by multiplying such a norm by arbitrary powers of 5 and 23.
@@ -613,6 +618,9 @@ At two and three a [finite-precision return](../claims/Yin_C_G0904_v151.md#state
 There are genuine Salem examples of bounded exterior root where only one valuation is zero, which leaves the degree at the first residue level dependent on new information about strict records.
 A [localized integral Laurent polynomial](../claims/Yin_C_G0904_v152.md#auxiliary) shows that the normalized minimizing interlacer weights on independent powered phases cannot miss any open set at bounded exterior displacement.
 The exterior point is included as a separate real evaluation in the lattice-volume argument.
+A [signed return modulo three](../claims/Yin_C_G0904_v153.md#signed) at a minimizing interlacer forces \(\lambda^{2h}>(1+\sqrt5)/2\), leaving only the linear denominator \(T+1\) if \(\lambda\to1\).
+The [all-depth residue identity](../claims/Yin_C_G0904_v154.md#cut) applies to any symmetric rank-one cut with rational tail polynomial.
+On shrinking strict records the sum of cut depth and nonmonic tail degree has a [uniform lower bound in five iterated logarithms](../claims/Yin_C_G0904_v154.md#rate).
 Related bounds for integer polynomials on compact sets are studied by [Pritsker](https://doi.org/10.1007/BF02787827) and by [Borwein and Pritsker in several variables](https://doi.org/10.1007/s00365-008-9029-8).
 A different attempt starts from a homological direct sum of a two-dimensional identity block and the prime-order rotations, then applies a single Dehn twist.
 The rank-one change leaves a nonzero fixed vector from that identity block, whereas the required \(P\) has \(P(1)>0\).
@@ -840,7 +848,11 @@ The [same-genus construction](../claims/Yin_C_G0883_v22.md#planes) produces both
 Its [integral companion lattice](../claims/Yin_C_G0883_v23.md#periods) also determines the return modules of cyclic covers.
 Using the [companion factors on consecutive handles](../claims/Yin_C_G0883_v24.md#factors) gives an exact count in terms of the shifted trace coefficients and an \(O(g)\) volume bound for that two-multitwist realization.
 Every irreducible whole polynomial needs [at least \(2g-1\) intersections](../claims/Yin_C_G0883_v24.md#lower) in a realization by two multitwists.
-An \(O(k)\) volume estimate for a multiple of support \(k=o(g)\) therefore needs a construction in which many intersections can have bounded combined cost or a different kind of monodromy.
+A [single rotation of each constant-sign block](../claims/Yin_C_G0883_v25.md#geometry) on a chain gives just such a bounded joint cost.
+Exchanging two fiber boundary components realizes [a one-cusp family with whole open polynomial \((X+1)P\)](../claims/Yin_C_G0883_v25.md#endpoint) and volume \(O(k)\) at growing \(k=o(g)\).
+These examples have \(M(P)>2\), and the [unit-endpoint calculation](../claims/Yin_C_G0883_v25.md#units) excludes both signs of Lehmer's polynomial on this chain.
+On the short-one sections of increasing prime height, the [twisted return bounds](../claims/Yin_C_G0901_v562.md#statement) limit how much of a degree-linear binomial can come from the closed polynomial.
+If such a binomial divides the open polynomial, the [compatible boundary periods](../claims/Yin_C_G0901_v562.md#boundary) must provide its length up to \(o(d)\).
 For the short-one candidate sections a [Hasse derivative](../claims/Yin_C_G0883_v17.md#hasse) removes all common cyclotomic multiplicities on the same primitive dyadic order.
 [Compression on the coset of a missing primitive root](../claims/Yin_C_G0883_v18.md#power) shows that any admissible multiple has at least order \(\log d/\log(2N/d)\) odd coefficients, where \(N\) is the assigned dyadic period.
 This still leaves open the construction of admissible multiples with \(o(d)\) terms.
