@@ -247,6 +247,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [MSS15](MSS15/readme.md) | [Yin_U001](MSS15/Yin_U001.md): finite free coefficient normalization and exact failures of integer closure |
 | [MSW24](MSW24/readme.md) | [Character sums over finite-field subspaces](MSW24/Yin_U001.md#subspaces) |
 | [MSY23](MSY23/readme.md) | [Yin_U001](MSY23/Yin_U001.md), [Yin_U002](MSY23/Yin_U002.md), [Yin_U003](MSY23/Yin_U003.md), [Yin_U004](MSY23/Yin_U004.md), [Yin_U005](MSY23/Yin_U005.md), [Yin_U006](MSY23/Yin_U006.md) |
+| [MT04](MT04/readme.md) | [Reconstruction across a deleted Jacobi site with disjoint spectra](MT04/Yin_U001.md#mt04-u001) |
 | [MV226](MV226/readme.md) | [Yin_U001](MV226/Yin_U001.md): elementary theory, companion checks and source-use limits |
 | [Mas05](Mas05/readme.md) | Source and edition notes |
 | [Mas12](Mas12/readme.md) | Source and edition notes |

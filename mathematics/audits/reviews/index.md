@@ -1,5 +1,16 @@
 # Reviews Index
 
+- [R562 v1843](Yin_R_G0562_v1843.md#finding) verifies the house gap for bounded interlacer trace and finitely many real exterior pairs of unrelated rates.
+- [R562 v1842](Yin_R_G0562_v1842.md#finding) verifies the finite powered moment gcd and the leading coefficient cost of a periodic correction.
+- [R562 v1841](Yin_R_G0562_v1841.md#finding) checks mixed-sign coordinate interlacers and the required compact spectral collision on common-sign tree arms.
+- [R562 v1840](Yin_R_G0562_v1840.md#finding) verifies the degree-independent Salem gap under a bound on the least interlacer leading coefficient.
+- [R562 v1839](Yin_R_G0562_v1839.md#finding) checks the explicit monic gap and two distinct modular behaviors on one subplastic Salem trace.
+- [R562 v1838](Yin_R_G0562_v1838.md#finding) verifies concentration of the torsion mass and the incompatibility of two far shifts at three boundary leading coefficients.
+- [R562 v1837](Yin_R_G0562_v1837.md#finding) checks the height-seven endpoint restrictions and the rejection of twelve nonperiodic residue selections.
+- [R562 v1836](Yin_R_G0562_v1836.md#finding) verifies the spectra of rational cuts and recomputes the ten monic interlacers of Lehmer's trace.
+- [R562 v1835](Yin_R_G0562_v1835.md#finding) checks the mod-three degree of each minimizing interlacer in six leading-coefficient cases.
+- [R562 v1834](Yin_R_G0562_v1834.md#finding) checks the least six-term open multiple and bounded-volume realization of the positive Lehmer polynomial.
+
 - [R562 v1833](Yin_R_G0562_v1833.md#finding) checks the whole coset distance, the original degree captured by a twisted binomial at each prime and the minimum time at two.
 - [R562 v1832](Yin_R_G0562_v1832.md#finding) checks the all-depth rank-one cut, exact cyclotomic quotient and quantitative strict-record tail obstruction.
 - [R562 v1831](Yin_R_G0562_v1831.md#finding) checks the independent denominator shifts, amplified local divisibility and linear dependence on coset errors.

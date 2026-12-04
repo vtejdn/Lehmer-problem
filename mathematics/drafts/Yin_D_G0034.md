@@ -307,6 +307,8 @@ For imperfect cosets the [two local averages](../claims/Yin_C_G0901_v559.md#ambi
 Its [monic determinant](../claims/Yin_C_G0901_v560.md#monic) detects exact rational densities, and [independent shifts of the denominator](../claims/Yin_C_G0901_v561.md#rank) make the fixed-height width bound linear in the total number of exceptions.
 The [fourth-moment comparison](../claims/Yin_C_G0901_v562.md#scope) already rules out the 36-exception example at width comparable to \(d^{1/6}\).
 The logarithmic-width construction still distinguishes arbitrarily late pole digits at centered degrees.
+At height seven the [five integer trace evaluations](../claims/Yin_C_G0901_v563.md#pole) force the original degree to be a multiple of 5460 and the same endpoint divisor to equal eleven modulo twelve.
+At exponent 594032 the [twelve nonperiodic dyadic selections](../claims/Yin_C_G0901_v563.md#selections) all miss the required first power sum modulo 64, after the candidate degree passes the four local degree tests.
 For the actual section, a [count with the correct exterior roots](../claims/Yin_C_G0901_v541.md#statement) permits very few real selections at a prescribed vector of three evaluations, although an exponentially large starting set can leave many survivors.
 For a relative density-one set of prime heights congruent to one modulo four, [the forced dyadic trace unit](../claims/Yin_C_G0901_v542.md#squares) gives irreducibility at every dilation for all the prescribed odd norm displacements.
 At height 977 the [local trace-degree test](../claims/Yin_C_G0901_v543.md#statement) includes odd displacements obtained by multiplying such a norm by arbitrary powers of 5 and 23.
@@ -621,6 +623,14 @@ The exterior point is included as a separate real evaluation in the lattice-volu
 A [signed return modulo three](../claims/Yin_C_G0904_v153.md#signed) at a minimizing interlacer forces \(\lambda^{2h}>(1+\sqrt5)/2\), leaving only the linear denominator \(T+1\) if \(\lambda\to1\).
 The [all-depth residue identity](../claims/Yin_C_G0904_v154.md#cut) applies to any symmetric rank-one cut with rational tail polynomial.
 On shrinking strict records the sum of cut depth and nonmonic tail degree has a [uniform lower bound in five iterated logarithms](../claims/Yin_C_G0904_v154.md#rate).
+The [torsion divisors of all rational cuts](../claims/Yin_C_G0904_v156.md#statement) are exactly the complete torsion packets occupying distinct gaps of the original trace.
+For Lehmer's trace this yields [ten monic interlacers](../claims/Yin_C_G0904_v156.md#lehmer), only one of which loses a trace degree modulo three.
+For a fixed least leading coefficient the [constant-window argument](../claims/Yin_C_G0904_v155.md#statement) and the [two far shifts](../claims/Yin_C_G0904_v157.md#modulate) give individual mod-three return bounds in the stated small cases.
+On a [subplastic progression](../claims/Yin_C_G0904_v158.md#family) the endpoint denominator at three is attainable on the same trace but excluded for every monic interlacer.
+More generally the [integer moments on all powers](../claims/Yin_C_G0904_v159.md#statement) rule out any bounded positive interlacer leading coefficient along a Salem sequence tending to one.
+The [exact gcd of the endpoint moment differences](../claims/Yin_C_G0904_v160.md#statement) is \(o(a)\) when \(b\log\lambda\to0\), even for growing leading coefficient \(a\).
+This weighted gcd is computable at one powered trace and leaves the returned degree of the original polynomial to be determined.
+For [several real exterior pairs](../claims/Yin_C_G0904_v161.md#interval) a common interval of weighted exterior amplitudes gives the same obstruction when the number of pairs is bounded.
 Related bounds for integer polynomials on compact sets are studied by [Pritsker](https://doi.org/10.1007/BF02787827) and by [Borwein and Pritsker in several variables](https://doi.org/10.1007/s00365-008-9029-8).
 A different attempt starts from a homological direct sum of a two-dimensional identity block and the prime-order rotations, then applies a single Dehn twist.
 The rank-one change leaves a nonzero fixed vector from that identity block, whereas the required \(P\) has \(P(1)>0\).
@@ -851,6 +861,9 @@ Every irreducible whole polynomial needs [at least \(2g-1\) intersections](../cl
 A [single rotation of each constant-sign block](../claims/Yin_C_G0883_v25.md#geometry) on a chain gives just such a bounded joint cost.
 Exchanging two fiber boundary components realizes [a one-cusp family with whole open polynomial \((X+1)P\)](../claims/Yin_C_G0883_v25.md#endpoint) and volume \(O(k)\) at growing \(k=o(g)\).
 These examples have \(M(P)>2\), and the [unit-endpoint calculation](../claims/Yin_C_G0883_v25.md#units) excludes both signs of Lehmer's polynomial on this chain.
+The [fixed-core construction](../claims/Yin_C_G0883_v26.md#salem) realizes the positive Lehmer polynomial at the least open support of six and has uniformly bounded volume on dense positive Salem polynomials tending in measure to the plastic number.
+In a mixed-sign realization, a [positive definite polynomial multiplier](../claims/Yin_C_G0883_v27.md#interlacer) turns a coordinate resolvent into an integral strict interlacer.
+For common-sign arms on a fixed core, bounded rational separators between adjacent compact eigenlines of opposite signs give a leading coefficient bound independent of the arm lengths.
 On the short-one sections of increasing prime height, the [twisted return bounds](../claims/Yin_C_G0901_v562.md#statement) limit how much of a degree-linear binomial can come from the closed polynomial.
 If such a binomial divides the open polynomial, the [compatible boundary periods](../claims/Yin_C_G0901_v562.md#boundary) must provide its length up to \(o(d)\).
 For the short-one candidate sections a [Hasse derivative](../claims/Yin_C_G0883_v17.md#hasse) removes all common cyclotomic multiplicities on the same primitive dyadic order.
