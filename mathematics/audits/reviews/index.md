@@ -1,5 +1,6 @@
 # Reviews Index
 
+- [R562 v1923](Yin_R_G0562_v1923.md#finding) records the self-review of the zero-residue attainment test and its degree-eight counterexample, with [two exact calculations](Yin_R_G0562_v1923.md#catalogue) of the finite gap on 72 targets.
 - [R562 v1922](Yin_R_G0562_v1922.md#finding) verifies the inverse cusp construction, the endpoint cases, the record examples and the bounds for all positive observation times.
 - [R562 v1921](Yin_R_G0562_v1921.md#finding) checks the parity identity, the support condition, the norm-two vectors and both exact record minima.
 - [R562 v1920](Yin_R_G0562_v1920.md#finding) checks the multiplier argument, short moments, signs, degree-linear limits and the improved constants.

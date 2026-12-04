@@ -771,6 +771,8 @@ For a Salem target below the plastic number, the [canonical endpoint calculation
 The [integer interlacing directions](../claims/Yin_C_G0901_v577.md#finite) construct representatives up to any stated error, and the [lattice test](../claims/Yin_C_G0904_v191.md#decision) computes the infimum of \(J=N/(ha)\) and decides attainment for each fixed target.
 Across bounded-measure Salem minima of growing degree, the [trace discriminant](../claims/Yin_C_G0904_v193.md#disc) gives \(t\inf J=2+O(\log d/d)\), where \(t=\tau+\tau^{-1}-2\).
 At the [degree-ten record](../claims/Yin_C_G0904_v194.md#record) no finite representative takes the infimum, and the true Pisot input must grow at least inversely with the error.
+For a fixed negative least trace, the [zero-residue test](../claims/Yin_C_G0904_v210.md#density) is sufficient when the exterior and least trace embeddings agree only on rational elements.
+An [octic Salem target](../claims/Yin_C_G0904_v210.md#counterexample) requires a second discrete constraint, while the zero residue alone proves \(J-U_\infty>8/[3(v+2)]\) on [all 72 Mossinghoff targets](../claims/Yin_C_G0904_v210.md#catalogue).
 For representatives on a shrinking target with \(tJ\to2\), a [true Pisot conjugate](../claims/Yin_C_G0904_v194.md#conjugate) satisfies \(a(1-\gamma)/t\to1\) and the positive residues concentrate at the target's negative trace endpoint.
 The [two explicit positive-sign families](../claims/Yin_C_G0904_v195.md#statement) show why this scale must be tested together with the target and its extremality, even when the endpoint magnitude is one or two.
 Every near-optimal representative on bounded targets has a [quantitatively diverging Pisot input](../claims/Yin_C_G0904_v196.md#size).

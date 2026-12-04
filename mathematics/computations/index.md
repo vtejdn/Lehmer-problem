@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J196, positive-sign type IV Boyd endpoints on 72 Salem targets](programs/Yin_J_G0196/readme.md#certificate) verifies the uniform finite gap by exact signs and four rational corner tests per target.
+
 - [J195, exact trace-quartet products for Boyd's 45 Salem inputs](programs/Yin_J_G0195/readme.md#boyd-quartets) identifies the five unit values and determines which fourth torsion orders have a prime factor among two, three and five. [Independent computation](../audits/reviews/Yin_R_G0562_v1739.md#finding)
 
 - [J185, octic Salem inputs through the golden ratio at short exponent two](programs/Yin_J_G0185/octic_short_square.md#certificate) enumerates the trace minima, checks both signs at every odd index class and verifies the surviving first differences. [Independent execution](../audits/reviews/Yin_R_G0562_v1581.md#program)
