@@ -322,6 +322,7 @@ For periods outside the [density-one prime-divisor exclusion](../claims/Yin_C_G0
 The [cofactor average](../claims/Yin_C_G0901_v586.md#rotation) handles polynomial cofactor intervals; which individual composite periods defeat both this averaging argument and the simultaneous degree constraints?
 The [slope count and its prime-divisor consequence](../claims/Yin_C_G0901_v588.md#comparison) already control the number of exceptional periods more strongly.
 Where the modulo-three and modulo-eight tests pass separately, [the simultaneous test](../claims/Yin_C_G0901_v591.md#count) can still rule out every endpoint, with order \(X/\sqrt{\log X}\) such displacements at each eligible fixed height.
+For rows with a common witness modulo 24, [the next simultaneous obstruction](../claims/Yin_C_G0901_v592.md#statement) uses quadratic characters of discriminants \(-84\) and \(-168\) at the same divisor.
 If a specific section survives, its [maximal-order return bound](../claims/Yin_C_G0901_v587.md#statement) persists on every integral lattice with the same rational minimum.
 At a [positive density of split prime heights](../claims/Yin_C_G0901_v567.md#statement), the derivative at minus one is divisible by three under every prime-ideal allocation, leaving just two endpoint classes modulo 36.
 The [arbitrary splitting-type argument](../claims/Yin_C_G0901_v570.md#density) excludes nonempty allocations at every prescribed odd conductor for almost all prime heights.
@@ -920,10 +921,16 @@ How does a strict decrease of the total measure restrict the residual multiplica
 At the positive ten-degree record the [full prime classification](../claims/Yin_C_G0904_v248.md#statement) gives the last pure cyclotomic primitive difference at \(23\), and the last cyclotomic divisor at \(59\).
 The [order test at each exact cyclotomic factor](../claims/Yin_C_G0904_v249.md#statement) gives depth one on every returning component at the ten primes through \(29\), at prime-to-characteristic times.
 At \(p=2\) its [two residual factors of order 31](../claims/Yin_C_G0904_v50.md#half) return on all ten dimensions at \(L=31\), and the lifted kernel then has size \(2^{10}\) at every precision.
+For a [normalized trace difference](../claims/Yin_C_G0904_v253.md#statement) that retains a positive fraction of the degree, sparsity across residue classes in a linear initial window now suffices for a common linear-time return.
+When can the smallness of the total measure force this type of sparsity?
 The [bounded exceptional count](../claims/Yin_C_G0904_v250.md#salem) controls the whole primitive difference.
 For its individual factors the [last possible exponent estimate](../claims/Yin_C_G0904_v251.md#salem) gives a finite search for every Salem input below two.
 At the eight- and ten-degree records the [exact minima over all powers](../claims/Yin_C_G0904_v251.md#records) are respectively \(2\) and \(1.963553\ldots\).
 What further restriction on a sequence with total measure tending to one would yield a sufficiently small factor inside the window?
+With unequal expanding radii, [each proposed factor beyond the initial window](../claims/Yin_C_G0904_v254.md#radii) must have its house matched by a power of a specific exterior conjugate.
+The [first positive descent](../claims/Yin_C_G0904_v255.md#first) in the complete starting-degree range through 44 comes from squaring at degree 24.
+Its primitive difference is a unit on the original integral lattice, and its [dilations](../claims/Yin_C_G0904_v256.md#orders) also carry an exact binary return formula.
+Which of these properties can survive after excluding root-of-unity quotients between conjugates at growing degrees?
 On the [nonrecord family with eight nonzero observations](../claims/Yin_C_G0901_v583.md#variation), even full visibility at any prescribed finite set of primes permits vanishing proportions of short returns.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
@@ -936,6 +943,8 @@ For the [dense bounded-measure Salem examples](../claims/Yin_C_G0904_v236.md#com
 Can integral curves with nonzero mixed orbit intersections realize those residues within the volume budget?
 On these very blocks, the [total edge support of the projected curves](../claims/Yin_C_G0904_v247.md#statement) diverges for a fixed number of twists.
 Which simple curves on a fixed filling parent can induce such growing supports on its varying fibers?
+A [fixed knot crossing the joining torus](../claims/Yin_C_G0904_v252.md#parent) already has linear minimum support after capping and gives a common drilled parent for its page twists.
+Can its integral inverse relation supply the required residue signs in a product of twists?
 In the [circle-of-handles realization](../claims/Yin_C_G0883_v5.md#positions), a common unit modulo \(g\) can move several active coefficient positions near zero.
 For a single active position, compression makes its residue invertible and this removes the entire logarithmic cost.
 There are [irreducible two-position controls](../claims/Yin_C_G0883_v6.md#positions) with each index invertible and a complete return modulo two whose least sum of cyclic distances is exactly \(\sqrt g\).

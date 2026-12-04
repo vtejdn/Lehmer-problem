@@ -112,6 +112,9 @@ The [quadratic norm of the coefficient sum](../claims/Yin_C_G0901_v590.md#height
 On rows passing each separate endpoint test, [the joint character on the same unitary divisor](../claims/Yin_C_G0901_v591.md#characters) gives an exact exclusion.
 It removes order \(X/\sqrt{\log X}\) displacements per dyadic interval at each eligible fixed height and includes an explicit two-parameter family at unbounded heights.
 Apply the next integral norm to divisors surviving both characters on the same row.
+On displacements already admitting a witness modulo 24, [two additional quadratic characters](../claims/Yin_C_G0901_v592.md#separation) decide whether that same divisor can be a nonsquare modulo seven.
+The jointly excluded rows include all \(263^{6i+1}41^{2j+1}\) on a common unbounded set of heights.
+For the surviving rows distinguish the two permitted individual residues modulo seven from the full nonsquare class.
 Test the signed character restriction on displacements having a complete prime-power factor in the other residue class.
 For a surviving actual unit factor of the four-term section, the [extremal integral lattices](../claims/Yin_C_G0901_v587.md#extrema) leave its linear-time twisted return fraction \(O_C(1/\log(q+1))\) at every prime.
 The remaining route through this family must rule out the factor on strict records or extract a different arithmetic observation.
@@ -322,6 +325,8 @@ The [rotation signs](../claims/Yin_C_G0904_v241.md#twist) rule out reaching the 
 A realization by two integral transvections would need mixed intersections along the orbit and, for directions on a common cyclic vector, [span proportional to the largest period](../claims/Yin_C_G0904_v242.md#span).
 For [any fixed number of twists](../claims/Yin_C_G0904_v247.md#statement) the actual curves must use a growing number of edges on the largest periodic block.
 Seek a bounded-volume filling parent whose growing fibers carry curves meeting this support bound and the residue equations.
+A [single fixed knot on a marked parent](../claims/Yin_C_G0904_v252.md#inverse) has linearly growing edge support and realizes the inverse of \(Z^{p+\ell}-I\) on the specified integral class.
+Test whether several such actual curves satisfy the two-direction determinant or its higher-rank version while preserving the full coupled polynomial.
 Examine how the residues of two interacting twists depend on the relative phases of their attaching curves.
 [Angular counts after boundary cancellation](../claims/Yin_C_G0904_v222.md#angles) force the least closed volume to grow at least logarithmically in the inverse logarithmic measure on a shrinking Salem sequence.
 Even with arbitrary cyclotomic factors on either side, [the finite interval of integral Euler exponents](../claims/Yin_C_G0904_v223.md#crossing) forces support of order at least \(1/\sqrt{\log\lambda}\) on the Salem branch.
@@ -878,6 +883,8 @@ For squarefree reduction the [Frobenius difference at a simple residual root](..
 [Pairs of genuine Salem minima](../claims/Yin_C_G0904_v245.md#returns) can agree to any prescribed finite precision in these differences at every power, have arbitrarily close angular moments, and return in opposite proportions at linear times.
 Their measures exceed two.
 To use a bounded prime, seek a constraint from strict minimality or shrinking total measure on the multiplicative orders of the residual roots themselves.
+The [normalized Frobenius trace differences](../claims/Yin_C_G0904_v253.md#sparse) force a common short return when their nonzero terms occupy boundedly many classes modulo an integer comparable to the degree and the observed factor retains a positive degree fraction.
+Test both conditions on the normalized traces of the actual minimum.
 An [exact cyclotomic factor of the difference](../claims/Yin_C_G0904_v249.md#norms) at a conductor prime to \(p\) excludes that conductor from the possible orders in \(\bar P\).
 The [primitive power difference for a fixed strict record](../claims/Yin_C_G0904_v246.md#statement) eventually exceeds any prescribed measure cap.
 The [uniform count in each degree](../claims/Yin_C_G0904_v250.md#statement) bounds how many indices can have small total primitive measure, even when the content varies.
@@ -885,6 +892,10 @@ At the [degree-ten record](../claims/Yin_C_G0904_v248.md#statement) the primitiv
 For a hypothetical shrinking Salem record, the [last possible exponent for a small factor](../claims/Yin_C_G0904_v251.md#statement) satisfies \(n\log M(P)=O(d\log(2d))\).
 The [all-exponent minima at degrees eight and ten](../claims/Yin_C_G0904_v251.md#records) exceed both record measures.
 Within that finite window, seek a reason specific to a shrinking total measure for one difference to contain a factor whose full measure lies in \((1,M(P)]\).
+For unequal expanding radii there is an [effective last exponent](../claims/Yin_C_G0904_v254.md#general); after the shorter initial window each proposed small unit factor has at most one exponent to test per distinct exterior radius.
+The [degree-24 Salem example](../claims/Yin_C_G0904_v255.md#first) produces a smaller degree-20 factor as its entire primitive square difference.
+Its [irreducible dilations](../claims/Yin_C_G0904_v256.md#statement) retain descent and unbounded returned degree at the prime two, with torsion quotients between conjugates when the dilation exceeds one.
+Seek a source of comparably small factors or a sparse normalized trace window on orbits with no such torsion quotients and total measure tending to one.
 The [degree-length scalar observation](../claims/Yin_C_G0904_v219.md#recover) recovers the original modular return problem on the cyclic lattice.
 The [family tending to the plastic number](../claims/Yin_C_G0901_v583.md#statement) permits bounded energy for other prescribed numerators even when almost all modular dimensions are visible.
 Pointwise contraction by a [trace-field multiplier](../claims/Yin_C_G0904_v214.md#contraction) costs exponentially at the exterior place, so any inexpensive construction must use the actual weights at the compact places.

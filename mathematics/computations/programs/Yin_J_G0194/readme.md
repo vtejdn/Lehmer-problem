@@ -4,6 +4,8 @@ author: Yin
 
 # Rational primes in translates of two consecutive Mahler records
 
+The [positive Salem descent calculation](positive_power_descent.md#certificate) finds the first input through degree 44 whose powered difference has a smaller noncyclotomic factor, using the registered catalogue and an exponent bound.
+
 The [all-prime Frobenius calculation](lehmer_frobenius.md#certificate) certifies the full cyclotomic divisor at each prime exponent on the degree-ten record, using rational angular enclosures and exact integer polynomial division.
 
 At the degree-eight record the [all-signature calculation](record_eight_signatures.md#certificate) determines the two original exponent cells for all eligible measures presented through degree 55 and for the entire registered coefficient table.

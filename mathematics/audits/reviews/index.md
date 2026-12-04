@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R562 v1981](Yin_R_G0562_v1981.md#finding) checks primitivity in both unit groups, irreducible dilations, the integral unit difference and the exact binary returns.
+- [R562 v1980](Yin_R_G0562_v1980.md#finding) checks the smallest descending Salem input through degree 44, the independent finite census and the fixed-closure obstruction.
+- [R562 v1979](Yin_R_G0562_v1979.md#finding) checks last exponents with unrestricted expanding radii and the rounded tests at the house of an individual candidate.
+- [R562 v1978](Yin_R_G0562_v1978.md#trace-returns) checks the normalized Frobenius trace readout, finite residue-class sparsity, original modular returns and precision costs.
+- [R562 v1977](Yin_R_G0562_v1977.md#finding) checks the fixed embedded knot, the integral deck inverse, the exact growing edge support and the common filling parent.
+- [R562 v1976](Yin_R_G0562_v1976.md#finding) checks the two quadratic obstructions beyond the modulo-24 test, the joint count and the independent unbounded heights and displacements.
+
 - [R562 v1975](Yin_R_G0562_v1975.md#finding) checks the last exponent for an individual small factor and the complete all-exponent minima at degrees eight and ten.
 - [R562 v1974](Yin_R_G0562_v1974.md#finding) checks the uniform counts for powered differences of bounded primitive measure and the Salem coefficient bound.
 - [R562 v1973](Yin_R_G0562_v1973.md#finding) checks the two effective cutoffs, rational angular certificates and exhaustive prime computations at the degree-ten Lehmer record.
