@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R562 v1862](Yin_R_G0562_v1862.md#finding) checks the algebraic independence of two arm series for a class of primes in fixed progressions and a disjoint coprime class.
+- [R562 v1861](Yin_R_G0562_v1861.md#finding) verifies separation from comparison roots, the minimum torsion order and the price of an individual derivative factor at the shallowest trace gap.
+- [R562 v1860](Yin_R_G0562_v1860.md#finding) checks the integral two-generator construction with controlled residue variation for an arbitrary algebraic unit.
+- [R562 v1859](Yin_R_G0562_v1859.md#finding) checks the circle sampling estimate and the common gap for comparisons with few failures of alternation.
+- [R562 v1858](Yin_R_G0562_v1858.md#finding) verifies the conductor-27 prime allocations and the common degree divisor at height seven.
+- [R562 v1857](Yin_R_G0562_v1857.md#finding) checks a single positive observation at multiple primes and the transfer of different short shifts to original returns.
+- [R562 v1856](Yin_R_G0562_v1856.md#finding) checks the critical-value product and the separation of exceptional neighbors of the Chebyshev grid.
+- [R562 v1855](Yin_R_G0562_v1855.md#finding) verifies simultaneous positivity and ideal generation for two interlacers and recomputes the degree-eight record.
+- [R562 v1854](Yin_R_G0562_v1854.md#finding) verifies the specialization and density conditions for persistent arm conductors on a fixed matched core.
+
 - [R562 v1853](Yin_R_G0562_v1853.md#finding) checks the critical-level descent test and the growth of the whole measure after an integer interlacer shift.
 - [R562 v1852](Yin_R_G0562_v1852.md#finding) checks the two moment windows, the joint trace ideal and the removal of an endpoint loss on the degree-eight record.
 - [R562 v1851](Yin_R_G0562_v1851.md#finding) verifies the uniform Salem gap for four core vertices with arbitrary core powers and common-sign arms.

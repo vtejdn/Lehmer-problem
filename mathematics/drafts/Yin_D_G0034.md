@@ -310,6 +310,8 @@ The logarithmic-width construction still distinguishes arbitrarily late pole dig
 At height seven the [twelfth-root specialization](../claims/Yin_C_G0901_v564.md#twelve) doubles the degree divisor from 5460 to 10920 and fixes the endpoint divisor at 23 modulo 24.
 For a displacement \(n=\ell^a\) with prime \(\ell>15\), the [two cubic characters at the ninth-root trace](../claims/Yin_C_G0901_v565.md#characters) give \(n\equiv71\bmod72\) and make \(\Phi_9(\alpha)\) a unit on every surviving row.
 For a single prime only the class 71 remains, whereas a base prime equal to 23 or 47 modulo 72 can still occur with an odd exponent divisible by three.
+At height seven the [common pole and conductor-27 allocations](../claims/Yin_C_G0901_v566.md#statement) force \(32760\mid d\).
+On the remaining full-endpoint rows, \(n\equiv8\bmod27\) requires both 53 and 1847071, while \(n\equiv17\bmod27\) requires 3187, each contributing exactly two primitive degrees at time 27.
 At exponent 594032 the [twelve nonperiodic dyadic selections](../claims/Yin_C_G0901_v563.md#selections) all miss the required first power sum modulo 64, after the candidate degree passes the four local degree tests.
 For the actual section, a [count with the correct exterior roots](../claims/Yin_C_G0901_v541.md#statement) permits very few real selections at a prescribed vector of three evaluations, although an exponentially large starting set can leave many survivors.
 For a relative density-one set of prime heights congruent to one modulo four, [the forced dyadic trace unit](../claims/Yin_C_G0901_v542.md#squares) gives irreducibility at every dilation for all the prescribed odd norm displacements.
@@ -635,8 +637,14 @@ For unweighted Newton sums each fixed prime then contributes [at most \(O_p(\log
 For weighted sums the [difference between two length-\(2d-1\) windows](../claims/Yin_C_G0904_v165.md#ranks) gives an observed rank, with the loss across primes bounded by one integer resultant.
 At time 82 modulo three, [two minimizing interlacers of Lehmer's trace](../claims/Yin_C_G0904_v165.md#record) produce ranks zero and two on the same return of degree eight.
 On the [degree-eight strict record](../claims/Yin_C_G0904_v166.md#records), all minimizing cosine observations together lose an endpoint dimension at three, while the second-kind observation from a single minimizing interlacer recovers the returned degree exactly at every prime and time.
+Starting from any positive Salem interlacer of leading coefficient \(a\), [rounding in the trace order](../claims/Yin_C_G0904_v168.md#rounding) produces a coprime positive partner of leading coefficient \(O(a\sqrt{m\log(2m)})\) at bounded house, where \(m=d/2\).
+The two observers may detect [different periods on complementary parts of the original orbit](../claims/Yin_C_G0904_v170.md#record), as at shifts 82 and four modulo three on the degree-ten record.
+For arbitrary algebraic units, a [real triangular basis from the exterior conjugates](../claims/Yin_C_G0904_v172.md#basis) bounds the cost of an integral companion by \(M(P)\sqrt d/2\) times the original residue variation.
 For horizontal shifts the [critical values and the two endpoints](../claims/Yin_C_G0904_v167.md#levels) decide which integer levels can yield a lower-degree competitor after removing all cyclotomic factors.
 For integral shifts by a strict interlacer, the [total length of the disjoint root displacements](../claims/Yin_C_G0904_v167.md#displacement) instead forces the measure of the whole output to diverge as the input approaches one.
+Comparison with the equal-angle grid gives a [critical-value product on just the exceptional trace gaps](../claims/Yin_C_G0904_v169.md#residues).
+Under bounded grid defect the [positive logarithms of all critical values](../claims/Yin_C_G0904_v171.md#sampling) have bounded mean, which locates the shared obstruction at every gap minimizing the absolute critical value.
+The [primitive irreducible factor of the derivative](../claims/Yin_C_G0904_v173.md#derivative) carrying such a point has leading coefficient at least \(c\mu^{-1/H_0}\) for a fixed positive bound \(H_0\) on the grid defect.
 With auxiliary neutral frequencies, a [bound on the total variation of the signed measure](../claims/Yin_C_G0904_v162.md#tests) excludes shrinking translations on integral Lorentz lattices at bounded \(N\cosh(2r)\).
 For [several real exterior pairs](../claims/Yin_C_G0904_v161.md#interval) a common interval of weighted exterior amplitudes gives the same obstruction when the number of pairs is bounded.
 Related bounds for integer polynomials on compact sets are studied by [Pritsker](https://doi.org/10.1007/BF02787827) and by [Borwein and Pritsker in several variables](https://doi.org/10.1007/s00365-008-9029-8).
@@ -874,6 +882,8 @@ In a mixed-sign realization, a [positive definite polynomial multiplier](../clai
 For common-sign arms on a fixed core, bounded rational separators between adjacent compact eigenlines of opposite signs give a leading coefficient bound independent of the arm lengths.
 The [signed first Newton sum](../claims/Yin_C_G0883_v28.md#powers) must tend to minus infinity on a shrinking sequence in this class, while the arm count and the largest absolute core power must diverge.
 For the [four-vertex path](../claims/Yin_C_G0883_v29.md#path) the arm determinant excludes all rates of simultaneous growth when the whole closed polynomial is the Salem minimum.
+On [arbitrary fixed matched cores](../claims/Yin_C_G0883_v30.md#families), a uniform subpower bound on the number of distinct conductors up to each cutoff already gives a positive gap, with unrestricted core powers.
+For two infinite incidence classes, the [radial prime-counting estimate](../claims/Yin_C_G0883_v31.md#prime-flow) also excludes a class made of complete prime progressions up to finite changes.
 On the short-one sections of increasing prime height, the [twisted return bounds](../claims/Yin_C_G0901_v562.md#statement) limit how much of a degree-linear binomial can come from the closed polynomial.
 If such a binomial divides the open polynomial, the [compatible boundary periods](../claims/Yin_C_G0901_v562.md#boundary) must provide its length up to \(o(d)\).
 For the short-one candidate sections a [Hasse derivative](../claims/Yin_C_G0883_v17.md#hasse) removes all common cyclotomic multiplicities on the same primitive dyadic order.

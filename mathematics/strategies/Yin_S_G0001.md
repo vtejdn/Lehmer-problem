@@ -77,6 +77,8 @@ For a union of order-\(h\) residue cosets with \(e\) insertions or deletions, th
 At superlogarithmic widths the [fourth Fourier sum](../claims/Yin_C_G0901_v562.md#averages) already forces the nearest complete union to differ from the unramified root set in \(d-o(d)\) places.
 At height seven the [twelfth-root evaluation](../claims/Yin_C_G0901_v564.md#statement) forces the exterior degree to be divisible by 10920 and its signed endpoint divisor to be 23 modulo 24.
 The [ninth-root derivative](../claims/Yin_C_G0901_v565.md#statement) leaves only displacements \(n\equiv71\bmod72\) when \(n\) is a power of a prime greater than 15, with \(\Phi_9(\alpha)\) a unit on the surviving rows.
+The [combined pole and conductor-27 computation](../claims/Yin_C_G0901_v566.md#statement) gives \(32760\mid d\) at every height-seven exponent.
+On two of the three remaining full-endpoint classes it forces a fixed prime to return exactly two original degrees of primitive order 27.
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
 The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
@@ -231,9 +233,15 @@ At powered height \(\eta=b\log\lambda\to0\), a weighted moment period modulo an 
 For short observations at fixed small primes, use the [rank of the difference of the moment matrices](../claims/Yin_C_G0904_v165.md#ranks) and the norm of the same numerator to bound the portion of the original degree that returns.
 The [second-kind Chebyshev moments](../claims/Yin_C_G0904_v166.md#short) remove the common endpoint factor.
 If the chosen interlacers generate the trace order locally at \(p\), two identical length-\(d\) cosine windows modulo \(p\) at displacement \(L\) imply a full original return at \(pL\).
-Strict record minimality must still force these bounds at a time of order \(d\), or supply a lower-degree unit of no greater positive measure.
+Every positive interlacer has a [second positive generator](../claims/Yin_C_G0904_v168.md#statement) for which the two observations together recover every original return exactly at all primes.
+On an [arbitrary algebraic unit orbit](../claims/Yin_C_G0904_v172.md#statement), an integer numerator \(J\) has a partner generating the full order with it and with total residue variation at most \(M(P)\sqrt d\,V(J)/2\).
+The [separate-time inequality](../claims/Yin_C_G0904_v170.md#times) allows each observer its own shift of order \(d\) and transfers small aggregate difference rank to a positive return fraction at one time.
+Strict record minimality must still force this rank bound or supply a lower-degree unit of no greater positive measure.
 For a [single integral perturbation by a strict interlacer](../claims/Yin_C_G0904_v167.md#displacement), the measure of the whole output grows at least inversely with \(\log\lambda\) as the Salem input tends to one.
 This leaves the selection of a proper noncyclotomic factor or a move whose full trace roots do not alternate with the original ones.
+When the Chebyshev grid has only boundedly many gaps with even root count, the [residue product](../claims/Yin_C_G0904_v169.md#statement) forces an exceptionally close pair of original trace roots on a shrinking Salem sequence.
+The [smallest absolute critical value](../claims/Yin_C_G0904_v171.md#statement) selects such a gap from the source alone and bounds the cost of placing an odd number of comparison roots there.
+In fact the [same gap is empty for every bounded-defect comparison](../claims/Yin_C_G0904_v173.md#comparison), and every root of unity whose trace lies inside has order at least \(c m\log(1/\mu)-Cm\), where \(m=d/2\) and \(\mu=\log\lambda\).
 For a product of two multitwists a [symmetric integral trace matrix](../claims/Yin_C_G0883_v21.md#matrix) gives the strong Lehmer bound whenever each component of the algebraic intersection graph has one side with common twist sign.
 [Two multicurves in genus half the degree](../claims/Yin_C_G0883_v22.md#statement) realize every monic reciprocal input of even degree with constant term one.
 Their [integral homology action](../claims/Yin_C_G0883_v23.md#cyclic) retains all original modular return dimensions.
@@ -246,6 +254,9 @@ For fixed-core trees with common-sign arms, a shrinking Salem sequence forces [a
 The [Newton sums and arm counts](../claims/Yin_C_G0883_v28.md#statement) give a uniform gap for fixed cores with bounded powers or a lower bound on the signed first sum.
 The [four-vertex path](../claims/Yin_C_G0883_v29.md#statement) has a uniform gap with arbitrary core powers and common-sign unit arms when the closed polynomial is the whole Salem minimum.
 On a larger fixed core a shrinking sequence requires at least two vertices with diverging arm counts whose deletion leaves a forest without a perfect matching.
+Its [persistent arm conductors](../claims/Yin_C_G0883_v30.md#statement) must also grow at a positive power rate in the cutoff and yield an algebraic dependence among the series of at least two infinite conductor classes.
+When there are exactly two infinite classes, [algebraic independence excludes a prime-progression class](../claims/Yin_C_G0883_v31.md#statement), even if the other coprime class and the relative arm counts are unrestricted.
+For three prime classes, test the leading homogeneous part of the matching determinant at a radial pole from each class.
 Seek low-volume realizations of growing strict records outside these exclusions.
 To realize a smaller complete record with two multitwists, at least one component must mix signs on both sides.
 The [eight-term Frobenius lift](../claims/Yin_C_G0904_v136.md#statement) covers fields of growing size \(q\) when \(nq\le Cd\), at a higher sufficient coverage threshold than the fixed-field estimates at two and five.
@@ -3743,7 +3754,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use strict degree minimality to bound the ranks of short moment differences and their common loss of original return degree, or produce a lower-degree competitor when the least positive codifferent trace grows. Test the surviving height-seven displacement class and fixed cores with several unbounded arm counts and unmatched complement. |
+| priority | Use strict degree minimality to force a positive fraction of original returns from short shifts of two generating observations, allowing different times. Test whether a lower-degree competitor can meet the shallowest trace gap, whether primitive returns at height seven grow beyond two degrees, and whether the persistent arm series of a larger fixed core can satisfy the required identity. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
