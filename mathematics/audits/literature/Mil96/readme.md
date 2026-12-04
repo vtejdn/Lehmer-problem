@@ -9,6 +9,7 @@ The next page dates the first web release (version 2.01) to August 14, 1996, whi
 
 The [source reading on the Artin map](Yin_U001.md#mil96-u001) records the hypotheses under which an ideal character of a number field extension is trivial on all principal ideals.
 The [quadratic Hilbert symbol](Yin_U002.md#mil96-u002) gives a separate local norm test and the product formula over all places.
+The [ray class with marked real places](Yin_U003.md#mil96-u003) records how an ideal class prescribes a generator with finite congruences and specified real signs.
 
 <a id="quadratic-conductor"></a>
 Chapter V, §3, Example 3.11 on printed page 159 (PDF page 168) computes the least positive \(m\) such that \(K=\mathbb Q(\sqrt d)\) is contained in \(\mathbb Q(\zeta_m)\), for a signed squarefree radicand defining a quadratic field.

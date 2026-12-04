@@ -311,6 +311,9 @@ At height seven the [twelfth-root specialization](../claims/Yin_C_G0901_v564.md#
 For a displacement \(n=\ell^a\) with prime \(\ell>15\), the [two cubic characters at the ninth-root trace](../claims/Yin_C_G0901_v565.md#characters) give \(n\equiv71\bmod72\) and make \(\Phi_9(\alpha)\) a unit on every surviving row.
 For a single prime only the class 71 remains, whereas a base prime equal to 23 or 47 modulo 72 can still occur with an odd exponent divisible by three.
 At height seven the [common pole and conductor-27 allocations](../claims/Yin_C_G0901_v566.md#statement) force \(32760\mid d\).
+At a [positive density of split prime heights](../claims/Yin_C_G0901_v567.md#statement), the derivative at minus one is divisible by three under every prime-ideal allocation, leaving just two endpoint classes modulo 36.
+At height seven, [division after the four unit evaluations](../claims/Yin_C_G0901_v568.md#statement) places exactly one real trace in the required exterior interval for each candidate integer shift.
+The remaining test is real-rootedness, and the four evaluations and degree divisibility allow a Salem counterfamily when the rational pole condition is dropped.
 On the remaining full-endpoint rows, \(n\equiv8\bmod27\) requires both 53 and 1847071, while \(n\equiv17\bmod27\) requires 3187, each contributing exactly two primitive degrees at time 27.
 At exponent 594032 the [twelve nonperiodic dyadic selections](../claims/Yin_C_G0901_v563.md#selections) all miss the required first power sum modulo 64, after the candidate degree passes the four local degree tests.
 For the actual section, a [count with the correct exterior roots](../claims/Yin_C_G0901_v541.md#statement) permits very few real selections at a prescribed vector of three evaluations, although an exponentially large starting set can leave many survivors.
@@ -645,6 +648,16 @@ For integral shifts by a strict interlacer, the [total length of the disjoint ro
 Comparison with the equal-angle grid gives a [critical-value product on just the exceptional trace gaps](../claims/Yin_C_G0904_v169.md#residues).
 Under bounded grid defect the [positive logarithms of all critical values](../claims/Yin_C_G0904_v171.md#sampling) have bounded mean, which locates the shared obstruction at every gap minimizing the absolute critical value.
 The [primitive irreducible factor of the derivative](../claims/Yin_C_G0904_v173.md#derivative) carrying such a point has leading coefficient at least \(c\mu^{-1/H_0}\) for a fixed positive bound \(H_0\) on the grid defect.
+The [primitive torsion samples](../claims/Yin_C_G0904_v175.md#pairs) give an estimate in terms of \(\varphi(n)\) by counting pairs of reduced residues.
+The [integral Euler exponents of the full orbit](../claims/Yin_C_G0904_v176.md#integrality) give a separate obstruction that excludes the entire bounded-defect shrinking sequence.
+Around the large solution of \(e^{\mu T}=T/2\), the exterior pair contributes between one third and two thirds of an integer at every step of an interval of length proportional to \(1/\mu\).
+The [short-interval divisor matrix](../claims/Yin_C_G0904_v176.md#operator) transfers the sum of these squared errors to the angular energy of the unit-circle conjugates, giving \(1+h_0\gg1/\sqrt\mu\).
+For fixed primes and two given times, the [exact optimum for generating observations](../claims/Yin_C_G0904_v174.md#primary) still depends on the size of the original returning part.
+Even with three exceptional gaps a [single irreducible Salem family](../claims/Yin_C_G0904_v177.md#statement) has vanishing return proportion in all linear windows while its measures increase.
+For several exterior pairs the [finite power-sum estimate](../claims/Yin_C_G0904_v178.md#power-sums) locates a step where arbitrary phases give an appreciable sum.
+Propagating [backwards from the first such crossing](../claims/Yin_C_G0904_v179.md#propagate) gives an inverse-log-house lower bound on the squared angular discrepancy when the exterior count is fixed.
+If all roots are projected to the circle, a reciprocal-conjugate pair at radii \(e^u,e^{-u}\) contributes a [radial error](../claims/Yin_C_G0904_v180.md#radial) with magnitude \(2(\cosh(nu)-1)\) in the \(n\)-th power sum.
+This permits any number of weakly expanding roots when their combined error on the rounding interval stays small.
 With auxiliary neutral frequencies, a [bound on the total variation of the signed measure](../claims/Yin_C_G0904_v162.md#tests) excludes shrinking translations on integral Lorentz lattices at bounded \(N\cosh(2r)\).
 For [several real exterior pairs](../claims/Yin_C_G0904_v161.md#interval) a common interval of weighted exterior amplitudes gives the same obstruction when the number of pairs is bounded.
 Related bounds for integer polynomials on compact sets are studied by [Pritsker](https://doi.org/10.1007/BF02787827) and by [Borwein and Pritsker in several variables](https://doi.org/10.1007/s00365-008-9029-8).
@@ -884,6 +897,7 @@ The [signed first Newton sum](../claims/Yin_C_G0883_v28.md#powers) must tend to 
 For the [four-vertex path](../claims/Yin_C_G0883_v29.md#path) the arm determinant excludes all rates of simultaneous growth when the whole closed polynomial is the Salem minimum.
 On [arbitrary fixed matched cores](../claims/Yin_C_G0883_v30.md#families), a uniform subpower bound on the number of distinct conductors up to each cutoff already gives a positive gap, with unrestricted core powers.
 For two infinite incidence classes, the [radial prime-counting estimate](../claims/Yin_C_G0883_v31.md#prime-flow) also excludes a class made of complete prime progressions up to finite changes.
+With three infinite prime-progression classes, the [incidence-plane test](../claims/Yin_C_G0883_v32.md#rank) excludes every configuration supported on at most three vertices and every configuration with a singleton class on the fixed matched core.
 On the short-one sections of increasing prime height, the [twisted return bounds](../claims/Yin_C_G0901_v562.md#statement) limit how much of a degree-linear binomial can come from the closed polynomial.
 If such a binomial divides the open polynomial, the [compatible boundary periods](../claims/Yin_C_G0901_v562.md#boundary) must provide its length up to \(o(d)\).
 For the short-one candidate sections a [Hasse derivative](../claims/Yin_C_G0883_v17.md#hasse) removes all common cyclotomic multiplicities on the same primitive dyadic order.

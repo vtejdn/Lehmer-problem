@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R562 v1872](Yin_R_G0562_v1872.md#finding) checks the projected angular discrepancy bound with arbitrarily many weak exterior roots.
+- [R562 v1871](Yin_R_G0562_v1871.md#finding) verifies propagation backwards from the first large exterior power sum at arbitrary complex phases.
+- [R562 v1870](Yin_R_G0562_v1870.md#finding) checks the phase and even-step bounds for several exterior conjugates and growing multiplicities.
+- [R562 v1869](Yin_R_G0562_v1869.md#finding) verifies the absolute lower bound on angular discrepancy and the exclusion of bounded Chebyshev defect for shrinking Salem numbers.
+- [R562 v1868](Yin_R_G0562_v1868.md#finding) checks the full real-root test at height seven and the Salem counterfamily to descent from four unit values.
+- [R562 v1867](Yin_R_G0562_v1867.md#finding) verifies an exact count of three even gaps on a family with small returns at every prime.
+- [R562 v1866](Yin_R_G0562_v1866.md#finding) checks primitive cyclotomic sampling by degree and the leading coefficient of every interlacer factor meeting a minimizing gap.
+- [R562 v1865](Yin_R_G0562_v1865.md#finding) verifies the split-height ray class density and all eight allocations at the ninth conductor.
+- [R562 v1864](Yin_R_G0562_v1864.md#finding) verifies the exact two-time rank minimum, bounded generating pairs and the explicit degree-eight comparisons.
+- [R562 v1863](Yin_R_G0562_v1863.md#finding) checks the fixed-core determinant test on prime incidence classes and its three-class exclusions.
 - [R562 v1862](Yin_R_G0562_v1862.md#finding) checks the algebraic independence of two arm series for a class of primes in fixed progressions and a disjoint coprime class.
 - [R562 v1861](Yin_R_G0562_v1861.md#finding) verifies separation from comparison roots, the minimum torsion order and the price of an individual derivative factor at the shallowest trace gap.
 - [R562 v1860](Yin_R_G0562_v1860.md#finding) checks the integral two-generator construction with controlled residue variation for an arbitrary algebraic unit.
