@@ -296,6 +296,9 @@ For almost all ordinary odd \(n=v-2q-1\), [unitary divisors in all reduced class
 The [irreducible three-norm model](../claims/Yin_C_G0901_v540.md#signature) also realizes prescribed units in a fixed list of cyclotomic trace orders and has exactly two negative exterior roots in addition to the required positive one.
 For the actual four-term section, [lifting the roots selected at the height prime](../claims/Yin_C_G0901_v552.md#pole) uses the pole norm to bound the first differing power sum.
 At height three it [excludes centered selections of fifth-power cosets](../claims/Yin_C_G0901_v552.md#schedules) on an unbounded sequence of exponents.
+Separating Laurent frequencies before taking logarithms gives the [lossless odd-prime congruence](../claims/Yin_C_G0901_v554.md#statement).
+At two, the [pole and endpoint norms at the same roots](../claims/Yin_C_G0901_v553.md#norms) force a stronger degree congruence when the initial odd power sums agree.
+A [mixed-period certificate](../claims/Yin_C_G0901_v555.md#layers) excludes every selection throughout an explicit interval, including rows in the earlier asymptotic coverage.
 For the actual section, a [count with the correct exterior roots](../claims/Yin_C_G0901_v541.md#statement) permits very few real selections at a prescribed vector of three evaluations, although an exponentially large starting set can leave many survivors.
 For a relative density-one set of prime heights congruent to one modulo four, [the forced dyadic trace unit](../claims/Yin_C_G0901_v542.md#squares) gives irreducibility at every dilation for all the prescribed odd norm displacements.
 At height 977 the [local trace-degree test](../claims/Yin_C_G0901_v543.md#statement) includes odd displacements obtained by multiplying such a norm by arbitrary powers of 5 and 23.
@@ -600,6 +603,10 @@ A [marked surgery link](../claims/Yin_C_G0883_v19.md#diagram) separates each var
 The [open volume infimum with both polynomials prescribed](../claims/Yin_C_G0883_v20.md#statement) is of order \(r\) because the cofactor forces \(r+1\) cusps.
 For clustered prime progressions the [exact support formula](../claims/Yin_C_G0904_v146.md#clusters) is cubic in \(r\), and the maximal linear-time return fraction on the original polynomial at each of two, three and five is of order \(1/r\).
 It remains to deduce an economical realization or a common return from strict record minimality.
+The [minimizing interlacer weights](../claims/Yin_C_G0904_v148.md#statement) have at least one quarter nonatomic mass in every shrinking weak limit.
+An [explicit measure](../claims/Yin_C_G0904_v150.md#statement) attains this proportion while passing every fixed integral multiplier nonnegative on the interval and just beyond the right endpoint.
+At a fixed prime \(p\ge5\) the [uncancelled trace degree](../claims/Yin_C_G0904_v149.md#period) must grow at least as \((\log(1/\mu)+\log\log(1/\mu)-O_p(1))/\log p\), where \(\mu\) is the logarithm of the Salem number.
+A new strict-record argument would have to force a bounded pair of return times or otherwise bring these modular constraints to bear on the original degree.
 A different attempt starts from a homological direct sum of a two-dimensional identity block and the prime-order rotations, then applies a single Dehn twist.
 The rank-one change leaves a nonzero fixed vector from that identity block, whereas the required \(P\) has \(P(1)>0\).
 
@@ -822,6 +829,9 @@ Its measure exceeds two.
 Finding a comparably short twist word for a dense strict record requires exploiting the record coefficients.
 In two multitwists, [one common sign on one side of each intersection component](../claims/Yin_C_G0883_v21.md#statement) already forces the whole homological measure to be one or at least Lehmer's number.
 The incidence matrix for a smaller whole record must therefore couple positive and negative exponents on both sides of the same component, even when cyclotomic factors are allowed.
+The [same-genus construction](../claims/Yin_C_G0883_v22.md#planes) produces both multicurves directly with at most \(3g-1\) twists in genus \(g\).
+Its [integral companion lattice](../claims/Yin_C_G0883_v23.md#periods) also determines the return modules of cyclic covers.
+To bound volume by the support of a prescribed multiple, one still needs geometric control on the intersections between the two multicurves or a different economical realization.
 For the short-one candidate sections a [Hasse derivative](../claims/Yin_C_G0883_v17.md#hasse) removes all common cyclotomic multiplicities on the same primitive dyadic order.
 [Compression on the coset of a missing primitive root](../claims/Yin_C_G0883_v18.md#power) shows that any admissible multiple has at least order \(\log d/\log(2N/d)\) odd coefficients, where \(N\) is the assigned dyadic period.
 This still leaves open the construction of admissible multiples with \(o(d)\) terms.

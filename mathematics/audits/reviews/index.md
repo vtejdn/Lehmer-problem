@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R562 v1820](Yin_R_G0562_v1820.md#finding) checks the mixed-period dyadic certificate, its exact counting quantifiers and the earlier large-height coverage.
+- [R562 v1819](Yin_R_G0562_v1819.md#finding) checks the simultaneous sharpness of the endpoint atom and the moment bound for fixed integral multipliers.
+- [R562 v1818](Yin_R_G0562_v1818.md#finding) checks the two-time divisibility criterion and the lower bounds on uncancelled trace degrees.
+- [R562 v1817](Yin_R_G0562_v1817.md#finding) checks the two dyadic norm constraints at a common selected set of roots and the fixed-degree residue examples.
+- [R562 v1816](Yin_R_G0562_v1816.md#finding) checks integral conjugacy to the companion lattice and the return modules of the cyclic covers.
+- [R562 v1815](Yin_R_G0562_v1815.md#finding) checks the moment and dispersion bounds for integral interlacers of minimum leading coefficient.
+- [R562 v1814](Yin_R_G0562_v1814.md#finding) checks the lossless prime-height pole congruences and the residue selections that distinguish the stronger test.
+- [R562 v1813](Yin_R_G0562_v1813.md#finding) checks the exact whole-polynomial realization by two multitwists in genus half the degree.
+
 - [R562 v1812](Yin_R_G0562_v1812.md#finding) checks the strong whole-polynomial gap for two multitwists with a common sign on one side of each component.
 - [R562 v1811](Yin_R_G0562_v1811.md#finding) checks the prescribed-pair volume infimum and the sharp return fraction on prime progressions.
 - [R562 v1810](Yin_R_G0562_v1810.md#finding) checks endpoint equality and the integral variance of individual and mixed Salem interlacer directions.
