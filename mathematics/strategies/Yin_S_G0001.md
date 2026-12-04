@@ -100,6 +100,8 @@ The full endpoint forces a pair on the specified progressions whenever a unit fa
 For periods with growing cofactors, [averaging over primitive classes of a composite divisor](../claims/Yin_C_G0901_v581.md#primitive) bounds two coprime components jointly.
 This excludes a new [infinite family of sections](../claims/Yin_C_G0901_v581.md#family) where the separate bounds for each component still allow its size at the selected coefficient prime.
 The [joint denominator estimate](../claims/Yin_C_G0901_v582.md#denominators) now allows growing relative indices, and an [unconditional family](../claims/Yin_C_G0901_v582.md#index) reaches exponents up to one third on the logarithmic period scale.
+Using [primitive fibers for divisors sharing a prime](../claims/Yin_C_G0901_v584.md#fibers) extends the constructed fixed-height exclusions through every exponent below one and gives a simultaneous family with unbounded prime height.
+For an untested period, compare the indices of its partially retained prime powers across all three coefficient slots.
 For a surviving original factor, seek agreement between primitive averages at different coefficient primes when their denominator grids permit different rational values.
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
 The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
@@ -292,6 +294,9 @@ Every two-multitwist realization of irreducible whole homology needs [at least \
 Along a signed chain, [constant-sign intervals](../claims/Yin_C_G0883_v25.md#geometry) have bounded joint cost regardless of their length.
 The [single-cusp family](../claims/Yin_C_G0883_v25.md#endpoint) has dense closed homology and a multiple of sublinear support with volume linear in that support, at measure above two.
 The [positive degree-ten record and a dense subplastic family](../claims/Yin_C_G0883_v26.md#salem) admit six-term open polynomials of least possible support with volume bounded independently of degree.
+[Angular counts after boundary cancellation](../claims/Yin_C_G0904_v222.md#angles) force the least closed volume to grow at least logarithmically in the inverse logarithmic measure on a shrinking Salem sequence.
+Even with arbitrary cyclotomic factors on either side, [the finite interval of integral Euler exponents](../claims/Yin_C_G0904_v223.md#crossing) forces support of order at least \(1/\sqrt{\log\lambda}\) on the Salem branch.
+Compare the least admissible support to this lower bound when seeking a volume upper bound in terms of support.
 For fixed-core trees with common-sign arms, a shrinking Salem sequence forces [adjacent compact eigenlines of opposite signs](../claims/Yin_C_G0883_v27.md#collision) whose eigenvalue gap contains no rational of bounded denominator along a subsequence.
 The [Newton sums and arm counts](../claims/Yin_C_G0883_v28.md#statement) give a uniform gap for fixed cores with bounded powers or a lower bound on the signed first sum.
 The [four-vertex path](../claims/Yin_C_G0883_v29.md#statement) has a uniform gap with arbitrary core powers and common-sign unit arms when the closed polynomial is the whole Salem minimum.
@@ -790,6 +795,8 @@ Every positive-time cusp moment diverges along a shrinking Salem sequence, so a 
 An [ordinary integral interlacer](../claims/Yin_C_G0904_v211.md#transfer) of leading coefficient \(a\) supplies a first cusp moment at most \(40a\) when \(\lambda\le2\), allowing a visible fixed line.
 For an optimal realization with visible torsion poles, the [resultant graph](../claims/Yin_C_G0904_v211.md#statement) connects every such factor to the original Salem factor through primes.
 A [unique optimal pole with an arbitrarily large edge prime](../claims/Yin_C_G0904_v215.md#statement) can still return at most two degrees on every linear window, even at arbitrarily large resultant valuation.
+On monic certificates with a pole at two, [deletion from the reverse quotient](../claims/Yin_C_G0904_v220.md#delete) gives a lower-degree competitor when the integer cut class vanishes and the removed degree exceeds the padding.
+Seek such a vanishing class on growing records, or use the [denominator and residue mass test](../claims/Yin_C_G0904_v220.md#mass) when the integral split fails.
 These inputs have an explicit lower-degree Salem competitor, so this use of the graph must account for strict minimality.
 A [constant-area family](../claims/Yin_C_G0904_v204.md#area) isolates the extra arithmetic input needed to pass from that displacement to covolume.
 For several positive real expanding rates the [integer-moment test](../claims/Yin_C_G0904_v199.md#statement) permits unboundedly many distinct rates.
@@ -806,9 +813,14 @@ Even [prescribing its entire sequence modulo a fixed integer](../claims/Yin_C_G0
 For a fixed numerator on a shrinking Salem sequence, [the half-degree threshold](../claims/Yin_C_G0904_v217.md#statement) determines the exponential growth even when its variation is large.
 A prescribed near-minimizer whose window is weak a fixed positive fraction of the degree past its degree deficit must have a zero closer to the exterior trace than every inverse power of the degree.
 On strict records, combine its side and the other roots of its irreducible factor with the [degree budget](../claims/Yin_C_G0904_v212.md#roots).
+For the near root of a weak near-minimizer [the factor has degree at least three](../claims/Yin_C_G0904_v221.md#statement), and at degree three a different real conjugate escapes.
+Test whether strict minimality bounds the full measure of a growing-degree factor with a root on the required side of the exterior trace.
 In particular a monic near-minimizer attaining equality in the sign-degree bound on a strict record has all roots in the compact interval, so its window energy satisfies the exponential law with zero interior-root correction.
 A [weak exact minimizer](../claims/Yin_C_G0904_v216.md#statement) also forces a positive proportion of independent short numerators with small exterior residues.
 On arbitrary reciprocal unit minima, a [weak constant-numerator window](../claims/Yin_C_G0904_v218.md#statement) requires many expanding conjugates, with a stronger count for small coefficient sums.
+The [half-degree boundary-period count](../claims/Yin_C_G0904_v222.md#periods) forces at least \(d^{1-o(1)}\) expanding directions if such a weak record has an admissible polynomial of support \(d^{o(1)}\).
+On the [original frequencies near a radial crossing](../claims/Yin_C_G0904_v224.md#aligned), a positive fraction of aligned times still forces a support lower bound after arbitrary cyclotomic cancellation.
+The remaining dispersed case needs arithmetic control of phases carrying most of the radial weight on those times.
 The [degree-length scalar observation](../claims/Yin_C_G0904_v219.md#recover) recovers the original modular return problem on the cyclic lattice.
 The [family tending to the plastic number](../claims/Yin_C_G0901_v583.md#statement) permits bounded energy for other prescribed numerators even when almost all modular dimensions are visible.
 Pointwise contraction by a [trace-field multiplier](../claims/Yin_C_G0904_v214.md#contraction) costs exponentially at the exterior place, so any inexpensive construction must use the actual weights at the compact places.
@@ -3857,7 +3869,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine when the lower-degree zero forced by a weak minimizer gives a smaller unit, using its side, conjugates and leading coefficient. For general reciprocal records, combine the expanding-root count with coefficient bounds and test which original period ranks strict minimality can force. Seek a bounded ordinary interlacer on strict Salem records. |
+| priority | Use the integral cut class at trace two and the conjugates of a growing-degree weak numerator to seek a lower-degree competitor on strict Salem records. For general reciprocal records, test whether primitive residue averages or the angular distribution of expanding roots force a return of positive relative degree in a linear window. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

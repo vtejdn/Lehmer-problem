@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1940](Yin_R_G0562_v1940.md#finding) checks signed integrality, the squared radial mass range, both auxiliary factors, the aligned crossing and the progression estimate on the original frequencies.
+- [R562 v1939](Yin_R_G0562_v1939.md#finding) checks signed Euler integrality, the uniform additional radial cost, the finite frequency cut and the two-polynomial discrepancy bound.
+- [R562 v1938](Yin_R_G0562_v1938.md#finding) checks the primitive fibers, the joint Fourier bound, the relative indices, the two infinite families and the comparison with individual older tests.
+- [R562 v1937](Yin_R_G0562_v1937.md#finding) checks reverse interlacing, the exact integer ideal obstruction, endpoint tests and the unbounded path family with a fixed lower-degree competitor.
+- [R562 v1936](Yin_R_G0562_v1936.md#finding) checks the variation bounds, the quadratic and cubic configurations, the full measure and the two-sided cubic example on the degree-ten record.
+- [R562 v1935](Yin_R_G0562_v1935.md#finding) checks the centered angular counts, both filling conventions, the half-degree coefficient bound and the weak-window volume and direction consequences.
 - [R562 v1934](Yin_R_G0562_v1934.md#finding) checks the coordinate formula, all residue rings and Smith factors, the ambient-lattice qualifications and the shorter-prefix example.
 - [R562 v1933](Yin_R_G0562_v1933.md#finding) checks the cutoff for the actual multiple, the reflected discriminant estimate, the general energy asymptotic and the expanding-count consequence.
 - [R562 v1932](Yin_R_G0562_v1932.md#finding) checks the first nonpolynomial block, bounded variation and energy, recurrence degrees and the original modular difference ranks.

@@ -317,6 +317,7 @@ On [two infinite fifth-power towers](../claims/Yin_C_G0901_v580.md#statement) a 
 All sufficiently high levels of both towers already have no unit factor by the [bounded-index criterion](../claims/Yin_C_G0901_v547.md#statement).
 The [primitive residue average](../claims/Yin_C_G0901_v581.md#family) gives exclusions with growing complementary factors where earlier single-slot component tests are inconclusive.
 The [relative index can grow](../claims/Yin_C_G0901_v582.md#statement) as a prescribed power of the logarithmic period up to exponent one third on an unconditional family at fixed height.
+Which surviving period has large relative index even after [allowing shared prime powers in the retained divisor](../claims/Yin_C_G0901_v584.md#statement) in each coefficient slot?
 At a [positive density of split prime heights](../claims/Yin_C_G0901_v567.md#statement), the derivative at minus one is divisible by three under every prime-ideal allocation, leaving just two endpoint classes modulo 36.
 The [arbitrary splitting-type argument](../claims/Yin_C_G0901_v570.md#density) excludes nonempty allocations at every prescribed odd conductor for almost all prime heights.
 For a fixed odd \(N\mid v-1\) at these heights, the [integral fixed-subgroup calculation](../claims/Yin_C_G0901_v572.md#statement) shows that every divisor time gives the very same subgroup on any lattice torus with the indicated minimal polynomial.
@@ -886,9 +887,14 @@ When the observer may be chosen, [bounded relative variation](../claims/Yin_C_G0
 This large observation can occur in [every prescribed congruence class](../claims/Yin_C_G0904_v214.md#statement) at an explicit cost, so a return on the original factor needs further arithmetic information.
 The [fixed constant numerator](../claims/Yin_C_G0904_v217.md#pole) has an exponential last observation beyond half the degree on a shrinking Salem sequence, without an upper bound on its variation.
 If the window exceeds the degree deficit by a fixed positive fraction of the degree and a prescribed near-minimizer remains weak, [an actual zero of its numerator](../claims/Yin_C_G0904_v217.md#near) approaches the exterior trace faster than any inverse power of the degree.
+The [full-measure inequality for the irreducible factor](../claims/Yin_C_G0904_v221.md#measure) forces divergent measure at bounded factor degree, even for nearby roots on the smaller side.
+Can the principal ideal of a weak minimizer supply a growing-degree factor whose other lifted conjugates have small total positive logarithmic modulus?
 For a weak exact minimizer, [many independent elements](../claims/Yin_C_G0904_v216.md#short) of its principal ideal retain small variation and weak observations on shorter windows.
 With several nonreal expanding conjugates, the [convolution estimate](../claims/Yin_C_G0904_v218.md#tail) bounds the energy even if phases cancel at an individual time.
 The [midpoint input on the companion torus](../claims/Yin_C_G0904_v219.md#statement) observes all integral period Smith factors and recovers the reciprocal polynomial in its first degree-length prefix.
+For a weak original window, [expanding directions and boundary periods](../claims/Yin_C_G0904_v222.md#periods) also constrain the numerator support and the volume of any realization.
+The [phase test on an arithmetic progression](../claims/Yin_C_G0904_v224.md#rows) permits an unbounded number of expanding conjugates when their weighted phases align on enough original indices.
+Can the strict degree record force such indices when the normalized squared radial sum is large and the phases have unbounded order?
 On the [nonrecord family with eight nonzero observations](../claims/Yin_C_G0901_v583.md#variation), even full visibility at any prescribed finite set of primes permits vanishing proportions of short returns.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
@@ -954,6 +960,9 @@ The [integer trace at time one](../claims/Yin_C_G0904_v209.md#statement) has a s
 It equals two in both record examples and must diverge on a shrinking Salem sequence.
 Passing from the cusp displacement along the axis to a minimum-volume bound requires an additional arithmetic estimate.
 An [ordinary trace interlacer and its integral cuts](../claims/Yin_C_G0904_v211.md#statement) now give first cusp moment bounds and constrain which torsion factors can occur together in a least-cost realization.
+In the [reverse secular equation](../claims/Yin_C_G0904_v220.md#delete), can strict minimality force a certificate whose degree lost on deletion exceeds the padding and whose cut has trivial additive class?
+For hyperbolic bundles whose capped monodromy also gives a closed hyperbolic realization, [the volume decrease under filling](../claims/Yin_C_G0883_v5.md#hironaka) transfers the [closed lower bound](../claims/Yin_C_G0904_v222.md#angles) to the volume before capping.
+The [support cost that persists under signed cyclotomic corrections](../claims/Yin_C_G0904_v223.md#statement) applies regardless of boundary admissibility.
 The [uniquely optimal single-pole family](../claims/Yin_C_G0904_v215.md#statement) shows how an unbounded resultant valuation can be concentrated on a vanishing returned degree at its only edge prime.
 The [prime-discriminant star lattices](../claims/Yin_C_G0904_v192.md#lattice) carry such a comparison on the original cyclic module with only one returned degree in the discriminant characteristic at the comparison order for all sufficiently large primes in the progression.
 Conversely the [inverse angular comparison](../claims/Yin_C_G0904_v187.md#statement) constructs real isometries with integral characteristic polynomials from two finite cyclotomic products.
