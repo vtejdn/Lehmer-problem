@@ -1,3 +1,9 @@
+## Original paper on companion matrix factors
+
+Obtain a complete native copy of Miroslav Fiedler's 2003 paper for Yin's geometry literature collection.
+The publisher identifies the factors used in the [chain construction](claims/Yin_C_G0883_v24.md#factors), whose integral similarity proof is given there.
+The publisher's PDF download returned HTTP 403 and its public XML article response supplied bibliographic metadata. [Publisher](https://doi.org/10.1016/S0024-3795(03)00548-2)
+
 ## Original 1982 proof for restricted composition factors
 
 For Yin's historical attribution of the primitive order bound, obtain Babai, Cameron and Pálfy's 1982 article, pp. 161–168, and check the original theorem and the dependence of its proof on the excluded alternating degree.

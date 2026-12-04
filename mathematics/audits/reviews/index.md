@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R562 v1825](Yin_R_G0562_v1825.md#finding) checks the integer trace prefix, transferred degree divisibility, smaller coset width and the unbounded index of the first failing test.
+- [R562 v1824](Yin_R_G0562_v1824.md#finding) checks the shared integer trace, the four-characteristic finite example and genuine dyadic selections at growing index.
+- [R562 v1823](Yin_R_G0562_v1823.md#finding) checks the simultaneous two-multitwist drawing, its explicit intersection count, volume estimate and sharp crossing lower bound.
+- [R562 v1822](Yin_R_G0562_v1822.md#finding) checks the integral Laurent auxiliary, its exterior evaluation and full support of normalized neutral weights on independent phases.
+- [R562 v1821](Yin_R_G0562_v1821.md#finding) checks the higher-precision return ranks, the modulus-four gain and the irreducible Salem family with first residue rank one.
+
 - [R562 v1820](Yin_R_G0562_v1820.md#finding) checks the mixed-period dyadic certificate, its exact counting quantifiers and the earlier large-height coverage.
 - [R562 v1819](Yin_R_G0562_v1819.md#finding) checks the simultaneous sharpness of the endpoint atom and the moment bound for fixed integral multipliers.
 - [R562 v1818](Yin_R_G0562_v1818.md#finding) checks the two-time divisibility criterion and the lower bounds on uncancelled trace degrees.

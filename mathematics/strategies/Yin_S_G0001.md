@@ -70,7 +70,9 @@ At height three and exponent 358100, [every pair of complete degree lists](../cl
 At the odd height prime, the [integral Laurent product](../claims/Yin_C_G0901_v554.md#statement) forces \(q^{h-1}\mid d\) when the original reduction is a polynomial in \(X^h\).
 At two, the [pole and endpoint constraints](../claims/Yin_C_G0901_v553.md#statement) restrict the degree of the same selected factor.
 They give an [explicit whole-row certificate](../claims/Yin_C_G0901_v555.md#layers) on a mixed period whose large-height exclusions were already known.
-The remaining target is simultaneous exclusion when the residue choices split into many orbits and both norm congruences still admit degrees separately.
+The [same bounded integer trace](../claims/Yin_C_G0901_v556.md#choices) can exclude a choice even when four residue characteristics allow its precise degree.
+When consecutive local moments force [an integer coefficient prefix](../claims/Yin_C_G0901_v557.md#statement), the pole transfers it to powers of both \(q\) and \(q+1\).
+The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
 The [prime-height moment estimate](../claims/Yin_C_G0901_v524.md#statement) excludes a growing number of degree-linear exponents at almost every prime height congruent to three modulo eight.
 The [unitary endpoint divisor](../claims/Yin_C_G0901_v525.md#unitary) also excludes norms with arbitrarily prescribed inert prime powers of even valuation at each fixed prime height congruent to three modulo four.
@@ -206,11 +208,15 @@ For clustered orders the [prescribed pair has minimum volume of order \(k^{1/3}\
 The [least leading coefficient of an integral interlacer](../claims/Yin_C_G0904_v148.md#statement) gives positive trace weights even when no monic interlacer exists.
 The [endpoint measure](../claims/Yin_C_G0904_v150.md#statement) attains the bounds of these fixed real multiplier tests.
 A [remainder divisible by at least five at two bounded return times](../claims/Yin_C_G0904_v149.md#statement) forces a uniform gap, as can endpoint equality in a [bounded integral interlacing direction](../claims/Yin_C_G0904_v147.md#statement).
-It remains to deduce either condition, a common positive-proportion return, or a smaller competitor from strict record minimality.
+At two and three the [sum of the first two Smith layers](../claims/Yin_C_G0904_v151.md#statement) must grow along a shrinking sequence.
+The [powered neutral weights](../claims/Yin_C_G0904_v152.md#statement) reach every open set of independent phases at bounded exterior displacement, including when the least interlacer leading coefficient diverges.
+It remains to use strict record minimality to bound the number of Smith factors of valuation one, force a common positive-proportion return or construct a smaller competitor.
 For a product of two multitwists a [symmetric integral trace matrix](../claims/Yin_C_G0883_v21.md#matrix) gives the strong Lehmer bound whenever each component of the algebraic intersection graph has one side with common twist sign.
 [Two multicurves in genus half the degree](../claims/Yin_C_G0883_v22.md#statement) realize every monic reciprocal input of even degree with constant term one.
 Their [integral homology action](../claims/Yin_C_G0883_v23.md#cyclic) retains all original modular return dimensions.
-A volume bound in terms of sparse support still requires control over how the curves from opposite sides intersect.
+The [adjacent-handle construction](../claims/Yin_C_G0883_v24.md#drawing) uses at most \(4g-4\) geometric crossings and gives volume \(O(g)\) for its pseudo-Anosov monodromy.
+Every two-multitwist realization of irreducible whole homology needs [at least \(2g-1\) crossings](../claims/Yin_C_G0883_v24.md#lower).
+To bound the volume by the number of terms of a sublinear-support multiple, one must control the joint volume cost of many crossings or use another monodromy.
 To realize a smaller complete record with two multitwists, at least one component must mix signs on both sides.
 The [eight-term Frobenius lift](../claims/Yin_C_G0904_v136.md#statement) covers fields of growing size \(q\) when \(nq\le Cd\), at a higher sufficient coverage threshold than the fixed-field estimates at two and five.
 If an observation is known to higher precision, the [projective discriminant bound](../claims/Yin_C_G0904_v133.md#quadratic) can instead determine the rational quadratic from two disks at two under the stated height and residue conditions.
@@ -3707,7 +3713,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use strict record minimality to force a common linear-time return, a bounded pair of interlacer return times or a smaller competitor. Test the same factor degree against the dyadic and odd-prime norm constraints on periods with growing Frobenius index. For the same-genus two-multitwist realization, seek bounds on intersections from the original coefficients. |
+| priority | Use strict record minimality to force a common linear-time return or a smaller competitor, with particular attention to the valuation-one Smith factors at two and three. Test a common integer trace prefix across coefficient primes and all remaining residue selections. For sparse geometric realizations seek a way to group the intersections of two multitwists or use a different monodromy. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
