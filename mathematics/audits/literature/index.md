@@ -238,7 +238,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [MS05b](MS05b/readme.md) | [Small induced subgraphs of index greater than two](MS05b/Yin_U001.md#ms05b-u001) |
 | [MRW08](MRW08/readme.md) | [Degree threshold below Lehmer's measure](MRW08/Yin_U001.md#degree) and the two completeness ranges of the original searches. |
 | [MS12](MS12/readme.md) | [Yin_U001](MS12/Yin_U001.md) |
-| [MS12b](MS12b/readme.md) | [Yin_U001](MS12b/Yin_U001.md) |
+| [MS12b](MS12b/readme.md) | [Yin_U001](MS12b/Yin_U001.md), [Yin_U002](MS12b/Yin_U002.md) |
 | [MS17](MS17/readme.md) | [Yin_U001](MS17/Yin_U001.md) |
 | [MS24](MS24/readme.md) | [Yin_U001](MS24/Yin_U001.md), [Yin_U002](MS24/Yin_U002.md), [Yin_U003](MS24/Yin_U003.md), [Yin_U004](MS24/Yin_U004.md), [Yin_U005](MS24/Yin_U005.md), [Yin_U006](MS24/Yin_U006.md) |
 | [MS25](MS25/readme.md) | Source and edition notes |

@@ -7,3 +7,4 @@ No equivalence with the journal's pagination or a different compiled edition is 
 There is no formal contents list to transcribe.
 
 [Yin's source unit](Yin_U001.md#ms12b-u001) records the inspected Pisot representation and its coefficient-cost boundary for the auxiliary-supply inquiry.
+The [four-type source unit](Yin_U002.md#ms12b-u002) distinguishes the monicity conditions in the different interlacing constructions and gives the journal and preprint pages for the coverage theorem and its smallest-number consequence.

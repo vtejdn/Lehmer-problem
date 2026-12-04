@@ -1,5 +1,16 @@
 # Reviews Index
 
+- [R562 v1897](Yin_R_G0562_v1897.md#finding) verifies which positive Boyd representatives give type IV and why their endpoint slopes are unbounded at each fixed target.
+- [R562 v1896](Yin_R_G0562_v1896.md#finding) verifies the type IV proof and the conjugate of the extracted Pisot number in the noncritical case.
+- [R562 v1895](Yin_R_G0562_v1895.md#finding) checks the pole ordering, integer Pisot reduction, endpoint cases and critical type IV example.
+- [R562 v1894](Yin_R_G0562_v1894.md#finding) checks the initial coefficient gap on Salem minima and the expanding count needed to sustain a long gap.
+- [R562 v1893](Yin_R_G0562_v1893.md#finding) checks the uniform gap for three McKee–Smyth types, the remaining input bounds and the CC product constructions.
+- [R562 v1892](Yin_R_G0562_v1892.md#finding) verifies attainment, decidability at rational thresholds and the sharp angular discrepancy of the Lehmer polynomial.
+- [R562 v1891](Yin_R_G0562_v1891.md#finding) checks the empty-gap bound for all smaller one-pair comparisons and the two-row test at the pole.
+- [R562 v1890](Yin_R_G0562_v1890.md#finding) verifies the signed residue counts and the mixed two-arm counterexample for exterior multiplicities.
+- [R562 v1889](Yin_R_G0562_v1889.md#finding) checks the exact Hankel image length, centered recurrence test and the modular degree-eight example.
+- [R562 v1888](Yin_R_G0562_v1888.md#finding) verifies the real Lorentz comparison obtained from a signed cyclotomic approximation.
+
 - [R562 v1887](Yin_R_G0562_v1887.md#finding) verifies the local Smith groups and the Salem counterfamily with a prime endpoint and small returns at every prime.
 - [R562 v1886](Yin_R_G0562_v1886.md#finding) checks the rank comparison with a finite-order isometry and the inverse-square bound on a Lorentz translation length.
 - [R562 v1885](Yin_R_G0562_v1885.md#finding) checks the visible degree from row endpoints, the all-prime test and its limits without strict minimality.

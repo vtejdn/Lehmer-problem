@@ -661,6 +661,7 @@ For fixed primes and two given times, the [exact optimum for generating observat
 The [ordinary trace pairing at finite precision](../claims/Yin_C_G0904_v182.md#primary) gives a directly testable obstruction on each missed primary component.
 When the original coefficients have bounded height, [separation of the coefficient supports](../claims/Yin_C_G0904_v183.md#reconstruct) can lift a factorization to the integers and produce a lower-degree polynomial with the same measure.
 For a height-one strict record the [two ends of the coefficient rows](../claims/Yin_C_G0904_v184.md#ends) give the first occupied positive exponent as a simultaneous lower bound on the visible degree for all prime powers.
+The [initial zero sum bound](../claims/Yin_C_G0904_v190.md#statement) confines this exponent to polylogarithmic size on the Salem branch, while the [exact recurrence test](../claims/Yin_C_G0904_v186.md#image) measures the trace-pairing image on the actual orbit.
 Even with three exceptional gaps a [single irreducible Salem family](../claims/Yin_C_G0904_v177.md#statement) has vanishing return proportion in all linear windows while its measures increase.
 For several exterior pairs the [finite power-sum estimate](../claims/Yin_C_G0904_v178.md#power-sums) locates a step where arbitrary phases give an appreciable sum.
 Propagating [backwards from the first such crossing](../claims/Yin_C_G0904_v179.md#propagate) gives an inverse-log-house lower bound on the squared angular discrepancy when the exterior count is fixed.
@@ -860,6 +861,10 @@ In the separate rational Lorentzian realization of a Salem translation, [the lea
 At greater ambient dimension the [additional visible cyclotomic directions](../claims/Yin_C_G0904_v72.md#periods) pay a quantified degree and period cost if the norm and distance are both bounded.
 Allowing a fixed line yields the [exact expansive-class interpretation of one-step displacement](../claims/Yin_C_G0904_v75.md#isometry), including the least possible rank eleven at displacement cosine two for the Lehmer number.
 At expansive index two, composing the Salem isometry with a [reflection in a vector of square two](../claims/Yin_C_G0904_v76.md#finite) gives a finite-order isometry whose integral correlations yield a uniform Mahler gap.
+The [paired Euler crossing](../claims/Yin_C_G0901_v574.md#crossing) also compares two different expanding radii while allowing arbitrary cyclotomic factors on either side.
+It gives a [uniform gap on the first three McKee–Smyth types](../claims/Yin_C_G0901_v575.md#radii), leaving type IV for any hypothetical sequence of Salem numbers tending to one.
+For every type IV witness the [Pisot extraction and endpoint inequalities](../claims/Yin_C_G0904_v189.md#statement) constrain the larger input radii and the endpoint data of the smaller Salem output.
+For a Salem target below the plastic number, [all its positive-sign Boyd representatives](../claims/Yin_C_G0901_v576.md#statement) have a nonzero endpoint difference fixed by the target, whereas their endpoint slopes have no upper bound even for that same target.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
 The [positive moment criterion](../claims/Yin_C_G0904_v78.md#statement) provides a terminating decision at any specified index, allowing all stabilizations.
@@ -916,6 +921,9 @@ With arbitrary padding multiplicity the [comparison with the separate arm polygo
 The [common conductor of all arms](../claims/Yin_C_G0883_v37.md#common) clears every matching denominator using only as many regular grids as there are core vertices.
 This removes all dependence on the arm multiplicities from the gap, including with a cyclotomic cofactor of unbounded degree.
 For a Lorentz lattice there is a related [rank test using a finite-order comparison](../claims/Yin_C_G0904_v185.md#cayley), which bounds the length of a Salem translation in terms of the rank of the correction.
+Conversely the [inverse angular comparison](../claims/Yin_C_G0904_v187.md#statement) constructs real isometries with integral characteristic polynomials from two finite cyclotomic products.
+Their [optimal signed angular discrepancy](../claims/Yin_C_G0904_v188.md#finite) can be tested at an arbitrary rational threshold.
+In mixed-sign trees, [residue cancellation](../claims/Yin_C_G0883_v38.md#signatures) can keep the gap uniform even with unboundedly many arms of both signs.
 On the short-one sections of increasing prime height, the [twisted return bounds](../claims/Yin_C_G0901_v562.md#statement) limit how much of a degree-linear binomial can come from the closed polynomial.
 If such a binomial divides the open polynomial, the [compatible boundary periods](../claims/Yin_C_G0901_v562.md#boundary) must provide its length up to \(o(d)\).
 For the short-one candidate sections a [Hasse derivative](../claims/Yin_C_G0883_v17.md#hasse) removes all common cyclotomic multiplicities on the same primitive dyadic order.

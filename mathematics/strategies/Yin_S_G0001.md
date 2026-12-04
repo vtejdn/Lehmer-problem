@@ -91,6 +91,7 @@ Its remaining roots must be real to obtain the proposed whole competitor, and an
 The [pole bound in terms of empty trace gaps](../claims/Yin_C_G0901_v569.md#statement) confines the degree to an interval of bounded length whenever the number of empty gaps is bounded.
 At displacement \(10887090191\), any actual factor already needs at least 6288 empty gaps.
 On two of the three remaining full-endpoint classes it forces a fixed prime to return exactly two original degrees of primitive order 27.
+If two sufficiently large exponents \(v<w\) at height seven both have a unit factor, the [paired pole test](../claims/Yin_C_G0901_v574.md#seven) gives a Möbius trace inequality at an explicit integer between \(v+5\) and \(v+16\).
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
 The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
@@ -253,7 +254,9 @@ The [minimum over generating pairs](../claims/Yin_C_G0904_v174.md#statement) is 
 At precision \(q=p^a\), the [ordinary power traces](../claims/Yin_C_G0904_v182.md#statement) give a lower bound on the two-time coverage from the residues of the multiplicities modulo \(q\) and the size of the image of a trace matrix.
 The [coefficient rows of a strict record](../claims/Yin_C_G0904_v183.md#statement) control the visible degree when an integral lift of a putative factorization has no coefficient collisions, or when two row combinations have a small resultant bound.
 On height-one strict records the [first occupied coefficient exponent](../claims/Yin_C_G0904_v184.md#ends) bounds the visible degree from below at every prime and every precision simultaneously.
-A degree-linear initial gap supplies the visible fraction there, leaving the size of the image of the ordinary trace matrix to control.
+The [vanishing initial power sums](../claims/Yin_C_G0904_v190.md#positive) bound that exponent by \(O(1+\log^4(3d))\) on Salem minima, so this route to proportional visibility applies only in bounded degree on the Salem branch.
+The [shortest monic recurrences at successive prime precisions](../claims/Yin_C_G0904_v186.md#image) give the exact image length from the original traces and recover six of eight degrees at time 43 modulo seven on the degree-eight record.
+For growing records, seek a short recurrence and a large visible degree by using the other occupied rows or a lower-degree competitor.
 A [subplastic Salem family](../claims/Yin_C_G0904_v177.md#statement) has exactly three even Chebyshev gaps and at most \(4\lceil\sqrt{L}\rceil\) returned degrees at every prime and time \(L\).
 Its measures increase, so the lower-degree members already prevent the subsequent polynomials from being strict records.
 For a [single integral perturbation by a strict interlacer](../claims/Yin_C_G0904_v167.md#displacement), the measure of the whole output grows at least inversely with \(\log\lambda\) as the Salem input tends to one.
@@ -295,6 +298,9 @@ A Salem factor with only cyclotomic cofactors satisfies \(\log\lambda\gg c^{-2}\
 For sparse open realizations, track the volume cost of the required boundary periods on growing cores or with mixed arm signs.
 In a Lorentz realization, a [finite-order isometry with integral characteristic polynomial](../claims/Yin_C_G0904_v185.md#statement) at rank distance \(k\) implies \(\log\lambda\gg(1+k)^{-2}\), regardless of the torsion order or dimension.
 Behrndt and Philipp study the corresponding interval counts for perturbations on a single Pontryagin space. [Published chapter](https://doi.org/10.1007/978-3-319-68849-7_6)
+After allowing cyclotomic factors, the [inverse construction](../claims/Yin_C_G0904_v187.md#inverse) bounds this real rank in terms of the least centered discrepancy against signed cyclotomic spectra.
+The [least discrepancy is attained](../claims/Yin_C_G0904_v188.md#attainment), its comparison with any rational threshold is decidable, and it equals one for the degree-ten record.
+For mixed arm signs the [sum of the residues at each vertex and pole](../claims/Yin_C_G0883_v38.md#residues) controls which signs remain after cancellation and gives a measure gap when the number of sign intervals and exceptional directions stay bounded on a fixed core.
 To realize a smaller complete record with two multitwists, at least one component must mix signs on both sides.
 The [eight-term Frobenius lift](../claims/Yin_C_G0904_v136.md#statement) covers fields of growing size \(q\) when \(nq\le Cd\), at a higher sufficient coverage threshold than the fixed-field estimates at two and five.
 If an observation is known to higher precision, the [projective discriminant bound](../claims/Yin_C_G0904_v133.md#quadratic) can instead determine the rational quadratic from two disks at two under the stated height and residue conditions.
@@ -747,6 +753,13 @@ On the Salem branch only an involution is possible, and the [degree-ten record](
 For the arithmetic hyperbolic realization, the [distance to a vector of fixed integral norm](../claims/Yin_C_G0904_v71.md#statement) can be computed from the Salem polynomial in its exact degree.
 In larger dimension [the cyclotomic directions seen by that vector](../claims/Yin_C_G0904_v72.md#statement) must have large total degree and period to keep the cost bounded on a shrinking sequence.
 The [Bertin–Boyd index](../claims/Yin_C_G0904_v75.md#statement) is exactly the hyperbolic cosine of a possible one-step displacement of a norm-minus-one integral point across all stabilizations.
+For two distinct positive Salem radii close to one the [difference of their integral Euler exponents](../claims/Yin_C_G0901_v574.md#crossing) forces an arc count discrepancy even when their separation is arbitrarily small.
+Applied to the original output and each input in [McKee and Smyth's four types](../claims/Yin_C_G0901_v575.md#statement), this gives a degree-independent gap in types I, II and III.
+In every type IV witness the [integer Pisot reduction](../claims/Yin_C_G0904_v189.md#pisot) has full measure strictly larger than the target, with a real conjugate between the inverse target and one in the noncritical case.
+Test whether strict minimality bounds the integer endpoint magnitude in the [noncritical inequality](../claims/Yin_C_G0904_v189.md#endpoint), or gives a different low-degree factor when a compact pole approaches the endpoint in the critical case.
+For a Salem target below the plastic number, the [canonical endpoint calculation](../claims/Yin_C_G0901_v576.md#ordering) fixes the endpoint difference at \(-R(1)>0\) for every positive-sign Boyd representative.
+Even for one fixed target, the endpoint magnitudes of its representatives are unbounded, so a strategy using an upper bound must select a representative or minimize over them.
+Every Salem number admits type IV representations, and the uniform three-type exclusion concerns which other representations remain possible close to one.
 Throughout index two [periodic integral correlations](../claims/Yin_C_G0904_v76.md#periodic) give a cyclotomic completion of bounded support and hence a uniform gap.
 [Bertin's 1986 announcement](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already implies the qualitative gap at index two and exhibits Salem numbers outside that class.
 At bounded index the [noncyclotomic factors of the interlacing numerator](../claims/Yin_C_G0904_v77.md#filter) must carry unbounded degree on every shrinking sequence.
@@ -3791,7 +3804,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use strict minimality to force a small trace-pairing image in a degree-linear window or to produce a lower-degree competitor. Test the exceptional height and displacement classes, and seek a bounded-rank periodic comparison on a Lorentz realization or a sparse open fiber realization beyond fixed common-sign cores. |
+| priority | For Salem records, use the type IV integer endpoints and the Pisot representatives to seek a lower-degree competitor. Test rigorously which sparse recurrences occur on the original trace orbit and exclude the remaining unit factors at unbounded heights and displacements. For general reciprocal inputs, control many expanding arguments beyond the long initial gap and signed-residue tests. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
