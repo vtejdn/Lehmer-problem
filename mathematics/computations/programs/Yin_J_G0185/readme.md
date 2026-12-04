@@ -4,6 +4,9 @@ author: Yin
 
 # Salem units in the consecutive-coefficient family
 
+The [joint trace-orbit verifier at seven](seven_trace_orbits.md#certificate) reproduces whole-section exclusions at displacements 509253 and 1018443.
+The [eight Euler tests](five_power_character.md#checks) check the base orders in the two fifth-power towers.
+
 The [complete classification through nonunit degree 32](complement_census.md#census) gives the minimum nonunit degree eight among consecutive-coefficient parents with a nontorsion unit.
 The [original-exponent search at Lehmer's measure](sublehmer_complement.md#census) permits arbitrary coprime coefficient magnitudes and excludes every factor strictly between one and Lehmer's measure through nonunit degree 128.
 

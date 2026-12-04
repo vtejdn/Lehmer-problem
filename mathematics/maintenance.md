@@ -1,3 +1,8 @@
+## English original on integral reflection chambers
+
+Obtain a local copy of Vinberg's 1972 English translation for Yin's geometry collection.
+The chamber arguments were checked in the nineteen-page online scan, but the journal download timed out and the publisher returned its subscription page. [Edition and passage locators](audits/literature/Vin72/readme.md#english-edition) · [Journal](https://www.mathnet.ru/eng/sm3032)
+
 ## Original paper on companion matrix factors
 
 Obtain a complete native copy of Miroslav Fiedler's 2003 paper for Yin's geometry literature collection.

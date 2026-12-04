@@ -1,5 +1,16 @@
 # Reviews Index
 
+- [R562 v1914](Yin_R_G0562_v1914.md#finding) verifies the derivative estimate, disk approximation, powered first differences and the noncyclotomic reciprocal application.
+- [R562 v1913](Yin_R_G0562_v1913.md#finding) checks the subgroup limit, simultaneous angular returns, collisions of powers and the effective conjugate-pair specialization.
+- [R562 v1912](Yin_R_G0562_v1912.md#finding) checks the complex contour, finite measure feasibility, first crossing, real-algebraic decision process and precise finite-list scope.
+- [R562 v1911](Yin_R_G0562_v1911.md#finding) verifies the base calculations, lifting, endpoint character, degree coverage and conditional full-endpoint returns on both infinite towers.
+- [R562 v1910](Yin_R_G0562_v1910.md#finding) checks the complex-exponent contour estimate and its use in the explicit interval arithmetic.
+- [R562 v1909](Yin_R_G0562_v1909.md#finding) checks the rational atom, first-difference limits, Müntz derivative bound, finite-phase offsets and original interpolation weights.
+- [R562 v1908](Yin_R_G0562_v1908.md#finding) recomputes the orbit counts and evaluations for both entire rows and verifies the native certificate by an independent polynomial gcd splitting.
+- [R562 v1907](Yin_R_G0562_v1907.md#finding) verifies the stabilized mirror bound, visible resultants, chamber quotient, translated normal signs and the Vinberg source scope.
+- [R562 v1906](Yin_R_G0562_v1906.md#finding) checks the fixed-line test, degree decrease, trace-discriminant collar and lattice realization in exact degree.
+- [R562 v1905](Yin_R_G0562_v1905.md#finding) checks the integral remainder construction, primitive leading coefficient, explicit quartic descent and growth bound for efficient Pisot representatives.
+
 - [R562 v1904](Yin_R_G0562_v1904.md#finding) checks both genuine Boyd counterfamilies and the simultaneous limits for the conjugate and the endpoint cost.
 - [R562 v1903](Yin_R_G0562_v1903.md#finding) checks the strict finite gap at degree ten, both limits for a true Pisot conjugate and its degree bound.
 - [R562 v1902](Yin_R_G0562_v1902.md#finding) verifies the discriminant exponent and the quantitative residue concentration at the negative endpoint.

@@ -397,3 +397,5 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Ber86](Ber86/readme.md) | [Limit points of fixed classes and the four separation cases at index two](Ber86/Yin_U001.md#fixed-classes) |
 | [Tao08](Tao08/readme.md) | [Extracting a large set with small doubling from multiplicative energy](Tao08/Yin_U001.md#energy) |
 | [Zai12](Zai12/readme.md) | [Strong Pisot inputs with a positive real conjugate](Zai12/Yin_U001.md#zai12-u001) |
+| [BE96](BE96/readme.md) | [The supremum-norm estimate for Müntz polynomials](BE96/Yin_U001.md#be96-u001) |
+| [Vin72](Vin72/readme.md) | [Reflection chambers and their stabilizers](Vin72/Yin_U001.md#vin72-u001) |

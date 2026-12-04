@@ -93,6 +93,11 @@ At displacement \(10887090191\), any actual factor already needs at least 6288 e
 On two of the three remaining full-endpoint classes it forces a fixed prime to return exactly two original degrees of primitive order 27.
 If two sufficiently large exponents \(v<w\) at height seven both have a unit factor, the [paired pole test](../claims/Yin_C_G0901_v574.md#seven) gives a Möbius trace inequality at an explicit integer between \(v+5\) and \(v+16\).
 At height seven the [two split places over the rational pole](../claims/Yin_C_G0901_v578.md#places) fix the sign at \(-\sqrt2\) and the permitted logarithms at \(+\sqrt2\), and a primitive eighth-root return can recover at most two degrees, only at 127.
+The [joint trace-orbit calculation](../claims/Yin_C_G0901_v579.md#statement) proves irreducibility at every positive dilation for the two exponents 509268 and 1018458.
+Only the first of these requires the new split sign after the original five evaluations.
+On the [two fifth-power towers](../claims/Yin_C_G0901_v580.md#statement), the endpoint character at seven determines exactly how many original degrees return at order eight modulo 127.
+Two infinite progressions force a pair at the full endpoint whenever a unit factor occurs.
+The next arithmetic test is to combine distinct conductors on one candidate factor with a gain increasing with its degree.
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
 The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
 At the [explicit prime heights \(q\equiv6737\bmod23233\)](../claims/Yin_C_G0901_v529.md#statement) a single character calculation excludes every dilation when all prime divisors of the positive displacement are one modulo seven.
@@ -766,7 +771,18 @@ Across bounded-measure Salem minima of growing degree, the [trace discriminant](
 At the [degree-ten record](../claims/Yin_C_G0904_v194.md#record) no finite representative takes the infimum, and the true Pisot input must grow at least inversely with the error.
 For representatives on a shrinking target with \(tJ\to2\), a [true Pisot conjugate](../claims/Yin_C_G0904_v194.md#conjugate) satisfies \(a(1-\gamma)/t\to1\) and the positive residues concentrate at the target's negative trace endpoint.
 The [two explicit positive-sign families](../claims/Yin_C_G0904_v195.md#statement) show why this scale must be tested together with the target and its extremality, even when the endpoint magnitude is one or two.
-Seek an integer polynomial of lower degree from the concentrated residues or the Pisot factor whose full measure lies above one and at or below the strict record's measure.
+Every near-optimal representative on bounded targets has a [quantitatively diverging Pisot input](../claims/Yin_C_G0904_v196.md#size).
+Its [integer remainder interlacers](../claims/Yin_C_G0904_v196.md#descent) attain the smaller root location at all large indices, where the primitive leading coefficient grows exponentially.
+Seek a different integral numerator whose content gives a monic competitor while keeping its exterior trace in the required interval.
+In exact Lorentz degree a [reflection correction](../claims/Yin_C_G0904_v197.md#statement) gives a lower-degree competitor when the mirror crosses the axis and the fixed line has positive squared norm.
+Even after cyclotomic stabilization, [bounded distance to an active mirror](../claims/Yin_C_G0904_v198.md#statement) gives an absolute-in-rank gap, including when the isometry has finite order in the reflection quotient.
+Constructing such a mirror or controlling the volume of a fibered realization from the original record remains open.
+For several positive real expanding rates the [integer-moment test](../claims/Yin_C_G0904_v199.md#statement) permits unboundedly many distinct rates.
+The [complex contour estimate](../claims/Yin_C_G0904_v200.md#statement) permits arbitrarily many modes in a narrowing angular sector under bounds on the neutral variation and each exterior weight.
+For bounded exterior count and comparable rates, [short simultaneous angular returns](../claims/Yin_C_G0904_v201.md#returns) remove the sector hypothesis.
+For arbitrary angles and radial rates at bounded exterior count, the [finite-order differential equation and disk-moment test](../claims/Yin_C_G0904_v202.md#statement) give a computable gap.
+On this branch it now suffices to construct one integral trace numerator with bounded total absolute residues on the original orbit.
+The integer moment window in that proof is centered at an input-dependent time, whose size relative to the original degree remains uncontrolled.
 Every Salem number admits type IV representations, and the uniform three-type exclusion concerns which other representations remain possible close to one.
 Throughout index two [periodic integral correlations](../claims/Yin_C_G0904_v76.md#periodic) give a cyclotomic completion of bounded support and hence a uniform gap.
 [Bertin's 1986 announcement](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already implies the qualitative gap at index two and exhibits Salem numbers outside that class.
@@ -3812,7 +3828,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use strict minimality to convert the near-optimal Boyd residues and their true Pisot conjugate into a lower-degree competitor. Test short recurrences on the original trace orbit beyond rank-one periodic comparisons, and enforce the signed norm conditions at unbounded displacements and heights. Control the phases of multiple expanding conjugates for general reciprocal units. |
+| priority | Use strict minimality to construct an integral trace numerator with bounded total absolute residues, or a monic lower-degree competitor on the original orbit. Seek simultaneous conductor returns on the height-seven towers and at varying height. Test geometric constructions for an active integral mirror near the axis or a volume bound from the original coefficients. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
