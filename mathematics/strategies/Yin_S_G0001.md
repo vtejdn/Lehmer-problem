@@ -83,6 +83,8 @@ The [general cyclotomic endpoint sieve](../claims/Yin_C_G0901_v570.md#statement)
 If \(N\mid v-1\), the same endpoint must be \(-1\bmod N\).
 At these heights an [integral unit in the power order](../claims/Yin_C_G0901_v572.md#units) makes the fixed subgroups at every divisor of \(N\) equal to the fixed subgroup at time one on every lattice realization.
 The companion therefore returns at most one original degree at each of these times, at every prime.
+At a tame endpoint prime \(p\ge5\), the [local Smith groups](../claims/Yin_C_G0901_v573.md#local) gain a factor of \(p\) in each of two invariant factors at each further prime-power step.
+The [separate Salem family with prime endpoint](../claims/Yin_C_G0901_v573.md#construction) realizes arbitrarily long prescribed odd divisor-time plateaux with \(-P(1)=d/4-1\) prime and only \(O_C(\sqrt d)\) original degrees returning anywhere up to time \(Cd\), uniformly over all primes.
 When the primes dividing the displacement belong to a fixed finite set, the [uniform height sieve](../claims/Yin_C_G0901_v571.md#statement) excludes reducible dilations at almost all prime heights, even for exponents depending on the height through congruence-preserving functions.
 At height seven the [quotient from four integral values](../claims/Yin_C_G0901_v568.md#statement) has exactly one exterior real trace in the desired interval at every candidate shift.
 Its remaining roots must be real to obtain the proposed whole competitor, and an irreducible counterfamily makes the rational pole essential to a further argument based on these data.
@@ -250,6 +252,8 @@ Strict record minimality must still force this rank bound or supply a lower-degr
 The [minimum over generating pairs](../claims/Yin_C_G0904_v174.md#statement) is the original degree minus the degree covered by the two return polynomials together, with their shared multiplicities counted once.
 At precision \(q=p^a\), the [ordinary power traces](../claims/Yin_C_G0904_v182.md#statement) give a lower bound on the two-time coverage from the residues of the multiplicities modulo \(q\) and the size of the image of a trace matrix.
 The [coefficient rows of a strict record](../claims/Yin_C_G0904_v183.md#statement) control the visible degree when an integral lift of a putative factorization has no coefficient collisions, or when two row combinations have a small resultant bound.
+On height-one strict records the [first occupied coefficient exponent](../claims/Yin_C_G0904_v184.md#ends) bounds the visible degree from below at every prime and every precision simultaneously.
+A degree-linear initial gap supplies the visible fraction there, leaving the size of the image of the ordinary trace matrix to control.
 A [subplastic Salem family](../claims/Yin_C_G0904_v177.md#statement) has exactly three even Chebyshev gaps and at most \(4\lceil\sqrt{L}\rceil\) returned degrees at every prime and time \(L\).
 Its measures increase, so the lower-degree members already prevent the subsequent polynomials from being strict records.
 For a [single integral perturbation by a strict interlacer](../claims/Yin_C_G0904_v167.md#displacement), the measure of the whole output grows at least inversely with \(\log\lambda\) as the Salem input tends to one.
@@ -286,7 +290,11 @@ In fact [each fixed matched core has a uniform gap](../claims/Yin_C_G0883_v34.md
 The [multiplicity test for matching arms](../claims/Yin_C_G0883_v35.md#cofactor) permits a cyclotomic cofactor of unbounded degree, including every squarefree such cofactor.
 The [comparison of real tails with arm spectra](../claims/Yin_C_G0883_v36.md#primary) gives the fixed-core gap for every root signature under the same multiplicity bound, in particular whenever the whole polynomial is irreducible.
 With arbitrary repetitions the [bound in the number of arms](../claims/Yin_C_G0883_v36.md#arcs) still gives \(\log M\gg_{T_0}(1+r)^{-2}\) for \(r\) arms whenever \(M>1\).
-For sparse open realizations, concentrate on growing cores, mixed arm signs, or cyclotomic multiplicities outside the fixed-core bound, and track the volume cost of realizing the required boundary periods.
+Replacing all arm factors by [complete grids at a common conductor](../claims/Yin_C_G0883_v37.md#common) gives \(\log M\ge e^{-Cc}\) on a core of \(c\) vertices with arbitrarily many arms and unrestricted cyclotomic multiplicities.
+A Salem factor with only cyclotomic cofactors satisfies \(\log\lambda\gg c^{-2}\), so varying boundary multiplicities alone cannot give a shrinking sequence in this construction.
+For sparse open realizations, track the volume cost of the required boundary periods on growing cores or with mixed arm signs.
+In a Lorentz realization, a [finite-order isometry with integral characteristic polynomial](../claims/Yin_C_G0904_v185.md#statement) at rank distance \(k\) implies \(\log\lambda\gg(1+k)^{-2}\), regardless of the torsion order or dimension.
+Behrndt and Philipp study the corresponding interval counts for perturbations on a single Pontryagin space. [Published chapter](https://doi.org/10.1007/978-3-319-68849-7_6)
 To realize a smaller complete record with two multitwists, at least one component must mix signs on both sides.
 The [eight-term Frobenius lift](../claims/Yin_C_G0904_v136.md#statement) covers fields of growing size \(q\) when \(nq\le Cd\), at a higher sufficient coverage threshold than the fixed-field estimates at two and five.
 If an observation is known to higher precision, the [projective discriminant bound](../claims/Yin_C_G0904_v133.md#quadratic) can instead determine the rational quadratic from two disks at two under the stated height and residue conditions.
@@ -3783,7 +3791,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use strict minimality to control the multiplicities visible in ordinary traces at fixed precision and to force short returns or a lower-degree competitor. Test the remaining height and displacement exceptions, the first exterior-power crossing for larger groups, and sparse fiber realizations with growing tree cores or unbounded repeated conductors. |
+| priority | Use strict minimality to force a small trace-pairing image in a degree-linear window or to produce a lower-degree competitor. Test the exceptional height and displacement classes, and seek a bounded-rank periodic comparison on a Lorentz realization or a sparse open fiber realization beyond fixed common-sign cores. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

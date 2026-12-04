@@ -314,6 +314,7 @@ At height seven the [common pole and conductor-27 allocations](../claims/Yin_C_G
 At a [positive density of split prime heights](../claims/Yin_C_G0901_v567.md#statement), the derivative at minus one is divisible by three under every prime-ideal allocation, leaving just two endpoint classes modulo 36.
 The [arbitrary splitting-type argument](../claims/Yin_C_G0901_v570.md#density) excludes nonempty allocations at every prescribed odd conductor for almost all prime heights.
 For a fixed odd \(N\mid v-1\) at these heights, the [integral fixed-subgroup calculation](../claims/Yin_C_G0901_v572.md#statement) shows that every divisor time gives the very same subgroup on any lattice torus with the indicated minimal polynomial.
+The [tame prime calculation](../claims/Yin_C_G0901_v573.md#local) identifies a rank-two primary part at a prime endpoint divisor, while the [Salem examples](../claims/Yin_C_G0901_v573.md#construction) with prime endpoint comparable to degree still have vanishing return proportion in every linear window.
 A [sieve over the height](../claims/Yin_C_G0901_v571.md#sieve) handles arbitrary displacement exponents fixed on a height fiber, and also functions of the height that respect every odd congruence.
 At height seven, [division after the four unit evaluations](../claims/Yin_C_G0901_v568.md#statement) places exactly one real trace in the required exterior interval for each candidate integer shift.
 The remaining test is real-rootedness, and the four evaluations and degree divisibility allow a Salem counterfamily when the rational pole condition is dropped.
@@ -659,6 +660,7 @@ The [short-interval divisor matrix](../claims/Yin_C_G0904_v176.md#operator) tran
 For fixed primes and two given times, the [exact optimum for generating observations](../claims/Yin_C_G0904_v174.md#primary) still depends on the size of the original returning part.
 The [ordinary trace pairing at finite precision](../claims/Yin_C_G0904_v182.md#primary) gives a directly testable obstruction on each missed primary component.
 When the original coefficients have bounded height, [separation of the coefficient supports](../claims/Yin_C_G0904_v183.md#reconstruct) can lift a factorization to the integers and produce a lower-degree polynomial with the same measure.
+For a height-one strict record the [two ends of the coefficient rows](../claims/Yin_C_G0904_v184.md#ends) give the first occupied positive exponent as a simultaneous lower bound on the visible degree for all prime powers.
 Even with three exceptional gaps a [single irreducible Salem family](../claims/Yin_C_G0904_v177.md#statement) has vanishing return proportion in all linear windows while its measures increase.
 For several exterior pairs the [finite power-sum estimate](../claims/Yin_C_G0904_v178.md#power-sums) locates a step where arbitrary phases give an appreciable sum.
 Propagating [backwards from the first such crossing](../claims/Yin_C_G0904_v179.md#propagate) gives an inverse-log-house lower bound on the squared angular discrepancy when the exterior count is fixed.
@@ -911,6 +913,9 @@ This excludes a shrinking sequence on every fixed matched core when the entire c
 The [cyclotomic multiplicity criterion](../claims/Yin_C_G0883_v35.md#statement) also allows unbounded padding degree under its conductor-by-conductor bound.
 The [primary-space argument](../claims/Yin_C_G0883_v36.md#primary) removes the Salem condition while preserving the same gap on this family.
 With arbitrary padding multiplicity the [comparison with the separate arm polygons](../claims/Yin_C_G0883_v36.md#arcs) bounds the logarithmic house from below by a core-dependent constant times \((1+r)^{-2}\), where \(r\) counts all arms and the measure exceeds one.
+The [common conductor of all arms](../claims/Yin_C_G0883_v37.md#common) clears every matching denominator using only as many regular grids as there are core vertices.
+This removes all dependence on the arm multiplicities from the gap, including with a cyclotomic cofactor of unbounded degree.
+For a Lorentz lattice there is a related [rank test using a finite-order comparison](../claims/Yin_C_G0904_v185.md#cayley), which bounds the length of a Salem translation in terms of the rank of the correction.
 On the short-one sections of increasing prime height, the [twisted return bounds](../claims/Yin_C_G0901_v562.md#statement) limit how much of a degree-linear binomial can come from the closed polynomial.
 If such a binomial divides the open polynomial, the [compatible boundary periods](../claims/Yin_C_G0901_v562.md#boundary) must provide its length up to \(o(d)\).
 For the short-one candidate sections a [Hasse derivative](../claims/Yin_C_G0883_v17.md#hasse) removes all common cyclotomic multiplicities on the same primitive dyadic order.

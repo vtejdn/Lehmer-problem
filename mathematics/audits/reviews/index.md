@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R562 v1887](Yin_R_G0562_v1887.md#finding) verifies the local Smith groups and the Salem counterfamily with a prime endpoint and small returns at every prime.
+- [R562 v1886](Yin_R_G0562_v1886.md#finding) checks the rank comparison with a finite-order isometry and the inverse-square bound on a Lorentz translation length.
+- [R562 v1885](Yin_R_G0562_v1885.md#finding) checks the visible degree from row endpoints, the all-prime test and its limits without strict minimality.
+- [R562 v1884](Yin_R_G0562_v1884.md#finding) verifies cancellation at a common conductor and the quantitative fixed-core gap with arbitrary multiplicities.
 - [R562 v1883](Yin_R_G0562_v1883.md#finding) checks the exterior count, the dependence on the number of arms and the fixed-core gap for arbitrary root signatures.
 - [R562 v1882](Yin_R_G0562_v1882.md#finding) verifies the fixed-core gap with cyclotomic cofactors of unbounded degree under the stated multiplicity bound.
 - [R562 v1881](Yin_R_G0562_v1881.md#finding) checks the fixed subgroups at odd divisor times for all lattice realizations of the section factor.
