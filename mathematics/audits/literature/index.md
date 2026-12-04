@@ -249,6 +249,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [MSY23](MSY23/readme.md) | [Yin_U001](MSY23/Yin_U001.md), [Yin_U002](MSY23/Yin_U002.md), [Yin_U003](MSY23/Yin_U003.md), [Yin_U004](MSY23/Yin_U004.md), [Yin_U005](MSY23/Yin_U005.md), [Yin_U006](MSY23/Yin_U006.md) |
 | [MT04](MT04/readme.md) | [Reconstruction across a deleted Jacobi site with disjoint spectra](MT04/Yin_U001.md#mt04-u001) |
 | [MV226](MV226/readme.md) | [Yin_U001](MV226/Yin_U001.md): elementary theory, companion checks and source-use limits |
+| [MV25](MV25/readme.md) | [Turán’s second main theorem for power sums](MV25/Yin_U001.md#mv25-u001) |
 | [Mas05](Mas05/readme.md) | Source and edition notes |
 | [Mas12](Mas12/readme.md) | Source and edition notes |
 | [Mat96](Mat96/readme.md) | [Yin_U001](Mat96/Yin_U001.md) |

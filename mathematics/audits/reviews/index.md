@@ -1,5 +1,17 @@
 # Reviews Index
 
+- [R562 v1883](Yin_R_G0562_v1883.md#finding) checks the exterior count, the dependence on the number of arms and the fixed-core gap for arbitrary root signatures.
+- [R562 v1882](Yin_R_G0562_v1882.md#finding) verifies the fixed-core gap with cyclotomic cofactors of unbounded degree under the stated multiplicity bound.
+- [R562 v1881](Yin_R_G0562_v1881.md#finding) checks the fixed subgroups at odd divisor times for all lattice realizations of the section factor.
+- [R562 v1880](Yin_R_G0562_v1880.md#finding) verifies the fixed-core Salem gap using the two-sided motion of real zeros at the imaginary endpoint.
+- [R562 v1879](Yin_R_G0562_v1879.md#finding) checks the uniform sieve for prime heights and variable displacement exponents.
+- [R562 v1878](Yin_R_G0562_v1878.md#finding) verifies coefficient lifting and the surviving multiplicity residues of a bounded-height strict record.
+- [R562 v1877](Yin_R_G0562_v1877.md#finding) checks stability of the matching determinant and the imaginary-axis test for divergent reciprocal conductor sums.
+- [R562 v1876](Yin_R_G0562_v1876.md#finding) verifies the polynomial cost in the number of expanding roots at the first power-sum crossing.
+- [R562 v1875](Yin_R_G0562_v1875.md#finding) checks degree coverage from ordinary trace matrices at finite precision and the pair with identical traces.
+- [R562 v1874](Yin_R_G0562_v1874.md#finding) verifies the cyclotomic unit and endpoint sieve for prime heights of all splitting types.
+- [R562 v1873](Yin_R_G0562_v1873.md#finding) checks the exact pole bound and the lower bound on empty trace gaps at height seven.
+
 - [R562 v1872](Yin_R_G0562_v1872.md#finding) checks the projected angular discrepancy bound with arbitrarily many weak exterior roots.
 - [R562 v1871](Yin_R_G0562_v1871.md#finding) verifies propagation backwards from the first large exterior power sum at arbitrary complex phases.
 - [R562 v1870](Yin_R_G0562_v1870.md#finding) checks the phase and even-step bounds for several exterior conjugates and growing multiplicities.

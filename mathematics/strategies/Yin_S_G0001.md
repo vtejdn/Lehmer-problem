@@ -79,8 +79,15 @@ At height seven the [twelfth-root evaluation](../claims/Yin_C_G0901_v564.md#stat
 The [ninth-root derivative](../claims/Yin_C_G0901_v565.md#statement) leaves only displacements \(n\equiv71\bmod72\) when \(n\) is a power of a prime greater than 15, with \(\Phi_9(\alpha)\) a unit on the surviving rows.
 The [combined pole and conductor-27 computation](../claims/Yin_C_G0901_v566.md#statement) gives \(32760\mid d\) at every height-seven exponent.
 At a [positive density of prime heights](../claims/Yin_C_G0901_v567.md#heights), a ninth-root test fixes the derivative modulo three for all eight allocations of the split prime and excludes unbounded prime-power displacements at every dilation.
+The [general cyclotomic endpoint sieve](../claims/Yin_C_G0901_v570.md#statement) now treats every splitting type at a density-one set of prime heights for each fixed odd modulus \(N\).
+If \(N\mid v-1\), the same endpoint must be \(-1\bmod N\).
+At these heights an [integral unit in the power order](../claims/Yin_C_G0901_v572.md#units) makes the fixed subgroups at every divisor of \(N\) equal to the fixed subgroup at time one on every lattice realization.
+The companion therefore returns at most one original degree at each of these times, at every prime.
+When the primes dividing the displacement belong to a fixed finite set, the [uniform height sieve](../claims/Yin_C_G0901_v571.md#statement) excludes reducible dilations at almost all prime heights, even for exponents depending on the height through congruence-preserving functions.
 At height seven the [quotient from four integral values](../claims/Yin_C_G0901_v568.md#statement) has exactly one exterior real trace in the desired interval at every candidate shift.
 Its remaining roots must be real to obtain the proposed whole competitor, and an irreducible counterfamily makes the rational pole essential to a further argument based on these data.
+The [pole bound in terms of empty trace gaps](../claims/Yin_C_G0901_v569.md#statement) confines the degree to an interval of bounded length whenever the number of empty gaps is bounded.
+At displacement \(10887090191\), any actual factor already needs at least 6288 empty gaps.
 On two of the three remaining full-endpoint classes it forces a fixed prime to return exactly two original degrees of primitive order 27.
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
 The remaining target is to exclude every choice on a high-index period where the existing centered-degree estimates permit a factor.
@@ -241,6 +248,8 @@ On an [arbitrary algebraic unit orbit](../claims/Yin_C_G0904_v172.md#statement),
 The [separate-time inequality](../claims/Yin_C_G0904_v170.md#times) allows each observer its own shift of order \(d\) and transfers small aggregate difference rank to a positive return fraction at one time.
 Strict record minimality must still force this rank bound or supply a lower-degree unit of no greater positive measure.
 The [minimum over generating pairs](../claims/Yin_C_G0904_v174.md#statement) is the original degree minus the degree covered by the two return polynomials together, with their shared multiplicities counted once.
+At precision \(q=p^a\), the [ordinary power traces](../claims/Yin_C_G0904_v182.md#statement) give a lower bound on the two-time coverage from the residues of the multiplicities modulo \(q\) and the size of the image of a trace matrix.
+The [coefficient rows of a strict record](../claims/Yin_C_G0904_v183.md#statement) control the visible degree when an integral lift of a putative factorization has no coefficient collisions, or when two row combinations have a small resultant bound.
 A [subplastic Salem family](../claims/Yin_C_G0904_v177.md#statement) has exactly three even Chebyshev gaps and at most \(4\lceil\sqrt{L}\rceil\) returned degrees at every prime and time \(L\).
 Its measures increase, so the lower-degree members already prevent the subsequent polynomials from being strict records.
 For a [single integral perturbation by a strict interlacer](../claims/Yin_C_G0904_v167.md#displacement), the measure of the whole output grows at least inversely with \(\log\lambda\) as the Salem input tends to one.
@@ -254,6 +263,7 @@ They give \(\log\lambda\ge c/(1+h_0)^2\) for every Salem number, where \(h_0\) c
 The outstanding Salem case therefore has unbounded \(h_0\), and any finite-prime gain must use additional information about the original polynomial.
 For several expanding conjugates the [phase and even-power estimates](../claims/Yin_C_G0904_v178.md#statement) extend angular discrepancy control to slowly growing numbers of complex exterior roots and to a larger range of real exterior roots.
 The [first large exterior power sum](../claims/Yin_C_G0904_v179.md#first) gives \(D^2\gg_J1/\eta\) at arbitrary phases for a fixed number \(J\) of exterior roots, with \(\eta\) the logarithm of the house and \(D\) the unnormalized arc discrepancy of the circle roots.
+For \(J\le\log(1/\eta)/100\), [weighted evaluation at the first crossing](../claims/Yin_C_G0904_v181.md#weighted) gives the absolute lower bound \(D^2\gg1/(\eta J\log(2J))\).
 For the [arguments of all conjugates](../claims/Yin_C_G0904_v180.md#mass), the same order of lower bound allows arbitrarily many weak exterior roots when the sum of squared radial logarithms divided by \(\eta^2\) stays bounded.
 It remains to control cancellation by a growing group of roots of comparable radial size or to derive a local return from their angles using strict minimality.
 For a product of two multitwists a [symmetric integral trace matrix](../claims/Yin_C_G0883_v21.md#matrix) gives the strong Lehmer bound whenever each component of the algebraic intersection graph has one side with common twist sign.
@@ -271,7 +281,12 @@ On a larger fixed core a shrinking sequence requires at least two vertices with 
 Its [persistent arm conductors](../claims/Yin_C_G0883_v30.md#statement) must also grow at a positive power rate in the cutoff and yield an algebraic dependence among the series of at least two infinite conductor classes.
 When there are exactly two infinite classes, [algebraic independence excludes a prime-progression class](../claims/Yin_C_G0883_v31.md#statement), even if the other coprime class and the relative arm counts are unrestricted.
 For three prime-progression classes a [test on the leading part of the matching determinant](../claims/Yin_C_G0883_v32.md#statement) excludes a shrinking family when one class meets a single vertex or their union meets at most three.
-Seek low-volume realizations of growing strict records outside these exclusions.
+The [imaginary-axis stability of the matching determinant](../claims/Yin_C_G0883_v33.md#stable) also controls conductors outside prime progressions.
+In fact [each fixed matched core has a uniform gap](../claims/Yin_C_G0883_v34.md#statement) when its entire signed closed polynomial is the Salem minimum and all even arms have the same unit twist sign.
+The [multiplicity test for matching arms](../claims/Yin_C_G0883_v35.md#cofactor) permits a cyclotomic cofactor of unbounded degree, including every squarefree such cofactor.
+The [comparison of real tails with arm spectra](../claims/Yin_C_G0883_v36.md#primary) gives the fixed-core gap for every root signature under the same multiplicity bound, in particular whenever the whole polynomial is irreducible.
+With arbitrary repetitions the [bound in the number of arms](../claims/Yin_C_G0883_v36.md#arcs) still gives \(\log M\gg_{T_0}(1+r)^{-2}\) for \(r\) arms whenever \(M>1\).
+For sparse open realizations, concentrate on growing cores, mixed arm signs, or cyclotomic multiplicities outside the fixed-core bound, and track the volume cost of realizing the required boundary periods.
 To realize a smaller complete record with two multitwists, at least one component must mix signs on both sides.
 The [eight-term Frobenius lift](../claims/Yin_C_G0904_v136.md#statement) covers fields of growing size \(q\) when \(nq\le Cd\), at a higher sufficient coverage threshold than the fixed-field estimates at two and five.
 If an observation is known to higher precision, the [projective discriminant bound](../claims/Yin_C_G0904_v133.md#quadratic) can instead determine the rational quadratic from two disks at two under the stated height and residue conditions.
@@ -3768,7 +3783,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use strict degree minimality on Salem inputs with growing Chebyshev gap counts to force a positive fraction of original returns or a lower-degree competitor. Test whether many expanding phases can cancel the rounding obstruction, whether the height-seven pole enforces real roots of a lower-degree quotient, and whether a fixed core outside the three-class exclusions can realize sparse boundary data. |
+| priority | Use strict minimality to control the multiplicities visible in ordinary traces at fixed precision and to force short returns or a lower-degree competitor. Test the remaining height and displacement exceptions, the first exterior-power crossing for larger groups, and sparse fiber realizations with growing tree cores or unbounded repeated conductors. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation
