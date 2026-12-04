@@ -104,6 +104,8 @@ Using [primitive fibers for divisors sharing a prime](../claims/Yin_C_G0901_v584
 For an untested period, compare the indices of its partially retained prime powers across all three coefficient slots.
 The [reduced degree fraction](../claims/Yin_C_G0901_v585.md#packing) excludes periods with one dominant prime at almost every such prime, simultaneously over all permitted heights and the stated cofactors.
 At three prime divisors in the same coefficient slot the [agreement of omitted degrees](../claims/Yin_C_G0901_v585.md#three) yields a positive lower density of even exponents at fixed height.
+The [cofactor average](../claims/Yin_C_G0901_v586.md#density) gives a single positive lower density set of even exponents good at all eligible prime heights and all dilations.
+For any fixed triple dividing the chosen coefficient, the simultaneous lower density is at least \(\log(7/6)\).
 Test composite periods whose large prime divisors provide distinct approximate fractions for the same degree.
 For a surviving original factor, seek agreement between primitive averages at different coefficient primes when their denominator grids permit different rational values.
 Even when all four coefficient primes permit the required degree, the [first dyadic moment](../claims/Yin_C_G0901_v563.md#selections) excludes all twelve nonperiodic choices at exponent 594032.
@@ -297,6 +299,9 @@ Every two-multitwist realization of irreducible whole homology needs [at least \
 Along a signed chain, [constant-sign intervals](../claims/Yin_C_G0883_v25.md#geometry) have bounded joint cost regardless of their length.
 The [single-cusp family](../claims/Yin_C_G0883_v25.md#endpoint) has dense closed homology and a multiple of sublinear support with volume linear in that support, at measure above two.
 The [positive degree-ten record and a dense subplastic family](../claims/Yin_C_G0883_v26.md#salem) admit six-term open polynomials of least possible support with volume bounded independently of degree.
+For two cusp orbits, the [relative homology in cyclic covers](../claims/Yin_C_G0904_v231.md#relative) reads off the capped return away from the boundary periods.
+At fixed cover index, divergence of the period product times the cyclic resultant forces the [minimum open volumes](../claims/Yin_C_G0904_v231.md#topology) to accumulate at or above the infimum for at least three cusps.
+Use this test before seeking a common unfilled two-cusped realization.
 [Angular counts after boundary cancellation](../claims/Yin_C_G0904_v222.md#angles) force the least closed volume to grow at least logarithmically in the inverse logarithmic measure on a shrinking Salem sequence.
 Even with arbitrary cyclotomic factors on either side, [the finite interval of integral Euler exponents](../claims/Yin_C_G0904_v223.md#crossing) forces support of order at least \(1/\sqrt{\log\lambda}\) on the Salem branch.
 Compare the least admissible support to this lower bound when seeking a volume upper bound in terms of support.
@@ -822,6 +827,8 @@ For the near root of a weak near-minimizer [the factor has degree at least three
 Test whether strict minimality bounds the full measure of a growing-degree factor with a root on the required side of the exterior trace.
 The [pencil in the original ideal](../claims/Yin_C_G0904_v226.md#pencil) creates distinct near factors with a degree-independent bound on the lift measure in terms of variation.
 At most one near zero can lie below the [almost-linear degree bound](../claims/Yin_C_G0904_v226.md#separation).
+For a primitive weak numerator, the [two coprime families](../claims/Yin_C_G0904_v229.md#pencil) give monic lower-degree candidates in its own trace ideal on both sides of the exterior trace.
+On the lower side a strict Salem record forces another conjugate outside the compact interval; bound its [remaining logarithmic measure](../claims/Yin_C_G0904_v229.md#records) in the same irreducible factor.
 Use the [drop from the preceding record](../claims/Yin_C_G0904_v226.md#records) on the same input when comparing the remaining exterior conjugates.
 In particular a monic near-minimizer attaining equality in the sign-degree bound on a strict record has all roots in the compact interval, so its window energy satisfies the exponential law with zero interior-root correction.
 A [weak exact minimizer](../claims/Yin_C_G0904_v216.md#statement) also forces a positive proportion of independent short numerators with small exterior residues.
@@ -830,7 +837,9 @@ The [half-degree boundary-period count](../claims/Yin_C_G0904_v222.md#periods) f
 On the [original frequencies near a radial crossing](../claims/Yin_C_G0904_v224.md#aligned), a positive fraction of aligned times still forces a support lower bound after arbitrary cyclotomic cancellation.
 When expanding phases are [separated at the scale of the log house](../claims/Yin_C_G0904_v227.md#statement), the radial envelope bounds the energy even on a specified degree-linear window.
 Weakness at the radial crossing requires [mass on indices with intermediate angular spacings](../claims/Yin_C_G0904_v228.md#groups), allowing arbitrary multiplicities at nearly identical arguments.
-Seek an integral obstruction for these particular conjugate pairs and a lower bound on the radial envelope at the actual observation cutoff.
+For the original polynomial a [weak half-degree angular observation](../claims/Yin_C_G0904_v230.md#statement) already forces the radial crossing before the first occupied coefficient.
+Seek an integral restriction on the mass of the resulting intermediate-angle pairs.
+The [one-denominator construction](../claims/Yin_C_G0904_v230.md#realization) preserves a long exact prefix, a full conjugacy orbit and absence of short returns at every prime up to the degree.
 The [degree-length scalar observation](../claims/Yin_C_G0904_v219.md#recover) recovers the original modular return problem on the cyclic lattice.
 The [family tending to the plastic number](../claims/Yin_C_G0901_v583.md#statement) permits bounded energy for other prescribed numerators even when almost all modular dimensions are visible.
 Pointwise contraction by a [trace-field multiplier](../claims/Yin_C_G0904_v214.md#contraction) costs exponentially at the exterior place, so any inexpensive construction must use the actual weights at the compact places.
@@ -3879,7 +3888,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the simultaneous endpoint congruences and the full measures of distinct near factors on the same strict record. At residual composite periods combine degree congruences on several large divisors. For general reciprocal records, seek arithmetic control of the intermediate expanding-angle spacings or a positive original return in a linear window. |
+| priority | Bound the other exterior conjugates of the monic lower-side factors in a prescribed weak trace ideal. On general reciprocal records use global integrality to control intermediate-angle cancellation before the first occupied coefficient. Test surviving composite periods and use relative cyclic-cover homology to select feasible two-cusped realizations. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

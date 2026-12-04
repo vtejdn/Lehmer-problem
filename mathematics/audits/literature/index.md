@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Thu80](Thu80/readme.md) | [Bounded-volume subsequences and cusp number in the geometric limit](Thu80/Yin_U001.md#cusp-limit) |
+| [Fou85](Fou85/readme.md#edition) | [Positive lower proportion of primes with a large prime factor of \(p-1\)](Fou85/Yin_U001.md#fou85-u001) |
+| [Fou87](Fou87/readme.md#edition) | Fouvry's subsequent account of the shifted-prime exponent. |
 | [LR17b](LR17b/readme.md) | [Spectral norm of the gcd matrix on arbitrary indices](LR17b/Yin_U001.md#lr17b-u001) |
 | [AW15](AW15/readme.md#edition) | Boole's level-set identity at finitely many real atoms. |
 | [AB19](AB19/readme.md#edition) | Vandermonde estimates on separated arguments and the retained author manuscript. |

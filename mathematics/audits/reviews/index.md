@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R562 v1949](Yin_R_G0562_v1949.md#finding) checks relative cyclic-cover homology, the fixed-topology restriction, the accumulation volume and both realized families.
+- [R562 v1948](Yin_R_G0562_v1948.md#finding) checks monicity in the primitive trace ideal, both sides of the approximation, coprimality and the measure of the other conjugates.
+- [R562 v1947](Yin_R_G0562_v1947.md#finding) checks the simultaneous height and dilation quantifiers, the Fouvry estimate, the cofactor averages and both lower density statements.
+- [R562 v1946](Yin_R_G0562_v1946.md#finding) checks half-degree detection, binomial cancellation, the reciprocal one-denominator approximation, the exact moment gap and the finite-field orders.
+
 - [R562 v1945](Yin_R_G0562_v1945.md#finding) checks the grouping of unresolved arguments, the mass of the exceptional indices, the degree-linear cutoff and the support and radial rescaling under powers.
 - [R562 v1944](Yin_R_G0562_v1944.md#finding) checks the reduced fraction, the uniform error and height unions, the three-prime degree constraint, the finite example and the density counts.
 - [R562 v1943](Yin_R_G0562_v1943.md#finding) checks the adjustable endpoint residue, the integer head, the degree budget and the monic and nonmonic examples.
