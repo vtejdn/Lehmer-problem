@@ -321,6 +321,7 @@ Which surviving period has large relative index even after [allowing shared prim
 For periods outside the [density-one prime-divisor exclusion](../claims/Yin_C_G0901_v585.md#degree), can several reduced denominator conditions still force a contradiction at the common original degree?
 The [cofactor average](../claims/Yin_C_G0901_v586.md#rotation) handles polynomial cofactor intervals; which individual composite periods defeat both this averaging argument and the simultaneous degree constraints?
 The [slope count and its prime-divisor consequence](../claims/Yin_C_G0901_v588.md#comparison) already control the number of exceptional periods more strongly.
+Where the modulo-three and modulo-eight tests pass separately, [the simultaneous test](../claims/Yin_C_G0901_v591.md#count) can still rule out every endpoint, with order \(X/\sqrt{\log X}\) such displacements at each eligible fixed height.
 If a specific section survives, its [maximal-order return bound](../claims/Yin_C_G0901_v587.md#statement) persists on every integral lattice with the same rational minimum.
 At a [positive density of split prime heights](../claims/Yin_C_G0901_v567.md#statement), the derivative at minus one is divisible by three under every prime-ideal allocation, leaving just two endpoint classes modulo 36.
 The [arbitrary splitting-type argument](../claims/Yin_C_G0901_v570.md#density) excludes nonempty allocations at every prescribed odd conductor for almost all prime heights.
@@ -898,6 +899,8 @@ The [monic lower-side family](../claims/Yin_C_G0904_v229.md#records) reduces the
 The [family determinant](../claims/Yin_C_G0904_v232.md#collective) allows an isolated cheap factor while forcing a large mean cost in the stated regime.
 The [bound at an individual extra expanding root](../claims/Yin_C_G0904_v235.md#place) sets a minimum degree for its squared modulus if the whole extra cost is of the size of the available gain.
 What distinguishes such a factor inside a prescribed weak ideal when a different choice of congruence in that same ideal can force a large conjugate?
+At the ten-degree record a [primitive numerator in a subideal of the exact minimizer ideal](../claims/Yin_C_G0904_v243.md#large) has variation less than eleven times the minimum, yet every nonzero representative of lower trace degree there has lift measure at least \(2.6461\).
+What property distinguishes elements of the full minimizing ideal at a shrinking record?
 For a weak exact minimizer, [many independent elements](../claims/Yin_C_G0904_v216.md#short) of its principal ideal retain small variation and weak observations on shorter windows.
 With several nonreal expanding conjugates, the [convolution estimate](../claims/Yin_C_G0904_v218.md#tail) bounds the energy even if phases cancel at an individual time.
 The [midpoint input on the companion torus](../claims/Yin_C_G0904_v219.md#statement) observes all integral period Smith factors and recovers the reciprocal polynomial in its first degree-length prefix.
@@ -911,6 +914,16 @@ For integral reciprocal inputs the [endpoint test](../claims/Yin_C_G0904_v237.md
 Can the [energy outside multiples of each degree divisor](../claims/Yin_C_G0904_v238.md#rotation) be tied to the order of a positive proportion of roots of the original reduction at one bounded prime?
 In the [simultaneous Frobenius differences](../claims/Yin_C_G0904_v239.md#frobenius), can strict minimality force the first nonzero coprime coefficient early enough to fit many disjoint contributions into the same prescribed original window?
 The [zero-cost ordinary matching example](../claims/Yin_C_G0904_v240.md#example) shows why a candidate close in angle also needs a lower bound on the mass it shares with a Galois-invariant plan.
+At simple reduction the [depth of each component](../claims/Yin_C_G0904_v244.md#local) follows from its Frobenius difference once its residue order divides the time.
+There are [Salem pairs with close angular moments at all frequencies](../claims/Yin_C_G0904_v245.md#statement) and the same prescribed difference digits whose original reductions have opposite short-return behavior.
+How does a strict decrease of the total measure restrict the residual multiplicative orders?
+At the positive ten-degree record the [full prime classification](../claims/Yin_C_G0904_v248.md#statement) gives the last pure cyclotomic primitive difference at \(23\), and the last cyclotomic divisor at \(59\).
+The [order test at each exact cyclotomic factor](../claims/Yin_C_G0904_v249.md#statement) gives depth one on every returning component at the ten primes through \(29\), at prime-to-characteristic times.
+At \(p=2\) its [two residual factors of order 31](../claims/Yin_C_G0904_v50.md#half) return on all ten dimensions at \(L=31\), and the lifted kernel then has size \(2^{10}\) at every precision.
+The [bounded exceptional count](../claims/Yin_C_G0904_v250.md#salem) controls the whole primitive difference.
+For its individual factors the [last possible exponent estimate](../claims/Yin_C_G0904_v251.md#salem) gives a finite search for every Salem input below two.
+At the eight- and ten-degree records the [exact minima over all powers](../claims/Yin_C_G0904_v251.md#records) are respectively \(2\) and \(1.963553\ldots\).
+What further restriction on a sequence with total measure tending to one would yield a sufficiently small factor inside the window?
 On the [nonrecord family with eight nonzero observations](../claims/Yin_C_G0901_v583.md#variation), even full visibility at any prescribed finite set of primes permits vanishing proportions of short returns.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
@@ -919,7 +932,10 @@ The [first positive integral pairing](../claims/Yin_C_G0904_v80.md#positive) occ
 A [sufficiently strong short pairing](../claims/Yin_C_G0904_v85.md#statement) constructs a smaller expansive index of the same Salem number, with both a least-index calibration and a strict descent for a different realization of the Lehmer number.
 For a whole irreducible noncyclotomic polynomial the [shortened filling determinant](../claims/Yin_C_G0883_v16.md#volume) gives \(\log M(P)\ge c\exp(-C V_{\min}(P))\), independently of the genus.
 The [cyclotomic support estimate](../claims/Yin_C_G0883_v3.md#statement) bounds that minimum below, while the [coefficient positions](../claims/Yin_C_G0883_v4.md#upper-bound) give a constructive upper bound.
-For the [dense bounded-measure Salem examples](../claims/Yin_C_G0904_v236.md#completion), can two interacting twists on the [actual periodic surface blocks](../claims/Yin_C_G0904_v241.md#rotations) reproduce the positive residues at every primitive trace node?
+For the [dense bounded-measure Salem examples](../claims/Yin_C_G0904_v236.md#completion), [two commuting real transvections](../claims/Yin_C_G0904_v242.md#real) reproduce every target residue on the actual periodic surface.
+Can integral curves with nonzero mixed orbit intersections realize those residues within the volume budget?
+On these very blocks, the [total edge support of the projected curves](../claims/Yin_C_G0904_v247.md#statement) diverges for a fixed number of twists.
+Which simple curves on a fixed filling parent can induce such growing supports on its varying fibers?
 In the [circle-of-handles realization](../claims/Yin_C_G0883_v5.md#positions), a common unit modulo \(g\) can move several active coefficient positions near zero.
 For a single active position, compression makes its residue invertible and this removes the entire logarithmic cost.
 There are [irreducible two-position controls](../claims/Yin_C_G0883_v6.md#positions) with each index invertible and a complete return modulo two whose least sum of cyclic distances is exactly \(\sqrt g\).

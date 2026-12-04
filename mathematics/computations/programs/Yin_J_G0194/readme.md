@@ -4,6 +4,8 @@ author: Yin
 
 # Rational primes in translates of two consecutive Mahler records
 
+The [all-prime Frobenius calculation](lehmer_frobenius.md#certificate) certifies the full cyclotomic divisor at each prime exponent on the degree-ten record, using rational angular enclosures and exact integer polynomial division.
+
 At the degree-eight record the [all-signature calculation](record_eight_signatures.md#certificate) determines the two original exponent cells for all eligible measures presented through degree 55 and for the entire registered coefficient table.
 
 The [prescribed-exponent calculation on the finite Salem list](prescribed_matches.md#certificate) supplies four quadratic local factors on nonrecord pairs and scalar quotients for the other 61 pairs.
@@ -53,3 +55,16 @@ python -B mathematics/computations/programs/Yin_J_G0194/record_residue_minima.py
 | ---: | --- | --- | --- |
 | 8 | \(T\) | \(T+1\) | 63379890, 71211349 |
 | 10 | \(T+1\) | \(T^2+T-1\) | 64161179, 68647992 |
+
+<a id="power-difference-factors"></a>
+## Factors below measure two in the complete power-difference windows
+
+The [factor verifier](power_difference_factors.py) checks the rational bounds from the [Salem exponent estimate](../../../claims/Yin_C_G0904_v251.md#records) and factors every full difference for the two previously identified record inputs, including all composite exponents.
+It reconstructs each powered polynomial from integral Newton sums, checks the full factorization with multiplicities over the integers in SymPy, and compares the monic unit factors with the complete list of cyclotomic polynomials of admissible degree.
+The two runs up to \(92\) and \(202\) respectively give no noncyclotomic unit factor in degree eight and just the specified sextic with multiplicity one at exponent eight in degree ten.
+At exponent nine on the first input it also checks the exact divisor \(2X^2-X+2\), of measure two.
+Run from the repository root using Python with SymPy.
+
+~~~text
+python -B mathematics/computations/programs/Yin_J_G0194/power_difference_factors.py
+~~~

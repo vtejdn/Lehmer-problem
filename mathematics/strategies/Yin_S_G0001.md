@@ -109,6 +109,9 @@ For these exponents the [earlier repulsion of rational slopes](../claims/Yin_C_G
 The [prime-divisor count](../claims/Yin_C_G0901_v588.md#divisors) also excludes exponentially growing cofactors at almost every large prime, for all three adjacent periods and arbitrary primitive short exponent in the large-slope range.
 At height seventeen the [fifth-root calculation](../claims/Yin_C_G0901_v589.md#characters) excludes each displacement \(47^{4j+1}241^b\) at every dilation and fixes the two possible outcomes at 271 for a surviving endpoint.
 The [quadratic norm of the coefficient sum](../claims/Yin_C_G0901_v590.md#heights) excludes an entire common displacement tower at unbounded prime heights, with the height and tower index independent.
+On rows passing each separate endpoint test, [the joint character on the same unitary divisor](../claims/Yin_C_G0901_v591.md#characters) gives an exact exclusion.
+It removes order \(X/\sqrt{\log X}\) displacements per dyadic interval at each eligible fixed height and includes an explicit two-parameter family at unbounded heights.
+Apply the next integral norm to divisors surviving both characters on the same row.
 Test the signed character restriction on displacements having a complete prime-power factor in the other residue class.
 For a surviving actual unit factor of the four-term section, the [extremal integral lattices](../claims/Yin_C_G0901_v587.md#extrema) leave its linear-time twisted return fraction \(O_C(1/\log(q+1))\) at every prime.
 The remaining route through this family must rule out the factor on strict records or extract a different arithmetic observation.
@@ -315,6 +318,10 @@ Its [specified boundary cycles](../claims/Yin_C_G0904_v236.md#completion) reduce
 Seek a bounded-volume realization for these cycles and test independent cyclic samples on shrinking Salem inputs.
 For this family the [uncoupled periodic blocks](../claims/Yin_C_G0904_v241.md#fillings) and their prescribed cycles occur on a finite list of filling parents with uniformly bounded relative simplicial volume.
 The [rotation signs](../claims/Yin_C_G0904_v241.md#twist) rule out reaching the coupled Salem polynomial by one twist in this model.
+[Two real transvections of opposite signs](../claims/Yin_C_G0904_v242.md#real) realize the whole target on the geometric blocks.
+A realization by two integral transvections would need mixed intersections along the orbit and, for directions on a common cyclic vector, [span proportional to the largest period](../claims/Yin_C_G0904_v242.md#span).
+For [any fixed number of twists](../claims/Yin_C_G0904_v247.md#statement) the actual curves must use a growing number of edges on the largest periodic block.
+Seek a bounded-volume filling parent whose growing fibers carry curves meeting this support bound and the residue equations.
 Examine how the residues of two interacting twists depend on the relative phases of their attaching curves.
 [Angular counts after boundary cancellation](../claims/Yin_C_G0904_v222.md#angles) force the least closed volume to grow at least logarithmically in the inverse logarithmic measure on a shrinking Salem sequence.
 Even with arbitrary cyclotomic factors on either side, [the finite interval of integral Euler exponents](../claims/Yin_C_G0904_v223.md#crossing) forces support of order at least \(1/\sqrt{\log\lambda}\) on the Salem branch.
@@ -846,6 +853,8 @@ On the lower side a strict Salem record forces another conjugate outside the com
 The [collective determinant](../claims/Yin_C_G0904_v232.md#collective) limits how many low-cost factors can have exponentially accurate marked roots when the approximation exponent exceeds \(d\mu\).
 An [irreducible family in the prescribed ideal](../claims/Yin_C_G0904_v232.md#pencil) can place a large second root on the very same orbit; isolate one low-cost factor by controlling its other conjugates.
 The [single-place estimate](../claims/Yin_C_G0904_v235.md#descent) gives an explicit threshold on that cost for a totally real trace factor to yield a smaller Salem number.
+A [primitive subideal of any specified weak numerator ideal](../claims/Yin_C_G0904_v243.md#cuts) can retain bounded relative variation while ruling out low-cost interlacing at prescribed frequencies.
+Use the exact minimizing ideal when selecting an individual factor, and bound the measure of all its lifted roots.
 For nonreal factors, test the relative degree of the squared modulus at each extra expanding root against the required scale.
 Use the [drop from the preceding record](../claims/Yin_C_G0904_v226.md#records) on the same input when comparing the remaining exterior conjugates.
 In particular a monic near-minimizer attaining equality in the sign-degree bound on a strict record has all roots in the compact interval, so its window energy satisfies the exponential law with zero interior-root correction.
@@ -865,6 +874,17 @@ For a prescribed target norm their window is a fixed multiple of the total reduc
 Test how early the first coprime coefficient occurs on the original orbit, and whether the reductions force a short common multiplicative order at one of the primes.
 The [ordered angular displacement formula](../claims/Yin_C_G0904_v240.md#polygon) converts this growth for the original record into a diverging root-mean-square displacement in units of the mean angular spacing.
 The [invariant-coupling criterion](../claims/Yin_C_G0904_v240.md#orbits) gives a strict degree descent from a cheap ordinary matching sharing positive mass with a Galois-invariant matching to lower-degree units.
+For squarefree reduction the [Frobenius difference at a simple residual root](../claims/Yin_C_G0904_v244.md#local) gives the exact extra depth of its prime-to-\(p\) returns.
+[Pairs of genuine Salem minima](../claims/Yin_C_G0904_v245.md#returns) can agree to any prescribed finite precision in these differences at every power, have arbitrarily close angular moments, and return in opposite proportions at linear times.
+Their measures exceed two.
+To use a bounded prime, seek a constraint from strict minimality or shrinking total measure on the multiplicative orders of the residual roots themselves.
+An [exact cyclotomic factor of the difference](../claims/Yin_C_G0904_v249.md#norms) at a conductor prime to \(p\) excludes that conductor from the possible orders in \(\bar P\).
+The [primitive power difference for a fixed strict record](../claims/Yin_C_G0904_v246.md#statement) eventually exceeds any prescribed measure cap.
+The [uniform count in each degree](../claims/Yin_C_G0904_v250.md#statement) bounds how many indices can have small total primitive measure, even when the content varies.
+At the [degree-ten record](../claims/Yin_C_G0904_v248.md#statement) the primitive difference is purely cyclotomic exactly through the prime \(23\).
+For a hypothetical shrinking Salem record, the [last possible exponent for a small factor](../claims/Yin_C_G0904_v251.md#statement) satisfies \(n\log M(P)=O(d\log(2d))\).
+The [all-exponent minima at degrees eight and ten](../claims/Yin_C_G0904_v251.md#records) exceed both record measures.
+Within that finite window, seek a reason specific to a shrinking total measure for one difference to contain a factor whose full measure lies in \((1,M(P)]\).
 The [degree-length scalar observation](../claims/Yin_C_G0904_v219.md#recover) recovers the original modular return problem on the cyclic lattice.
 The [family tending to the plastic number](../claims/Yin_C_G0901_v583.md#statement) permits bounded energy for other prescribed numerators even when almost all modular dimensions are visible.
 Pointwise contraction by a [trace-field multiplier](../claims/Yin_C_G0904_v214.md#contraction) costs exponentially at the exterior place, so any inexpensive construction must use the actual weights at the compact places.

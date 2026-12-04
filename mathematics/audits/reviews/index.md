@@ -1,5 +1,18 @@
 # Reviews Index
 
+- [R562 v1975](Yin_R_G0562_v1975.md#finding) checks the last exponent for an individual small factor and the complete all-exponent minima at degrees eight and ten.
+- [R562 v1974](Yin_R_G0562_v1974.md#finding) checks the uniform counts for powered differences of bounded primitive measure and the Salem coefficient bound.
+- [R562 v1973](Yin_R_G0562_v1973.md#finding) checks the two effective cutoffs, rational angular certificates and exhaustive prime computations at the degree-ten Lehmer record.
+- [R562 v1972](Yin_R_G0562_v1972.md#finding) checks the cyclotomic order exclusions, complete grid and component depth formulas, and the ten-degree example.
+- [R562 v1971](Yin_R_G0562_v1971.md#finding) checks the twisted surface intersection pairing, pole determinant and edge support bound on the specified periodic blocks.
+- [R562 v1970](Yin_R_G0562_v1970.md#finding) checks primitive power-difference divergence at rank at least two, the rank-one exceptions and the first prime with primitive measure above one for the degree-ten record.
+- [R562 v1969](Yin_R_G0562_v1969.md#finding) checks the paired Salem families, their full angular data, and the opposite short-return proportions at prescribed primes.
+- [R562 v1968](Yin_R_G0562_v1968.md#finding) checks primitive numerator subideals, simultaneous folded count inequalities and the lower bound on lift measure on the ten-degree example.
+- [R562 v1967](Yin_R_G0562_v1967.md#finding) checks the independent coefficient digits, the local return depth at simple residual factors and the angular cost of extra divisibility.
+- [R562 v1966](Yin_R_G0562_v1966.md#finding) checks the repaired rational-block exclusion for orbit-orthogonal directions with arbitrary real exponents.
+- [R562 v1965](Yin_R_G0562_v1965.md#finding) checks the exact joint endpoint character, the count at fixed height and independent displacement indices at unbounded heights.
+- [R562 v1964](Yin_R_G0562_v1964.md#finding) checks the real transvections, determinant, rotation signs and width obstruction. Its [separate repair](Yin_R_G0562_v1964.md#rational-repair) records the reviewer's correction of the rational-direction argument.
+
 - [R562 v1963](Yin_R_G0562_v1963.md#finding) checks the periodic surfaces, simplicial volume, finite filling parents and the sign obstruction to one twist on those blocks.
 - [R562 v1962](Yin_R_G0562_v1962.md#finding) checks the quadratic character, the count of distinct prime heights and the common displacement tower at all dilations.
 - [R562 v1961](Yin_R_G0562_v1961.md#finding) checks invariant transport, the regular polygon energy and the example with zero ordinary transport cost.
