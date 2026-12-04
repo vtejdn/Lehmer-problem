@@ -407,3 +407,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Zai12](Zai12/readme.md) | [Strong Pisot inputs with a positive real conjugate](Zai12/Yin_U001.md#zai12-u001) |
 | [BE96](BE96/readme.md) | [The supremum-norm estimate for Müntz polynomials](BE96/Yin_U001.md#be96-u001) |
 | [Vin72](Vin72/readme.md) | [Reflection chambers and their stabilizers](Vin72/Yin_U001.md#vin72-u001) |
+| [Tan17](Tan17/readme.md) | [Local rotations and the trace on holomorphic differentials](Tan17/Yin_U001.md#tan17-u001) |
+| [BBFIP14](BBFIP14/readme.md) | [Relative simplicial volume under gluing along amenable boundary](BBFIP14/Yin_U001.md#bbfip14-u001) |
+| [McM00](McM00/readme.md) | [Expansion factor from specialization on a fibered face](McM00/Yin_U001.md#mcm00-u001) |
+| [McM02b](McM02b/readme.md) | [Alexander–Thurston norm comparison and equality for fibered classes](McM02b/Yin_U001.md#mcm02b-u001) |

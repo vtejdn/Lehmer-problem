@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R562 v1963](Yin_R_G0562_v1963.md#finding) checks the periodic surfaces, simplicial volume, finite filling parents and the sign obstruction to one twist on those blocks.
+- [R562 v1962](Yin_R_G0562_v1962.md#finding) checks the quadratic character, the count of distinct prime heights and the common displacement tower at all dilations.
+- [R562 v1961](Yin_R_G0562_v1961.md#finding) checks invariant transport, the regular polygon energy and the example with zero ordinary transport cost.
+- [R562 v1960](Yin_R_G0562_v1960.md#finding) checks the Frobenius differences, divisibility at the first coprime coefficient, the disjoint frequencies and the rate of support growth.
+- [R562 v1959](Yin_R_G0562_v1959.md#finding) checks the rotation average, descent by substitution and the full Frobenius power criterion at a prime dividing the degree.
+- [R562 v1958](Yin_R_G0562_v1958.md#finding) checks the dense Salem minima, their cyclic resultants, the sparse boundary completion and both volume bounds.
+- [R562 v1957](Yin_R_G0562_v1957.md#finding) checks the height-seventeen endpoint characters, primitive fifth roots in characteristic 271 and the infinite displacement families.
+- [R562 v1956](Yin_R_G0562_v1956.md#finding) checks the individual radial cost, phase-order estimate and conditional lower-degree Salem descent.
+- [R562 v1955](Yin_R_G0562_v1955.md#finding) checks the frequency-weighted angular observation on a complete initial progression and the comparison of two orbits.
+
 - [R562 v1954](Yin_R_G0562_v1954.md#finding) checks the three period slots, the exceptional-prime exponents and the earlier coverage of the simultaneous factor count.
 - [R562 v1953](Yin_R_G0562_v1953.md#finding) checks both extremal integral lattices, good and ramified primes, all twists and the relative Smith groups.
 - [R562 v1952](Yin_R_G0562_v1952.md#finding) checks the Poisson truncation identity, the folded radius costs, the first-coefficient quantifiers and the joint companion bound.

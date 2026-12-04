@@ -896,6 +896,7 @@ Can the principal ideal of a weak minimizer supply a growing-degree factor whose
 The [pencil and its factor separation](../claims/Yin_C_G0904_v226.md#separation) yield large-degree factors with distinct zeros near the exterior trace.
 The [monic lower-side family](../claims/Yin_C_G0904_v229.md#records) reduces the test to the contribution from the other conjugates of the same irreducible factor, especially at record degrees with a large drop.
 The [family determinant](../claims/Yin_C_G0904_v232.md#collective) allows an isolated cheap factor while forcing a large mean cost in the stated regime.
+The [bound at an individual extra expanding root](../claims/Yin_C_G0904_v235.md#place) sets a minimum degree for its squared modulus if the whole extra cost is of the size of the available gain.
 What distinguishes such a factor inside a prescribed weak ideal when a different choice of congruence in that same ideal can force a large conjugate?
 For a weak exact minimizer, [many independent elements](../claims/Yin_C_G0904_v216.md#short) of its principal ideal retain small variation and weak observations on shorter windows.
 With several nonreal expanding conjugates, the [convolution estimate](../claims/Yin_C_G0904_v218.md#tail) bounds the energy even if phases cancel at an individual time.
@@ -905,11 +906,11 @@ The [phase test on an arithmetic progression](../claims/Yin_C_G0904_v224.md#rows
 Can the strict degree record force such indices when the normalized squared radial sum is large and the phases have unbounded order?
 The [radial energy at a specified cutoff](../claims/Yin_C_G0904_v227.md#angles) and [intermediate spacings after taking powers](../claims/Yin_C_G0904_v228.md#powers) give a separate test on dispersed arguments.
 Which Galois orbits of quotients of expanding conjugates can supply the necessary spacings at those cutoffs?
-On a weak original half-degree window the crossing [precedes the first occupied coefficient](../claims/Yin_C_G0904_v230.md#statement).
 Allowing a single denominator prime gives [irreducible orbits with the required cancellation](../claims/Yin_C_G0904_v230.md#model) even with an exact moment gap and no short return at any prime up to the degree.
-Can the product formula for integral units exclude the concentrated radial mass at the intermediate spacings in that window?
-The [positive masses on the expanding radii](../claims/Yin_C_G0904_v234.md#weights) bound the original observations on each progression ending at the first occupied index.
-Does record minimality give a bounded product of \(\mu\) and the logarithm of the radial envelope there, even when arguments cluster?
+For integral reciprocal inputs the [endpoint test](../claims/Yin_C_G0904_v237.md#multipliers) controls the original half-degree norm even when the expanding arguments cluster and the radial envelope is arbitrarily large.
+Can the [energy outside multiples of each degree divisor](../claims/Yin_C_G0904_v238.md#rotation) be tied to the order of a positive proportion of roots of the original reduction at one bounded prime?
+In the [simultaneous Frobenius differences](../claims/Yin_C_G0904_v239.md#frobenius), can strict minimality force the first nonzero coprime coefficient early enough to fit many disjoint contributions into the same prescribed original window?
+The [zero-cost ordinary matching example](../claims/Yin_C_G0904_v240.md#example) shows why a candidate close in angle also needs a lower bound on the mass it shares with a Galois-invariant plan.
 On the [nonrecord family with eight nonzero observations](../claims/Yin_C_G0901_v583.md#variation), even full visibility at any prescribed finite set of primes permits vanishing proportions of short returns.
 [Bertin's account](../audits/literature/Ber86/Yin_U001.md#fixed-classes) already gives the qualitative separation from one at index two, while the reflection produces a cyclotomic multiple of the original minimal polynomial with an absolute bound on its number of nonzero coefficients.
 At index three, [filtering the nonperiodic rotations](../claims/Yin_C_G0904_v77.md#filter) forces a primitive circle factor of leading coefficient two and growing degree in any certificate along a shrinking sequence.
@@ -918,6 +919,7 @@ The [first positive integral pairing](../claims/Yin_C_G0904_v80.md#positive) occ
 A [sufficiently strong short pairing](../claims/Yin_C_G0904_v85.md#statement) constructs a smaller expansive index of the same Salem number, with both a least-index calibration and a strict descent for a different realization of the Lehmer number.
 For a whole irreducible noncyclotomic polynomial the [shortened filling determinant](../claims/Yin_C_G0883_v16.md#volume) gives \(\log M(P)\ge c\exp(-C V_{\min}(P))\), independently of the genus.
 The [cyclotomic support estimate](../claims/Yin_C_G0883_v3.md#statement) bounds that minimum below, while the [coefficient positions](../claims/Yin_C_G0883_v4.md#upper-bound) give a constructive upper bound.
+For the [dense bounded-measure Salem examples](../claims/Yin_C_G0904_v236.md#completion), can two interacting twists on the [actual periodic surface blocks](../claims/Yin_C_G0904_v241.md#rotations) reproduce the positive residues at every primitive trace node?
 In the [circle-of-handles realization](../claims/Yin_C_G0883_v5.md#positions), a common unit modulo \(g\) can move several active coefficient positions near zero.
 For a single active position, compression makes its residue invertible and this removes the entire logarithmic cost.
 There are [irreducible two-position controls](../claims/Yin_C_G0883_v6.md#positions) with each index invertible and a complete return modulo two whose least sum of cyclic distances is exactly \(\sqrt g\).

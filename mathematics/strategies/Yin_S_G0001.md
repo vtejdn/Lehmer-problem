@@ -107,6 +107,9 @@ At three prime divisors in the same coefficient slot the [agreement of omitted d
 The [cofactor average](../claims/Yin_C_G0901_v586.md#density) gives a finite-prime proof of positive lower density at all eligible prime heights and all dilations, with lower bound \(\log(7/6)\) for a fixed triple in one coefficient slot.
 For these exponents the [earlier repulsion of rational slopes](../claims/Yin_C_G0901_v389.md#statement) already gives density one and a polylogarithmic exceptional count.
 The [prime-divisor count](../claims/Yin_C_G0901_v588.md#divisors) also excludes exponentially growing cofactors at almost every large prime, for all three adjacent periods and arbitrary primitive short exponent in the large-slope range.
+At height seventeen the [fifth-root calculation](../claims/Yin_C_G0901_v589.md#characters) excludes each displacement \(47^{4j+1}241^b\) at every dilation and fixes the two possible outcomes at 271 for a surviving endpoint.
+The [quadratic norm of the coefficient sum](../claims/Yin_C_G0901_v590.md#heights) excludes an entire common displacement tower at unbounded prime heights, with the height and tower index independent.
+Test the signed character restriction on displacements having a complete prime-power factor in the other residue class.
 For a surviving actual unit factor of the four-term section, the [extremal integral lattices](../claims/Yin_C_G0901_v587.md#extrema) leave its linear-time twisted return fraction \(O_C(1/\log(q+1))\) at every prime.
 The remaining route through this family must rule out the factor on strict records or extract a different arithmetic observation.
 Test composite periods whose large prime divisors provide distinct approximate fractions for the same degree.
@@ -307,6 +310,12 @@ At fixed cover index, divergence of the period product times the cyclic resultan
 Use this test before seeking a common unfilled two-cusped realization.
 At bounded first relative order, cyclic resultants that [eventually escape every polynomial relation](../claims/Yin_C_G0904_v233.md#dimension) force additional cusps in every bounded-volume limit and a lower bound linear in the number of independent observations.
 The [sparse examples](../claims/Yin_C_G0904_v233.md#sparse) attain this order with two fixed boundary circles; for the [fully dense capped examples](../claims/Yin_C_G0904_v233.md#dense) the matching upper bound remains open.
+The [dense Salem construction](../claims/Yin_C_G0904_v236.md#samples) realizes arbitrarily many independently growing cyclic samples at bounded measure for each fixed number of samples.
+Its [specified boundary cycles](../claims/Yin_C_G0904_v236.md#completion) reduce the support to a bound independent of degree on the same orbit.
+Seek a bounded-volume realization for these cycles and test independent cyclic samples on shrinking Salem inputs.
+For this family the [uncoupled periodic blocks](../claims/Yin_C_G0904_v241.md#fillings) and their prescribed cycles occur on a finite list of filling parents with uniformly bounded relative simplicial volume.
+The [rotation signs](../claims/Yin_C_G0904_v241.md#twist) rule out reaching the coupled Salem polynomial by one twist in this model.
+Examine how the residues of two interacting twists depend on the relative phases of their attaching curves.
 [Angular counts after boundary cancellation](../claims/Yin_C_G0904_v222.md#angles) force the least closed volume to grow at least logarithmically in the inverse logarithmic measure on a shrinking Salem sequence.
 Even with arbitrary cyclotomic factors on either side, [the finite interval of integral Euler exponents](../claims/Yin_C_G0904_v223.md#crossing) forces support of order at least \(1/\sqrt{\log\lambda}\) on the Salem branch.
 Compare the least admissible support to this lower bound when seeking a volume upper bound in terms of support.
@@ -836,6 +845,8 @@ For a primitive weak numerator, the [two coprime families](../claims/Yin_C_G0904
 On the lower side a strict Salem record forces another conjugate outside the compact interval; bound its [remaining logarithmic measure](../claims/Yin_C_G0904_v229.md#records) in the same irreducible factor.
 The [collective determinant](../claims/Yin_C_G0904_v232.md#collective) limits how many low-cost factors can have exponentially accurate marked roots when the approximation exponent exceeds \(d\mu\).
 An [irreducible family in the prescribed ideal](../claims/Yin_C_G0904_v232.md#pencil) can place a large second root on the very same orbit; isolate one low-cost factor by controlling its other conjugates.
+The [single-place estimate](../claims/Yin_C_G0904_v235.md#descent) gives an explicit threshold on that cost for a totally real trace factor to yield a smaller Salem number.
+For nonreal factors, test the relative degree of the squared modulus at each extra expanding root against the required scale.
 Use the [drop from the preceding record](../claims/Yin_C_G0904_v226.md#records) on the same input when comparing the remaining exterior conjugates.
 In particular a monic near-minimizer attaining equality in the sign-degree bound on a strict record has all roots in the compact interval, so its window energy satisfies the exponential law with zero interior-root correction.
 A [weak exact minimizer](../claims/Yin_C_G0904_v216.md#statement) also forces a positive proportion of independent short numerators with small exterior residues.
@@ -844,12 +855,16 @@ The [half-degree boundary-period count](../claims/Yin_C_G0904_v222.md#periods) f
 On the [original frequencies near a radial crossing](../claims/Yin_C_G0904_v224.md#aligned), a positive fraction of aligned times still forces a support lower bound after arbitrary cyclotomic cancellation.
 When expanding phases are [separated at the scale of the log house](../claims/Yin_C_G0904_v227.md#statement), the radial envelope bounds the energy even on a specified degree-linear window.
 Weakness at the radial crossing requires [mass on indices with intermediate angular spacings](../claims/Yin_C_G0904_v228.md#groups), allowing arbitrary multiplicities at nearly identical arguments.
-For the original polynomial a [weak half-degree angular observation](../claims/Yin_C_G0904_v230.md#statement) already forces the radial crossing before the first occupied coefficient.
-Seek an integral restriction on the mass of the resulting intermediate-angle pairs.
 The [one-denominator construction](../claims/Yin_C_G0904_v230.md#realization) preserves a long exact prefix, a full conjugacy orbit and absence of short returns at every prime up to the degree.
-For the integral original polynomial, the [Poisson estimate](../claims/Yin_C_G0904_v234.md#weights) forces its envelope at the first occupied exponent to exceed \(\exp(K/\mu)\) eventually for every fixed \(K\) on a shrinking sequence with weak angular observations.
-The [joint companion estimate](../claims/Yin_C_G0904_v234.md#companion) controls all angles when the original first gap, the coefficient sum and the logarithmic measure meet its explicit bound.
-Test whether strict extremality controls this envelope, or the total squared radial sizes of a cover of the actual folded arguments.
+For an integral reciprocal input, [frequency weighting at the expanding roots](../claims/Yin_C_G0904_v237.md#test) proves that the original half-degree angular norm has lower limit at least one on every shrinking sequence.
+It also separates two different reciprocal integral inputs of the same degree on that window.
+On a strict record the [rotation test](../claims/Yin_C_G0904_v238.md#descent) gives a uniform contribution from frequencies outside multiples of every divisor of the degree.
+Use these integrality and minimality restrictions to seek a lower-degree competitor or a degree-proportional return at a bounded prime.
+The [simultaneous Frobenius differences](../claims/Yin_C_G0904_v239.md#angles) give disjoint contributions on the original frequencies, even after arbitrary signed cyclotomic adjustments.
+For a prescribed target norm their window is a fixed multiple of the total reduced degree; the [growing norm estimate](../claims/Yin_C_G0904_v239.md#scale) uses a window of length \(D/\mu\).
+Test how early the first coprime coefficient occurs on the original orbit, and whether the reductions force a short common multiplicative order at one of the primes.
+The [ordered angular displacement formula](../claims/Yin_C_G0904_v240.md#polygon) converts this growth for the original record into a diverging root-mean-square displacement in units of the mean angular spacing.
+The [invariant-coupling criterion](../claims/Yin_C_G0904_v240.md#orbits) gives a strict degree descent from a cheap ordinary matching sharing positive mass with a Galois-invariant matching to lower-degree units.
 The [degree-length scalar observation](../claims/Yin_C_G0904_v219.md#recover) recovers the original modular return problem on the cyclic lattice.
 The [family tending to the plastic number](../claims/Yin_C_G0901_v583.md#statement) permits bounded energy for other prescribed numerators even when almost all modular dimensions are visible.
 Pointwise contraction by a [trace-field multiplier](../claims/Yin_C_G0904_v214.md#contraction) costs exponentially at the exterior place, so any inexpensive construction must use the actual weights at the compact places.
