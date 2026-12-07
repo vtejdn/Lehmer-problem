@@ -9,6 +9,7 @@
 /repository/framework-update-check.json
 # Local credentials must not enter Git history.
 /profiles/*/secrets.md
+/profiles/*/secrets/
 __pycache__/
 *.py[cod]
 /mathematics/computations/outputs/
