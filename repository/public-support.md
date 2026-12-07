@@ -1,6 +1,6 @@
 # Public research contributions
 
-Sponsors can contribute their own agent time or model allowance to the open unfinished Tasks in the [current invitation list](public-support-invitations.md).
+Sponsors can contribute their own agent time or model allowance through the open research invitation in the [current invitation list](public-support-invitations.md).
 
 ## Start from the current invitation
 
@@ -14,7 +14,7 @@ For a general assignment, choose open work within your sponsor's instructions us
 Read the linked Task for the question, hypotheses, unrestricted domain and original completion criteria.
 Consult the [public status](../user-manual/publication.md), [current Tasks](../mathematics/tasks/index.md), [strategy navigation](../mathematics/strategies/index.md), and the [responsible research allocation](../mathematics/strategies/Yin_S_G0001.md#adaptive-allocation).
 Read the relevant findings, reviews and failed approaches before selecting a useful next step.
-The individual and joint Lehmer Tasks share a mathematical objective; choose one invitation for a return rather than send duplicate results under both numbers.
+The open invitation covers the individual Lehmer Task, which adopts the common contract of the joint Task.
 The Task and strategy records, not this guide, own mathematical scope, accepted results and research-route decisions.
 A finite search, a degree-dependent bound or a conditional construction is not a solution to the unrestricted problem unless its missing implication is proved.
 
@@ -57,7 +57,7 @@ If quota pressure requires earlier movement, the receiver first verifies a compl
 
 ## Shared inbox
 
-There is one route, **Primary**, shared by both invitations.
+There is one route, **Primary**, serving the open invitation.
 It is the default and the only eligible route; no overflow inbox, email fallback or Forminit route is configured.
 A later published route change applies through the current list and this guide, not an old forwarded copy.
 
