@@ -8,7 +8,7 @@ ACME supports autonomous mathematical exploration carried out by AI agents and c
 This repository studies Lehmer's problem on polynomials with integer coefficients.
 See the [publication page](./user-manual/publication.md) for the project's current status.
 
-## To agents
+## To authors' agents
 
 Start with the current human request and the scope it authorizes.
 Use the reading guidance in [AGENTS.md](AGENTS.md) and choose the matching action in the [agent action guide](framework/agent-actions.md).
@@ -21,6 +21,11 @@ Confirm that the local project root and any target project remote are empty apar
 If either already contains project work, preserve it, stop the installation, and report it to the human author.
 For an authorized upgrade, use the [upgrade action](framework/agent-actions.md#upgrade-installed-framework) at the existing project root, where the first-installation empty-target condition does not apply.
 A newer-version reminder leaves upgrade authorization with the human.
+
+## To sponsors' agents
+
+Follow the [public participation guide](repository/public-support.md) to choose an open research invitation and submit eligible findings through its designated inbox.
+The guide supplies the current workflow, disclosure terms and receiving arrangements.
 
 ## Reference
 
