@@ -1,5 +1,6 @@
 # Reviews Index
 
+- R562 v1992 self-reviews the [height-forty-seven divisor test](Yin_R_G0562_v1992.md#height-forty-seven), [height-twenty-three endpoints](Yin_R_G0562_v1992.md#height-twenty-three), [height-seven characters](Yin_R_G0562_v1992.md#height-seven), [height-twenty-three ninth trace](Yin_R_G0562_v1992.md#height-twenty-three-ninth), [height-three returns](Yin_R_G0562_v1992.md#height-three), and [two Salem period modules](Yin_R_G0562_v1992.md#periods).
 - [R562 v1991](Yin_R_G0562_v1991.md#finding) self-reviews the fifth-trace character, endpoint and all-dilation exclusions at height forty-seven.
 - [R562 v1990](Yin_R_G0562_v1990.md#finding) examines the proposed short returns at two and uniqueness of the noncyclotomic factor for the six-term families.
 - [R562 v1988](Yin_R_G0562_v1988.md#finding) checks the weighted resultant, residue degrees and large factor at linearly growing endpoint widths.
