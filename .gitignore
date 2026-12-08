@@ -8,8 +8,8 @@
 /repository/.lock
 /repository/framework-update-check.json
 # Local credentials must not enter Git history.
-/profiles/*/secrets.md
 /profiles/*/secrets/
+/profiles/*/secrets.md
 __pycache__/
 *.py[cod]
 /mathematics/computations/outputs/
