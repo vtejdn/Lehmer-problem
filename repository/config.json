@@ -1,6 +1,7 @@
 {
   "framework_update_check": true,
   "public_support": "repository/public-support.md",
+  "sponsor_next": 2,
   "material_next": {
     "U/ABT99/Yin": 2,
     "U/AD00/Yin": 2,

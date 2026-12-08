@@ -1,5 +1,6 @@
 # Reviews Index
 
+- [R562 v1991](Yin_R_G0562_v1991.md#finding) self-reviews the fifth-trace character, endpoint and all-dilation exclusions at height forty-seven.
 - [R562 v1990](Yin_R_G0562_v1990.md#finding) examines the proposed short returns at two and uniqueness of the noncyclotomic factor for the six-term families.
 - [R562 v1988](Yin_R_G0562_v1988.md#finding) checks the weighted resultant, residue degrees and large factor at linearly growing endpoint widths.
 - [R562 v1987](Yin_R_G0562_v1987.md#finding) checks the integral coincidence ideals and the fixed group at time m.
