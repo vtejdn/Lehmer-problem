@@ -7,6 +7,26 @@ author: Yin
 The [joint trace-orbit verifier at seven](seven_trace_orbits.md#certificate) reproduces whole-section exclusions at displacements 509253 and 1018443.
 The [eight Euler tests](five_power_character.md#checks) check the base orders in the two fifth-power towers.
 
+<a id="coefficient-orbit-scans"></a>
+## Finite coefficient-orbit scans at heights seven and twenty-three
+
+For the [strict cutoff proof](../../../claims/Yin_C_G0901_v610.md#statement), run `python -B receiver-height23-cutoff.py` from this directory.
+This exact standard-library program verifies both rational interval enumerations and the final binary orbit check.
+For the [extended two-character screens](../../../claims/Yin_C_G0901_v615.md#results), run `python -B receiver-extended-degree-scan.py 7` and `python -B receiver-extended-degree-scan.py 23` in the same directory (Python 3.12 was used).
+Both programs depend only on fixed parameters in this group and print the results without producing files.
+The extended program reports pairs \((j,n)\), where \(j\) is the multiplier of the original minimum degree step and \(n\) the displacement.
+Survival is a set of independent local necessary conditions, not the existence of a unit, nor even compatibility of the orbit selections over the rationals.
+The receiving-side programs were written and run independently of the submitted code.
+
+<a id="height-twenty-three-conductors"></a>
+## Finite conductor certificates at height twenty-three
+
+Run `python -B receiver-height23-finite.py` in this directory to verify the [modulo-5040 tables](../../../claims/Yin_C_G0901_v608.md#statement) and the [order-27 image](../../../claims/Yin_C_G0901_v609.md#statement).
+Then run `python -B receiver-height23-eleven.py` to verify the [eleventh and twenty-second trace allocations](../../../claims/Yin_C_G0901_v612.md#statement); this script reuses the first script's integer arithmetic.
+The inputs are the monic quotient polynomials, fixed rows, and residue marks specified in the claims and encoded in the two programs.
+No input file, external package, or submitted program is needed.
+The checks are for the stated finite character images and exact norms; their interpretation for an actual unit requires the proofs in the claims.
+
 The [complete classification through nonunit degree 32](complement_census.md#census) gives the minimum nonunit degree eight among consecutive-coefficient parents with a nontorsion unit.
 The [original-exponent search at Lehmer's measure](sublehmer_complement.md#census) permits arbitrary coprime coefficient magnitudes and excludes every factor strictly between one and Lehmer's measure through nonunit degree 128.
 
