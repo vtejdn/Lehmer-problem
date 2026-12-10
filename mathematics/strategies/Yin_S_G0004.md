@@ -10,10 +10,10 @@ author: Yin
 | --- | --- |
 | [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Supply arithmetic inequalities to the algebraic-entropy and affine-growth routes, or certify a small-positive-Mahler family, under the same unrestricted gap objective. |
 
-S4 and its subroutes are paused under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
+S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision), with the current Frobenius work assigned to [S8](Yin_S_G0008.md#signed-frobenius).
 On the construction side, the [two plastic Salem–Boyd families](../claims/Yin_C_G0901_v166.md#statement) approach the plastic number from opposite sides and retain their first measures under every common dilation at all delays of at least 2560.
 The [current Task discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) replaces former human-imposed strategy priorities and method restrictions.
-The [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) retains the integer-existence question and the structural proof approaches for a future resumption.
+The [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) keeps the integer-construction and structural proof approaches available alongside this investigation.
 At \(q=d^2\) the [first-pair bound](../claims/Yin_C_G0345_v346.md#statement) excludes a shrinking Pisot excess when both outer defect coefficients vanish and the first occupied pair has bounded height.
 For a first pair of sublinear height in \(q\), the [next pair must be occupied and satisfy an explicit congruence](../drafts/Yin_D_G0027.md#isolated-pair).
 Test that congruence together with the integral inverse and full Schur stability.
@@ -1096,8 +1096,8 @@ This is preparation for a future explicitly authorized resumption.
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Seek varying Salem factors at the square constant and enough double-root resultant valuation after subtracting the cost of the other powered factors. |
+| disposition | active |
+| priority | Test whether the arithmetic of an irreducible small-measure orbit forces a deficit below the inverse-degree Frobenius pair-count threshold, or supplies a short cyclic matching with a controlled angular error. |
 
 The current [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) supplies a revisable balance of construction, proof and computational support under the selected research resumption.
 The [prescribed-residue construction](../ledger/Yin_L_G0454_v1.md#prescribed-residue-adaptation) is an uncompleted construction interface, not evidence of a vanishing-measure family.

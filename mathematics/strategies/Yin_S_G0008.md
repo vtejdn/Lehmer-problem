@@ -9,8 +9,25 @@ author: Yin
 | --- | --- |
 | [Exact Task contract](../tasks/Yin_T_G0001_v1.md#contract) | Seek generator-sensitive cyclic-norm or local arithmetic coverage with uniform exponent costs on a sufficiently near-one irreducible core. |
 
-**Current allocation.** This route is paused and available for selection under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
+This route is active under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
 Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation), cyclic-norm coverage and arithmetic realization may be reassessed as proof alternatives or support for integer constructions, without subordinating their priority to a fixed counterexample-first order.
+
+<a id="signed-frobenius"></a>
+## Signed Frobenius pair counts and cyclic matchings
+
+For the 2026-12-10 resumption, use the [full integral Frobenius resultant](../claims/Yin_C_G0217_v2.md#statement) on the original irreducible unit orbit.
+The arithmetic derivative supplies a lower bound of \(d\log p\) for its logarithm, with \(d\) the degree.
+The [two quadratic limits](../claims/Yin_C_G0905_v1.md#large-scale) show why keeping only positive pair contributions loses precisely the cancellation needed at this order.
+The [inverse-degree count estimate](../claims/Yin_C_G0905_v1.md#certificate) reduces the desired upper estimate at \(p=2\) to an integral using observed pair counts only for thresholds between \(1/d\) and \(2\).
+A sequence with total logarithmic measure tending to zero would have to reach a limiting lower threshold of \(\log 2-1/\pi\) in that integral per degree.
+The [test at the degree-ten seed](../computations/programs/Yin_J_G0197/readme.md#certificate) checks that this very cutoff can retain the full bound on real arithmetic inputs of unbounded degree.
+Power lifts preserve the seed's measure, so the open test concerns irreducible inputs of least degree at a new measure record after all power substitutions have been removed.
+
+The [angular norm inequality](../claims/Yin_C_G0907_v1.md#cyclic-power-matchings) gives a separate sufficient condition using a permutation whose period and mean error are both controlled.
+At a good finite prime the [cycle-depth identity](../claims/Yin_C_G0906_v1.md#statement) determines the extra valuation that a cycle can supply.
+Cycles modulo a prime carry no automatic matching of complex arguments.
+The [cyclotomic products](../claims/Yin_C_G0908_v1.md#finite-pool-statement) show that estimates of the signed resultants uniform over a finite set of primes need the restriction to irreducible nontorsion inputs.
+The next test is to use the integral traces of a strict record to bound the weighted shortage of close doubled pairs on \(1/d\le t\le2\), or to derive a matching with the period and angular error in the norm inequality.
 
 <a id="matrix-integer-damping-2026-11-05"></a>
 ## Matrix integer damping and original-input realization
@@ -204,8 +221,8 @@ This is preparation for a future explicitly authorized resumption.
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Reassess cyclic-norm coverage and arithmetic realization as proof alternatives or integer-construction support, preserving uniform exponent costs and the original-input coverage obligation |
+| disposition | active |
+| priority | Bound the weighted deficiency of close doubled pairs for an irreducible strict record, or obtain a cyclic matching with controlled period and angular error on the same original orbit. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>
