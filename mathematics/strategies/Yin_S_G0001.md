@@ -47,6 +47,10 @@ Under gap failure these lower bounds diverge along powers in every open positive
 Taking larger powers of two as conductors sends [all rational prime divisors of \(I\)](../claims/Yin_C_G0147_v56.md#support) above any prescribed threshold while preserving the same normalized lower bound.
 For fixed \(Q\), the [product of the odd common ideal norms removed at all these orders](../claims/Yin_C_G0147_v58.md#budget) divides the odd part of \(\lvert\operatorname{Res}(Q,Q_{[2]})\rvert\).
 The resulting [limiting value of \((\log I)/n\)](../claims/Yin_C_G0147_v58.md#limit) equals \((m(Q^2+Q_{[2]}^2)-\log2)/2\).
+Writing this rate as \(L\), the least [interpolation cost over \(d\) distinct unit-circle nodes](../claims/Yin_C_G0147_v72.md#minimum) is exactly \(2\sqrt2\sinh L\).
+A [finite linear program](../claims/Yin_C_G0147_v72.md#linear) computes the least cost on symmetric subsets of one prescribed dyadic grid, with \(O(d^2\log(2d))\) inequalities when the allowed error is a fixed positive multiple of \(e^L\).
+The [leading coefficient of \(Q_{[2]}-Q\)](../claims/Yin_C_G0147_v72.md#digit) supplies a lower certificate on every such grid.
+The interval argument requires a uniform upper bound for the optimum.
 For a complete noncyclotomic part with a sparse integral parent, a [common cyclotomic multiplier](../claims/Yin_C_G0147_v57.md#multiplier) gives the upper bound at bounded measure, independently of the degree of the parent.
 If Schinzel's rational specialization conjecture holds, [a multiple of bounded coefficient length](../ledger/Yin_L_G0462_v193.md#length) of a monic irreducible unit already supplies such a complete multiple with uniformly bounded length.
 It remains to control this odd norm when the minimum has no complete multiple of bounded term count.
@@ -55,6 +59,8 @@ At an even order \(q\), write \(\omega\) for the odd-order part of \(\zeta_q\) a
 Under gap failure one obtains minima \(Q\) in any fixed positive measure interval for which the total totient weight of all even orders admitting any nonzero coefficient of bounded height is \(O(d\,m(P))=o(d)\), where \(P\) is the unpowered seed.
 Thus a lower bound of \(\delta d\) on that weight for every eligible minimum in one interval, with fixed height bound and \(\delta>0\), would [prove the unrestricted gap](../claims/Yin_C_G0147_v62.md#depth).
 At an exact equality of the two values the first nonzero derivative supplies a defined coefficient.
+One [Salem sequence approaching the golden ratio](../claims/Yin_C_G0147_v70.md#jets) has exact collisions on even orders of total weight asymptotic to \(d/4\), yet every nonzero normalized coefficient on those orders has height at least \(\log d-O(1)\).
+A linear weight of exact value collisions alone cannot supply the required coefficient bound.
 On [a full layer of roots satisfying \(\zeta^L=-1\)](../claims/Yin_C_G0147_v68.md#statement), Salem examples of degree \(d=3aL+2\) realize the weight \((d-2)/(3a)\) at the fixed height threshold \(\log4\) for \(a=2^j\).
 Their seed measures stay bounded, but the measures after taking the \(a\)-th power grow with \(a\).
 The missing lower bound must use the fixed interval for the powered minimum.

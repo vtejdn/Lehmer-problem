@@ -13,7 +13,8 @@ author: Yin
 S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision), with the current Frobenius work assigned to [S8](Yin_S_G0008.md#signed-frobenius).
 In a genuine type IV representation with output of log measure \(\mu\), [weighted Euler energy](../claims/Yin_C_G0917_v14.md#degree) forces each input degree \(k\) and its own radius \(r\) to satisfy \(k(1+\log r/\log(1/\mu))\gg\mu^{-2}\sqrt{\log(1/\mu)}\) as \(\mu\to0\).
 For bounded limiting inputs in a common Salem field, the [linear form in the limiting radii](../claims/Yin_C_G0914_v21.md#degree) forces doubly exponential growth of the common degree in the order of contact whenever the form is nonzero.
-The [dependent Pisot alternatives](../claims/Yin_C_G0914_v21.md#alternatives) specify the remaining common-field case.
+For two inputs \(r<R\) with \(r^b=R^a\), the [distinct-output crossing estimate](../claims/Yin_C_G0147_v69.md#separation) gives \(b\gg\mu^{-1/3}\).
+It rules out the [fixed-exponent case](../claims/Yin_C_G0147_v69.md#fields), so the double-exponential degree estimate applies at every sufficiently late common-field index of the specified bounded limiting sequence.
 A modulus constraint separating the zeros to the left of the trace interval and the poles to its right forces an [absolute height gap](../claims/Yin_C_G0910_v11.md#ordered) on the whole folded orbit.
 For disjoint conjugation-invariant groups of zero and pole disks, the [limiting level density](../claims/Yin_C_G0910_v12.md#disks) also bounds the proportion of that orbit on a common modulus level.
 Under the [interval criterion](../claims/Yin_C_G0911_v1.md#window), a multiple of the original minimal polynomial can bound the complete Frobenius resultant per degree.
