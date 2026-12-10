@@ -26,7 +26,8 @@ That integral also has an [exact upper test using integer coefficient sums](../c
 The [first unequal coefficient estimate](../claims/Yin_C_G0917_v5.md#powers) controls the pencil integral and angular matching at divisible powers for every distribution of exterior roots.
 Seek a uniform upper bound for the [truncated mean of total angular displacement](../claims/Yin_C_G0917_v5.md#window) over a fixed measure window, including after deletion of a vanishing fraction of exponents.
 Such a bound on the full-degree reciprocal units would give the unrestricted gap.
-On a seed with bounded quadratic norm of its centered boundary logarithm, test whether [many primes near the inverse measure](../claims/Yin_C_G0909_v3.md#spectrum) can divide the same frequencies carrying a fixed amount of Fourier energy.
+On degree-preserving reciprocal units the [simultaneous prime tests](../claims/Yin_C_G0909_v4.md#tail) exclude bounded quadratic norm and force a fixed first moment above growing thresholds, even after multiplication or division by cyclotomic products.
+Seek a signed correction whose centered logarithm has a uniformly small absolute first moment above those thresholds, or a family of local angular counts controlling the [required excess of close pairs](../claims/Yin_C_G0917_v6.md#pair-variance).
 The [fixed-cofactor obstruction](../claims/Yin_C_G0915_v2.md#bounded-cofactors) gives a test family for strategies using a central decomposition, and the [grid approximation](../claims/Yin_C_G0913_v1.md#structure) restricts the cyclotomic parents in the construction search.
 On the four-term branch the [integer interpolation and binary orbit test](../claims/Yin_C_G0901_v516.md#statement) and the [irreducible sections at every odd prime height](../claims/Yin_C_G0901_v515.md#statement) give discrete restrictions.
 The [continuous models](../claims/Yin_C_G0901_v514.md#statement) pass all integral logarithmic tests and the three exact log norms together.
