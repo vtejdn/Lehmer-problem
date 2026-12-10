@@ -56,6 +56,7 @@ Sample the [height of the quotient of consecutive power polynomials](../claims/Y
 A [subplastic Salem minimum](../claims/Yin_C_G0918_v1.md#salem-grid) equals one on all but five points of its whole degree grid, so a single grid average can miss even a fixed positive circle mean.
 For that same family the [fifth-order quotient height](../claims/Yin_C_G0918_v2.md#plastic-orders) grows logarithmically with the degree when the powering prime is congruent to \(2\) or \(-2\) modulo \(5\).
 At exponents of sufficiently large \(p\)-adic valuation, the [local calculation including ramified orders](../claims/Yin_C_G0911_v12.md#local) excludes every order with \(\varphi(q)\ge(1+\delta)d\) from a fixed height budget, for each fixed \(\delta>0\).
+With coefficient depth \(t\), [the local branch count and the grid norm budget](../claims/Yin_C_G0911_v13.md#joint-grid) confine a bounded-height noncollision to totient weight \(O(d/t)\) in a fixed measure window and give the same bound for the combined weight of all such orders on any single grid of length \(O(d)\).
 For a test using many orders on the same grid, the [integral evaluation index](../claims/Yin_C_G0919_v2.md#full) gives the extra finite-place loss when the resultant is counted only once.
 The [pairs of independent Salem minima](../claims/Yin_C_G0920_v1.md#statement) have a bounded sample at weight \(2d-2\) and unbounded pencil integral as the measures of the two minima grow.
 The [common-ideal norms](../claims/Yin_C_G0919_v1.md#interval) limit the total that finite places can subtract on each interval of orders \((Y,2Y]\).
@@ -65,10 +66,13 @@ If a sparse rational multiple contains the powered minimum, test the [boundary v
 In the window between \(\log(13/10)\) and the logarithm of the plastic number, test whether some exponent divisible by the largest guaranteed power of two admits a cyclotomic multiplier of controlled relative degree, with the required even-order factors, and a small positive logarithmic mean of the product.
 The [transport estimate](../claims/Yin_C_G0917_v2.md#transport) bounds that mean by the angular cost of filling the circle to a regular grid.
 The [projected traces of consecutive powers](../claims/Yin_C_G0917_v3.md#salem) instead bound the total transport from each angle list to its own \(p\)-th powers.
-On a hypothetical sequence of Salem seeds of measure tending to zero, the [ordinary mean of that transport](../claims/Yin_C_G0917_v4.md#average) diverges on every fixed positive measure interval, even after deleting any vanishing fraction of the exponents.
-Investigate whether this mean can be bounded on actual Salem orbits using constraints shared by the different exponents.
+For all hypothetical reciprocal seeds of vanishing measure, [Fejér averaging at the first unequal coefficient](../claims/Yin_C_G0917_v5.md#window) forces logarithmic growth of the mean even with every summand capped at the window length.
+Test correlations shared by the different exponents and [compactness of the original boundary logarithms](../claims/Yin_C_G0909_v3.md#prime).
+The [rotation test](../claims/Yin_C_G0916_v2.md#completion) also applies after adjoining cyclotomic factors and permits integer dilations of the proposed compact family.
+The [exact variance on prime-power frequency sequences](../claims/Yin_C_G0912_v5.md#drift) gives a separate upper test using normalized powers of cyclotomic multipliers.
 For general reciprocal units, the [first unequal integer trace](../claims/Yin_C_G0910_v3.md#first-trace) carries its full index as an additional factor in the divisibility bound.
 A [family of irreducible units](../claims/Yin_C_G0910_v3.md#long-prefix) keeps two distinct power traces identical through almost half the degree at each fixed depth, so tests of a shorter prefix need the small-seed hypothesis.
+When a prefix is known, the [discriminant upper bound](../claims/Yin_C_G0910_v4.md#upper) quantifies the remaining tail under an explicit condition on the house.
 The [integer model allowing exceptional roots and exponents](../claims/Yin_C_G0916_v1.md#exceptional-exponents) also permits an upper bound outside a fraction of exceptional powers tending to zero.
 On the local side, [residue collisions](../claims/Yin_C_G0906_v2.md#collision-moment) can increase the lower bound for the truncated average to a power of the window length.
 On a primitive Salem progression of positive limiting measure, the [full norm beyond a prescribed prime cutoff](../claims/Yin_C_G0905_v4.md#escaping-finite-primes) can account for asymptotically all its logarithm when the Frobenius prime also grows.
