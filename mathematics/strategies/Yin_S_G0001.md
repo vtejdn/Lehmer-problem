@@ -16,6 +16,9 @@ author: Yin
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 By the [prescribed-interval theorem](../claims/Yin_C_G0911_v1.md#window), a uniform upper bound for one of finitely many normalized Frobenius resultants on a positive measure interval would imply an unrestricted Lehmer gap.
 The [Frobenius route](Yin_S_G0008.md#signed-frobenius) tests coverage by integer multiples and signed correlations, including powers of smaller generators.
+The [positive boundary mean](../claims/Yin_C_G0911_v6.md#boundary) now bounds the normalized Frobenius resultant directly for each reciprocal minimum.
+Seek a small positive boundary mean on a highly divisible power, allowing a cyclotomic multiplier of degree proportional to the minimum degree.
+The [fixed-cofactor obstruction](../claims/Yin_C_G0915_v2.md#bounded-cofactors) gives a test family for strategies using a central decomposition, and the [grid approximation](../claims/Yin_C_G0913_v1.md#structure) restricts the cyclotomic parents in the construction search.
 On the four-term branch the [integer interpolation and binary orbit test](../claims/Yin_C_G0901_v516.md#statement) and the [irreducible sections at every odd prime height](../claims/Yin_C_G0901_v515.md#statement) give discrete restrictions.
 The [continuous models](../claims/Yin_C_G0901_v514.md#statement) pass all integral logarithmic tests and the three exact log norms together.
 The [modulo-four lift](../claims/Yin_C_G0901_v517.md#statement) separates equal-degree selections, with exponentially many examples on either side of the test.

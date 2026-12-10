@@ -12,7 +12,14 @@ author: Yin
 
 S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision), with the current Frobenius work assigned to [S8](Yin_S_G0008.md#signed-frobenius).
 Under the [interval criterion](../claims/Yin_C_G0911_v1.md#window), a multiple of the original minimal polynomial can bound the complete Frobenius resultant per degree.
-The [moving-seed estimate](../claims/Yin_C_G0911_v2.md#moving-seed-cost) controls Salem completions for which the seed degree satisfies the stated bound, and the [gap compression](../claims/Yin_C_G0912_v1.md#compression) permits an arbitrarily large initial span for an integer relation of bounded coefficient length.
+The [auxiliary Mahler estimate](../claims/Yin_C_G0911_v4.md#outer-bound) permits any distribution of the seed roots inside and outside the circle, provided the seed and its reversal have no common root.
+It controls moving Pisot seeds up to the Salem degree scale when the delay tends to infinity or the Pisot root stays bounded.
+The [delay and trace comparison](../claims/Yin_C_G0914_v1.md#delay-and-sign) leaves the matching-sign, delay-one case when the seed grows, and relates the least positive same-degree seed to an integral interlacer.
+The [gap compression](../claims/Yin_C_G0912_v1.md#compression) permits an arbitrarily large initial span for an integer relation of bounded coefficient length.
+An [Eisenstein family](../claims/Yin_C_G0915_v2.md#bounded-cofactors) forces the seed measure to grow for every fixed bound on both the cyclotomic cofactor degree and the overlap between a seed and its reversal.
+On that same family a cofactor of [vanishing relative degree](../claims/Yin_C_G0915_v2.md#variable-cofactor) gives an explicit seed of measure at most \(\log30\).
+For monomial perturbations of divisors of \(X^n-1\), the [grid approximation](../claims/Yin_C_G0913_v1.md#structure) restricts the possible sets of roots of a bounded-measure parent.
+When only one factor is proposed as a shrinking candidate, track the [measure of the other factors](../claims/Yin_C_G0913_v1.md#cofactor-price).
 On the construction side, the [two plastic Salem–Boyd families](../claims/Yin_C_G0901_v166.md#statement) approach the plastic number from opposite sides and retain their first measures under every common dilation at all delays of at least 2560.
 The [current Task discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) replaces former human-imposed strategy priorities and method restrictions.
 The [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) keeps the integer-construction and structural proof approaches available alongside this investigation.
@@ -1099,7 +1106,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use the adjacent-polynomial and Salem constructions to bound the normalized Frobenius resultant on a positive interval of total measures. Track the size and degree of an auxiliary multiple and the coverage of powers of smaller generators. |
+| priority | Seek cyclotomic multipliers of controlled relative degree on powers of units of small measure. For Salem inputs test the least matching-sign, delay-one seed through integral interlacers. Track the measure of each remaining factor in cyclotomic perturbations. |
 
 The current [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) supplies a revisable balance of construction, proof and computational support under the selected research resumption.
 The [prescribed-residue construction](../ledger/Yin_L_G0454_v1.md#prescribed-residue-adaptation) is an uncompleted construction interface, not evidence of a vanishing-measure family.

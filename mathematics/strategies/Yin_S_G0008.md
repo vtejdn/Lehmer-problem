@@ -45,6 +45,13 @@ The [paired power indices](../claims/Yin_C_G0911_v3.md#critical-index) give a se
 On the [sub-plastic Salem family of degree \(60h\)](../claims/Yin_C_G0345_v288.md#statement), the normalized discriminant ratio of the initial polynomial tends to the inverse square of the plastic number.
 Its value at every positive power is at most the initial value by the [power-order identity](../claims/Yin_C_G0231_v1.md#powered-order-index), so both index observables stay bounded there.
 The remaining estimate concerns starting measures tending to zero, for which the number of powers in the interval tends to infinity.
+At exponents divisible by \(2^J\), the [integer resultant bound for the two canonical seeds](../claims/Yin_C_G0911_v4.md#half-seeds) forces both seed measures to grow at least linearly with \(J\).
+The [radial estimate](../claims/Yin_C_G0911_v5.md#dyadic-radial) puts at least \(c_v\sqrt{dJ}\) roots of each seed beyond \(e^{c'_vJ/d}\) for large \(J\).
+For the powered minimal polynomial itself, its [positive boundary logarithmic mean](../claims/Yin_C_G0911_v6.md#powers) grows at least as \((J+1)\log2/(1+\sqrt2)^2-O(1)\).
+In the window between \(\log(13/10)\) and the logarithm of the plastic number, test whether some exponent divisible by the largest guaranteed power of two admits a cyclotomic multiplier of controlled relative degree and bounded positive logarithmic mean of the product.
+On the local side, [residue collisions](../claims/Yin_C_G0906_v2.md#collision-moment) can increase the lower bound for the truncated average to a power of the window length.
+On a primitive Salem progression of positive limiting measure, the [full norm beyond a prescribed prime cutoff](../claims/Yin_C_G0905_v4.md#escaping-finite-primes) can account for asymptotically all its logarithm when the Frobenius prime also grows.
+This leaves the fixed-prime archimedean estimate as a separate question.
 For fixed bounds on the short relations, choose a prime \(p\) satisfying the [relation estimate](../claims/Yin_C_G0912_v1.md#window).
 Choose \(j\) so that \((j+1)\log p\) exceeds its upper bound for the logarithm per degree.
 By the [digit inequality](../claims/Yin_C_G0911_v1.md#digits), every exponent divisible by \(p^j\) in such a window then escapes both relation conditions.
@@ -245,7 +252,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Control a truncated mean of normalized Frobenius resultants or paired order indices on long intervals of powers. Test the remaining units beyond the short-relation and Salem bounds against the complete signed correlations and the short residue-period obstruction. |
+| priority | Bound the positive boundary logarithmic mean of a cyclotomic multiple at a highly divisible exponent in each long window. Test the complete signed correlations or paired order indices when the multiplier cost grows. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>
