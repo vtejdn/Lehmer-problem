@@ -25,6 +25,8 @@ Its [several-prime consequence](../claims/Yin_C_G0147_v32.md#interval) uses loga
 Under gap failure the [relative norms](../claims/Yin_C_G0147_v36.md#forms) of a single powered minimum separate all bounded integer combinations of their corrected logarithms on a common lower orbit.
 With several primes, [products over coordinate boxes](../claims/Yin_C_G0147_v39.md#approximation) rule out approximation at most depth vectors by sums of functions that each omit one prime coordinate.
 All depths admit a [common upper cyclotomic order](../claims/Yin_C_G0147_v39.md#grid), with the remaining depth carried by the powers of the minimum.
+For these unnormalized norms the [absolute smoothing error](../claims/Yin_C_G0147_v41.md#relative) costs a vanishing fraction of the lower bound from the seed.
+The [uniform distribution estimate for signed logarithms](../claims/Yin_C_G0147_v42.md#quantiles) also applies to level sets under ordinary counting of conductors, including after restricting to orders coprime to fixed primes.
 For families with a bounded positive exponential moment on the circle, [one exceptional set of conductors](../claims/Yin_C_G0147_v38.md#conductors) suffices for the one-sided logarithmic bounds at every power supported on a fixed finite set of primes, after division by that power.
 The [plastic Salem family](../claims/Yin_C_G0147_v37.md#moments) has bounded one-sided logarithmic means even though its mean absolute value has order \(\log q\) at almost every prime \(q\) in the critical band.
 On the Selmer units \(z^n-z-1\), [the contribution of orders with a prime factor exceeding \(\log n\)](../claims/Yin_C_G0147_v9.md#threshold) gives a sharp positive lower bound already at any cutoff \((\log n)^{u+o(1)}\) with fixed \(u>1\).
