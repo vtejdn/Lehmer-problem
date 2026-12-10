@@ -17,6 +17,9 @@ The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-tr
 By the [prescribed-interval theorem](../claims/Yin_C_G0911_v1.md#window), a uniform upper bound for one of finitely many normalized Frobenius resultants on a positive measure interval would imply an unrestricted Lehmer gap.
 The [Frobenius route](Yin_S_G0008.md#signed-frobenius) tests coverage by integer multiples and signed correlations, including powers of smaller generators.
 The [positive boundary mean](../claims/Yin_C_G0911_v6.md#boundary) bounds the normalized Frobenius resultant for each reciprocal minimum.
+A [complex linear combination of the two power polynomials](../claims/Yin_C_G0911_v15.md#interval) reduces the desired gap to approximating their real quotient in integrated logarithmic error on one prescribed positive measure interval.
+The approximation may have arbitrary real coefficients and degree proportional to the original degree.
+Alternatively the [signed counts of their projected roots on arcs](../claims/Yin_C_G0911_v16.md#counts) bound the whole normalized resultant at any radial distribution, using the difference of the two counts on each arc.
 The [difference of two power polynomials](../claims/Yin_C_G0911_v7.md#common-correction) also separates their boundary logarithms, so any low-cost cyclotomic corrections must vary along a sufficiently deep prime-power orbit.
 Seek a small positive boundary mean on a highly divisible power, allowing a cyclotomic multiplier of degree proportional to the minimum degree.
 For any fixed \(\eta>0\), the [refined height criterion](../claims/Yin_C_G0911_v12.md#interval) permits orders chosen for each minimum in one prescribed measure interval.

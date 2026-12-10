@@ -39,6 +39,8 @@ The [interlacing gap](../claims/Yin_C_G0914_v16.md#gap) excludes mass one for sh
 The [first unequal coefficient](../claims/Yin_C_G0914_v18.md#uniform) controls the maximum of the two normalized radius displacements with absolute constants on each bounded limiting branch.
 Magnitude at least two controls the larger radius individually, and magnitude at least three [controls both](../claims/Yin_C_G0914_v18.md#individual).
 If the larger limiting radius is reciprocal quadratic, the [limiting quotient and its density](../claims/Yin_C_G0914_v17.md#quadratic) are explicit.
+In this case a [strict bound for the first discrepant profile](../claims/Yin_C_G0914_v19.md#quadratic) fixes the direction of the larger radius even for a coefficient discrepancy of magnitude one.
+For the [smallest quadratic candidate](../claims/Yin_C_G0914_v19.md#smallest) both input radii must approach their limits on the side opposite to the sign of that coefficient.
 The size of the first discrepancy relative to \(1/\log\tau\) remains open at order four, as does existence of any such genuine shrinking sequence.
 For a type IV output in a fixed positive interval, [angular matching transfers to each input](../claims/Yin_C_G0914_v5.md#transfer) with an explicit error from the two cyclotomic cofactors.
 At the [frequency detected by the Salem trace](../claims/Yin_C_G0914_v6.md#input), only two adjacent \(p\)-adic layers of primitive cyclotomic orders contribute to that error in the trace.

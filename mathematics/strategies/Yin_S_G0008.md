@@ -27,6 +27,11 @@ On hypothetical shrinking degree records, the [residue entropy](../claims/Yin_C_
 For arbitrary units the [relative norm and height estimate](../claims/Yin_C_G0911_v14.md#height) gives an effective gap whenever boundedly many residue values at one fixed prime carry a fixed positive mass.
 For reciprocal records, [ordering the real roots of two successive dyadic trace polynomials](../claims/Yin_C_G0917_v10.md#dyadic) forces the same-label pair count plus half the nonreal count to grow at least linearly with the exponent \(n\) while \(n\,m(P)\) stays bounded.
 An upper estimate of smaller order on even one such sequence of exponents tending to infinity would exclude the corresponding candidates.
+In the [negative Salem completions](../claims/Yin_C_G0917_v11.md#fourth), the first dyadic comparison has no failures and the next one has a number proportional to the degree.
+The [resultant at this latter comparison](../claims/Yin_C_G0905_v5.md#squares) still approaches its normalized divisibility lower bound.
+At the following comparison the [odd factors](../claims/Yin_C_G0905_v5.md#escape) contribute an additional \(\log2\) in the limit even after excluding any prescribed finite set of primes from the growing part.
+For general inputs the [half-plane counts](../claims/Yin_C_G0917_v12.md#index) can be computed from the inertia of an integral matrix.
+For all-real trace poles the [exact degree of a correction making every residue positive](../claims/Yin_C_G0917_v12.md#shears) is the number of sign changes in their ordered residues.
 The [two quadratic limits](../claims/Yin_C_G0905_v1.md#large-scale) show why keeping only positive pair contributions loses precisely the cancellation needed at this order.
 The [inverse-degree count estimate](../claims/Yin_C_G0905_v1.md#certificate) reduces the desired upper estimate at \(p=2\) to an integral using observed pair counts only for thresholds between \(1/d\) and \(2\).
 A sequence with total logarithmic measure tending to zero would have to reach a limiting lower threshold of \(\log 2-1/\pi\) in that integral per degree.
