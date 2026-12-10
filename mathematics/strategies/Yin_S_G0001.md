@@ -19,7 +19,15 @@ The [Frobenius route](Yin_S_G0008.md#signed-frobenius) tests coverage by integer
 The [positive boundary mean](../claims/Yin_C_G0911_v6.md#boundary) bounds the normalized Frobenius resultant for each reciprocal minimum.
 A [complex linear combination of the two power polynomials](../claims/Yin_C_G0911_v15.md#interval) reduces the desired gap to approximating their real quotient in integrated logarithmic error on one prescribed positive measure interval.
 The approximation may have arbitrary real coefficients and degree proportional to the original degree.
+On the [negative Salem completions approaching the plastic number](../claims/Yin_C_G0911_v18.md#powers), the optimal error has order \(\log^2(2+K/d)/(1+K/d)\) for every degree budget \(K\) and each power in a fixed finite set.
+The [polewise approximation](../claims/Yin_C_G0911_v17.md#approximation) reduces the upper estimate on general inputs to their individual residues and distances from the circle.
 Alternatively the [signed counts of their projected roots on arcs](../claims/Yin_C_G0911_v16.md#counts) bound the whole normalized resultant at any radial distribution, using the difference of the two counts on each arc.
+Allowing [one denominator prime](../claims/Yin_C_G0910_v6.md#range) makes it possible for all distinct power pairs up to the inverse square of the archimedean measure to have arbitrarily large normalized resultants simultaneously.
+For a monic rational reciprocal input of degree \(2g\), integrality of [a block of \(g\) power traces](../claims/Yin_C_G0910_v8.md#block) ending at or after the [optimal prefix cutoff](../claims/Yin_C_G0910_v7.md#cutoff) certifies that every coefficient is integral.
+With a prescribed finite set of possible denominator primes, [one suitably divisible trace](../claims/Yin_C_G0910_v8.md#finite-primes) detects them all, at an exponent depending on both degree and the set of primes.
+For a reciprocal rational quartic with one positive exterior root and one unit-circle pair, a bound on the denominator of [either the sixth or seventh trace in a power window](../claims/Yin_C_G0910_v9.md#powers) gives finiteness of the original polynomials in that window.
+The proof uses fixed curves of genus at least three and gives no estimate uniform in growing polynomial degree.
+In unbounded degree, [simultaneous trace interpolation](../claims/Yin_C_G0910_v10.md#window) realizes the exact value two at every tested trace throughout any prescribed power range bounded in terms of the positive measure, with all mixed normalized resultants large and a denominator at just one prime.
 The [difference of two power polynomials](../claims/Yin_C_G0911_v7.md#common-correction) also separates their boundary logarithms, so any low-cost cyclotomic corrections must vary along a sufficiently deep prime-power orbit.
 Seek a small positive boundary mean on a highly divisible power, allowing a cyclotomic multiplier of degree proportional to the minimum degree.
 For any fixed \(\eta>0\), the [refined height criterion](../claims/Yin_C_G0911_v12.md#interval) permits orders chosen for each minimum in one prescribed measure interval.

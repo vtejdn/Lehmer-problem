@@ -22,6 +22,9 @@ For Salem numbers approaching one the [existing type restriction](../claims/Yin_
 For each input to such a representation, the [compact conjugates of its exterior factor](../claims/Yin_C_G0914_v4.md#weighted) must supply a large sum of squared traces on the interval where the exterior Euler contribution crosses one half.
 If the radius of that input grows at most polynomially in \(1/\log\tau\), its irreducible exterior factor has [degree at least a constant times \((\log\tau)^{-2}\)](../claims/Yin_C_G0914_v4.md#degree).
 An upper bound for these contributions when both input degrees grow remains open.
+For bounded type IV inputs with the [smallest reciprocal quadratic limiting radius](../claims/Yin_C_G0914_v20.md#loci), the two input radii and the intermediate Pisot radius cannot remain on any fixed algebraic surface as the output tends to one.
+At every reciprocal quadratic limiting radius the corresponding exclusion holds for each fixed algebraic curve.
+Determining whether the genuine inputs satisfy a relation of sufficiently small degree and height would extend the [local gap for fixed relations](../claims/Yin_C_G0914_v20.md#height).
 The [bound transferred to either input](../claims/Yin_C_G0914_v7.md#sparse-inputs) gives a positive gap of order at least the inverse square of the total number of terms in a sparse quotient for its cyclotomic correction.
 For arbitrary real off-circle pairs the [common crossing interval](../claims/Yin_C_G0909_v5.md#real-crossing) controls the tail at a power of the inverse logarithmic house.
 The [nonreal crossing estimate](../claims/Yin_C_G0909_v6.md#complex-tail) gives the same order when the sum of squared relative logarithmic radii is bounded or only boundedly many logarithmic radii reach the indicated threshold.

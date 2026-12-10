@@ -17,6 +17,11 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 
 For the 2026-12-10 resumption, use the [full integral Frobenius resultant](../claims/Yin_C_G0217_v2.md#statement) on the original irreducible unit orbit.
 The arithmetic derivative supplies a lower bound of \(d\log p\) for its logarithm, with \(d\) the degree.
+The [prime-conductor Salem family](../claims/Yin_C_G0905_v6.md#norms) has a positive simultaneous excess over this bound at all primes in a prescribed finite set while its signed arc counts stay bounded there.
+The [primitive-orbit construction](../claims/Yin_C_G0905_v7.md#cost) gives simultaneous arc fluctuations of size \(K\) on genuine Salem inputs at logarithmic measure at most \(2\log(2+K)+O_S(1)\).
+To exclude a uniform bound on a fixed measure interval one would still need to keep that measure bounded as \(K\) increases.
+With one denominator prime the [fixed-seed examples](../claims/Yin_C_G0910_v5.md#statement) have a matching integer trace prefix of order \(d/\log d\) at any prescribed Salem limit while all the chosen Frobenius comparisons grow.
+Even among integral units, [opposite signs with identical orders at every power](../claims/Yin_C_G0905_v8.md#full) have different full normalized doubling resultants at the first step, where the order index is one.
 At a single exponent, the [precision of a signed cyclotomic correction under Frobenius](../claims/Yin_C_G0917_v7.md#precision) is determined exactly by the multiplicities of its orders divisible by the prime.
 In every fixed positive measure window one can choose an exponent at which [a small corrected boundary logarithm](../claims/Yin_C_G0917_v7.md#many-primes) requires primes across a whole interval and total correction degree at least a constant times \(\log(1/m(P))\).
 Seek corrections there with a smaller support in the conductor primes, controlling their actual logarithmic integral.
