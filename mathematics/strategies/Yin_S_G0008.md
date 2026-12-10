@@ -20,6 +20,8 @@ The arithmetic derivative supplies a lower bound of \(d\log p\) for its logarith
 At a single exponent, the [precision of a signed cyclotomic correction under Frobenius](../claims/Yin_C_G0917_v7.md#precision) is determined exactly by the multiplicities of its orders divisible by the prime.
 In every fixed positive measure window one can choose an exponent at which [a small corrected boundary logarithm](../claims/Yin_C_G0917_v7.md#many-primes) requires primes across a whole interval and total correction degree at least a constant times \(\log(1/m(P))\).
 Seek corrections there with a smaller support in the conductor primes, controlling their actual logarithmic integral.
+For an extension matching the coefficients of a power through \(pr\), where \(r\) is the first discrepancy with its next \(p\)-th power, [two prescribed conductor levels](../claims/Yin_C_G0917_v8.md#layers) alone must pay degree at least \((1-1/p)r p^{1+v_p(n)}\).
+The [angular variance bound](../claims/Yin_C_G0917_v8.md#angles) uses only the largest \(r\) logarithmic radii in the exponential penalty and still gives quadratic variance at dyadic powers with their sum bounded when \(m(P)\to0\).
 The [two quadratic limits](../claims/Yin_C_G0905_v1.md#large-scale) show why keeping only positive pair contributions loses precisely the cancellation needed at this order.
 The [inverse-degree count estimate](../claims/Yin_C_G0905_v1.md#certificate) reduces the desired upper estimate at \(p=2\) to an integral using observed pair counts only for thresholds between \(1/d\) and \(2\).
 A sequence with total logarithmic measure tending to zero would have to reach a limiting lower threshold of \(\log 2-1/\pi\) in that integral per degree.

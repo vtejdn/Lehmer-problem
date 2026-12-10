@@ -41,6 +41,12 @@ At any prescribed angular budget, [deeper congruences at three](../claims/Yin_C_
 With a variable prime, the [explicit quartic construction](../claims/Yin_C_G0916_v10.md#endpoint) instead gives small monic measure with the angular budget arbitrarily far below the order needed for exact recovery.
 The [signed trace on these quartics](../claims/Yin_C_G0922_v4.md#spectrum) gives exactly the original Lehmer infimum over affine tests, including each individual reciprocal irreducible unit measure of degree greater than two.
 At a [fixed denominator prime](../claims/Yin_C_G0916_v11.md#fixed-prime), growing precision and a comparison of degree linear in the seed degree allow even a constant signed multiplier to recover the entire infimum.
+If the multiplier may vary with the trace coordinate, the [least comparison degree at that prime](../claims/Yin_C_G0916_v12.md#minimum) is exactly \(2(h+1)\), where \(h\) is the smallest local trace-factor degree.
+For Lehmer's degree-ten seed this gives degree four at three and degree twelve at two.
+Its trace has a simple linear factor modulo three, while \(T^5+T^4+T^3+T^2+1\) modulo two has no linear factor and has nonzero remainder modulo \(T^2+T+1\).
+The [quartic local criterion](../claims/Yin_C_G0922_v7.md#criterion) also covers multiple residue roots, and the [powered quartic test](../claims/Yin_C_G0922_v8.md#sharp) at optimal real precision requires exactly \(2s-1\) seed copies at bounded numerator degree for observation \(X^s\) and an escaping zero threshold.
+The [ramification construction](../claims/Yin_C_G0916_v13.md#infimum) keeps the full Mahler infimum even when every prime in a prescribed finite set simultaneously requires arbitrarily high comparison degree.
+This leaves open whether a bounded local comparison degree suffices on the least-degree representatives of new measure records.
 For quartics of prime denominator, [one squared observation](../claims/Yin_C_G0922_v5.md#midpoint) imposes a condition on the trace zero modulo the square of the prime, while [two squared observations](../claims/Yin_C_G0922_v6.md#joint) recover the full infimum above half the residue-order budget.
 In either setting a gap proof must bound the cleared integral numerator uniformly as its degree increases.
 For a direct gap proof, the [cyclotomic completion degrees of the exterior powers](../claims/Yin_C_G0923_v1.md#exterior) give an integer minimization equivalent to the full gap, with an explicit finite-depth error independent of the coefficients.
@@ -51,6 +57,9 @@ The [single central coefficient of a powered square](../claims/Yin_C_G0923_v5.md
 For example choose \(k\) to be the largest power of two at most \(\log\log D\) in large degree \(D\).
 A lower bound \([z^D]P_{[k]}^2\ge(\log D)^\epsilon\) for some absolute \(\epsilon>0\) on all eligible reciprocal units would then prove the gap.
 The [single-power congruence estimate](../claims/Yin_C_G0917_v7.md#one-power) already gives such growth when \(k\,m(P)\) has a fixed upper bound.
+At \(k=ab\) with \(b\) dyadic, the [intermediate power estimate](../claims/Yin_C_G0923_v6.md#propagation) gives \(\log\|P_{[k]}\|_2\gg b s_a\) when \(k\,m(P)\le s_a=[\mathbb Q(\alpha):\mathbb Q(\alpha^a)]\).
+The [contracted first discrepancy](../claims/Yin_C_G0917_v8.md#orbit) gives exponential growth at a specified dyadic exponent when the leading logarithmic radii contributing to that discrepancy have bounded sum.
+On the [same ramified substitution towers](../claims/Yin_C_G0916_v13.md#coefficient), depths prime to the substitution exponents approximate the seed measure and dividing dyadic depths instead approach the logarithm of its supremum norm.
 Prime substitutions can [change the normalized statistic at one consecutive depth](../claims/Yin_C_G0923_v5.md#jump), so an estimate used here must apply at the chosen exponent.
 For a [family of genuine Salem minima](../claims/Yin_C_G0923_v3.md#salem) with measures tending to \(\log 2\), the normalized logarithm of the completion statistic exceeds the measure by a positive amount at the full degree and at certain smaller depths.
 On a separate [rational family with prescribed local reductions](../claims/Yin_C_G0921_v2.md#group), any prescribed finite list of rational circle maps and all products of their conjugate values yield only the integers \(1,-1\) within the resulting group.

@@ -33,7 +33,10 @@ For a compact-pole comparison matching \(N\) coefficients of the genuine quotien
 The [same-degree cyclotomic replacement](../claims/Yin_C_G0914_v12.md#replacement) retains the first exterior factor but requires an index of order at least \(\log d\), where \(d\) is the Salem degree.
 The [strict three-coefficient criterion](../claims/Yin_C_G0914_v13.md#criterion) gives necessary and sufficient conditions at that depth, with a comparison of degree at most five whenever feasible.
 For each rational limit of a hypothetical bounded-input sequence, [strict cyclotomic endpoints realize every finite prefix](../claims/Yin_C_G0914_v14.md#prefix) with degree at most the prefix length plus a constant depending on the limit.
-The remaining quantitative issue is the rate at which the actual finite quotient first deviates from its limit relative to \(1/\log\tau\).
+The [positive moment comparison](../claims/Yin_C_G0914_v15.md#finite) excludes all purely atomic limits, and agreement through \(H\) coefficients requires any strict cyclotomic endpoint to have degree at least \(H-2\).
+At [poles of order three and five](../claims/Yin_C_G0914_v15.md#rates) the first discrepancy satisfies \(H\log\tau\to0\).
+The [interlacing gap](../claims/Yin_C_G0914_v16.md#gap) excludes mass one for shrinking outputs, including unbounded inputs, and [both limiting exterior radii](../claims/Yin_C_G0914_v16.md#pisot) must be Pisot numbers when the inputs are bounded.
+The size of the first discrepancy relative to \(1/\log\tau\) remains open at order four, as does existence of any such genuine shrinking sequence.
 For a type IV output in a fixed positive interval, [angular matching transfers to each input](../claims/Yin_C_G0914_v5.md#transfer) with an explicit error from the two cyclotomic cofactors.
 At the [frequency detected by the Salem trace](../claims/Yin_C_G0914_v6.md#input), only two adjacent \(p\)-adic layers of primitive cyclotomic orders contribute to that error in the trace.
 An upper estimate for the relevant input trace and those two layers on the same witness would test the required lower bound.
