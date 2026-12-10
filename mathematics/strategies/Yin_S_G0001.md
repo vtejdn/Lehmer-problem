@@ -34,6 +34,12 @@ A uniform bound for the smaller of the two one-sided primitive means of \(g_Q\) 
 The map \(z\mapsto-z^2\) identifies this test with the adjacent-power comparison on the primitive orbit of twice the odd order.
 At the same critical cutoff, every level set of this logarithmic quotient has [asymptotically the same probability](../claims/Yin_C_G0147_v42.md#quantiles) on the pooled odd-order sample and on the circle, uniformly in the threshold.
 To control an unbounded one-sided mean, [the absolute smoothing estimate](../claims/Yin_C_G0147_v41.md#signed) transfers an upper bound for its circle integral to a bound for the sampled mean, with an additive allowance depending on the total measures and degrees.
+The [reverse estimate from odd-order points](../claims/Yin_C_G0147_v46.md#statement) also controls the full circle mean by the pooled sample mean, up to an absolute factor and an additive \(O_L(1+m(Q))\) at the critical cutoff.
+Its arithmetic input bounds the [sum of the lengths of the Farey intervals containing the root angles](../claims/Yin_C_G0147_v44.md#width), counting every root with its multiplicity.
+For a finite test, take the signed difference between the squared and original root-angle counts and average its cumulative count on each Farey interval.
+The resulting [bounded-degree torsion quotient](../claims/Yin_C_G0147_v47.md#integer) gives either one-sided circle mean of the original quotient to bounded additive error from a finite endpoint sum.
+A uniform upper bound for that sum, or for the [variance of the interval averages](../claims/Yin_C_G0147_v47.md#gap), on one positive measure interval would give the unrestricted gap.
+On the [fixed-seed Salem families](../claims/Yin_C_G0147_v47.md#false), doubling weights already rounded on the grid creates a large jump at zero even when the true means stay bounded.
 The [squarefree cyclotomic examples](../claims/Yin_C_G0147_v27.md#gaussian) have diverging one-sided means at zero total measure, but every prime-to-order power leaves their polynomial unchanged.
 If the Salem trace roots strictly alternate with all primitive traces of order \(N\), [integral interpolation](../claims/Yin_C_G0147_v35.md#salem) forces the logarithmic measure to diverge as the number \(r\) of distinct prime divisors of \(N\) grows.
 For each \(r\), when every prime divisor exceeds a threshold depending on \(r\), the [limiting interpolation norm](../claims/Yin_C_G0147_v40.md#cost) gives the lower bound \(r\log(4/\pi)-\log 64\).
