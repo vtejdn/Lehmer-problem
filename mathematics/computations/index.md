@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J198, nearest signed cyclotomic correction for Lehmer's polynomial](programs/Yin_J_G0198/readme.md#certificate) determines the unique correction at squared centered norm at most 1.42 by integer interval arithmetic.
+
 - [J196, positive-sign type IV Boyd endpoints on 72 Salem targets](programs/Yin_J_G0196/readme.md#certificate) verifies the uniform finite gap by exact signs and four rational corner tests per target.
 
 - [J195, exact trace-quartet products for Boyd's 45 Salem inputs](programs/Yin_J_G0195/readme.md#boyd-quartets) identifies the five unit values and determines which fourth torsion orders have a prime factor among two, three and five. [Independent computation](../audits/reviews/Yin_R_G0562_v1739.md#finding)

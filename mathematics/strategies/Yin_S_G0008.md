@@ -69,6 +69,7 @@ The [projected traces of consecutive powers](../claims/Yin_C_G0917_v3.md#salem) 
 For all hypothetical reciprocal seeds of vanishing measure, [Fejér averaging at the first unequal coefficient](../claims/Yin_C_G0917_v5.md#window) forces logarithmic growth of the mean even with every summand capped at the window length.
 At the first unequal coefficient index, [two arc lengths on the same powered conjugates](../claims/Yin_C_G0917_v6.md#pair-variance) detect an excess in the variance of the number of points in a sliding arc.
 Investigate how these counts correlate across different exponents.
+In the range of vanishing total measure, the [signed combinations on a single power orbit](../claims/Yin_C_G0916_v4.md#powers) remain separated even after subtraction of sums of periodic functions with unrestricted norms.
 The [mixed prime test](../claims/Yin_C_G0916_v3.md#mixed) detects frequencies divisible by one prime and indivisible by another, and the [joint tests](../claims/Yin_C_G0909_v4.md#truncation) force absolute first moment above a growing threshold for every signed cyclotomic correction.
 For approximation by real multiples of binomial logarithms, [integer rounding](../claims/Yin_C_G0912_v6.md#real) gives a lower bound on the number of nonintegral weights needed for a fixed small error, even when all frequencies can be chosen for the seed.
 The [exact variance on prime-power frequency sequences](../claims/Yin_C_G0912_v5.md#drift) gives a separate upper test using normalized powers of cyclotomic multipliers.

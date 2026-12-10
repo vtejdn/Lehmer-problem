@@ -28,6 +28,9 @@ Seek a uniform upper bound for the [truncated mean of total angular displacement
 Such a bound on the full-degree reciprocal units would give the unrestricted gap.
 On degree-preserving reciprocal units the [simultaneous prime tests](../claims/Yin_C_G0909_v4.md#tail) exclude bounded quadratic norm and force a fixed first moment above growing thresholds, even after multiplication or division by cyclotomic products.
 Seek a signed correction whose centered logarithm has a uniformly small absolute first moment above those thresholds, or a family of local angular counts controlling the [required excess of close pairs](../claims/Yin_C_G0917_v6.md#pair-variance).
+The [quadratic minimization](../claims/Yin_C_G0912_v7.md#finite) admits a finite search in each degree, and [integer substitutions preserve the exact minimum](../claims/Yin_C_G0912_v8.md#dilation).
+Test quantitative bounds on the degree-preserving units using the optimal correction and the arithmetic of integral coefficients.
+The [irreducible rational examples](../claims/Yin_C_G0921_v1.md#models) show that concentration on one side and the tested prime differences can coexist at small monic measure when denominators are allowed.
 The [fixed-cofactor obstruction](../claims/Yin_C_G0915_v2.md#bounded-cofactors) gives a test family for strategies using a central decomposition, and the [grid approximation](../claims/Yin_C_G0913_v1.md#structure) restricts the cyclotomic parents in the construction search.
 On the four-term branch the [integer interpolation and binary orbit test](../claims/Yin_C_G0901_v516.md#statement) and the [irreducible sections at every odd prime height](../claims/Yin_C_G0901_v515.md#statement) give discrete restrictions.
 The [continuous models](../claims/Yin_C_G0901_v514.md#statement) pass all integral logarithmic tests and the three exact log norms together.

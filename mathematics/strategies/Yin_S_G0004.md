@@ -22,6 +22,8 @@ For Salem numbers approaching one the [existing type restriction](../claims/Yin_
 For each input to such a representation, the [compact conjugates of its exterior factor](../claims/Yin_C_G0914_v4.md#weighted) must supply a large sum of squared traces on the interval where the exterior Euler contribution crosses one half.
 If the radius of that input grows at most polynomially in \(1/\log\tau\), its irreducible exterior factor has [degree at least a constant times \((\log\tau)^{-2}\)](../claims/Yin_C_G0914_v4.md#degree).
 An upper bound for these contributions when both input degrees grow remains open.
+The [bound transferred to either input](../claims/Yin_C_G0914_v7.md#sparse-inputs) gives a positive gap of order at least the inverse square of the total number of terms in a sparse quotient for its cyclotomic correction.
+For arbitrary real off-circle pairs the [common crossing interval](../claims/Yin_C_G0909_v5.md#real-crossing) controls the tail at a power of the inverse logarithmic house.
 For a type IV output in a fixed positive interval, [angular matching transfers to each input](../claims/Yin_C_G0914_v5.md#transfer) with an explicit error from the two cyclotomic cofactors.
 At the [frequency detected by the Salem trace](../claims/Yin_C_G0914_v6.md#input), only two adjacent \(p\)-adic layers of primitive cyclotomic orders contribute to that error in the trace.
 An upper estimate for the relevant input trace and those two layers on the same witness would test the required lower bound.
