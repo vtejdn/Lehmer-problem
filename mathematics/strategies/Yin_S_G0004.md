@@ -36,6 +36,9 @@ For each rational limit of a hypothetical bounded-input sequence, [strict cyclot
 The [positive moment comparison](../claims/Yin_C_G0914_v15.md#finite) excludes all purely atomic limits, and agreement through \(H\) coefficients requires any strict cyclotomic endpoint to have degree at least \(H-2\).
 At [poles of order three and five](../claims/Yin_C_G0914_v15.md#rates) the first discrepancy satisfies \(H\log\tau\to0\).
 The [interlacing gap](../claims/Yin_C_G0914_v16.md#gap) excludes mass one for shrinking outputs, including unbounded inputs, and [both limiting exterior radii](../claims/Yin_C_G0914_v16.md#pisot) must be Pisot numbers when the inputs are bounded.
+The [first unequal coefficient](../claims/Yin_C_G0914_v18.md#uniform) controls the maximum of the two normalized radius displacements with absolute constants on each bounded limiting branch.
+Magnitude at least two controls the larger radius individually, and magnitude at least three [controls both](../claims/Yin_C_G0914_v18.md#individual).
+If the larger limiting radius is reciprocal quadratic, the [limiting quotient and its density](../claims/Yin_C_G0914_v17.md#quadratic) are explicit.
 The size of the first discrepancy relative to \(1/\log\tau\) remains open at order four, as does existence of any such genuine shrinking sequence.
 For a type IV output in a fixed positive interval, [angular matching transfers to each input](../claims/Yin_C_G0914_v5.md#transfer) with an explicit error from the two cyclotomic cofactors.
 At the [frequency detected by the Salem trace](../claims/Yin_C_G0914_v6.md#input), only two adjacent \(p\)-adic layers of primitive cyclotomic orders contribute to that error in the trace.

@@ -46,6 +46,9 @@ For Lehmer's degree-ten seed this gives degree four at three and degree twelve a
 Its trace has a simple linear factor modulo three, while \(T^5+T^4+T^3+T^2+1\) modulo two has no linear factor and has nonzero remainder modulo \(T^2+T+1\).
 The [quartic local criterion](../claims/Yin_C_G0922_v7.md#criterion) also covers multiple residue roots, and the [powered quartic test](../claims/Yin_C_G0922_v8.md#sharp) at optimal real precision requires exactly \(2s-1\) seed copies at bounded numerator degree for observation \(X^s\) and an escaping zero threshold.
 The [ramification construction](../claims/Yin_C_G0916_v13.md#infimum) keeps the full Mahler infimum even when every prime in a prescribed finite set simultaneously requires arbitrarily high comparison degree.
+Even among [all least-degree representatives of bounded Salem measures](../claims/Yin_C_G0916_v14.md#family), every completion at the specified primes can have arbitrarily large ramification index.
+The [finite-field sieve](../claims/Yin_C_G0916_v15.md#lehmer) gives unbounded least trace residue degrees at each fixed prime while keeping the exact Lehmer measure by power substitution.
+After requiring degree preservation at all powers, the [negative Salem completions](../claims/Yin_C_G0916_v15.md#plastic) still give the same exclusions in every least-degree representative at measures increasing to the plastic number.
 This leaves open whether a bounded local comparison degree suffices on the least-degree representatives of new measure records.
 For quartics of prime denominator, [one squared observation](../claims/Yin_C_G0922_v5.md#midpoint) imposes a condition on the trace zero modulo the square of the prime, while [two squared observations](../claims/Yin_C_G0922_v6.md#joint) recover the full infimum above half the residue-order budget.
 In either setting a gap proof must bound the cleared integral numerator uniformly as its degree increases.

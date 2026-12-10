@@ -22,6 +22,11 @@ In every fixed positive measure window one can choose an exponent at which [a sm
 Seek corrections there with a smaller support in the conductor primes, controlling their actual logarithmic integral.
 For an extension matching the coefficients of a power through \(pr\), where \(r\) is the first discrepancy with its next \(p\)-th power, [two prescribed conductor levels](../claims/Yin_C_G0917_v8.md#layers) alone must pay degree at least \((1-1/p)r p^{1+v_p(n)}\).
 The [angular variance bound](../claims/Yin_C_G0917_v8.md#angles) uses only the largest \(r\) logarithmic radii in the exponential penalty and still gives quadratic variance at dyadic powers with their sum bounded when \(m(P)\to0\).
+The [Euler expansion](../claims/Yin_C_G0917_v9.md#stair) locates the first nonzero coefficient difference exactly at each prime power.
+On hypothetical shrinking degree records, the [residue entropy](../claims/Yin_C_G0911_v14.md#entropy) is asymptotic to the logarithm of the degree at each fixed prime.
+For arbitrary units the [relative norm and height estimate](../claims/Yin_C_G0911_v14.md#height) gives an effective gap whenever boundedly many residue values at one fixed prime carry a fixed positive mass.
+For reciprocal records, [ordering the real roots of two successive dyadic trace polynomials](../claims/Yin_C_G0917_v10.md#dyadic) forces the same-label pair count plus half the nonreal count to grow at least linearly with the exponent \(n\) while \(n\,m(P)\) stays bounded.
+An upper estimate of smaller order on even one such sequence of exponents tending to infinity would exclude the corresponding candidates.
 The [two quadratic limits](../claims/Yin_C_G0905_v1.md#large-scale) show why keeping only positive pair contributions loses precisely the cancellation needed at this order.
 The [inverse-degree count estimate](../claims/Yin_C_G0905_v1.md#certificate) reduces the desired upper estimate at \(p=2\) to an integral using observed pair counts only for thresholds between \(1/d\) and \(2\).
 A sequence with total logarithmic measure tending to zero would have to reach a limiting lower threshold of \(\log 2-1/\pi\) in that integral per degree.
