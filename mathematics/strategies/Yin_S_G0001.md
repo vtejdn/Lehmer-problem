@@ -29,7 +29,12 @@ It also suffices to bound that part on [one third of the logarithmic weight in a
 A [set of density approximately \(0.3236804367\)](../claims/Yin_C_G0147_v34.md#density) satisfies all the prime-power exclusions at every fixed scale, limiting the logarithmic fraction that these exclusions alone can force to at most \(0.67632\).
 For the complete noncyclotomic quotient of any integer polynomial with a bounded number of terms, [an exponential tail estimate](../claims/Yin_C_G0147_v33.md#sparse) supplies the required upper quantiles independently of the degree of the multiple.
 The unresolved interval estimate concerns minima for which the least number of terms in such a multiple grows without bound.
+For an actual reciprocal unit minimum \(Q\) that retains its degree under powers, consider \(g_Q(z)=\log|Q_{[2]}(-z^2)/Q(-z^2)|\), where \(Q_{[2]}\) has the squared roots of \(Q\).
+A uniform bound for the smaller of the two one-sided primitive means of \(g_Q\) on [any fixed positive fraction of odd conductors](../claims/Yin_C_G0147_v36.md#dyadic) through the critical cutoff, throughout one open positive measure interval in large degree, would imply the unrestricted gap.
+The map \(z\mapsto-z^2\) identifies this test with the adjacent-power comparison on the primitive orbit of twice the odd order.
 The [squarefree cyclotomic examples](../claims/Yin_C_G0147_v27.md#gaussian) have diverging one-sided means at zero total measure, but every prime-to-order power leaves their polynomial unchanged.
+If the Salem trace roots strictly alternate with all primitive traces of order \(N\), [integral interpolation](../claims/Yin_C_G0147_v35.md#salem) forces the logarithmic measure to diverge as the number \(r\) of distinct prime divisors of \(N\) grows.
+For each \(r\), when every prime divisor exceeds a threshold depending on \(r\), the [limiting interpolation norm](../claims/Yin_C_G0147_v40.md#cost) gives the lower bound \(r\log(4/\pi)-\log 64\).
 For the trace representation, a fixed real symmetric core with finitely many unit paths gives a [gap at each exterior eigenvalue](../claims/Yin_C_G0918_v4.md#gap).
 In a [three-dimensional rational model](../claims/Yin_C_G0918_v5.md#cost) a single exterior root tends to one while clearing the leading coefficient makes the integral measure diverge.
 By the [prescribed-interval theorem](../claims/Yin_C_G0911_v1.md#window), a uniform upper bound for one of finitely many normalized Frobenius resultants on a positive measure interval would imply an unrestricted Lehmer gap.
