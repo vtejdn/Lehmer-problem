@@ -191,6 +191,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [HS16b](HS16b/readme.md) | [Yin_U001](HS16b/Yin_U001.md) |
 | [Hab09](Hab09/readme.md) | [Quantitative height limit for multiplicatively dependent points on \(X+Y=1\)](Hab09/Yin_U001.md#hab09-u001) |
 | [Hab17](Hab17/readme.md) | [Effective height bound on the nonanomalous locus and its three-torus curve specialization](Hab17/Yin_U001.md#hab17-u001) |
+| [Hab18](Hab18/readme.md#edition) | [Definable approximation, distance to zeros and proper subsums on the algebraic locus](Hab18/Yin_U001.md#hab18-u001) |
 | [Han16](Han16/readme.md) | [Yin_U001](Han16/Yin_U001.md#han16-u001): quadratic finite-field Hankel periodicity and the synchronization boundary |
 | [Har55b](Har55b/readme.md) | Undated Harvard Math 55b course notes; source and contents navigation |
 | [Hay59](Hay59/readme.md) | [Jensen's formula, its centered corollary and boundary zeros](Hay59/Yin_U001.md#hay59-u001) |

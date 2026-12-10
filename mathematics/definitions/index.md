@@ -7,6 +7,7 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept group | Contents |
 | --- | --- |
+| [Algebraic locus of a definable set](../audits/literature/Hab18/Yin_U001.md#counting) | Habegger's semialgebraic subsets of positive dimension, polynomial boundedness, height of rational angle vectors and [truncated distance](../audits/literature/Hab18/Yin_U001.md#lojasiewicz). |
 | [Additive and multiplicative characters of a finite field](../audits/literature/MSW24/Yin_U001.md#characters) | Absolute-trace parametrization, character order, extension at zero and omitted poles for rational functions. |
 | [Mapping torus](../audits/literature/Hat02/Yin_U001.md#mapping-torus) | End identifications for a continuous map and orientation convention for a homeomorphism. |
 | [Alexander polynomials of a Laurent module](../audits/literature/Le14/Yin_U001.md#alexander) | Minors of a finite presentation, the first nonzero polynomial and the logarithmic Mahler convention. |
