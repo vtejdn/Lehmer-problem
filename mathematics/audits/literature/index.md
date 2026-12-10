@@ -416,3 +416,4 @@ The source notes and units own their editions, inspected passages and actual ins
 | [McM00](McM00/readme.md) | [Expansion factor from specialization on a fibered face](McM00/Yin_U001.md#mcm00-u001) |
 | [McM02b](McM02b/readme.md) | [Alexander–Thurston norm comparison and equality for fibered classes](McM02b/Yin_U001.md#mcm02b-u001) |
 | [Bui15](Bui15/readme.md) | [Fermat quotient on the completed maximal unramified ring](Bui15/Yin_U001.md#bui15-u001) |
+| [FMZ18](FMZ18/readme.md) | [Sparse quotients for rational roots of a specialized equation](FMZ18/Yin_U001.md#fmz18-u001) |

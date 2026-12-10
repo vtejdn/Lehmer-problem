@@ -54,6 +54,10 @@ For general multipliers, track the [multiplicity and Fourier energy at each rema
 The [primitive-order estimates](../claims/Yin_C_G0911_v9.md#small-orders) force large values on many orders up to a constant times the square root of the degree.
 Sample the [height of the quotient of consecutive power polynomials](../claims/Yin_C_G0911_v10.md#relative), which is invariant under common scaling at each sample.
 A [subplastic Salem minimum](../claims/Yin_C_G0918_v1.md#salem-grid) equals one on all but five points of its whole degree grid, so a single grid average can miss even a fixed positive circle mean.
+For that same family the [fifth-order quotient height](../claims/Yin_C_G0918_v2.md#plastic-orders) grows logarithmically with the degree when the powering prime is congruent to \(2\) or \(-2\) modulo \(5\).
+To obtain enough low-height orders along deep powers, test the [range allowed by the uniform sampling bound](../claims/Yin_C_G0911_v11.md#interval).
+The [common-ideal norms](../claims/Yin_C_G0919_v1.md#interval) limit the total that finite places can subtract on each interval of orders \((Y,2Y]\).
+For an upper bound on the circle integral, seek a [common integer multiplier](../claims/Yin_C_G0912_v3.md#gap-test) for both polynomial powers, or a sparse algebraic equation for their quotient with bounded degree in the quotient variable.
 At these same exponents any [exact quotient representation](../claims/Yin_C_G0912_v2.md#sparse-quotients) requires at least a constant times \(J\) terms in its numerator and denominator together, even with arbitrary coefficients and exponents.
 If a sparse rational multiple contains the powered minimum, test the [boundary variation of all its other noncyclotomic factors](../claims/Yin_C_G0912_v2.md#other-factors).
 In the window between \(\log(13/10)\) and the logarithm of the plastic number, test whether some exponent divisible by the largest guaranteed power of two admits a cyclotomic multiplier of controlled relative degree, with the required even-order factors, and a small positive logarithmic mean of the product.

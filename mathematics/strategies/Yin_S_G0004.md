@@ -16,6 +16,7 @@ The [auxiliary Mahler estimate](../claims/Yin_C_G0911_v4.md#outer-bound) permits
 It controls moving Pisot seeds up to the Salem degree scale when the delay tends to infinity or the Pisot root stays bounded.
 The [delay and trace comparison](../claims/Yin_C_G0914_v1.md#delay-and-sign) leaves the matching-sign, delay-one case when the seed grows, and relates the least positive same-degree seed to an integral interlacer.
 The [uniform boundary estimate on interlacing constructions](../claims/Yin_C_G0914_v3.md#interlacing-boundary) covers the stated single circular pair, types I and II, and both two-pair CC constructions, including the full minimal polynomial after removing its cyclotomic cofactor.
+For these constructions the [sparse complete multiple](../claims/Yin_C_G0918_v2.md#sampling) also bounds the quotient height at every order outside the powered images of its cyclotomic roots.
 For Salem numbers approaching one the [existing type restriction](../claims/Yin_C_G0901_v575.md#statement) leaves only type IV representations in Theorem 7.3.
 For each input to such a representation, the [compact conjugates of its exterior factor](../claims/Yin_C_G0914_v4.md#weighted) must supply a large sum of squared traces on the interval where the exterior Euler contribution crosses one half.
 If the radius of that input grows at most polynomially in \(1/\log\tau\), its irreducible exterior factor has [degree at least a constant times \((\log\tau)^{-2}\)](../claims/Yin_C_G0914_v4.md#degree).
