@@ -19,6 +19,10 @@ The [fixed Laurent families](../claims/Yin_C_G0147_v7.md#resultants) give that l
 For [an individual integer polynomial of bounded coefficient length](../claims/Yin_C_G0147_v11.md#orders), its normalized primitive resultants recover its total measure outside \(O_{\epsilon}(M^\epsilon)\) orders up to \(M\) whenever its degree is bounded by a fixed power of \(M\).
 After [removal of arbitrary cyclotomic factors](../claims/Yin_C_G0147_v15.md#powers), the same orders work for all powers up to any fixed power of \(M\), with the norms taken in the original degree.
 For reciprocal minima of small positive measure, the unresolved case includes those for which no such multiple of controlled coefficient length and polynomial degree is known.
+On any hypothetical sequence with \(\mu\to0\), the [totally positive height spectrum](../claims/Yin_C_G0147_v21.md#window) forces the positive and negative parts of the logarithm to have substantial averages separately on almost every primitive orbit at the original-degree cutoff.
+For \(b=o(\log d)\) and \(b^3\mu\to0\), a [common set of orders of density tending to one](../claims/Yin_C_G0147_v21.md#common) satisfies both lower bounds at all powers through \(b\).
+For [prime-order roots of unity](../claims/Yin_C_G0147_v22.md#constant) both parts tend to the larger value \(7\zeta(3)/(2\pi^2)\) on almost every such orbit, with exact cancellation there.
+The unresolved estimate is a positive lower bound for the signed mean on nontorsion units of small positive measure.
 For the trace representation, a fixed real symmetric core with finitely many unit paths gives a [gap at each exterior eigenvalue](../claims/Yin_C_G0918_v4.md#gap).
 In a [three-dimensional rational model](../claims/Yin_C_G0918_v5.md#cost) a single exterior root tends to one while clearing the leading coefficient makes the integral measure diverge.
 By the [prescribed-interval theorem](../claims/Yin_C_G0911_v1.md#window), a uniform upper bound for one of finitely many normalized Frobenius resultants on a positive measure interval would imply an unrestricted Lehmer gap.

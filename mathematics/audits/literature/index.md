@@ -354,6 +354,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Syn26](Syn26/readme.md) | Source and edition notes |
 | [Sze75](Sze75/readme.md) | [Finite density theorem for each fixed progression length](Sze75/Yin_U001.md#sze75-u001) |
 | [TK06](TK06/readme.md) | Source and edition notes |
+| [Tom26](Tom26/readme.md#edition) | [Finite exceptions for totally positive and totally real heights](Tom26/Yin_U001.md#tom26-u001) |
 | [Tot12](Tot12/readme.md) | [Prescribed boundary zeros and the supremum norm](Tot12/Yin_U001.md#tot12-u001) |
 | [TV07](TV07/readme.md) | [Yin_U001](TV07/Yin_U001.md) |
 | [Tao09](Tao09/readme.md) | Source and edition notes |
@@ -418,3 +419,5 @@ The source notes and units own their editions, inspected passages and actual ins
 | [McM02b](McM02b/readme.md) | [Alexander–Thurston norm comparison and equality for fibered classes](McM02b/Yin_U001.md#mcm02b-u001) |
 | [Bui15](Bui15/readme.md) | [Fermat quotient on the completed maximal unramified ring](Bui15/Yin_U001.md#bui15-u001) |
 | [FMZ18](FMZ18/readme.md) | [Sparse quotients for rational roots of a specialized equation](FMZ18/Yin_U001.md#fmz18-u001) |
+| [Fla15](Fla15/readme.md#edition) | [Absolute Mahler measure of totally positive integers outside seven listed polynomials](Fla15/Yin_U001.md#spectrum) |
+| [Fla96](Fla96/readme.md#edition) | [Resultant-weighted lower bound for totally positive polynomials](Fla96/Yin_U001.md#spectrum) |
