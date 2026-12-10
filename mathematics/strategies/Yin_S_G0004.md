@@ -31,7 +31,9 @@ The [finite endpoint examples](../claims/Yin_C_G0914_v9.md#models) realize order
 For a genuine near-one output, [agreement of the initial coefficients with any admissible endpoint comparison](../claims/Yin_C_G0914_v10.md#prefix) has length at most a constant times \(1/\log\tau\), uniformly in both input degrees.
 For a compact-pole comparison matching \(N\) coefficients of the genuine quotient, the [necessary negative index](../claims/Yin_C_G0914_v12.md#index) grows at least proportionally to \(N\log\tau\) up to an absolute additive constant.
 The [same-degree cyclotomic replacement](../claims/Yin_C_G0914_v12.md#replacement) retains the first exterior factor but requires an index of order at least \(\log d\), where \(d\) is the Salem degree.
-Seek an upper bound on that index from a different replacement that preserves a comparably long prefix, or a shorter strictly interlacing approximation forced by the two integral inputs.
+The [strict three-coefficient criterion](../claims/Yin_C_G0914_v13.md#criterion) gives necessary and sufficient conditions at that depth, with a comparison of degree at most five whenever feasible.
+For each rational limit of a hypothetical bounded-input sequence, [strict cyclotomic endpoints realize every finite prefix](../claims/Yin_C_G0914_v14.md#prefix) with degree at most the prefix length plus a constant depending on the limit.
+The remaining quantitative issue is the rate at which the actual finite quotient first deviates from its limit relative to \(1/\log\tau\).
 For a type IV output in a fixed positive interval, [angular matching transfers to each input](../claims/Yin_C_G0914_v5.md#transfer) with an explicit error from the two cyclotomic cofactors.
 At the [frequency detected by the Salem trace](../claims/Yin_C_G0914_v6.md#input), only two adjacent \(p\)-adic layers of primitive cyclotomic orders contribute to that error in the trace.
 An upper estimate for the relevant input trace and those two layers on the same witness would test the required lower bound.

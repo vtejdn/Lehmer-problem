@@ -17,6 +17,9 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 
 For the 2026-12-10 resumption, use the [full integral Frobenius resultant](../claims/Yin_C_G0217_v2.md#statement) on the original irreducible unit orbit.
 The arithmetic derivative supplies a lower bound of \(d\log p\) for its logarithm, with \(d\) the degree.
+At a single exponent, the [precision of a signed cyclotomic correction under Frobenius](../claims/Yin_C_G0917_v7.md#precision) is determined exactly by the multiplicities of its orders divisible by the prime.
+In every fixed positive measure window one can choose an exponent at which [a small corrected boundary logarithm](../claims/Yin_C_G0917_v7.md#many-primes) requires primes across a whole interval and total correction degree at least a constant times \(\log(1/m(P))\).
+Seek corrections there with a smaller support in the conductor primes, controlling their actual logarithmic integral.
 The [two quadratic limits](../claims/Yin_C_G0905_v1.md#large-scale) show why keeping only positive pair contributions loses precisely the cancellation needed at this order.
 The [inverse-degree count estimate](../claims/Yin_C_G0905_v1.md#certificate) reduces the desired upper estimate at \(p=2\) to an integral using observed pair counts only for thresholds between \(1/d\) and \(2\).
 A sequence with total logarithmic measure tending to zero would have to reach a limiting lower threshold of \(\log 2-1/\pi\) in that integral per degree.

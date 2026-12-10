@@ -40,11 +40,19 @@ Imposing a large order at the exceptional prime makes [exact recovery on the sep
 At any prescribed angular budget, [deeper congruences at three](../claims/Yin_C_G0916_v9.md#deficit) can force arbitrarily large deficits per observation degree simultaneously over all test degrees on the chosen sample.
 With a variable prime, the [explicit quartic construction](../claims/Yin_C_G0916_v10.md#endpoint) instead gives small monic measure with the angular budget arbitrarily far below the order needed for exact recovery.
 The [signed trace on these quartics](../claims/Yin_C_G0922_v4.md#spectrum) gives exactly the original Lehmer infimum over affine tests, including each individual reciprocal irreducible unit measure of degree greater than two.
-Seek a uniform lower bound for the reduced integral numerators \(pU+aV\), allowing the seed-dependent prime and unbounded test degrees; small quartic measure alone is already available for every seed.
+At a [fixed denominator prime](../claims/Yin_C_G0916_v11.md#fixed-prime), growing precision and a comparison of degree linear in the seed degree allow even a constant signed multiplier to recover the entire infimum.
+For quartics of prime denominator, [one squared observation](../claims/Yin_C_G0922_v5.md#midpoint) imposes a condition on the trace zero modulo the square of the prime, while [two squared observations](../claims/Yin_C_G0922_v6.md#joint) recover the full infimum above half the residue-order budget.
+In either setting a gap proof must bound the cleared integral numerator uniformly as its degree increases.
 For a direct gap proof, the [cyclotomic completion degrees of the exterior powers](../claims/Yin_C_G0923_v1.md#exterior) give an integer minimization equivalent to the full gap, with an explicit finite-depth error independent of the coefficients.
 The [finite linear dual](../claims/Yin_C_G0923_v2.md#dual) and the [short-depth estimates](../claims/Yin_C_G0923_v3.md#fractional) reduce the same gap to exponential growth of the fractional completion statistic at depth equal to the degree.
 On a hypothetical shrinking sequence the normalized logarithm already vanishes along explicit depths smaller than the degree.
-For a [family of genuine Salem minima](../claims/Yin_C_G0923_v3.md#salem) with measures tending to \(\log 2\), the same statistic exceeds the measure by a positive amount at the full degree and at certain smaller depths.
+The [maximum coefficient norm over the first powers](../claims/Yin_C_G0923_v4.md#spectrum) always exceeds \(\exp(c\sqrt{k})\) and exceeds \(\exp(c_V k)\) whenever \(k\,m(P)\le V\).
+The [single central coefficient of a powered square](../claims/Yin_C_G0923_v5.md#depth) has normalized infimum exactly \(\Lambda\) at every prescribed diverging sublinear depth.
+For example choose \(k\) to be the largest power of two at most \(\log\log D\) in large degree \(D\).
+A lower bound \([z^D]P_{[k]}^2\ge(\log D)^\epsilon\) for some absolute \(\epsilon>0\) on all eligible reciprocal units would then prove the gap.
+The [single-power congruence estimate](../claims/Yin_C_G0917_v7.md#one-power) already gives such growth when \(k\,m(P)\) has a fixed upper bound.
+Prime substitutions can [change the normalized statistic at one consecutive depth](../claims/Yin_C_G0923_v5.md#jump), so an estimate used here must apply at the chosen exponent.
+For a [family of genuine Salem minima](../claims/Yin_C_G0923_v3.md#salem) with measures tending to \(\log 2\), the normalized logarithm of the completion statistic exceeds the measure by a positive amount at the full degree and at certain smaller depths.
 On a separate [rational family with prescribed local reductions](../claims/Yin_C_G0921_v2.md#group), any prescribed finite list of rational circle maps and all products of their conjugate values yield only the integers \(1,-1\) within the resulting group.
 The [fixed-cofactor obstruction](../claims/Yin_C_G0915_v2.md#bounded-cofactors) gives a test family for strategies using a central decomposition, and the [grid approximation](../claims/Yin_C_G0913_v1.md#structure) restricts the cyclotomic parents in the construction search.
 On the four-term branch the [integer interpolation and binary orbit test](../claims/Yin_C_G0901_v516.md#statement) and the [irreducible sections at every odd prime height](../claims/Yin_C_G0901_v515.md#statement) give discrete restrictions.
