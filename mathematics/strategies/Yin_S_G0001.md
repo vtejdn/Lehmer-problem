@@ -22,7 +22,10 @@ For reciprocal minima of small positive measure, the unresolved case includes th
 On any hypothetical sequence with \(\mu\to0\), the [totally positive height spectrum](../claims/Yin_C_G0147_v21.md#window) forces the positive and negative parts of the logarithm to have substantial averages separately on almost every primitive orbit at the original-degree cutoff.
 For \(b=o(\log d)\) and \(b^3\mu\to0\), a [common set of orders of density tending to one](../claims/Yin_C_G0147_v21.md#common) satisfies both lower bounds at all powers through \(b\).
 For [prime-order roots of unity](../claims/Yin_C_G0147_v22.md#constant) both parts tend to the larger value \(7\zeta(3)/(2\pi^2)\) on almost every such orbit, with exact cancellation there.
-The unresolved estimate is a positive lower bound for the signed mean on nontorsion units of small positive measure.
+If the gap fails, one can select [actual minima of arbitrarily small positive measure](../claims/Yin_C_G0147_v24.md#minima) whose two one-sided logarithmic means exceed any prescribed finite function of the logarithm of the inverse measure on a set of conductors of density tending to one, while their signed means tend to zero there.
+At any prescribed positive measure, [there would also be a sequence of minima approaching it](../claims/Yin_C_G0147_v23.md#interval) for which both parts grow on at least a fraction \(1/3-o(1)\) of the conductors.
+A uniform upper bound for the smaller part on a fraction \(2/3+\eta\), for fixed \(\eta>0\), throughout one positive measure interval would therefore suffice for a gap.
+The [squarefree cyclotomic examples](../claims/Yin_C_G0147_v27.md#gaussian) have diverging one-sided means at zero total measure, but every prime-to-order power leaves their polynomial unchanged.
 For the trace representation, a fixed real symmetric core with finitely many unit paths gives a [gap at each exterior eigenvalue](../claims/Yin_C_G0918_v4.md#gap).
 In a [three-dimensional rational model](../claims/Yin_C_G0918_v5.md#cost) a single exterior root tends to one while clearing the leading coefficient makes the integral measure diverge.
 By the [prescribed-interval theorem](../claims/Yin_C_G0911_v1.md#window), a uniform upper bound for one of finitely many normalized Frobenius resultants on a positive measure interval would imply an unrestricted Lehmer gap.
