@@ -24,6 +24,10 @@ If the radius of that input grows at most polynomially in \(1/\log\tau\), its ir
 An upper bound for these contributions when both input degrees grow remains open.
 The [bound transferred to either input](../claims/Yin_C_G0914_v7.md#sparse-inputs) gives a positive gap of order at least the inverse square of the total number of terms in a sparse quotient for its cyclotomic correction.
 For arbitrary real off-circle pairs the [common crossing interval](../claims/Yin_C_G0909_v5.md#real-crossing) controls the tail at a power of the inverse logarithmic house.
+The [nonreal crossing estimate](../claims/Yin_C_G0909_v6.md#complex-tail) gives the same order when the sum of squared relative logarithmic radii is bounded or only boundedly many logarithmic radii reach the indicated threshold.
+For near-one type IV outputs the [two input radii](../claims/Yin_C_G0914_v8.md#radii) have ratio bounded away from one, and an unbounded smaller radius forces the larger to be twice its size up to bounded error.
+If the radii stay bounded, a [pole at one of order three, four or five](../claims/Yin_C_G0914_v9.md#contact) is necessary in the rational limit.
+The [exact endpoint examples](../claims/Yin_C_G0914_v9.md#models) realize the two extreme orders when the output has already collapsed, leaving the approach from positive Salem measure as the unresolved condition.
 For a type IV output in a fixed positive interval, [angular matching transfers to each input](../claims/Yin_C_G0914_v5.md#transfer) with an explicit error from the two cyclotomic cofactors.
 At the [frequency detected by the Salem trace](../claims/Yin_C_G0914_v6.md#input), only two adjacent \(p\)-adic layers of primitive cyclotomic orders contribute to that error in the trace.
 An upper estimate for the relevant input trace and those two layers on the same witness would test the required lower bound.
