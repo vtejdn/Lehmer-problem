@@ -39,6 +39,19 @@ On the [Salem completions with moving Pisot seeds](../claims/Yin_C_G0911_v2.md#m
 The [two signs of one Salem orbit](../claims/Yin_C_G0905_v3.md#weighted-term) have identical odd-power data and opposite nonzero limits for one moving doubling term.
 For units beyond the two coverage results, test the complete correlation at degree-scale bandwidth or a controlled cyclic matching on the original orbit, including powers of generators of smaller measure.
 
+Among the \(N\) exponents placing a fixed generator in that interval, the [truncated average](../claims/Yin_C_G0911_v3.md#critical-window) is at least \(\log L+1/N\) after any \(j<N\) deletions when the cap is \(L=N/(j+1)\) and the denominator remains \(N\).
+A uniform upper bound for this average would give [an explicit gap in terms of the interval width](../claims/Yin_C_G0911_v3.md#critical-gap).
+The [paired power indices](../claims/Yin_C_G0911_v3.md#critical-index) give a second observable with this property.
+On the [sub-plastic Salem family of degree \(60h\)](../claims/Yin_C_G0345_v288.md#statement), the normalized discriminant ratio of the initial polynomial tends to the inverse square of the plastic number.
+Its value at every positive power is at most the initial value by the [power-order identity](../claims/Yin_C_G0231_v1.md#powered-order-index), so both index observables stay bounded there.
+The remaining estimate concerns starting measures tending to zero, for which the number of powers in the interval tends to infinity.
+For fixed bounds on the short relations, choose a prime \(p\) satisfying the [relation estimate](../claims/Yin_C_G0912_v1.md#window).
+Choose \(j\) so that \((j+1)\log p\) exceeds its upper bound for the logarithm per degree.
+By the [digit inequality](../claims/Yin_C_G0911_v1.md#digits), every exponent divisible by \(p^j\) in such a window then escapes both relation conditions.
+This identifies an entire arithmetic progression on which to seek a forced short integer relation from the trace or adjacent-polynomial construction.
+The [cyclotomic and reciprocal point configurations](../claims/Yin_C_G0910_v2.md#polygons) show the limitation of estimating mixed resultants by polynomial discriminants alone.
+In particular the prescribed radial measure and uniformly spaced angular blocks can coexist with bounded mixed resultants and a discriminant ratio comparable to the entire window length in the archimedean model.
+
 <a id="matrix-integer-damping-2026-11-05"></a>
 ## Matrix integer damping and original-input realization
 
@@ -232,7 +245,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound a complete Frobenius logarithm per degree on one positive interval of total measures, including powers of lower-measure units. Test integer multiples and signed finite-band correlations against primitive Salem inputs and the short residue-period obstruction. |
+| priority | Control a truncated mean of normalized Frobenius resultants or paired order indices on long intervals of powers. Test the remaining units beyond the short-relation and Salem bounds against the complete signed correlations and the short residue-period obstruction. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>
