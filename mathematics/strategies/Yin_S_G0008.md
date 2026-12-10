@@ -20,6 +20,12 @@ The arithmetic derivative supplies a lower bound of \(d\log p\) for its logarith
 At a [single prime-power conductor](../claims/Yin_C_G0147_v52.md#sublinear), higher divisibility of the square-power difference forces both one-sided log means to grow along the same hypothetical sequence of powered minima, even at conductors slightly below the degree.
 With bounded positive exponential moments on the circle, the [single-conductor error](../claims/Yin_C_G0147_v55.md#moment) grows at most logarithmically in \(2+d/q\) at orders with at most two prime factors.
 The [irreducible Salem radical examples](../claims/Yin_C_G0147_v53.md#cubic) attain logarithmic growth already at prime-power orders while the Haar means stay bounded.
+For fixed input, [irreducible cyclotomic fibers of \(XQ/Q_{[2]}\)](../claims/Yin_C_G0147_v60.md#irreducible) realize the circle log maximum as a limiting normalized measure of individual units.
+If every power of the original unit has the same degree, then [every power of a unit in a sufficiently high fiber has the same degree as that unit](../claims/Yin_C_G0147_v60.md#powers).
+The threshold for irreducibility of the fibers depends on the input.
+On the matrix side, a [bounded-rank, bounded-norm perturbation of an integral matrix of finite order](../claims/Yin_C_G0147_v59.md#equivalence) characterizes the complete noncyclotomic parts with parents of bounded coefficient length, allowing any positive definite invariant inner product.
+For a single signed cycle, the [optimal norm](../claims/Yin_C_G0147_v63.md#metric) is the average modulus of the characteristic polynomial on its grid.
+Actual Salem minima with [six-term complete parents](../claims/Yin_C_G0147_v64.md#statement) force this cost to diverge for both signs throughout any prescribed sublinear budget for added dimensions, while their odd norm rates stay bounded.
 Initial traces and cyclotomic resultants can [coincide for reciprocal squarefree products](../claims/Yin_C_G0147_v48.md#centered) with different one-sided means, and [one denominator prime](../claims/Yin_C_G0147_v54.md#prefix) permits simultaneous orderings of the power logarithms even with a prefix of unit resultants.
 For actual Salem minima the [rank of the cell phases](../claims/Yin_C_G0147_v50.md#completions) can approach half the polynomial degree while the centered means remain bounded.
 The [reflection-preserving rounding](../claims/Yin_C_G0147_v51.md#reflection) gives a real trace representation for the centered test and controls the error caused by rounding the cell averages.

@@ -50,6 +50,13 @@ The resulting [limiting value of \((\log I)/n\)](../claims/Yin_C_G0147_v58.md#li
 For a complete noncyclotomic part with a sparse integral parent, a [common cyclotomic multiplier](../claims/Yin_C_G0147_v57.md#multiplier) gives the upper bound at bounded measure, independently of the degree of the parent.
 If Schinzel's rational specialization conjecture holds, [a multiple of bounded coefficient length](../ledger/Yin_L_G0462_v193.md#length) of a monic irreducible unit already supplies such a complete multiple with uniformly bounded length.
 It remains to control this odd norm when the minimum has no complete multiple of bounded term count.
+An alternative uses [the height of a coefficient at a single primitive root](../claims/Yin_C_G0147_v62.md#derivatives).
+At an even order \(q\), write \(\omega\) for the odd-order part of \(\zeta_q\) and substitute \(X=\zeta_q+(\zeta_q-\omega)T\) into \((Q_{[2]}-Q)(X)/Q(\zeta_q)\).
+Under gap failure one obtains minima \(Q\) in any fixed positive measure interval for which the total totient weight of all even orders admitting any nonzero coefficient of bounded height is \(O(d\,m(P))=o(d)\), where \(P\) is the unpowered seed.
+Thus a lower bound of \(\delta d\) on that weight for every eligible minimum in one interval, with fixed height bound and \(\delta>0\), would [prove the unrestricted gap](../claims/Yin_C_G0147_v62.md#depth).
+At an exact equality of the two values the first nonzero derivative supplies a defined coefficient.
+For an upper bound via integer multipliers at a single order of size \(d\log d\), [bounded cost together with a bounded root of the multiplier norm](../claims/Yin_C_G0147_v61.md#inverse) is equivalent, up to changes of constants, to an integer multiple of bounded coefficient length for \((Q^2+Q_{[2]}^2)/2\).
+The cofactor in this last multiple can contain other noncyclotomic factors.
 On the [fixed-seed Salem families](../claims/Yin_C_G0147_v47.md#false), doubling weights already rounded on the grid creates a large jump at zero even when the true means stay bounded.
 The [squarefree cyclotomic examples](../claims/Yin_C_G0147_v27.md#gaussian) have diverging one-sided means at zero total measure, but every prime-to-order power leaves their polynomial unchanged.
 If the Salem trace roots strictly alternate with all primitive traces of order \(N\), [integral interpolation](../claims/Yin_C_G0147_v35.md#salem) forces the logarithmic measure to diverge as the number \(r\) of distinct prime divisors of \(N\) grows.
