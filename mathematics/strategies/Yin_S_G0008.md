@@ -19,6 +19,9 @@ For the 2026-12-10 resumption, use the [full integral Frobenius resultant](../cl
 The arithmetic derivative supplies a lower bound of \(d\log p\) for its logarithm, with \(d\) the degree.
 The [prime-ideal formula for cyclotomic resultants](../claims/Yin_C_G0147_v6.md#places) counts the actual residue order and every subsequent layer in its residue characteristic, at all primes at once.
 Summing these contributions up to order \(L\sqrt{d\log(2d)}\) gives the [necessary vanishing condition](../claims/Yin_C_G0147_v6.md#scale) for a sequence of positive measures tending to zero.
+For the adjacent-order inequalities, [the maximum matching in the graph of prime multiples](../claims/Yin_C_G0147_v30.md#constant) gives the exact fraction forced by those edges, between \(0.4000695\) and \(0.474453\).
+The [primitive rotation product at a prime power](../claims/Yin_C_G0147_v31.md#jumps) compares two conductors directly across every intervening depth.
+Its [several-prime consequence](../claims/Yin_C_G0147_v32.md#interval) uses logarithmic weights to constrain how the two signs can cancel across different cutoffs.
 On the Selmer units \(z^n-z-1\), [the contribution of orders with a prime factor exceeding \(\log n\)](../claims/Yin_C_G0147_v9.md#threshold) gives a sharp positive lower bound already at any cutoff \((\log n)^{u+o(1)}\) with fixed \(u>1\).
 For a fixed integral Laurent polynomial of positive measure, [each large prime conductor](../claims/Yin_C_G0147_v10.md#conductor) gives an exponential lower bound for the ordinary resultant at almost every exponent in any fixed-step progression of length comparable to the conductor.
 With bounded coefficient length, [primitive resultants at almost every prime in a dyadic band](../claims/Yin_C_G0147_v29.md#primes) recover the original measure whenever the band exceeds the logarithm of the degree by a factor tending to infinity.
