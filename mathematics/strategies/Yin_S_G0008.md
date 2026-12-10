@@ -47,7 +47,9 @@ Its value at every positive power is at most the initial value by the [power-ord
 The remaining estimate concerns starting measures tending to zero, for which the number of powers in the interval tends to infinity.
 At exponents divisible by \(2^J\), the [integer resultant bound for the two canonical seeds](../claims/Yin_C_G0911_v4.md#half-seeds) forces both seed measures to grow at least linearly with \(J\).
 The [radial estimate](../claims/Yin_C_G0911_v5.md#dyadic-radial) puts at least \(c_v\sqrt{dJ}\) roots of each seed beyond \(e^{c'_vJ/d}\) for large \(J\).
-For the powered minimal polynomial itself, its [positive boundary logarithmic mean](../claims/Yin_C_G0911_v6.md#powers) grows at least as \((J+1)\log2/(1+\sqrt2)^2-O(1)\).
+The [positive boundary logarithmic mean of the powered minimal polynomial](../claims/Yin_C_G0911_v6.md#powers) grows at least as \((J+1)\log2/(1+\sqrt2)^2-O(1)\).
+At these same exponents any [exact quotient representation](../claims/Yin_C_G0912_v2.md#sparse-quotients) requires at least a constant times \(J\) terms in its numerator and denominator together, even with arbitrary coefficients and exponents.
+If a sparse rational multiple contains the powered minimum, test the [boundary variation of all its other noncyclotomic factors](../claims/Yin_C_G0912_v2.md#other-factors).
 In the window between \(\log(13/10)\) and the logarithm of the plastic number, test whether some exponent divisible by the largest guaranteed power of two admits a cyclotomic multiplier of controlled relative degree and bounded positive logarithmic mean of the product.
 On the local side, [residue collisions](../claims/Yin_C_G0906_v2.md#collision-moment) can increase the lower bound for the truncated average to a power of the window length.
 On a primitive Salem progression of positive limiting measure, the [full norm beyond a prescribed prime cutoff](../claims/Yin_C_G0905_v4.md#escaping-finite-primes) can account for asymptotically all its logarithm when the Frobenius prime also grows.

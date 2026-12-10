@@ -37,6 +37,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [ASZ17](ASZ17/readme.md) | [Effective intersections with torsion curves and simultaneous proper subsums](ASZ17/Yin_U001.md#asz17-u001) and [the auxiliary two-torus, degree and height bounds](ASZ17/Yin_U002.md#asz17-u002) |
 | [AV09](AV09/readme.md) | [Yin_U001](AV09/Yin_U001.md) |
 | [AV12](AV12/readme.md) | [Height outside torsion cosets and a rational hyperplane example](AV12/Yin_U001.md#av12-u001) |
+| [AV19](AV19/readme.md#edition) | [Coefficient bounds indexed by position in the ordered support](AV19/Yin_U001.md#av19-u001) |
 | [AZ10](AZ10/readme.md) | [Yin_U001](AZ10/Yin_U001.md) |
 | [AZ90](AZ90/readme.md) | [Yin_U001](AZ90/Yin_U001.md) |
 | [Ban95](Ban95/readme.md) | [Cube covering and the dual first minimum](Ban95/Yin_U001.md#cube-covering) |
