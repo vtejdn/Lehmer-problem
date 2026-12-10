@@ -17,6 +17,12 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 
 For the 2026-12-10 resumption, use the [full integral Frobenius resultant](../claims/Yin_C_G0217_v2.md#statement) on the original irreducible unit orbit.
 The arithmetic derivative supplies a lower bound of \(d\log p\) for its logarithm, with \(d\) the degree.
+At a [single prime-power conductor](../claims/Yin_C_G0147_v52.md#sublinear), higher divisibility of the square-power difference forces both one-sided log means to grow along the same hypothetical sequence of powered minima, even at conductors slightly below the degree.
+With bounded positive exponential moments on the circle, the [single-conductor error](../claims/Yin_C_G0147_v55.md#moment) grows at most logarithmically in \(2+d/q\) at orders with at most two prime factors.
+The [irreducible Salem radical examples](../claims/Yin_C_G0147_v53.md#cubic) attain logarithmic growth already at prime-power orders while the Haar means stay bounded.
+Initial traces and cyclotomic resultants can [coincide for reciprocal squarefree products](../claims/Yin_C_G0147_v48.md#centered) with different one-sided means, and [one denominator prime](../claims/Yin_C_G0147_v54.md#prefix) permits simultaneous orderings of the power logarithms even with a prefix of unit resultants.
+For actual Salem minima the [rank of the cell phases](../claims/Yin_C_G0147_v50.md#completions) can approach half the polynomial degree while the centered means remain bounded.
+The [reflection-preserving rounding](../claims/Yin_C_G0147_v51.md#reflection) gives a real trace representation for the centered test and controls the error caused by rounding the cell averages.
 The [prime-ideal formula for cyclotomic resultants](../claims/Yin_C_G0147_v6.md#places) counts the actual residue order and every subsequent layer in its residue characteristic, at all primes at once.
 Summing these contributions up to order \(L\sqrt{d\log(2d)}\) gives the [necessary vanishing condition](../claims/Yin_C_G0147_v6.md#scale) for a sequence of positive measures tending to zero.
 For the adjacent-order inequalities, [the maximum matching in the graph of prime multiples](../claims/Yin_C_G0147_v30.md#constant) gives the exact fraction forced by those edges, between \(0.4000695\) and \(0.474453\).
