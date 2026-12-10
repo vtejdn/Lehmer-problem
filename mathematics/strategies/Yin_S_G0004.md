@@ -15,6 +15,9 @@ Under the [interval criterion](../claims/Yin_C_G0911_v1.md#window), a multiple o
 The [auxiliary Mahler estimate](../claims/Yin_C_G0911_v4.md#outer-bound) permits any distribution of the seed roots inside and outside the circle, provided the seed and its reversal have no common root.
 It controls moving Pisot seeds up to the Salem degree scale when the delay tends to infinity or the Pisot root stays bounded.
 The [delay and trace comparison](../claims/Yin_C_G0914_v1.md#delay-and-sign) leaves the matching-sign, delay-one case when the seed grows, and relates the least positive same-degree seed to an integral interlacer.
+The [uniform boundary estimate on interlacing constructions](../claims/Yin_C_G0914_v3.md#interlacing-boundary) covers the stated single circular pair, types I and II, and both two-pair CC constructions, including the full minimal polynomial after removing its cyclotomic cofactor.
+For Salem numbers approaching one the [existing type restriction](../claims/Yin_C_G0901_v575.md#statement) leaves only type IV representations in Theorem 7.3.
+For those representations, the compact conjugates of the two input Salem factors enter the residues; the torsion-node Fourier argument alone supplies no upper bound for their contribution.
 The [gap compression](../claims/Yin_C_G0912_v1.md#compression) permits an arbitrarily large initial span for an integer relation of bounded coefficient length.
 An [Eisenstein family](../claims/Yin_C_G0915_v2.md#bounded-cofactors) forces the seed measure to grow for every fixed bound on both the cyclotomic cofactor degree and the overlap between a seed and its reversal.
 On that same family a cofactor of [vanishing relative degree](../claims/Yin_C_G0915_v2.md#variable-cofactor) gives an explicit seed of measure at most \(\log30\).

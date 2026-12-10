@@ -47,10 +47,15 @@ Its value at every positive power is at most the initial value by the [power-ord
 The remaining estimate concerns starting measures tending to zero, for which the number of powers in the interval tends to infinity.
 At exponents divisible by \(2^J\), the [integer resultant bound for the two canonical seeds](../claims/Yin_C_G0911_v4.md#half-seeds) forces both seed measures to grow at least linearly with \(J\).
 The [radial estimate](../claims/Yin_C_G0911_v5.md#dyadic-radial) puts at least \(c_v\sqrt{dJ}\) roots of each seed beyond \(e^{c'_vJ/d}\) for large \(J\).
-The [positive boundary logarithmic mean of the powered minimal polynomial](../claims/Yin_C_G0911_v6.md#powers) grows at least as \((J+1)\log2/(1+\sqrt2)^2-O(1)\).
+The [coefficient difference between two powers](../claims/Yin_C_G0911_v7.md#difference) improves the lower bound for the positive boundary mean at a multiple of \(2^J\) to \(J\log2/3\), independently of the degree and the root signature.
+On a near-zero block of successive powers of two, the same difference forces any [bounded-cost corrections for distinct powers](../claims/Yin_C_G0911_v7.md#common-correction) to be far apart in \(L^1\).
+Multipliers supported on odd orders preserve the lower bound at every degree.
+For general multipliers, track the [multiplicity and Fourier energy at each remaining dyadic level](../claims/Yin_C_G0911_v8.md#layer-energy) before estimating the corrected product.
 At these same exponents any [exact quotient representation](../claims/Yin_C_G0912_v2.md#sparse-quotients) requires at least a constant times \(J\) terms in its numerator and denominator together, even with arbitrary coefficients and exponents.
 If a sparse rational multiple contains the powered minimum, test the [boundary variation of all its other noncyclotomic factors](../claims/Yin_C_G0912_v2.md#other-factors).
-In the window between \(\log(13/10)\) and the logarithm of the plastic number, test whether some exponent divisible by the largest guaranteed power of two admits a cyclotomic multiplier of controlled relative degree and bounded positive logarithmic mean of the product.
+In the window between \(\log(13/10)\) and the logarithm of the plastic number, test whether some exponent divisible by the largest guaranteed power of two admits a cyclotomic multiplier of controlled relative degree, with the required even-order factors, and a small positive logarithmic mean of the product.
+The [transport estimate](../claims/Yin_C_G0917_v2.md#transport) bounds that mean by the angular cost of filling the circle to a regular grid.
+The [integer model allowing exceptional roots and exponents](../claims/Yin_C_G0916_v1.md#exceptional-exponents) also permits an upper bound outside a fraction of exceptional powers tending to zero.
 On the local side, [residue collisions](../claims/Yin_C_G0906_v2.md#collision-moment) can increase the lower bound for the truncated average to a power of the window length.
 On a primitive Salem progression of positive limiting measure, the [full norm beyond a prescribed prime cutoff](../claims/Yin_C_G0905_v4.md#escaping-finite-primes) can account for asymptotically all its logarithm when the Frobenius prime also grows.
 This leaves the fixed-prime archimedean estimate as a separate question.
@@ -254,7 +259,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the positive boundary logarithmic mean of a cyclotomic multiple at a highly divisible exponent in each long window. Test the complete signed correlations or paired order indices when the multiplier cost grows. |
+| priority | Seek an even-order cyclotomic correction of controlled relative degree at a highly divisible power. Test its actual angular transport cost and its required changes across powers against the complete signed correlations. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>
