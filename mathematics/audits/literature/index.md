@@ -126,7 +126,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Dan20](Dan20/readme.md) | Artin--Schreier reduction attribution and exact v3 source scope |
 | [Del09](Del09/readme.md) | [Yin_U001](Del09/Yin_U001.md) |
 | [Den09](Den09/readme.md) | [Yin_U001](Den09/Yin_U001.md), [Yin_U002](Den09/Yin_U002.md) |
-| [Dim16](Dim16/readme.md) | [Yin_U001](Dim16/Yin_U001.md) |
+| [Dim16](Dim16/readme.md) | [Yin_U001](Dim16/Yin_U001.md), [Yin_U002](Dim16/Yin_U002.md#cubical-grid) |
 | [Dob06](Dob06/readme.md) | [Support of a polynomial, a divisor and the irreducible case](Dob06/Yin_U001.md#sparse-measure) |
 | [Dub23](Dub23/readme.md) | [Yin_U001](Dub23/Yin_U001.md) |
 | [Dum21](Dum21/readme.md) | Source and edition notes |

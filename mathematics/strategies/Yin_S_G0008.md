@@ -17,7 +17,13 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 
 For the 2026-12-10 resumption, use the [full integral Frobenius resultant](../claims/Yin_C_G0217_v2.md#statement) on the original irreducible unit orbit.
 The arithmetic derivative supplies a lower bound of \(d\log p\) for its logarithm, with \(d\) the degree.
-The [prime-conductor Salem family](../claims/Yin_C_G0905_v6.md#norms) has a positive simultaneous excess over this bound at all primes in a prescribed finite set while its signed arc counts stay bounded there.
+The [prime-ideal formula for cyclotomic resultants](../claims/Yin_C_G0147_v6.md#places) counts the actual residue order and every subsequent layer in its residue characteristic, at all primes at once.
+Summing these contributions up to order \(L\sqrt{d\log(2d)}\) gives the [necessary vanishing condition](../claims/Yin_C_G0147_v6.md#scale) for a sequence of positive measures tending to zero.
+On the Selmer units \(z^n-z-1\), [the contribution of orders with a prime factor exceeding \(\log n\)](../claims/Yin_C_G0147_v9.md#threshold) gives a sharp positive lower bound already at any cutoff \((\log n)^{u+o(1)}\) with fixed \(u>1\).
+For a fixed integral Laurent polynomial of positive measure, [each large prime conductor](../claims/Yin_C_G0147_v10.md#conductor) gives an exponential lower bound for the ordinary resultant at almost every exponent in any fixed-step progression of length comparable to the conductor.
+At any prescribed finite set of primes, [irreducible radical towers](../claims/Yin_C_G0916_v16.md#powers) preserve each original positive measure while allowing almost every conjugate to have large residue degree and large order, even with every fixed power eventually retaining degree.
+Seek a lower bound for the sum over prime ideals in the field of the actual unit, with uniform control of the cutoff in its original degree.
+The [prime-conductor Salem family](../claims/Yin_C_G0905_v6.md#norms) has a positive simultaneous excess over the Frobenius bound \(d\log p\) at all primes in a prescribed finite set while its signed arc counts stay bounded there.
 The [primitive-orbit construction](../claims/Yin_C_G0905_v7.md#cost) gives simultaneous arc fluctuations of size \(K\) on genuine Salem inputs at logarithmic measure at most \(2\log(2+K)+O_S(1)\).
 To exclude a uniform bound on a fixed measure interval one would still need to keep that measure bounded as \(K\) increases.
 With one denominator prime the [fixed-seed examples](../claims/Yin_C_G0910_v5.md#statement) have a matching integer trace prefix of order \(d/\log d\) at any prescribed Salem limit while all the chosen Frobenius comparisons grow.

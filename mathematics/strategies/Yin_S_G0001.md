@@ -14,6 +14,11 @@ author: Yin
 ## Current adaptive allocation
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
+For an irreducible unit of degree \(d\), a positive lower bound for the [weighted sum of its cyclotomic resultants](../claims/Yin_C_G0147_v6.md#scale) on the scale \(\sqrt{d\log(2d)}\), after division by that scale, would force a positive Mahler gap.
+The [fixed Laurent families](../claims/Yin_C_G0147_v7.md#resultants) give that lower bound under a condition on their torus zeros, and [averaging the exponent](../claims/Yin_C_G0147_v8.md#factors) allows toral zero curves when the other factors come from a finite cyclotomic list.
+The remaining arithmetic question concerns individual reciprocal minima whose support and exponent may change together.
+For the trace representation, a fixed real symmetric core with finitely many unit paths gives a [gap at each exterior eigenvalue](../claims/Yin_C_G0918_v4.md#gap).
+In a [three-dimensional rational model](../claims/Yin_C_G0918_v5.md#cost) a single exterior root tends to one while clearing the leading coefficient makes the integral measure diverge.
 By the [prescribed-interval theorem](../claims/Yin_C_G0911_v1.md#window), a uniform upper bound for one of finitely many normalized Frobenius resultants on a positive measure interval would imply an unrestricted Lehmer gap.
 The [Frobenius route](Yin_S_G0008.md#signed-frobenius) tests coverage by integer multiples and signed correlations, including powers of smaller generators.
 The [positive boundary mean](../claims/Yin_C_G0911_v6.md#boundary) bounds the normalized Frobenius resultant for each reciprocal minimum.
