@@ -14,6 +14,8 @@ author: Yin
 ## Current adaptive allocation
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
+By the [prescribed-interval theorem](../claims/Yin_C_G0911_v1.md#window), a uniform upper bound for one of finitely many normalized Frobenius resultants on a positive measure interval would imply an unrestricted Lehmer gap.
+The [Frobenius route](Yin_S_G0008.md#signed-frobenius) tests coverage by integer multiples and signed correlations, including powers of smaller generators.
 On the four-term branch the [integer interpolation and binary orbit test](../claims/Yin_C_G0901_v516.md#statement) and the [irreducible sections at every odd prime height](../claims/Yin_C_G0901_v515.md#statement) give discrete restrictions.
 The [continuous models](../claims/Yin_C_G0901_v514.md#statement) pass all integral logarithmic tests and the three exact log norms together.
 The [modulo-four lift](../claims/Yin_C_G0901_v517.md#statement) separates equal-degree selections, with exponentially many examples on either side of the test.

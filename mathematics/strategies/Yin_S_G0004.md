@@ -11,6 +11,8 @@ author: Yin
 | [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Supply arithmetic inequalities to the algebraic-entropy and affine-growth routes, or certify a small-positive-Mahler family, under the same unrestricted gap objective. |
 
 S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision), with the current Frobenius work assigned to [S8](Yin_S_G0008.md#signed-frobenius).
+Under the [interval criterion](../claims/Yin_C_G0911_v1.md#window), a multiple of the original minimal polynomial can bound the complete Frobenius resultant per degree.
+The [moving-seed estimate](../claims/Yin_C_G0911_v2.md#moving-seed-cost) controls Salem completions for which the seed degree satisfies the stated bound, and the [gap compression](../claims/Yin_C_G0912_v1.md#compression) permits an arbitrarily large initial span for an integer relation of bounded coefficient length.
 On the construction side, the [two plastic Salem–Boyd families](../claims/Yin_C_G0901_v166.md#statement) approach the plastic number from opposite sides and retain their first measures under every common dilation at all delays of at least 2560.
 The [current Task discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) replaces former human-imposed strategy priorities and method restrictions.
 The [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) keeps the integer-construction and structural proof approaches available alongside this investigation.
@@ -1097,7 +1099,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the arithmetic of an irreducible small-measure orbit forces a deficit below the inverse-degree Frobenius pair-count threshold, or supplies a short cyclic matching with a controlled angular error. |
+| priority | Use the adjacent-polynomial and Salem constructions to bound the normalized Frobenius resultant on a positive interval of total measures. Track the size and degree of an auxiliary multiple and the coverage of powers of smaller generators. |
 
 The current [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) supplies a revisable balance of construction, proof and computational support under the selected research resumption.
 The [prescribed-residue construction](../ledger/Yin_L_G0454_v1.md#prescribed-residue-adaptation) is an uncompleted construction interface, not evidence of a vanishing-measure family.

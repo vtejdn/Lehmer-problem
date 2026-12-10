@@ -27,7 +27,17 @@ The [angular norm inequality](../claims/Yin_C_G0907_v1.md#cyclic-power-matchings
 At a good finite prime the [cycle-depth identity](../claims/Yin_C_G0906_v1.md#statement) determines the extra valuation that a cycle can supply.
 Cycles modulo a prime carry no automatic matching of complex arguments.
 The [cyclotomic products](../claims/Yin_C_G0908_v1.md#finite-pool-statement) show that estimates of the signed resultants uniform over a finite set of primes need the restriction to irreducible nontorsion inputs.
-The next test is to use the integral traces of a strict record to bound the weighted shortage of close doubled pairs on \(1/d\le t\le2\), or to derive a matching with the period and angular error in the norm inequality.
+The [finite-band transfer](../claims/Yin_C_G0909_v1.md#finite-band) bounds the complete resultant through correlations of reflected power sums at frequencies up to a constant times the degree.
+The [rotation inequality](../claims/Yin_C_G0909_v2.md#energy-drop) couples their square magnitudes to the index of the powered order, while [realizations of arbitrary fixed integer trace prefixes](../claims/Yin_C_G0910_v1.md#finite-prefix) identify the limitation of fixed-frequency tests.
+The [short residue-period estimate](../claims/Yin_C_G0907_v2.md#short-residue-cycles) gives a separate lower bound for the total measure when a positive fraction of residue roots belong to short periods.
+
+The [prescribed-interval criterion](../claims/Yin_C_G0911_v1.md#window) permits any finite upper bound for the complete Frobenius logarithm per degree on one interval of positive total logarithmic measures.
+A failure of the gap would produce [one sequence for all fixed primes](../claims/Yin_C_G0911_v1.md#simultaneous) on which each such quantity diverges.
+Test the interval between \(\log(13/10)\) and the logarithm of the plastic number, where the [primitive Salem progression](../claims/Yin_C_G0905_v2.md#family) approaches the upper endpoint from below.
+The [short-relation theorem](../claims/Yin_C_G0912_v1.md#window) gives such a bound for every unit admitting an integer relation of bounded coefficient length, whatever its span, or a rational relation of bounded support and span at most a constant times the degree.
+On the [Salem completions with moving Pisot seeds](../claims/Yin_C_G0911_v2.md#moving-pisot-seeds), a bound also follows when the seed degree times the square of the logarithm of the full degree is at most a fixed multiple of the Salem degree and the delays tend to infinity.
+The [two signs of one Salem orbit](../claims/Yin_C_G0905_v3.md#weighted-term) have identical odd-power data and opposite nonzero limits for one moving doubling term.
+For units beyond the two coverage results, test the complete correlation at degree-scale bandwidth or a controlled cyclic matching on the original orbit, including powers of generators of smaller measure.
 
 <a id="matrix-integer-damping-2026-11-05"></a>
 ## Matrix integer damping and original-input realization
@@ -222,7 +232,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the weighted deficiency of close doubled pairs for an irreducible strict record, or obtain a cyclic matching with controlled period and angular error on the same original orbit. |
+| priority | Bound a complete Frobenius logarithm per degree on one positive interval of total measures, including powers of lower-measure units. Test integer multiples and signed finite-band correlations against primitive Salem inputs and the short residue-period obstruction. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>
