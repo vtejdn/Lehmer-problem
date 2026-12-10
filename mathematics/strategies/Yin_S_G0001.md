@@ -19,6 +19,8 @@ The [Frobenius route](Yin_S_G0008.md#signed-frobenius) tests coverage by integer
 The [positive boundary mean](../claims/Yin_C_G0911_v6.md#boundary) bounds the normalized Frobenius resultant for each reciprocal minimum.
 The [difference of two power polynomials](../claims/Yin_C_G0911_v7.md#common-correction) also separates their boundary logarithms, so any low-cost cyclotomic corrections must vary along a sufficiently deep prime-power orbit.
 Seek a small positive boundary mean on a highly divisible power, allowing a cyclotomic multiplier of degree proportional to the minimum degree.
+The [height criterion at roots of unity](../claims/Yin_C_G0911_v10.md#interval-test) also permits orders chosen for each minimum in one prescribed measure interval.
+It requires a bounded quotient height on orders of total totient weight greater than three times the degree.
 The [fixed-cofactor obstruction](../claims/Yin_C_G0915_v2.md#bounded-cofactors) gives a test family for strategies using a central decomposition, and the [grid approximation](../claims/Yin_C_G0913_v1.md#structure) restricts the cyclotomic parents in the construction search.
 On the four-term branch the [integer interpolation and binary orbit test](../claims/Yin_C_G0901_v516.md#statement) and the [irreducible sections at every odd prime height](../claims/Yin_C_G0901_v515.md#statement) give discrete restrictions.
 The [continuous models](../claims/Yin_C_G0901_v514.md#statement) pass all integral logarithmic tests and the three exact log norms together.

@@ -51,6 +51,9 @@ The [coefficient difference between two powers](../claims/Yin_C_G0911_v7.md#diff
 On a near-zero block of successive powers of two, the same difference forces any [bounded-cost corrections for distinct powers](../claims/Yin_C_G0911_v7.md#common-correction) to be far apart in \(L^1\).
 Multipliers supported on odd orders preserve the lower bound at every degree.
 For general multipliers, track the [multiplicity and Fourier energy at each remaining dyadic level](../claims/Yin_C_G0911_v8.md#layer-energy) before estimating the corrected product.
+The [primitive-order estimates](../claims/Yin_C_G0911_v9.md#small-orders) force large values on many orders up to a constant times the square root of the degree.
+Sample the [height of the quotient of consecutive power polynomials](../claims/Yin_C_G0911_v10.md#relative), which is invariant under common scaling at each sample.
+A [subplastic Salem minimum](../claims/Yin_C_G0918_v1.md#salem-grid) equals one on all but five points of its whole degree grid, so a single grid average can miss even a fixed positive circle mean.
 At these same exponents any [exact quotient representation](../claims/Yin_C_G0912_v2.md#sparse-quotients) requires at least a constant times \(J\) terms in its numerator and denominator together, even with arbitrary coefficients and exponents.
 If a sparse rational multiple contains the powered minimum, test the [boundary variation of all its other noncyclotomic factors](../claims/Yin_C_G0912_v2.md#other-factors).
 In the window between \(\log(13/10)\) and the logarithm of the plastic number, test whether some exponent divisible by the largest guaranteed power of two admits a cyclotomic multiplier of controlled relative degree, with the required even-order factors, and a small positive logarithmic mean of the product.
@@ -259,7 +262,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an even-order cyclotomic correction of controlled relative degree at a highly divisible power. Test its actual angular transport cost and its required changes across powers against the complete signed correlations. |
+| priority | Test the quotient heights of consecutive powers on enough primitive orders in one measure interval. For cyclotomic corrections at even powers, track their relative degrees and angular transport costs. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>
