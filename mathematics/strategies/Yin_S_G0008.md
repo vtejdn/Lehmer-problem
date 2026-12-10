@@ -31,6 +31,10 @@ For actual Salem minima the [rank of the cell phases](../claims/Yin_C_G0147_v50.
 The [reflection-preserving rounding](../claims/Yin_C_G0147_v51.md#reflection) gives a real trace representation for the centered test and controls the error caused by rounding the cell averages.
 The [prime-ideal formula for cyclotomic resultants](../claims/Yin_C_G0147_v6.md#places) counts the actual residue order and every subsequent layer in its residue characteristic, at all primes at once.
 Summing these contributions up to order \(L\sqrt{d\log(2d)}\) gives the [necessary vanishing condition](../claims/Yin_C_G0147_v6.md#scale) for a sequence of positive measures tending to zero.
+On a powered unit the [lifted primitive conductor](../claims/Yin_C_G0147_v65.md#splitting) restricts each prime-power factor of the norm, with a simultaneous sign modulo the prime-to-residue-characteristic part for reciprocal units after taking the square root.
+At conductor six with power \(2^j3^h\), \(j\ge1\), the least [nontrivial pure two-power norm](../claims/Yin_C_G0147_v65.md#sharp) is \(2^{2\cdot3^h}\) and is attained on Salem minima.
+Near the golden-ratio measure two [sequences of Salem minima](../claims/Yin_C_G0147_v67.md#pairs) have opposite characteristic-two order distributions even though their [global quotient heights](../claims/Yin_C_G0147_v67.md#heights) approach the same values on a set of asymptotically full totient weight in the critical band.
+A bounded-height sample on this band therefore cannot by itself recover the residue multiplicities used in the local estimate.
 For the adjacent-order inequalities, [the maximum matching in the graph of prime multiples](../claims/Yin_C_G0147_v30.md#constant) gives the exact fraction forced by those edges, between \(0.4000695\) and \(0.474453\).
 The [primitive rotation product at a prime power](../claims/Yin_C_G0147_v31.md#jumps) compares two conductors directly across every intervening depth.
 Its [several-prime consequence](../claims/Yin_C_G0147_v32.md#interval) uses logarithmic weights to constrain how the two signs can cancel across different cutoffs.

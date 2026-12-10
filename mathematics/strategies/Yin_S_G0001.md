@@ -55,6 +55,11 @@ At an even order \(q\), write \(\omega\) for the odd-order part of \(\zeta_q\) a
 Under gap failure one obtains minima \(Q\) in any fixed positive measure interval for which the total totient weight of all even orders admitting any nonzero coefficient of bounded height is \(O(d\,m(P))=o(d)\), where \(P\) is the unpowered seed.
 Thus a lower bound of \(\delta d\) on that weight for every eligible minimum in one interval, with fixed height bound and \(\delta>0\), would [prove the unrestricted gap](../claims/Yin_C_G0147_v62.md#depth).
 At an exact equality of the two values the first nonzero derivative supplies a defined coefficient.
+On [a full layer of roots satisfying \(\zeta^L=-1\)](../claims/Yin_C_G0147_v68.md#statement), Salem examples of degree \(d=3aL+2\) realize the weight \((d-2)/(3a)\) at the fixed height threshold \(\log4\) for \(a=2^j\).
+Their seed measures stay bounded, but the measures after taking the \(a\)-th power grow with \(a\).
+The missing lower bound must use the fixed interval for the powered minimum.
+Even at bounded powered measure, [the first dyadic conductor of bounded quotient height](../claims/Yin_C_G0147_v66.md#first) can exceed any prescribed sublinear cutoff on a sequence of Salem minima approaching \(\log2\).
+The even conductors used for the lower bound can depend on the input.
 For an upper bound via integer multipliers at a single order of size \(d\log d\), [bounded cost together with a bounded root of the multiplier norm](../claims/Yin_C_G0147_v61.md#inverse) is equivalent, up to changes of constants, to an integer multiple of bounded coefficient length for \((Q^2+Q_{[2]}^2)/2\).
 The cofactor in this last multiple can contain other noncyclotomic factors.
 On the [fixed-seed Salem families](../claims/Yin_C_G0147_v47.md#false), doubling weights already rounded on the grid creates a large jump at zero even when the true means stay bounded.
