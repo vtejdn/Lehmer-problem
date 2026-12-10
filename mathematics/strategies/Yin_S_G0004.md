@@ -27,7 +27,9 @@ For arbitrary real off-circle pairs the [common crossing interval](../claims/Yin
 The [nonreal crossing estimate](../claims/Yin_C_G0909_v6.md#complex-tail) gives the same order when the sum of squared relative logarithmic radii is bounded or only boundedly many logarithmic radii reach the indicated threshold.
 For near-one type IV outputs the [two input radii](../claims/Yin_C_G0914_v8.md#radii) have ratio bounded away from one, and an unbounded smaller radius forces the larger to be twice its size up to bounded error.
 If the radii stay bounded, a [pole at one of order three, four or five](../claims/Yin_C_G0914_v9.md#contact) is necessary in the rational limit.
-The [exact endpoint examples](../claims/Yin_C_G0914_v9.md#models) realize the two extreme orders when the output has already collapsed, leaving the approach from positive Salem measure as the unresolved condition.
+The [finite endpoint examples](../claims/Yin_C_G0914_v9.md#models) realize orders three and five, and an [unbounded sequence of integral interlacing pairs](../claims/Yin_C_G0914_v11.md#fourth) realizes order four with cyclotomic outputs.
+For a genuine near-one output, [agreement of the initial coefficients with any admissible endpoint comparison](../claims/Yin_C_G0914_v10.md#prefix) has length at most a constant times \(1/\log\tau\), uniformly in both input degrees.
+The approach from positive Salem measure remains the unresolved condition in the bounded-radius case.
 For a type IV output in a fixed positive interval, [angular matching transfers to each input](../claims/Yin_C_G0914_v5.md#transfer) with an explicit error from the two cyclotomic cofactors.
 At the [frequency detected by the Salem trace](../claims/Yin_C_G0914_v6.md#input), only two adjacent \(p\)-adic layers of primitive cyclotomic orders contribute to that error in the trace.
 An upper estimate for the relevant input trace and those two layers on the same witness would test the required lower bound.
