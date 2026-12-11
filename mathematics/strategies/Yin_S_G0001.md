@@ -91,6 +91,10 @@ The [primitive approximation](../claims/Yin_C_G0147_v144.md#statement) permits e
 For seeds approaching two from either side, the [integral Taylor coefficients of the reciprocal quotient](../claims/Yin_C_G0147_v150.md#endpoint) restrict its possible limits.
 In the geometric case the [matched delay-two polynomial becomes cyclotomic](../claims/Yin_C_G0147_v153.md#geometric).
 Together the alternatives give absolute \(\eta,\delta>0\) such that [all Pisot seeds below \(2+\eta\)](../claims/Yin_C_G0147_v153.md#interval) have uniformly bounded first doubling coefficients and every positive-measure return has multiplicative measure at least \(1+\delta\), including at delay one.
+As the seed tends to two, the [least possible limit of Salem outputs](../claims/Yin_C_G0147_v156.md#least) over both signs and all positive delays is the real root of \(x^3-x^2-1\) above one, and delay one realizes it.
+If delay-one returns of Pisot units instead have measures tending to one strictly from above, every [seed cluster point](../claims/Yin_C_G0147_v155.md#interval) lies between \(2+\eta\) and \(2+\sqrt3\).
+For each fixed absolute seed norm \(q\), every nonzero integral Laurent test has [squared length at least four in the limiting moment form](../claims/Yin_C_G0147_v157.md#minimum).
+Evaluating at the seed pole then bounds every cluster point above by \((q+3+\sqrt{q^2+10q+1})/2\).
 For bounded seeds, even a single return of [bounded noncyclotomic degree](../claims/Yin_C_G0147_v147.md#bounded-return) gives a gap for all delays and both signs.
 Even without a degree bound, a [return whose noncyclotomic part has few terms](../claims/Yin_C_G0147_v149.md#boundary) bounds all seed traces by \(\theta^j-\theta^{-j}+O(j)\) with a two-sided error, and bounds the genuine first doubling coefficient.
 Thus a sequence with \(|T_2-T_1|\) tending to infinity at bounded seed measure must escape every fixed term bound at every choice of delay and sign.
