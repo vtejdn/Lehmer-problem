@@ -1,5 +1,7 @@
 # Reviews Index
 
+- [R1460](Yin_R_G1460_v1.md#finding): independent whole-proof review of C0147 v189 on arbitrarily large one-sided logarithmic means for squarefree cyclotomic polynomials with exact unit resultants throughout the original window.
+- [R1459](Yin_R_G1459_v1.md#finding): independent whole-proof review of C0904 v269 on unrestricted higher period jets for Salem pairs at optimal literal-congruence degree and multiplier-one preservation for even \(j\ge4\).
 - [R562 v1993](Yin_R_G0562_v1993.md) self-reviews the exact arguments and calculations from the remaining public-support returns.
 - R562 v1992 self-reviews the [height-forty-seven divisor test](Yin_R_G0562_v1992.md#height-forty-seven), [height-twenty-three endpoints](Yin_R_G0562_v1992.md#height-twenty-three), [height-seven characters](Yin_R_G0562_v1992.md#height-seven), [height-twenty-three ninth trace](Yin_R_G0562_v1992.md#height-twenty-three-ninth), [height-three returns](Yin_R_G0562_v1992.md#height-three), and [two Salem period modules](Yin_R_G0562_v1992.md#periods).
 - [R562 v1991](Yin_R_G0562_v1991.md#finding) self-reviews the fifth-trace character, endpoint and all-dilation exclusions at height forty-seven.
