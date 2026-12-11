@@ -53,9 +53,14 @@ The [leading coefficient of \(Q_{[2]}-Q\)](../claims/Yin_C_G0147_v72.md#digit) s
 The interval argument requires a uniform upper bound for the optimum.
 A second test uses the [ratio of two integer Toeplitz determinants](../claims/Yin_C_G0147_v84.md#section) at predictor degree \(d-1\), which stays bounded on a family exactly when \(L\) does.
 For bounded \(L\), relative convergence to \(2e^{2L}\) holds when the predictor degree divided by \(d\) tends to infinity, and a [family of Salem minima](../claims/Yin_C_G0147_v84.md#salem) requires this scale.
+In fact, at every prescribed predictor degree \(o(d)\), a [Salem family of unbounded degree](../claims/Yin_C_G0147_v93.md#prediction) has bounded true rate and unbounded prediction energy.
+A [weighted Bezout estimate](../claims/Yin_C_G0147_v96.md#sections) gives a determinant test at the reduced degree minus one for any fixed-budget signed comparison, including cyclotomic corrections.
 In a bounded positive measure interval the [simultaneous prime-power estimates](../claims/Yin_C_G0147_v89.md#tails) force the trimmed mean of the logarithmic determinant ratios along powers of a hypothetical shrinking input to grow faster than every fixed power of the logarithm of the effective window length.
 After optimizing over all auxiliary primes, the [arithmetic lower bound has a limiting distribution with an atom at one](../claims/Yin_C_G0147_v92.md#distribution), while its first mean diverges.
-Controlling the actual determinant ratios on those indices requires additional information.
+If the initial centered comparison grows at most polynomially in \(X=1/m(P)\), [only boundedly many prime exponents](../claims/Yin_C_G0147_v95.md#conditioned) in a fixed positive measure window give actual norms at most \(X^\beta\) for fixed \(0<\beta<1\), even where the valuation bound is one.
+Across all exponents the exceptional upper density is at most the Dickman value \(\rho(1/\beta)\).
+If small outputs \(Y_k\le X^{o(1)}\) occupy a fixed positive proportion of the window, the [inverse density bound](../claims/Yin_C_G0147_v100.md#density) forces \(\log(1+Y_1)\gg\log X\log\log X\).
+A [rank test on the integer traces](../claims/Yin_C_G0147_v100.md#jets) removes the rotation cost for independent columns and raises the lower bound to order \((\log X)^2\) under its logarithmic rank hypothesis.
 When the input's original dyadic rate stays bounded, [a proportion arbitrarily close to one](../claims/Yin_C_G0147_v87.md#determinants) of the powered indices in each permitted short interval have logarithmic ratios at least linear in the exponent, for every predictor degree.
 At bounded \(L\), an [exact decomposition of the resultant](../claims/Yin_C_G0147_v74.md#determinant) forces circle roots in at least one of a finite list of integer combinations of \(Q\) and \(Q_{[2]}\).
 For the reverse estimate one can use a [multiplier evaluated at the roots of \(Q\)](../claims/Yin_C_G0147_v73.md#rate), provided that its coefficient length, the quotient length and the weighted residue sum are bounded together.
