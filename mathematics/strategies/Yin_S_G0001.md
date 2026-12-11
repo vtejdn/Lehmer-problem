@@ -36,11 +36,15 @@ At a pole of order \(u\), the first \(u\) Euler derivatives give independent ann
 For a sum of reciprocal Frobenius quotients at [two suitably chosen primes](../claims/Yin_C_G0147_v171.md#bounds) the corresponding term counts grow at least as \(m^{-1/2}\) and \(m^{-1/3}\).
 The selected primes may depend on the minimum.
 For every integer polynomial with \(1<M(P)<2\) and every integer \(p\ge2\), the [power-trace differences](../claims/Yin_C_G0147_v175.md#mahler) stay a positive distance from the cosine moments of all real signed measures of a fixed variation bound on a window proportional to \(\deg P\).
-Both the separation and the window multiplier depend only on the variation bound.
+Both the separation and the window multiplier are [computable from the variation bound](../claims/Yin_C_G0147_v183.md#form) by a terminating proof search.
+Its signed description matches enough additional coefficients to identify a rational germ, and a positive input has an exactly positive definite extension.
 The [last nonzero Euler exponent](../claims/Yin_C_G0147_v180.md#traces) forces a single power-trace difference of magnitude \(d^{1/2-o(1)}\) or larger through \(3d\), and total absolute excess above any fixed bound is at least \(cN/\log(2N)\) on the stated degree-linear windows.
 For an [irreducible reciprocal family with measure tending to two](../claims/Yin_C_G0147_v179.md#concentration), the differences vanish on a set of density tending to one even on superlinear windows, while the mean absolute error of the dyadic difference diverges.
 For general inputs the [coprime divisor tests](../claims/Yin_C_G0147_v180.md#multiples) force every fixed higher absolute moment of the error to diverge on proportional windows past the reduced degree.
 For an irreducible nontorsion unit, [rotation by a primitive \(p\)-th root](../claims/Yin_C_G0147_v181.md#prime) gives the same polynomial growth for the integer \((T_{pn}-T_n)/p\) through \(6d\), uniformly in the prime even when powering lowers the degree.
+The [first unequal integral coefficient](../claims/Yin_C_G0917_v15.md#comparison) forces total chord cost at least \(1-5\mu\) for matching all root directions to a cyclotomic comparison, even after adding cyclotomic factors on both sides.
+The [first \(\lfloor1/(24\mu)\rfloor\) powers](../claims/Yin_C_G0917_v15.md#powers) are pairwise separated by at least \(1/2\) in that cost.
+An upper bound for the number of sets of smaller diameter needed to cover those powers would therefore constrain the original measure.
 On every sequence of such inputs of increasing degree, each bounded fit to these normalized differences has mean absolute error at least \(1-o(1)\) on some prefix of length between \(\sqrt{6d}/4\) and \(6d\).
 The differences [extracted from a Boyd width density](../claims/Yin_C_G0147_v169.md#spectrum) realize every integer-polynomial Mahler value between one and the plastic number, even with full pole orders for all powers at once and norm tending to infinity.
 For a fixed finite menu of powers and a term budget, [Smith invariant factors](../claims/Yin_C_G0147_v159.md#tests) determine exactly which local precisions can admit a presentation when the rational tests fail.
@@ -115,6 +119,10 @@ Along any hypothetical sequence of Salem numbers tending to one, the norms of al
 In Boyd's positive-sign representation \(zA+A^*=(z^2+1)T\), the [available mass at the fourth roots of unity](../claims/Yin_C_G0147_v176.md#reduction) lowers the seed norm by every integer up to \(\min(A(0)-1,A(i)/(iT(i)))\) while preserving the Salem root.
 In fact the [remaining mass](../claims/Yin_C_G0147_v177.md#residue) \(R=A(0)+1-A(i)/(iT(i))\) satisfies \(\liminf R\log\tau\ge1/(8e)\) along every such choice as \(\tau\to1\).
 The same lower bound holds after removing all torsion weights in [either matched sign](../claims/Yin_C_G0147_v177.md#product) when their common period \(h\) satisfies \(h\log\tau=o(\deg T)\).
+At unbounded norm, a [finite combination of power maps](../claims/Yin_C_G0147_v182.md#filter) removes torsion whose orders each miss a prime from a fixed set, when the algebraic degrees of the weights are bounded.
+A [determinant with different multiplicities at the powered supports](../claims/Yin_C_G0147_v184.md#ratio) gives a lower bound of order \(\mu^{-1/3}\log(1/\mu)\) for the logarithm of the total mass when the torsion degree ratio is bounded, where \(\mu=\log\tau\to0\).
+It gives the same rate for [the least positive interlacer trace and the specified least Boyd norms](../claims/Yin_C_G0147_v184.md#boyd) along every such Salem sequence, using the trace order of the Salem minimum itself.
+An upper estimate on these minima from the archimedean position of the trace roots would test whether this rate can actually be attained.
 At bounded seed norm and bounded ratio of torsion nodes to Salem degree, the [determinant before and after powering](../claims/Yin_C_G0147_v178.md#returns) gives an explicit gap with no condition on their orders.
 For Boyd's negative-sign identity \(zA-A^*=(z-1)T\), the [least norm plus one](../claims/Yin_C_G0914_v22.md#negative) equals the least trace in the positive trace-dual lattice subject to one endpoint inequality and trace at least two.
 For \(T=z^m S(z+z^{-1})\) let \(t(S)\) be the least trace of a totally positive element in the dual of \(\mathbb Z[\tau+\tau^{-1}]\) under the field trace.
@@ -382,7 +390,12 @@ On any full-powered reciprocal input, [one integral positive trace choice](../cl
 On primitive cyclotomic trace orbits, [bounded signed variation](../claims/Yin_C_G0904_v73.md#statement) is equivalent to a bounded number of conductor primes.
 The [noncyclotomic controls](../claims/Yin_C_G0904_v73.md#units) have bounded normalized discriminant and small absolute height while their total measures grow.
 On every algebraic unit the parameter \(D=d/|\operatorname{disc}P|^{1/d}\) [decreases weakly under all positive powers](../claims/Yin_C_G0219_v2.md#fibres), including those at which the degree falls.
-The [prime-fibre comparison](../claims/Yin_C_G0219_v2.md#partial) gives \(\liminf(\log M(P))D^2\ge(\log2)/4\) on every sequence of original nontorsion minima with measure tending to one.
+The [simultaneous determinant with varying powered degrees](../claims/Yin_C_G0219_v3.md#determinant) gives \((\log M(P))D^s\to\infty\) for every fixed \(s>0\) along any such sequence of nontorsion minima with measure tending to one.
+In fact for large \(D\) the [weighted choice of primes](../claims/Yin_C_G0219_v4.md#bound) gives \(\log M(P)\ge c\exp(-\sqrt{2\log D\log\log D})\) uniformly in the original degree.
+Dimitrov had already discussed the bounded-\(D\) consequence in his [2018 question on the relative discriminant](https://mathoverflow.net/questions/314703/is-this-a-possible-strengthening-of-the-lehmer-conjecture).
+For the class product \(\beta\) of a root \(\alpha\), the [mixed power basis](../claims/Yin_C_G0219_v5.md#basis) bounds its degree-preserving discriminant parameter by \(D[\mathbb Z[\alpha,\beta]:\mathbb Z[\alpha]]^{2/d}\).
+Keeping that normalized index bounded would give the stronger polylogarithmic lower estimate at the original parameter.
+The [fixed torsion-ratio family](../claims/Yin_C_G0219_v5.md#example) rules out a bound for the additive clearing exponent from the class size and a measure ceiling alone.
 Adding a [cyclotomic factor of unbounded degree](../claims/Yin_C_G0219_v2.md#padding) to a fixed minimum can instead drive the whole polynomial's parameter to \(M(P)^{-2}\).
 Seek a coefficient criterion using the whole small measure and strict extremality to force bounded variation, or a lower-degree positive quotient.
 The [finite test on the trace order](../claims/Yin_C_G0904_v44.md#order) can also produce a reduction \(\bar P=H(X^{p^a})\) of the original polynomial.

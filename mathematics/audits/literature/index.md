@@ -431,3 +431,4 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Sch70](Sch70/readme.md#edition) | [Generating a coset-ring set with cosets obtained from its translates](Sch70/Yin_U001.md#translate-algebra) |
 | [Daw22](Daw22/readme.md#edition) | [Subgroups obtained from a coset-ring set by two-sided translation](Daw22/Yin_U001.md#internal-subgroups) |
 | [Ama25](Ama25/readme.md#edition) | [The Salem endpoint argument](Ama25/Yin_U001.md#endpoint) and [the quartic counterexample to the polynomial exclusion](Ama25/Yin_U001.md#quartic) |
+| [Mar10](Mar10/readme.md#edition) | [First-order compactness and real closed field transfer](Mar10/Yin_U001.md#mar10-u001) |
