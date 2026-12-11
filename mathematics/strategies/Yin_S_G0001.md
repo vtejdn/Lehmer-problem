@@ -37,6 +37,11 @@ For a sum of reciprocal Frobenius quotients at [two suitably chosen primes](../c
 The selected primes may depend on the minimum.
 For every integer polynomial with \(1<M(P)<2\) and every integer \(p\ge2\), the [power-trace differences](../claims/Yin_C_G0147_v175.md#mahler) stay a positive distance from the cosine moments of all real signed measures of a fixed variation bound on a window proportional to \(\deg P\).
 Both the separation and the window multiplier depend only on the variation bound.
+The [last nonzero Euler exponent](../claims/Yin_C_G0147_v180.md#traces) forces a single power-trace difference of magnitude \(d^{1/2-o(1)}\) or larger through \(3d\), and total absolute excess above any fixed bound is at least \(cN/\log(2N)\) on the stated degree-linear windows.
+For an [irreducible reciprocal family with measure tending to two](../claims/Yin_C_G0147_v179.md#concentration), the differences vanish on a set of density tending to one even on superlinear windows, while the mean absolute error of the dyadic difference diverges.
+For general inputs the [coprime divisor tests](../claims/Yin_C_G0147_v180.md#multiples) force every fixed higher absolute moment of the error to diverge on proportional windows past the reduced degree.
+For an irreducible nontorsion unit, [rotation by a primitive \(p\)-th root](../claims/Yin_C_G0147_v181.md#prime) gives the same polynomial growth for the integer \((T_{pn}-T_n)/p\) through \(6d\), uniformly in the prime even when powering lowers the degree.
+On every sequence of such inputs of increasing degree, each bounded fit to these normalized differences has mean absolute error at least \(1-o(1)\) on some prefix of length between \(\sqrt{6d}/4\) and \(6d\).
 The differences [extracted from a Boyd width density](../claims/Yin_C_G0147_v169.md#spectrum) realize every integer-polynomial Mahler value between one and the plastic number, even with full pole orders for all powers at once and norm tending to infinity.
 For a fixed finite menu of powers and a term budget, [Smith invariant factors](../claims/Yin_C_G0147_v159.md#tests) determine exactly which local precisions can admit a presentation when the rational tests fail.
 For an actual reciprocal unit minimum \(Q\) that retains its degree under powers, consider \(g_Q(z)=\log|Q_{[2]}(-z^2)/Q(-z^2)|\), where \(Q_{[2]}\) has the squared roots of \(Q\).
@@ -110,9 +115,12 @@ Along any hypothetical sequence of Salem numbers tending to one, the norms of al
 In Boyd's positive-sign representation \(zA+A^*=(z^2+1)T\), the [available mass at the fourth roots of unity](../claims/Yin_C_G0147_v176.md#reduction) lowers the seed norm by every integer up to \(\min(A(0)-1,A(i)/(iT(i)))\) while preserving the Salem root.
 In fact the [remaining mass](../claims/Yin_C_G0147_v177.md#residue) \(R=A(0)+1-A(i)/(iT(i))\) satisfies \(\liminf R\log\tau\ge1/(8e)\) along every such choice as \(\tau\to1\).
 The same lower bound holds after removing all torsion weights in [either matched sign](../claims/Yin_C_G0147_v177.md#product) when their common period \(h\) satisfies \(h\log\tau=o(\deg T)\).
+At bounded seed norm and bounded ratio of torsion nodes to Salem degree, the [determinant before and after powering](../claims/Yin_C_G0147_v178.md#returns) gives an explicit gap with no condition on their orders.
 For Boyd's negative-sign identity \(zA-A^*=(z-1)T\), the [least norm plus one](../claims/Yin_C_G0914_v22.md#negative) equals the least trace in the positive trace-dual lattice subject to one endpoint inequality and trace at least two.
 For \(T=z^m S(z+z^{-1})\) let \(t(S)\) be the least trace of a totally positive element in the dual of \(\mathbb Z[\tau+\tau^{-1}]\) under the field trace.
 At bounded \(\tau\) the [least positive-sign residual mass](../claims/Yin_C_G0914_v23.md#inverse) and the least seed norm in each of Boyd's two identities are all comparable to \(t(S)\), with constants independent of degree.
+For each fixed Salem number, [all sufficiently large powers](../claims/Yin_C_G0914_v24.md#powers) admit both unit seed representations and have least trace one.
+Every degree-\(d\) input already has such a power at a prime exponent of order at most \(d^2\log(2d)\), but every such exponent \(n\) satisfies \(n\log\tau\ge\log(11/4)/24\).
 Across all norms the Boyd widths strictly above one are uniformly separated from one exactly when the unrestricted Lehmer gap holds, even [arbitrarily close to integer seed parameters on a prescribed side](../claims/Yin_C_G0147_v162.md#spectrum).
 A [return whose noncyclotomic part has few terms](../claims/Yin_C_G0147_v149.md#boundary) bounds all seed traces by \(\theta^j-\theta^{-j}+O(j)\) with a two-sided error, and bounds the genuine first doubling coefficient.
 Thus a sequence with \(|T_2-T_1|\) tending to infinity at bounded seed measure must escape every fixed term bound at every choice of delay and sign.
@@ -373,6 +381,9 @@ In the middle range the [denominator ideal](../claims/Yin_C_G0904_v69.md#energy)
 On any full-powered reciprocal input, [one integral positive trace choice](../claims/Yin_C_G0904_v71.md#size) already gives a uniform gap even if its lift is cyclotomic.
 On primitive cyclotomic trace orbits, [bounded signed variation](../claims/Yin_C_G0904_v73.md#statement) is equivalent to a bounded number of conductor primes.
 The [noncyclotomic controls](../claims/Yin_C_G0904_v73.md#units) have bounded normalized discriminant and small absolute height while their total measures grow.
+On every algebraic unit the parameter \(D=d/|\operatorname{disc}P|^{1/d}\) [decreases weakly under all positive powers](../claims/Yin_C_G0219_v2.md#fibres), including those at which the degree falls.
+The [prime-fibre comparison](../claims/Yin_C_G0219_v2.md#partial) gives \(\liminf(\log M(P))D^2\ge(\log2)/4\) on every sequence of original nontorsion minima with measure tending to one.
+Adding a [cyclotomic factor of unbounded degree](../claims/Yin_C_G0219_v2.md#padding) to a fixed minimum can instead drive the whole polynomial's parameter to \(M(P)^{-2}\).
 Seek a coefficient criterion using the whole small measure and strict extremality to force bounded variation, or a lower-degree positive quotient.
 The [finite test on the trace order](../claims/Yin_C_G0904_v44.md#order) can also produce a reduction \(\bar P=H(X^{p^a})\) of the original polynomial.
 When \(\deg H\) is bounded and \(M(P)\le L\), [the full degree returns](../claims/Yin_C_G0904_v44.md#full) in linear time at a bounded prime, with the original prime available on a strict record.
