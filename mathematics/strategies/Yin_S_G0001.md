@@ -30,6 +30,10 @@ A [set of density approximately \(0.3236804367\)](../claims/Yin_C_G0147_v34.md#d
 For the complete noncyclotomic quotient of any integer polynomial with a bounded number of terms, [an exponential tail estimate](../claims/Yin_C_G0147_v33.md#sparse) supplies the required upper quantiles independently of the degree of the multiple.
 The unresolved interval estimate concerns minima for which the least number of terms in such a multiple grows without bound.
 Even after arbitrary cancellation in a [rational presentation of \(Q_{[p]}/Q\)](../claims/Yin_C_G0147_v154.md#ratios), the smallest possible coefficient length must diverge on every sequence of minima with positive measure tending to zero, uniformly over choices of integral \(p\ge2\).
+At \(m=\log M(Q)>0\), even with arbitrary complex coefficients and unrestricted exponents, a [rational presentation of the power quotient](../claims/Yin_C_G0147_v158.md#bounds) needs \(\gg m^{-1/3}\) terms, and any nonzero implicit Laurent equation for its graph needs \(\gg m^{-1/4}\).
+These estimates are uniform in the power and extend with the stated exponents to [normalized arithmetic differences](../claims/Yin_C_G0147_v158.md#differences).
+At a pole of order \(u\), the first \(u\) Euler derivatives give independent annihilators on one support, yielding the [same term bounds for the polynomial Fermat quotient](../claims/Yin_C_G0147_v167.md#bounds) uniformly in the prime.
+For a fixed finite menu of powers and a term budget, [Smith invariant factors](../claims/Yin_C_G0147_v159.md#tests) determine exactly which local precisions can admit a presentation when the rational tests fail.
 For an actual reciprocal unit minimum \(Q\) that retains its degree under powers, consider \(g_Q(z)=\log|Q_{[2]}(-z^2)/Q(-z^2)|\), where \(Q_{[2]}\) has the squared roots of \(Q\).
 A uniform bound for the smaller of the two one-sided primitive means of \(g_Q\) on [any fixed positive fraction of odd conductors](../claims/Yin_C_G0147_v36.md#dyadic) through the critical cutoff, throughout one open positive measure interval in large degree, would imply the unrestricted gap.
 The map \(z\mapsto-z^2\) identifies this test with the adjacent-power comparison on the primitive orbit of twice the odd order.
@@ -94,7 +98,16 @@ Together the alternatives give absolute \(\eta,\delta>0\) such that [all Pisot s
 As the seed tends to two, the [least possible limit of Salem outputs](../claims/Yin_C_G0147_v156.md#least) over both signs and all positive delays is the real root of \(x^3-x^2-1\) above one, and delay one realizes it.
 If delay-one returns of Pisot units instead have measures tending to one strictly from above, every [seed cluster point](../claims/Yin_C_G0147_v155.md#interval) lies between \(2+\eta\) and \(2+\sqrt3\).
 For each fixed absolute seed norm \(q\), every nonzero integral Laurent test has [squared length at least four in the limiting moment form](../claims/Yin_C_G0147_v157.md#minimum).
-Evaluating at the seed pole then bounds every cluster point above by \((q+3+\sqrt{q^2+10q+1})/2\).
+The [two-scale moment argument](../claims/Yin_C_G0147_v161.md#density) forces the continuous part to have mass at least three, excluding the unit endpoint \(2+\sqrt3\) even though pure returns approach it.
+At each fixed norm, [only a bounded number of frequencies](../claims/Yin_C_G0147_v163.md#frequencies) can reach absolute moment \(2q\), with an absolute bound independent of the norm.
+Evaluating at the seed pole then separates all cluster points from \((q+3+\sqrt{q^2+10q+1})/2\) by a positive [inverse polynomial in \(q\)](../claims/Yin_C_G0147_v163.md#distance).
+For a fixed \(q\), a [finite Taylor prefix separating pure and nonpure matched returns](../claims/Yin_C_G0147_v160.md#stability) on seeds up to \(q+6\) is equivalent to a gap for positive first returns at that norm.
+At the first differing coefficient a [nonzero integral polynomial bounded by the continuous density](../claims/Yin_C_G0147_v164.md#obstruction) has strictly smaller multiplicative measure.
+Removing from \(D\) each primitive irreducible factor with a circle conjugate, with full multiplicity, leaves a factor of [measure at least two](../claims/Yin_C_G0147_v165.md#width), with equality possible only for twice a signed monomial.
+[Dividing the moment measures by the primitive circle factor on two successive scales](../claims/Yin_C_G0147_v166.md#normalized) excludes this equality case, so every such limit satisfies \(M(D_{\rm rem})>2\).
+At unit norm the constant density \(D=4\) with no torsion mass gives \(K=2\) and \(F=(1+z)/(1-3z)\).
+The [two-sided cyclotomic construction](../claims/Yin_C_G0147_v160.md#completions) reaches the seed parameter three, and local stability at this specific quotient remains open.
+Across all norms the Boyd widths strictly above one are uniformly separated from one exactly when the unrestricted Lehmer gap holds, even [arbitrarily close to integer seed parameters on a prescribed side](../claims/Yin_C_G0147_v162.md#spectrum).
 For bounded seeds, even a single return of [bounded noncyclotomic degree](../claims/Yin_C_G0147_v147.md#bounded-return) gives a gap for all delays and both signs.
 Even without a degree bound, a [return whose noncyclotomic part has few terms](../claims/Yin_C_G0147_v149.md#boundary) bounds all seed traces by \(\theta^j-\theta^{-j}+O(j)\) with a two-sided error, and bounds the genuine first doubling coefficient.
 Thus a sequence with \(|T_2-T_1|\) tending to infinity at bounded seed measure must escape every fixed term bound at every choice of delay and sign.

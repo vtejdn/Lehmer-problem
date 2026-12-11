@@ -427,3 +427,4 @@ The source notes and units own their editions, inspected passages and actual ins
 | [EL07](EL07/readme.md#edition) | [Large sieve for nonnegative convex functions of logarithmic potentials](EL07/Yin_U001.md#el07-u001) |
 | [Pan11](Pan11/readme.md#edition) | [Defining families of regular Pisot numbers](Pan11/Yin_U001.md#pan11-u001) |
 | [Per15](Per15/readme.md#edition) | [Prime-power radical degrees in a cyclotomic extension](Per15/Yin_U001.md#odd-degree) |
+| [BM86](BM86/readme.md#edition) | [The genus-zero bound for a minimal linear relation of units](BM86/Yin_U001.md#minimal-relation) |
