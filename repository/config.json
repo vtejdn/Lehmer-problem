@@ -39,7 +39,7 @@
     "U/BM96/Yin": 2,
     "U/BR06/Yin": 2,
     "U/BR10/Yin": 3,
-    "U/BS02/Yin": 2,
+    "U/BS02/Yin": 3,
     "U/BS09/Yin": 2,
     "U/BS13/Yin": 2,
     "U/BS20/Yin": 2,
@@ -344,7 +344,7 @@
     "Yin_L_F": 8,
     "Yin_L_G": 465,
     "Yin_R_F": 13,
-    "Yin_R_G": 1337,
+    "Yin_R_G": 1346,
     "Yin_S_G": 11,
     "Yin_T_G": 3
   },
