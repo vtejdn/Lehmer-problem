@@ -425,3 +425,4 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Fla15](Fla15/readme.md#edition) | [Absolute Mahler measure of totally positive integers outside seven listed polynomials](Fla15/Yin_U001.md#spectrum) |
 | [Fla96](Fla96/readme.md#edition) | [Resultant-weighted lower bound for totally positive polynomials](Fla96/Yin_U001.md#spectrum) |
 | [EL07](EL07/readme.md#edition) | [Large sieve for nonnegative convex functions of logarithmic potentials](EL07/Yin_U001.md#el07-u001) |
+| [Pan11](Pan11/readme.md#edition) | [Defining families of regular Pisot numbers](Pan11/Yin_U001.md#pan11-u001) |

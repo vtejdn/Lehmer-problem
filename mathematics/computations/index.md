@@ -1,5 +1,6 @@
 # Computations Index
 
+- [J201, cyclotomic negative returns at delays four through seven](programs/Yin_J_G0201/readme.md#run) enumerates the nine Pisot minima and all sixteen return factorizations.
 - [J200, one-direction integral complements on the 45 Boyd inputs](programs/Yin_J_G0200/readme.md#census) enumerates 181 complete interlacers and tests the two endpoints for negative-constant matching seeds.
   The [moving subspace table](programs/Yin_J_G0200/moving.md#moving), [strict endpoint certificates](programs/Yin_J_G0200/certificates.md#bounds) and [bounded-mass tests](programs/Yin_J_G0200/bounded-mass.md#trials) determine the optimal dimensions for three classes of presentations at every input.
 
