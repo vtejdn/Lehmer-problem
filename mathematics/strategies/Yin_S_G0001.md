@@ -45,6 +45,8 @@ For an irreducible nontorsion unit, [rotation by a primitive \(p\)-th root](../c
 The [first unequal integral coefficient](../claims/Yin_C_G0917_v15.md#comparison) forces total chord cost at least \(1-5\mu\) for matching all root directions to a cyclotomic comparison, even after adding cyclotomic factors on both sides.
 The [first \(\lfloor1/(24\mu)\rfloor\) powers](../claims/Yin_C_G0917_v15.md#powers) are pairwise separated by at least \(1/2\) in that cost.
 An upper bound for the number of sets of smaller diameter needed to cover those powers would therefore constrain the original measure.
+For a Salem minimum, the [total chord length and the mean absolute boundary logarithm](../claims/Yin_C_G0917_v16.md#separation) are both at least \(c\log(1/(b\mu))\) between powers \(a<b\), even after cyclotomic correction, if \(b\mu\) is small and \((b-a)\mu\ge(b\mu)^2\).
+Thus even the closest corrected pair among the powers \(0,\ldots,\lfloor\mu^{-1/2}\rfloor\) has distance tending to infinity as \(\mu=\log\tau\to0\).
 On every sequence of such inputs of increasing degree, each bounded fit to these normalized differences has mean absolute error at least \(1-o(1)\) on some prefix of length between \(\sqrt{6d}/4\) and \(6d\).
 The differences [extracted from a Boyd width density](../claims/Yin_C_G0147_v169.md#spectrum) realize every integer-polynomial Mahler value between one and the plastic number, even with full pole orders for all powers at once and norm tending to infinity.
 For a fixed finite menu of powers and a term budget, [Smith invariant factors](../claims/Yin_C_G0147_v159.md#tests) determine exactly which local precisions can admit a presentation when the rational tests fail.
@@ -111,6 +113,9 @@ In the geometric case the [matched delay-two polynomial becomes cyclotomic](../c
 Together the alternatives give absolute \(\eta,\delta>0\) such that [all Pisot seeds below \(2+\eta\)](../claims/Yin_C_G0147_v153.md#interval) have uniformly bounded first doubling coefficients and every positive-measure return has multiplicative measure at least \(1+\delta\), including at delay one.
 As the seed tends to two, the [least possible limit of Salem outputs](../claims/Yin_C_G0147_v156.md#least) over both signs and all positive delays is the real root of \(x^3-x^2-1\) above one, and delay one realizes it.
 For every bound on the absolute Pisot seed norm, [all strictly positive logarithmic return measures have a common positive lower bound](../claims/Yin_C_G0147_v174.md#gap), across both signs, all positive delays, and unbounded degrees.
+For the full sequence, [isolating its two real exponential terms](../claims/Yin_C_G0147_v186.md#returns) gives \(\log M>2^{-48}\) whenever \(M=M(z^N f\pm f^*)>1\) and \(N\ge2\), for either sign and every monic Pisot minimum \(f\).
+At \(N=1\) it gives \(\log M\ge 2^{-10}\exp(-8\pi(|f(0)|+1))\).
+A [separate finite-window criterion](../claims/Yin_C_G0147_v185.md#isolation) allows errors proportional to the deformation in the measured moments and still forces positivity of the original shorter integer block.
 At delay one the [first indefinite Toeplitz block](../claims/Yin_C_G0147_v173.md#index) would have integral moments uniformly approximable by positive measures of bounded mass on every fixed multiple of its length.
 [Cohen's lemma on translates and positivity on subgroup annihilators](../claims/Yin_C_G0147_v174.md#local-group) give an exact positive measure on the entire shorter window, contradicting the negative eigenvalue.
 Thus every fixed-norm pure derived quotient is locally stable, including \((1+z)/(1-3z)\) at the unit seed parameter three, for which the [cyclotomic constructions](../claims/Yin_C_G0147_v160.md#completions) approach from both sides.
@@ -123,12 +128,16 @@ At unbounded norm, a [finite combination of power maps](../claims/Yin_C_G0147_v1
 A [determinant with different multiplicities at the powered supports](../claims/Yin_C_G0147_v184.md#ratio) gives a lower bound of order \(\mu^{-1/3}\log(1/\mu)\) for the logarithm of the total mass when the torsion degree ratio is bounded, where \(\mu=\log\tau\to0\).
 It gives the same rate for [the least positive interlacer trace and the specified least Boyd norms](../claims/Yin_C_G0147_v184.md#boyd) along every such Salem sequence, using the trace order of the Salem minimum itself.
 An upper estimate on these minima from the archimedean position of the trace roots would test whether this rate can actually be attained.
+For a bilateral integral moment representation with weights \(A,B\) at the real pair and total variation \(V\) on the circle, the [geometric mean of the real weights](../claims/Yin_C_G0147_v187.md#tradeoff) satisfies \(\log\sqrt{|AB|}\ge L^2/(12288(1+V))\) when \(L=\log(1/\mu)\ge2048(1+V)\).
+Every fixed Salem number already admits [strictly positive reciprocal weights](../claims/Yin_C_G0147_v187.md#salem) with arbitrarily small total circle variation at the expense of unbounded real weights.
 At bounded seed norm and bounded ratio of torsion nodes to Salem degree, the [determinant before and after powering](../claims/Yin_C_G0147_v178.md#returns) gives an explicit gap with no condition on their orders.
 For Boyd's negative-sign identity \(zA-A^*=(z-1)T\), the [least norm plus one](../claims/Yin_C_G0914_v22.md#negative) equals the least trace in the positive trace-dual lattice subject to one endpoint inequality and trace at least two.
 For \(T=z^m S(z+z^{-1})\) let \(t(S)\) be the least trace of a totally positive element in the dual of \(\mathbb Z[\tau+\tau^{-1}]\) under the field trace.
 At bounded \(\tau\) the [least positive-sign residual mass](../claims/Yin_C_G0914_v23.md#inverse) and the least seed norm in each of Boyd's two identities are all comparable to \(t(S)\), with constants independent of degree.
 For each fixed Salem number, [all sufficiently large powers](../claims/Yin_C_G0914_v24.md#powers) admit both unit seed representations and have least trace one.
 Every degree-\(d\) input already has such a power at a prime exponent of order at most \(d^2\log(2d)\), but every such exponent \(n\) satisfies \(n\log\tau\ge\log(11/4)/24\).
+The [least original trace-dual denominator](../claims/Yin_C_G0914_v25.md#denominators) over the monic interlacers of all powers is exactly \(t(S)\), attained on multiples of an explicit period.
+For a fixed Salem number, the fraction at exponent \(n\) with denominator at most \(e^{(1-\epsilon)n\mu}\) tends to zero for each \(0<\epsilon<1\).
 Across all norms the Boyd widths strictly above one are uniformly separated from one exactly when the unrestricted Lehmer gap holds, even [arbitrarily close to integer seed parameters on a prescribed side](../claims/Yin_C_G0147_v162.md#spectrum).
 A [return whose noncyclotomic part has few terms](../claims/Yin_C_G0147_v149.md#boundary) bounds all seed traces by \(\theta^j-\theta^{-j}+O(j)\) with a two-sided error, and bounds the genuine first doubling coefficient.
 Thus a sequence with \(|T_2-T_1|\) tending to infinity at bounded seed measure must escape every fixed term bound at every choice of delay and sign.
@@ -392,6 +401,14 @@ The [noncyclotomic controls](../claims/Yin_C_G0904_v73.md#units) have bounded no
 On every algebraic unit the parameter \(D=d/|\operatorname{disc}P|^{1/d}\) [decreases weakly under all positive powers](../claims/Yin_C_G0219_v2.md#fibres), including those at which the degree falls.
 The [simultaneous determinant with varying powered degrees](../claims/Yin_C_G0219_v3.md#determinant) gives \((\log M(P))D^s\to\infty\) for every fixed \(s>0\) along any such sequence of nontorsion minima with measure tending to one.
 In fact for large \(D\) the [weighted choice of primes](../claims/Yin_C_G0219_v4.md#bound) gives \(\log M(P)\ge c\exp(-\sqrt{2\log D\log\log D})\) uniformly in the original degree.
+For arbitrary degree losses a [squarefree power](../claims/Yin_C_G0219_v6.md#joint) counts the exact discriminant contribution from each prime separately.
+When \(\mu=\log M(P)\to0\), set \(L=\log D\).
+After full fibres are removed, [the field generated by the root](../claims/Yin_C_G0219_v7.md#torsion) contains a primitive \(p\)-th root of unity at each remaining degree-lowering prime \(p\).
+A determinant at the other primes gives [\(\liminf\mu(L/\log L)^3\ge9/4\)](../claims/Yin_C_G0219_v7.md#bound) for an orbit containing a real root or when \(\log\log(3d)=o(L^2/\log L)\).
+For unrestricted orbits, [sieving primes according to the divisors of \(p-1\)](../claims/Yin_C_G0219_v8.md#primes) gives a lower bound exponential in \(-\sqrt L\).
+At a partial fibre of size \(h\), the [omitted roots contribute the divisor \(p^{d((p-1)/h-1)}\)](../claims/Yin_C_G0219_v9.md#joint) to the complementary product, simultaneously at every such prime dividing a squarefree power.
+This gives [\(\mu\ge c\exp(-\sqrt{(2\log2/3)L})\)](../claims/Yin_C_G0219_v9.md#bound) with an effectively computable absolute \(c>0\), using only elementary estimates for primes.
+A [family with fibre size \((p-1)/2\)](../claims/Yin_C_G0219_v9.md#sharp) attains the local divisibility exactly.
 Dimitrov had already discussed the bounded-\(D\) consequence in his [2018 question on the relative discriminant](https://mathoverflow.net/questions/314703/is-this-a-possible-strengthening-of-the-lehmer-conjecture).
 For the class product \(\beta\) of a root \(\alpha\), the [mixed power basis](../claims/Yin_C_G0219_v5.md#basis) bounds its degree-preserving discriminant parameter by \(D[\mathbb Z[\alpha,\beta]:\mathbb Z[\alpha]]^{2/d}\).
 Keeping that normalized index bounded would give the stronger polylogarithmic lower estimate at the original parameter.
@@ -1069,6 +1086,7 @@ For several positive real expanding rates the [integer-moment test](../claims/Yi
 The [complex contour estimate](../claims/Yin_C_G0904_v200.md#statement) permits arbitrarily many modes in a narrowing angular sector under bounds on the neutral variation and each exterior weight.
 For bounded exterior count and comparable rates, [short simultaneous angular returns](../claims/Yin_C_G0904_v201.md#returns) remove the sector hypothesis.
 For arbitrary angles and radial rates at bounded exterior count, the [finite-order differential equation and disk-moment test](../claims/Yin_C_G0904_v202.md#statement) give a computable gap.
+If the largest outgoing logarithmic radius is \(g\), the disk measure has variation \(V\), and the outgoing coefficients have absolute sum \(W\), then a [sparse integer filter and a curvature estimate](../claims/Yin_C_G0147_v188.md#bound) give \(\log(1/g)\ll_J 1+V+\sqrt{(1+V)\log(2+W)}\) for at most \(J\) outgoing frequencies.
 For the total Mahler measure of any strict reciprocal record, the [signed discriminant inequality](../claims/Yin_C_G0904_v71.md#size) already applies to any bounded-variation numerator, whatever the number of exterior roots.
 The [power-fiber argument](../claims/Yin_C_G0904_v205.md#statement) extends a quantitative bound to unreduced irreducible orbits.
 At the [strict records of degrees eight and ten](../claims/Yin_C_G0904_v203.md#records), signed numerators of lowest variation are respectively \(T\) and \(T+1\), uniquely up to sign.
