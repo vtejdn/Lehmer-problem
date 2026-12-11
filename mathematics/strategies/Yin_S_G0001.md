@@ -108,7 +108,11 @@ Thus every fixed-norm pure derived quotient is locally stable, including \((1+z)
 The [first-scale positive models](../claims/Yin_C_G0147_v172.md#model) bound the number of terms by the continuous mass, while [integrating along independent frequencies](../claims/Yin_C_G0147_v168.md#projection) controls the rank of a nonnegative integral Laurent density through its geometric mean.
 Along any hypothetical sequence of Salem numbers tending to one, the norms of all choices of [delay-one Pisot representatives](../audits/literature/Smy15/Yin_U002.md#closedness-and-delay-one) must tend to infinity.
 In Boyd's positive-sign representation \(zA+A^*=(z^2+1)T\), the [available mass at the fourth roots of unity](../claims/Yin_C_G0147_v176.md#reduction) lowers the seed norm by every integer up to \(\min(A(0)-1,A(i)/(iT(i)))\) while preserving the Salem root.
-Consequently \(A(0)-A(i)/(iT(i))\) must itself tend to infinity along every such choice of representatives.
+In fact the [remaining mass](../claims/Yin_C_G0147_v177.md#residue) \(R=A(0)+1-A(i)/(iT(i))\) satisfies \(\liminf R\log\tau\ge1/(8e)\) along every such choice as \(\tau\to1\).
+The same lower bound holds after removing all torsion weights in [either matched sign](../claims/Yin_C_G0147_v177.md#product) when their common period \(h\) satisfies \(h\log\tau=o(\deg T)\).
+For Boyd's negative-sign identity \(zA-A^*=(z-1)T\), the [least norm plus one](../claims/Yin_C_G0914_v22.md#negative) equals the least trace in the positive trace-dual lattice subject to one endpoint inequality and trace at least two.
+For \(T=z^m S(z+z^{-1})\) let \(t(S)\) be the least trace of a totally positive element in the dual of \(\mathbb Z[\tau+\tau^{-1}]\) under the field trace.
+At bounded \(\tau\) the [least positive-sign residual mass](../claims/Yin_C_G0914_v23.md#inverse) and the least seed norm in each of Boyd's two identities are all comparable to \(t(S)\), with constants independent of degree.
 Across all norms the Boyd widths strictly above one are uniformly separated from one exactly when the unrestricted Lehmer gap holds, even [arbitrarily close to integer seed parameters on a prescribed side](../claims/Yin_C_G0147_v162.md#spectrum).
 A [return whose noncyclotomic part has few terms](../claims/Yin_C_G0147_v149.md#boundary) bounds all seed traces by \(\theta^j-\theta^{-j}+O(j)\) with a two-sided error, and bounds the genuine first doubling coefficient.
 Thus a sequence with \(|T_2-T_1|\) tending to infinity at bounded seed measure must escape every fixed term bound at every choice of delay and sign.
