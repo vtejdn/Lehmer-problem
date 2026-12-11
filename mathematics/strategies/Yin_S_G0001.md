@@ -51,6 +51,10 @@ Writing this rate as \(L\), the least [interpolation cost over \(d\) distinct un
 A [finite linear program](../claims/Yin_C_G0147_v72.md#linear) computes the least cost on symmetric subsets of one prescribed dyadic grid, with \(O(d^2\log(2d))\) inequalities when the allowed error is a fixed positive multiple of \(e^L\).
 The [leading coefficient of \(Q_{[2]}-Q\)](../claims/Yin_C_G0147_v72.md#digit) supplies a lower certificate on every such grid.
 The interval argument requires a uniform upper bound for the optimum.
+A second test uses [two integer Toeplitz determinants](../claims/Yin_C_G0147_v77.md#powers) whose ratio at section size \(d^2\) approximates \(2e^{2L}\) within an absolute factor.
+At bounded \(L\), an [exact decomposition of the resultant](../claims/Yin_C_G0147_v74.md#determinant) forces circle roots in at least one of a finite list of integer combinations of \(Q\) and \(Q_{[2]}\).
+For the reverse estimate one can use a [multiplier evaluated at the roots of \(Q\)](../claims/Yin_C_G0147_v73.md#rate), provided that its coefficient length, the quotient length and the weighted residue sum are bounded together.
+On [Salem families with measures tending to an integer](../claims/Yin_C_G0147_v75.md#integer), such multipliers require increasing degree, and prescribing integral coefficients with constant one raises the leading degree cost by a factor of three on the same inputs.
 For a complete noncyclotomic part with a sparse integral parent, a [common cyclotomic multiplier](../claims/Yin_C_G0147_v57.md#multiplier) gives the upper bound at bounded measure, independently of the degree of the parent.
 If Schinzel's rational specialization conjecture holds, [a multiple of bounded coefficient length](../ledger/Yin_L_G0462_v193.md#length) of a monic irreducible unit already supplies such a complete multiple with uniformly bounded length.
 It remains to control this odd norm when the minimum has no complete multiple of bounded term count.

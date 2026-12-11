@@ -98,7 +98,7 @@
     "U/DL24/Yin": 2,
     "U/DM05/Yin": 2,
     "U/DMS84/Yin": 2,
-    "U/DP55/Yin": 2,
+    "U/DP55/Yin": 3,
     "U/DR10/Yin": 3,
     "U/DR97/Yin": 6,
     "U/DS01/Yin": 2,
@@ -344,7 +344,7 @@
     "Yin_L_F": 8,
     "Yin_L_G": 465,
     "Yin_R_F": 13,
-    "Yin_R_G": 1326,
+    "Yin_R_G": 1337,
     "Yin_S_G": 11,
     "Yin_T_G": 3
   },
