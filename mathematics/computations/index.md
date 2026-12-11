@@ -1,5 +1,8 @@
 # Computations Index
 
+- [J200, one-direction integral complements on the 45 Boyd inputs](programs/Yin_J_G0200/readme.md#census) enumerates 181 complete interlacers and tests the two endpoints for negative-constant matching seeds.
+  The [moving subspace table](programs/Yin_J_G0200/moving.md#moving), [strict endpoint certificates](programs/Yin_J_G0200/certificates.md#bounds) and [bounded-mass tests](programs/Yin_J_G0200/bounded-mass.md#trials) determine the optimal dimensions for three classes of presentations at every input.
+
 - [J199, traces of the asymmetric two-path complements](programs/Yin_J_G0199/readme.md#certificate) encloses every trailing-block trace using 419 rational interval cases.
 
 - [J198, nearest signed cyclotomic correction for Lehmer's polynomial](programs/Yin_J_G0198/readme.md#certificate) determines the unique correction at squared centered norm at most 1.42 by integer interval arithmetic.

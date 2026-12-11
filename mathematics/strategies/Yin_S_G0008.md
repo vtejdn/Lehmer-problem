@@ -17,6 +17,9 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 
 For the 2026-12-10 resumption, use the [full integral Frobenius resultant](../claims/Yin_C_G0217_v2.md#statement) on the original irreducible unit orbit.
 The arithmetic derivative supplies a lower bound of \(d\log p\) for its logarithm, with \(d\) the degree.
+For a signed comparison with a common cyclotomic correction, the [first unequal logarithmic coefficient](../claims/Yin_C_G0147_v102.md#discrepancy) gives simultaneous prime divisibility at all inexpensive prime powers in a window.
+If only the corrections at the prime outputs are supplied, [pairwise compatibility](../claims/Yin_C_G0147_v106.md#rigidity) and circle norms at most \(K\) force them all to coincide once their number exceeds \(C(1+K)^2\).
+The original correction can still be multiplied by a [cyclotomic product invisible at all those powers](../claims/Yin_C_G0147_v103.md#kernel).
 At a [single prime-power conductor](../claims/Yin_C_G0147_v52.md#sublinear), higher divisibility of the square-power difference forces both one-sided log means to grow along the same hypothetical sequence of powered minima, even at conductors slightly below the degree.
 With bounded positive exponential moments on the circle, the [single-conductor error](../claims/Yin_C_G0147_v55.md#moment) grows at most logarithmically in \(2+d/q\) at orders with at most two prime factors.
 The [irreducible Salem radical examples](../claims/Yin_C_G0147_v53.md#cubic) attain logarithmic growth already at prime-power orders while the Haar means stay bounded.
