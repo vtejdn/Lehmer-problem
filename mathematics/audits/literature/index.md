@@ -200,6 +200,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Hen02](Hen02/readme.md) | [Minkowski's product bound for successive minima](Hen02/Yin_U001.md#hen02-u001) |
 | [Hir06](Hir06/readme.md) | [Yin_U001](Hir06/Yin_U001.md) |
 | [Hoe63](Hoe63/readme.md) | [Yin_U001](Hoe63/Yin_U001.md#independent-sum) |
+| [Hou15](Hou15/readme.md) | [Minimum modulus of a distinct cover](Hou15/Yin_U001.md#hou15-u001) |
 | [Hou16](Hou16/readme.md) | [Yin_U001](Hou16/Yin_U001.md) |
 | [Hun74](Hun74/readme.md) | [Yin_U001](Hun74/Yin_U001.md), [Yin_U002](Hun74/Yin_U002.md), [Yin_U003](Hun74/Yin_U003.md), [Yin_U004](Hun74/Yin_U004.md), [Yin_U005](Hun74/Yin_U005.md), [Yin_U006](Hun74/Yin_U006.md), [Yin_U007](Hun74/Yin_U007.md) |
 | [JKS24](JKS24/readme.md) | [Yin_U001](JKS24/Yin_U001.md) |
@@ -265,6 +266,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Mas05](Mas05/readme.md) | Source and edition notes |
 | [Mas12](Mas12/readme.md) | Source and edition notes |
 | [Mat96](Mat96/readme.md) | [Finite determinant](Mat96/Yin_U001.md#mat96-finite-multiprime-formula) and [degree reduction](Mat96/Yin_U001.md#reductions) |
+| [McK00](McK00/readme.md) | [Star equation and alternating trace formula](McK00/Yin_U001.md#mck00-u001) |
 | [McM02](McM02/readme.md) | [Yin_U001](McM02/Yin_U001.md); [Yin_U002](McM02/Yin_U002.md#mcm02-u002): accepted canonical gap, exact conventions, the six-value small-spectrum classification and the separately inspected degree-18 diagram recipe |
 | [McM11](McM11/readme.md) | [Yin_U001](McM11/Yin_U001.md) |
 | [Mer13](Mer13/readme.md) | [Yin_U001](Mer13/Yin_U001.md) |
