@@ -35,6 +35,8 @@ These estimates are uniform in the power and extend with the stated exponents to
 At a pole of order \(u\), the first \(u\) Euler derivatives give independent annihilators on one support, yielding the [same term bounds for the polynomial Fermat quotient](../claims/Yin_C_G0147_v167.md#bounds) uniformly in the prime.
 For a sum of reciprocal Frobenius quotients at [two suitably chosen primes](../claims/Yin_C_G0147_v171.md#bounds) the corresponding term counts grow at least as \(m^{-1/2}\) and \(m^{-1/3}\).
 The selected primes may depend on the minimum.
+For every integer polynomial with \(1<M(P)<2\) and every integer \(p\ge2\), the [power-trace differences](../claims/Yin_C_G0147_v175.md#mahler) stay a positive distance from the cosine moments of all real signed measures of a fixed variation bound on a window proportional to \(\deg P\).
+Both the separation and the window multiplier depend only on the variation bound.
 The differences [extracted from a Boyd width density](../claims/Yin_C_G0147_v169.md#spectrum) realize every integer-polynomial Mahler value between one and the plastic number, even with full pole orders for all powers at once and norm tending to infinity.
 For a fixed finite menu of powers and a term budget, [Smith invariant factors](../claims/Yin_C_G0147_v159.md#tests) determine exactly which local precisions can admit a presentation when the rational tests fail.
 For an actual reciprocal unit minimum \(Q\) that retains its degree under powers, consider \(g_Q(z)=\log|Q_{[2]}(-z^2)/Q(-z^2)|\), where \(Q_{[2]}\) has the squared roots of \(Q\).
@@ -105,6 +107,8 @@ At delay one the [first indefinite Toeplitz block](../claims/Yin_C_G0147_v173.md
 Thus every fixed-norm pure derived quotient is locally stable, including \((1+z)/(1-3z)\) at the unit seed parameter three, for which the [cyclotomic constructions](../claims/Yin_C_G0147_v160.md#completions) approach from both sides.
 The [first-scale positive models](../claims/Yin_C_G0147_v172.md#model) bound the number of terms by the continuous mass, while [integrating along independent frequencies](../claims/Yin_C_G0147_v168.md#projection) controls the rank of a nonnegative integral Laurent density through its geometric mean.
 Along any hypothetical sequence of Salem numbers tending to one, the norms of all choices of [delay-one Pisot representatives](../audits/literature/Smy15/Yin_U002.md#closedness-and-delay-one) must tend to infinity.
+In Boyd's positive-sign representation \(zA+A^*=(z^2+1)T\), the [available mass at the fourth roots of unity](../claims/Yin_C_G0147_v176.md#reduction) lowers the seed norm by every integer up to \(\min(A(0)-1,A(i)/(iT(i)))\) while preserving the Salem root.
+Consequently \(A(0)-A(i)/(iT(i))\) must itself tend to infinity along every such choice of representatives.
 Across all norms the Boyd widths strictly above one are uniformly separated from one exactly when the unrestricted Lehmer gap holds, even [arbitrarily close to integer seed parameters on a prescribed side](../claims/Yin_C_G0147_v162.md#spectrum).
 A [return whose noncyclotomic part has few terms](../claims/Yin_C_G0147_v149.md#boundary) bounds all seed traces by \(\theta^j-\theta^{-j}+O(j)\) with a two-sided error, and bounds the genuine first doubling coefficient.
 Thus a sequence with \(|T_2-T_1|\) tending to infinity at bounded seed measure must escape every fixed term bound at every choice of delay and sign.
