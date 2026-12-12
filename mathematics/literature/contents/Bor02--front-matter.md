@@ -2,7 +2,7 @@
 
 Peter Borwein; English; Springer, first edition 2002, softcover reprint.
 This transcription covers the complete supplied Contents on printed pp. ix–x, PDF pp. 3–4 of the [four-page front-matter excerpt](../pdf/Bor02--front-matter.pdf#page=3).
-The excerpt supplies title and copyright pages and the contents; the chapters themselves are absent.
+The local scan supplies the chapters, appendices, references and index. [Local scan](../pdf/Bor02--scan.pdf) · [Edition and pagination](../../audits/literature/Bor02/readme.md)
 Destination labels below are the book's printed page labels.
 
 | Entry | Title | Printed page |

@@ -2,6 +2,7 @@
 
 Graham Everest and Thomas Ward, Universitext, Springer-Verlag London, 1999, as reproduced in the publisher's electronic edition.
 This transcription covers the complete supplied contents on printed pp. xi and xii, PDF pp. 10–11 of the [front-matter excerpt](../pdf/EW99--front-matter.pdf#page=10).
+The 1999 printing has the same contents on the same PDF pages in the local scan. [Local scan](../pdf/EW99.pdf#page=10) · [Edition and pagination](../../audits/literature/EW99/readme.md)
 Destination numbers below are printed page labels.
 
 | Entry | Title | Printed page |

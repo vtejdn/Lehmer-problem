@@ -1,9 +1,8 @@
 # Babai, Cameron and Pálfy on primitive group orders
 
-## Yin's source editions
+## Yin's source edition
 
-The November 1982 article occupies pp. 161–168 of volume 79 of the *Journal of Algebra*.
-The inspected text of the authors' abstract is available both from the publisher and through Cameron's university.
-The full article is listed in the publisher's open archive, but the full PDF could not be retrieved here. [Publisher](https://www.sciencedirect.com/science/article/pii/0021869382903234) · [St Andrews research portal](https://research-portal.st-andrews.ac.uk/en/publications/on-the-orders-of-primitive-groups-with-restricted-nonabelian-comp/)
+The complete November 1982 journal article occupies pp. 161–168 of volume 79 of the *Journal of Algebra*.
+PDF page \(j\) corresponds to printed page \(160+j\). [Local journal scan](../../../literature/pdf/BCP82.pdf) · [Publisher](https://doi.org/10.1016/0021-8693(82)90323-4)
 
-Yin's unit separates the [hypotheses in the 1982 abstract and the later linear bound](Yin_U001.md#composition-factors).
+Yin's source unit locates Theorem 1.1 and the proof steps that use the alternating-degree cutoff, alongside the later bounds on the exponent. [Source unit](Yin_U001.md#composition-factors)

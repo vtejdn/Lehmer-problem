@@ -2,7 +2,7 @@
 
 Graham Everest, Alf van der Poorten, Igor Shparlinski and Thomas Ward; English; Mathematical Surveys and Monographs 104, American Mathematical Society, 2003.
 This transcription covers the complete supplied Contents on printed pp. v–vi, PDF pp. 3–4 of the [AMS contents and introduction excerpt](../pdf/EPSW03--contents-introduction.pdf#page=3).
-The eleven-page excerpt supplies title material, contents, notation and introduction; the numbered chapters are absent.
+The same contents appear at PDF pp. 3–4 in the local scan, which also supplies the numbered chapters. [Local scan](../pdf/EPSW03--scan.pdf#page=3) · [Edition and pagination](../../audits/literature/EPSW03/readme.md)
 Destination labels below are the book's printed page labels.
 
 | Entry | Title | Printed page |

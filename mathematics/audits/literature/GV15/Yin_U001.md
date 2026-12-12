@@ -39,9 +39,8 @@ The interlacing excludes overlap in each case.
 The certificate in Theorem 2.1 has no further restriction on degree parity or on the sign of \(P(0)\).
 The later association theorem with imposed even degree and positive constant term addresses a narrower construction. [Theorem 2.1 and discussion following (2.6)](../../../literature/pdf/GV15--journal.pdf#page=9)
 
-This examination checked the statement and its source conventions in the published Guichard–Verger-Gaugry paper.
-The authors explicitly attribute it to [Bertin and Boyd, Theorem A](../BB95/readme.md#edition).
-The original 1995 proof has not been checked here.
+Guichard and Verger-Gaugry attribute the certificate to Bertin and Boyd's Theorem A.
+The original proof uses the same sign normalization, with the parity cases at \(-1\) and the equality case at \(1\) treated explicitly. [Original theorem and proof comparison](../BB95/readme.md#theorem-a)
 
 <a id="cone-algorithm"></a>
 ## The algorithm for a specified irreducible Salem polynomial

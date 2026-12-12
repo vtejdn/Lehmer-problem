@@ -10,5 +10,4 @@ The first page of the English text describes the sections in prose.
 
 The [source unit](Yin_U001.md#vin72-u001) locates the definition of a locally finite polyhedron, the chamber and fundamental-domain statements, the semidirect product in Proposition 3 and the local reflection group at a point.
 Its page references use the [official English full text](https://www.mathnet.ru/php/getFT.phtml?jrnid=sm&option_lang=eng&paperid=3032&what=fullteng).
-The source unit was prepared from the online English scan.
-The local PDF store still needs an original copy.
+The source unit was prepared from the online English scan, and the complete local copy matches its edition and pagination. [Local English journal scan](../../../literature/pdf/Vin72.pdf)

@@ -7,10 +7,9 @@ author: Yin
 <a id="emrs17-u001"></a>
 ## Inspected scope
 
-Use the [identified 2017 PDF body](readme.md#author-upload), whose hosting metadata names a different work.
-The reading covers the algorithm in Section 2, printed pages 2621--2622, implementation and results in Section 3 on page 2623, and Sections 4--5 on pages 2623--2624.
-The first-page identity and introductory conventions on pages 2619--2621 were also checked in the online PDF's extracted text.
-Rendered pages, reported runs, numerical values, irreducibility and novelty comparisons were not independently checked.
+The reading covers the introduction on printed pp. 2619–2621, the algorithm in Section 2 on pp. 2621–2622, the implementation and results in Section 3 on p. 2623, and Sections 4–5 on pp. 2623–2624. [Edition and provenance](readme.md#journal-edition)
+The opening page and Sections 2–3 were checked visually in the complete local journal PDF. [Opening page](../../../literature/pdf/EMRS17.pdf#page=1) · [Sections 2–3](../../../literature/pdf/EMRS17.pdf#page=3)
+The reported runs, measures, irreducibility tests and novelty comparisons retain the status of source-reported results.
 Historical census assertions in the introduction are not adopted as current completeness facts.
 
 <a id="genetic-mechanism"></a>
@@ -20,9 +19,10 @@ The genes are the free integer half-coefficients of a monic reciprocal polynomia
 Section 2 starts with a random population, retains elites, favors low-measure parents, crosses parent coefficient arrays, and mutates a few genes.
 It does not specify reference-list seeding, complete proposal distributions, population size, rates, crossover masks or a reproducible stopping budget.
 Section 3 uses MATLAB integer optimization and restricts raw coefficient genes to \(\{-1,0,1\}\).
-For whole outputs below 1.3, it tests irreducibility in PARI and also examines factors; those factors explain the listed larger coefficients.
+For whole outputs with measure below 1.3, the authors test irreducibility in PARI and compare irreducible outputs or factors against Mossinghoff's list.
+Section 3 attributes the larger coefficients to factor extraction, which accounts for the nonternary coefficients of both displayed examples.
 The reported degree-46 and degree-56 factors have measures approximately 1.286061466752 and 1.2839804468828.
-Their parent polynomials and parent degrees are not identified in the inspected text.
+Their parent polynomials and parent degrees are not identified in the inspected text. [Implementation and results, p. 2623](../../../literature/pdf/EMRS17.pdf#page=5)
 
 Section 4 compares the 51 listed examples with substitutions in 48 known bivariate limit-point polynomials.
 It attributes 49 high-degree examples to that separate construction; the degree-46 and degree-56 examples survive the reported comparison.

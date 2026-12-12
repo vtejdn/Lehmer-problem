@@ -79,6 +79,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Ber99](Ber99/readme.md) | [Mahler measure of a \(\nu\)-Salem number with real exterior conjugates](Ber99/Yin_U001.md#ber99-u001) |
 | [Bil97](Bil97/readme.md) | [Yin_U001](Bil97/Yin_U001.md), [Yin_U002](Bil97/Yin_U002.md) |
 | [Bin22](Bin22/readme.md) | [Yin_U001](Bin22/Yin_U001.md) |
+| [Bor02](Bor02/readme.md) | Edition, scan pagination and searchable contents |
 | [Bor96](Bor96/readme.md) | [Yin_U001](Bor96/Yin_U001.md#affine-chamber-quotient): affine Leech chamber quotient and canonical-normalization boundary |
 | [Boy81](Boy81/readme.md) | Source and edition notes |
 | [Boy87](Boy87/readme.md) | [Degree of the Mahler measure from the exterior subset orbit](Boy87/Yin_U001.md#boy87-u001) |
@@ -132,9 +133,11 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Dum21](Dum21/readme.md) | Source and edition notes |
 | [EMRS17](EMRS17/readme.md) | [Yin_U001](EMRS17/Yin_U001.md#emrs17-u001): genetic coefficient search, factor output and unresolved proposal settings |
 | [EPF26](EPF26/readme.md) | Source and edition notes |
+| [EPSW03](EPSW03/readme.md) | AMS edition, scan pagination and bibliography coverage |
 | [ERT19](ERT19/readme.md) | [Yin_U001](ERT19/Yin_U001.md#companion-trace-gram): exact companion and Lorentzian trace Gram construction |
 | [ESM25](ESM25/readme.md) | Source and edition notes |
 | [ESS02](ESS02/readme.md) | [Yin_U001](ESS02/Yin_U001.md) |
+| [EW99](EW99/readme.md) | 1999 printing, chapter pagination and errata |
 | [Elk19](Elk19/readme.md) | [Yin_U001](Elk19/Yin_U001.md) |
 | [Eps99](Eps99/readme.md) | [Parabolic fixed points and infinite critical orbits](Eps99/Yin_U001.md#fixed-points) |
 | [Erd14](Erd14/readme.md) | [Yin_U001](Erd14/Yin_U001.md) |
@@ -157,6 +160,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Fab13](Fab13/readme.md) | [Radius bound for a critical point near two distinct zeros](Fab13/Yin_U001.md#rolle) |
 | [Fab13b](Fab13b/readme.md) | [Local and directional multiplicities from algebraic reduction](Fab13b/Yin_U001.md#reduction) |
 | [Fen16](Fen16/readme.md) | [Yin_U001](Fen16/Yin_U001.md) |
+| [Fie03](Fie03/readme.md) | Companion matrix factors and similarity under permutation |
 | [Fil22](Fil22/readme.md) | [Reciprocal factors and varying coefficient degrees](Fil22/Yin_U001.md#fil22-u001) |
 | [Fio19](Fio19/readme.md) | [Yin_U001](Fio19/Yin_U001.md) |
 | [GBV15](GBV15/readme.md) | [Yin_U001](GBV15/Yin_U001.md) |
@@ -407,7 +411,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [GT12](GT12/readme.md) | [Irrational rotations at prime times](GT12/Yin_U001.md#gt12-u001) |
 | [GT10](GT10/readme.md) | [Simultaneous prime values of affine-linear forms of complexity at most two](GT10/Yin_U001.md#gt10-u001) |
 | [Iwa74](Iwa74/readme.md) | [Primes represented by a binary quadratic polynomial](Iwa74/Yin_U001.md#iwa74-u001) |
-| [BB95](BB95/readme.md) | [Bertin–Boyd Theorem A in Guichard and Verger-Gaugry's restatement](GV15/Yin_U001.md#interlacing) |
+| [BB95](BB95/readme.md) | [Theorem A and the endpoint conventions](BB95/readme.md#theorem-a) · [Published restatement](GV15/Yin_U001.md#interlacing) |
 | [GV15](GV15/readme.md) | [The expansive class, interlacing and endpoint conventions](GV15/Yin_U001.md#gv15-u001) |
 | [Tao10b](Tao10b/readme.md) | [Proper coset progressions in abelian groups](Tao10b/Yin_U001.md#proper-progression) |
 | [Mat15](Mat15/readme.md) | [Inverse intersection of equal-sized finite-field subspaces](Mat15/Yin_U001.md#intersection) |

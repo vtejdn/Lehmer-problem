@@ -7,5 +7,6 @@ Springer's [front-matter PDF](../../../literature/pdf/EW99--front-matter.pdf) su
 Springer's [back-matter PDF](../../../literature/pdf/EW99--back-matter.pdf) supplies Appendices A–G, the bibliography and the index.
 The [author's book page](https://tbward0.wixsite.com/books/heights-of-polynomials) supplies the [errata](../../../literature/pdf/EW99--errata.pdf), including corrections to the periodic-point formula in Lemma 2.14 and its proof on printed p. 48.
 
-The six numbered chapters occupy printed pp. 1–144.
-Obtain these chapters in a complete publisher copy or an accessible [Durham accepted manuscript](https://durham-repository.worktribe.com/file/1124588/1/Accepted%20Book).
+The local 215-page scan is of the 1999 printing and includes all six numbered chapters, the appendices, the bibliography and the index.
+The contents use PDF pp. 10–11, and the six chapters use PDF pp. 12–155, so chapter page \(p\) is PDF page \(p+11\).
+The index spans printed pp. 209–211 at PDF pp. 213–215. [Local PDF scan](../../../literature/pdf/EW99.pdf) · [DjVu original](../../../literature/pdf/EW99/EW99.djvu)
