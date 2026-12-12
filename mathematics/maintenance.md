@@ -8,7 +8,7 @@ Downloads of that scan timed out from this checkout, and IOP returned its subscr
 
 Obtain a complete native copy of Miroslav Fiedler's 2003 paper for Yin's geometry literature collection.
 The text of Section 2 identifies the factors used in the [chain construction](claims/Yin_C_G0883_v24.md#factors), whose integral similarity proof is given there.
-The publisher's direct PDF download returned HTTP 403. [Indexed journal PDF](https://www.sciencedirect.com/science/article/pii/S0024379503005482/pdf#page=1)
+The publisher's direct PDF download returned HTTP 403, and the Czech Academy publication record leads to the same DOI. [Indexed journal PDF](https://www.sciencedirect.com/science/article/pii/S0024379503005482/pdf#page=1) · [Czech Academy record](https://ui.prod-cms.avcr.cz/en/research/publications/a-note-on-companion-matrices)
 
 ## Original 1982 proof for restricted composition factors
 
@@ -18,24 +18,23 @@ Its PDF and article API did not return the paper. [Inspected scope](audits/liter
 
 ## Complete originals for selected HandWiki references
 
-Yin's requested acquisition still needs the complete originals of the following five works. [HandWiki reference list](https://handwiki.org/wiki/Lehmer%27s_conjecture#References) · [Canonical bibliography](literature/references.bib)
+Yin's requested acquisition still needs the complete originals of the following four works. [HandWiki reference list](https://handwiki.org/wiki/Lehmer%27s_conjecture#References) · [Canonical bibliography](literature/references.bib)
 
-- Obtain a readable copy of D. H. Lehmer's *Factorization of Certain Cyclotomic Functions* (1933), pp. 461–479.
-  JSTOR identifies the article in the issue and the public PDF endpoint returned a non-PDF response. [Issue contents](https://www.jstor.org/stable/i307175) · [Article record](https://doi.org/10.2307/1968172)
 - Obtain the complete edition of Peter Borwein's *Computational Excursions in Analysis and Number Theory* (2002).
   The available four-page excerpt ends with the contents and the publisher reserves the body for subscribers. [Local front matter](literature/pdf/Bor02--front-matter.pdf) · [Searchable contents](literature/contents/Bor02--front-matter.md) · [Publisher](https://doi.org/10.1007/978-0-387-21652-2)
 - Obtain the complete edition of Graham Everest, Alf van der Poorten, Igor Shparlinski and Thomas Ward's *Recurrence Sequences* (2003).
-  The local AMS excerpt ends with the introduction and AMS returned HTTP 403 at its whole-book PDF address. [Local excerpt](literature/pdf/EPSW03--contents-introduction.pdf) · [Searchable contents](literature/contents/EPSW03--contents-introduction.md) · [Publisher](https://doi.org/10.1090/surv/104)
-- Obtain the complete accepted or published edition of Graham Everest and Thomas Ward's *Heights of Polynomials and Entropy in Algebraic Dynamics* (1999).
-  Durham lists an accepted manuscript and access returned HTTP 403.
-  Springer supplies subscription previews of the book. [Durham record](https://durham-repository.worktribe.com/output/1124588/heights-of-polynomials-and-entropy-in-algebraic-dynamics) · [Publisher](https://doi.org/10.1007/978-1-4471-3898-3)
+  The local AMS excerpt ends with the introduction, and the authors' errata are available locally.
+  The whole-book download requires a working library or publisher copy. [Available material](audits/literature/EPSW03/readme.md) · [Publisher](https://doi.org/10.1090/surv/104)
+- Obtain the six numbered chapters, printed pp. 1–144, of Graham Everest and Thomas Ward's *Heights of Polynomials and Entropy in Algebraic Dynamics* (1999) through the complete accepted or published edition.
+  Springer supplied the front and back matter, and Durham's accepted-book download returned HTTP 403. [Available material](audits/literature/EW99/readme.md) · [Durham record](https://durham-repository.worktribe.com/output/1124588/heights-of-polynomials-and-entropy-in-algebraic-dynamics)
 - Obtain Marc Hindry and Joseph H. Silverman's *On Lehmer's Conjecture for Elliptic Curves* (1990), pp. 103–116, as a complete contribution or within the proceedings *Séminaire de Théorie des Nombres, Paris 1988–1989*.
-  Silverman's bibliography confirms the chapter's identity, and a complete copy is still needed. [Silverman's bibliography, entry 804](https://www.math.brown.edu/johsilve/ADSBIB.pdf#page=36)
+  Request the chapter by its page range from the Birkhäuser volume, *Progress in Mathematics* 91, ISBN 0-8176-3493-2. [Silverman's bibliography, entry 804](https://www.math.brown.edu/johsilve/ADSBIB.pdf#page=36) · [Library catalog](https://openlibrary.org/books/OL20121518M)
 
 ## Original statement of the cyclotomic partition asymptotic
 
-For Yin's comparison of cyclotomic polynomial counts, obtain Boyd and Montgomery's *Cyclotomic Partitions* in *Number Theory* (Banff, 1988), published 1990, pp. 7–25.
-The publisher lists the chapter and the public PDF request did not yield the body. [Publisher](https://doi.org/10.1515/9783110848632-004)
+For Yin's comparison of cyclotomic polynomial counts, obtain Boyd and Montgomery's *Cyclotomic Partitions* in *Number Theory* (Banff, 1988), published 1990.
+The publisher's chapter record spans pp. 7–26, while existing bibliography gives pp. 7–25.
+The public download did not yield the body, so confirm the last printed article page from a complete copy. [Publisher](https://doi.org/10.1515/9783110848632-004)
 Check the count, constants and relative error directly against the published restatement and the counting comparison. [MPV98](audits/literature/MPV98/Yin_U002.md#unrestricted-cyclotomic-products) · [Smy08](audits/literature/Smy08/Yin_U003.md#smy08-bounded-measure-count)
 
 ## Original 1995 proof of the expansive-class certificate
