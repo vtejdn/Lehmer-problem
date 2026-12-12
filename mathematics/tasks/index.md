@@ -15,7 +15,7 @@ Omitted participants are not asserted absent; no lifecycle or execution state pr
 
 | Adopted joint contract | Individual Task | Human | Strategy entrance |
 | --- | --- | --- | --- |
-| [Yin_T_G0002_v1](Yin_T_G0002_v1.md#contract) | [Yin_T_G0001_v1](Yin_T_G0001_v1.md) | Yin | [Yin_S_G0001](../strategies/Yin_S_G0001.md)<br>[Yin_S_G0002](../strategies/Yin_S_G0002.md)<br>[Yin_S_G0003](../strategies/Yin_S_G0003.md)<br>[Yin_S_G0004](../strategies/Yin_S_G0004.md)<br>[Yin_S_G0005](../strategies/Yin_S_G0005.md)<br>[Yin_S_G0006](../strategies/Yin_S_G0006.md)<br>[Yin_S_G0007](../strategies/Yin_S_G0007.md)<br>[Yin_S_G0008](../strategies/Yin_S_G0008.md)<br>[Yin_S_G0009](../strategies/Yin_S_G0009.md)<br>[Yin_S_G0010](../strategies/Yin_S_G0010.md) |
+| [Yin_T_G0002_v1](Yin_T_G0002_v1.md#contract) | [Yin_T_G0001_v1](Yin_T_G0001_v1.md) | Yin | [Yin_S_G0001](../strategies/Yin_S_G0001.md)<br>[Yin_S_G0002](../strategies/Yin_S_G0002.md)<br>[Yin_S_G0003](../strategies/Yin_S_G0003.md)<br>[Yin_S_G0004](../strategies/Yin_S_G0004.md)<br>[Yin_S_G0005](../strategies/Yin_S_G0005.md)<br>[Yin_S_G0006](../strategies/Yin_S_G0006.md)<br>[Yin_S_G0007](../strategies/Yin_S_G0007.md)<br>[Yin_S_G0008](../strategies/Yin_S_G0008.md)<br>[Yin_S_G0009](../strategies/Yin_S_G0009.md)<br>[Yin_S_G0010](../strategies/Yin_S_G0010.md)<br>[Yin_S_G0011](../strategies/Yin_S_G0011.md) |
 
 ## Fixed History
 
