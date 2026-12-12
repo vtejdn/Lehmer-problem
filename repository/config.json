@@ -356,7 +356,7 @@
     "Yin_S_G": 11,
     "Yin_T_G": 3
   },
-  "public_support": "repository/public-support.md",
+  "public_support": null,
   "repository": "Lehmer-problem",
   "repository_abbr": null,
   "repository_display_name": "Lehmer's Mahler Measure Problem",

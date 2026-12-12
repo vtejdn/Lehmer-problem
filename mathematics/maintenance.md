@@ -52,3 +52,14 @@ The publisher and author-download routes still did not supply a PDF for local vi
 The inspected mechanisms and limits remain in [RS03-U001](audits/literature/RS03/Yin_U001.md#rs03-u001) and [EMRS17-U001](audits/literature/EMRS17/Yin_U001.md#emrs17-u001).
 Check RS03's displayed reciprocal-move index on printed p. 459 and the [supplied contents transcription](literature/contents/RS03--author-upload.md) against the original visual page.
 For EMRS17, preserve the verified 2017 body identity despite its host's mismatched 2019 title, and visually check the selected algorithm and result passages.
+
+## Recover fixed inputs for historical computation reviews
+
+Eleven of Yin's existing computation reviews bind specific files in the local generated-output directory.
+The referenced files are absent from this checkout, and the formal dependencies require a [durable evidence location](../framework/rules/computations.md#retained-data-and-generation-materials).
+
+- J0159: [R1107 v30](audits/reviews/Yin_R_G1107_v30.md), [v31](audits/reviews/Yin_R_G1107_v31.md), and [v34](audits/reviews/Yin_R_G1107_v34.md).
+- J0156 and J0144: [R1111 v9](audits/reviews/Yin_R_G1111_v9.md), [v10](audits/reviews/Yin_R_G1111_v10.md), [v11](audits/reviews/Yin_R_G1111_v11.md), [v12](audits/reviews/Yin_R_G1111_v12.md), [v13](audits/reviews/Yin_R_G1111_v13.md), [v14](audits/reviews/Yin_R_G1111_v14.md), [v15](audits/reviews/Yin_R_G1111_v15.md), and [v16](audits/reviews/Yin_R_G1111_v16.md).
+
+For each binding, locate an exact retained copy or confirm the scope that can be supported by existing fixed inputs and generation materials.
+Preserve the historical review scope and check any replacement evidence separately before changing an adopted binding, including the [conductor-401 grid decision](claims/Yin_C_G0881_v5.md#decision-integer-jets-grid-exclusion).
