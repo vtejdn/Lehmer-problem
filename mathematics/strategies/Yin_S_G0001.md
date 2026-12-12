@@ -14,6 +14,14 @@ author: Yin
 ## Current adaptive allocation
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
+
+2026-12-12.
+Under Yin's strategic redirection for the [unrestricted Lehmer objective](../tasks/Yin_T_G0001_v1.md#contract), research shifts from incremental local-prime and fixed-complexity refinements to global mechanisms and decisive falsification tests.
+Single-prime \(p\)-adic trace-support refinements hit the archimedean class-product barrier of [C147v196](../claims/Yin_C_G0147_v196.md#norm), and normalized-height estimates paying root-discriminant losses remain trapped at the logarithmic-power frontier of [C219v10](../claims/Yin_C_G0219_v10.md#bound); both diminishing-returns branches are curtailed.
+Every candidate proof of a uniform upper bound on a fixed positive measure window \(m(Q)\in[u,v]\) must first identify the exact step that fails on one-prime-denominator rational pseudo-Salem models in \(\mathbb Z[1/q][z]\) ([C910v6](../claims/Yin_C_G0910_v6.md#range), [C916v5](../claims/Yin_C_G0916_v5.md#model)) and the exact step that fails on reducible genuine integer products \(P_0\prod\Phi_{m_i}\in\mathbb Z[z]\) ([C147v27](../claims/Yin_C_G0147_v27.md#gaussian), [C147v125](../claims/Yin_C_G0147_v125.md#tests)).
+Before investing further in proving uncorrected fixed-window upper bounds for \(L_Q=(m(Q^2+Q_{[2]}^2)-\log 2)/2\) ([C147v58](../claims/Yin_C_G0147_v58.md#limit)) or \(d^{-1}\log|D_p(Q)|\) ([C911v1](../claims/Yin_C_G0911_v1.md#window)), the immediate discriminating test checks whether irreducible degree-preserving reciprocal minima in genuine \(\mathbb Z[z]\) can already force \(L_Q\) or \(|T_2-T_1|\) to diverge on \([u,v]\) via Pisot-to-Salem completions ([C147v141](../claims/Yin_C_G0147_v141.md#progression)).
+Active proof work concentrates on two global unnormalized mechanisms: input-dependent cyclotomic multipliers of controlled relative degree on high dyadic powers paired with all-coefficient linear-programming duals in [S4](Yin_S_G0004.md#arithmetic-resultant-route) and [S8](Yin_S_G0008.md#signed-frobenius) ([C917v7](../claims/Yin_C_G0917_v7.md#one-power), [C147v72](../claims/Yin_C_G0147_v72.md#minimum), [C923v2](../claims/Yin_C_G0923_v2.md#dual)), and unnormalized \(\mathbb Z^d\)-lattice sumset growth for the [algebraic-entropy attainment question](../tasks/Yin_T_G0001_v1.md#algebraic-entropy-contract) ([DGB16-U004](../audits/literature/DGB16/Yin_U004.md#dgb16-u004)) paired with multi-prime companion-minor proliferation in reactivated [S6](Yin_S_G0006.md#integral-minor-proliferation-2026-11-05).
+
 For an irreducible unit of degree \(d\), a positive lower bound for the [weighted sum of its cyclotomic resultants](../claims/Yin_C_G0147_v6.md#scale) on the scale \(\sqrt{d\log(2d)}\), after division by that scale, would force a positive Mahler gap.
 The [fixed Laurent families](../claims/Yin_C_G0147_v7.md#resultants) give that lower bound under a condition on their torus zeros, and [averaging the exponent](../claims/Yin_C_G0147_v8.md#factors) allows toral zero curves when the other factors come from a finite cyclotomic list.
 For [an individual integer polynomial of bounded coefficient length](../claims/Yin_C_G0147_v11.md#orders), its normalized primitive resultants recover its total measure outside \(O_{\epsilon}(M^\epsilon)\) orders up to \(M\) whenever its degree is bounded by a fixed power of \(M\).
@@ -55,7 +63,7 @@ The [norm of a non-self-inverse class product](../claims/Yin_C_G0147_v196.md#nor
 A degree-independent lower bound from this comparison would require control of the local norm contribution relative to the product degree and its residue order.
 For arbitrary exponents and precisions, the [finite support formula](../claims/Yin_C_G0147_v195.md#minimum) gives the minimum cost even at a repeated reduction.
 In the [quartic at five](../claims/Yin_C_G0147_v195.md#example), at precision four the first three normalized differences require respectively 625, 24 and 4 nodes.
-The next quantitative question is whether small positive Mahler measure forces large total variation in these corrections at a precision controlled independently of the degree.
+Because this archimedean class-product bound absorbs fixed-prime valuation gains at unbounded degree, further single-prime support refinements are deferred unless coupled with global multi-prime integrality and full-orbit irreducibility.
 The [first unequal integral coefficient](../claims/Yin_C_G0917_v15.md#comparison) forces total chord cost at least \(1-5\mu\) for matching all root directions to a cyclotomic comparison, even after adding cyclotomic factors on both sides.
 The [first \(\lfloor1/(24\mu)\rfloor\) powers](../claims/Yin_C_G0917_v15.md#powers) are pairwise separated by at least \(1/2\) in that cost.
 An upper bound for the number of sets of smaller diameter needed to cover those powers would therefore constrain the original measure.
@@ -4220,7 +4228,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Isolate an individual low-cost lower-side Salem factor among the exceptions allowed by the collective determinant. For a general strict record, control the weighted radial envelope at the first occupied coefficient using the trace ideal or a sparse boundary completion. Test occurrence of the surviving four-term unit factor and arithmetic independence of cyclic resultants on two-cusped realizations. |
+| priority | Enforce global integer-coefficient and Q-irreducibility entry filters across all fixed-window proof attempts, and run the genuine-integer falsification probe on uncorrected doubling and Frobenius rates before further upper-bound derivation. Pair S4 and S8 controlled cyclotomic-multiplier linear-programming duals with S1 and reactivated S6 unnormalized integer-lattice growth and DGB16 finite-set attainment mechanisms, curtailing single-prime local support and discriminant-taxed refinements. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

@@ -11,6 +11,13 @@ author: Yin
 | [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Supply arithmetic inequalities to the algebraic-entropy and affine-growth routes, or certify a small-positive-Mahler family, under the same unrestricted gap objective. |
 
 S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision), with the current Frobenius work assigned to [S8](Yin_S_G0008.md#signed-frobenius).
+
+2026-12-12.
+Under the [macro-strategic redirection](Yin_S_G0001.md#adaptive-allocation), S4 suspends fixed-sparsity and bounded-Boyd-seed counterexample scans closed by the multi-prime sparsity lower bounds ([C147v171](../claims/Yin_C_G0147_v171.md#bounds)) and super-polynomial Boyd moment-mass growth ([C147v184](../claims/Yin_C_G0147_v184.md#ratio)).
+Its first discriminating task is a genuine-\(\mathbb Z[z]\) falsification probe on fixed positive measure windows \(m(Q)\in[u,v]\), testing whether Pisot-to-Salem completions ([C147v141](../claims/Yin_C_G0147_v141.md#progression)) or minimal \(\mathbb Q\)-irreducible integer perturbations of \(P_0\prod\Phi_{m_i}\) ([C147v125](../claims/Yin_C_G0147_v125.md#tests)) force uncorrected doubling rates \(L_Q\) ([C147v58](../claims/Yin_C_G0147_v58.md#limit)) or \(|T_2-T_1|\) to diverge.
+On the proof side, S4 pairs with [S8](Yin_S_G0008.md#signed-frobenius) to seek input-dependent cyclotomic multipliers of controlled relative degree on high dyadic powers \(Q=P_{[2^j]}\) in \([u,v]\) that absorb circular phase clustering while preserving the dyadic congruence floor ([C917v7](../claims/Yin_C_G0917_v7.md#one-power)) under all-coefficient linear-programming duals ([C923v2](../claims/Yin_C_G0923_v2.md#dual)).
+On the refutation and construction side, work moves to the high-complexity multiscale corridor where term counts ([C147v171](../claims/Yin_C_G0147_v171.md#bounds)), Type IV or Boyd seed norms ([C147v184](../claims/Yin_C_G0147_v184.md#ratio)), and simultaneous local residue degrees ([C147v132](../claims/Yin_C_G0147_v132.md#simultaneous)) all grow with degree.
+
 In a genuine type IV representation with output of log measure \(\mu\), [weighted Euler energy](../claims/Yin_C_G0917_v14.md#degree) forces each input degree \(k\) and its own radius \(r\) to satisfy \(k(1+\log r/\log(1/\mu))\gg\mu^{-2}\sqrt{\log(1/\mu)}\) as \(\mu\to0\).
 For bounded limiting inputs in a common Salem field, the [linear form in the limiting radii](../claims/Yin_C_G0914_v21.md#degree) forces doubly exponential growth of the common degree in the order of contact whenever the form is nonzero.
 For two inputs \(r<R\) with \(r^b=R^a\), the [distinct-output crossing estimate](../claims/Yin_C_G0147_v69.md#separation) gives \(b\gg\mu^{-1/3}\).
@@ -1173,7 +1180,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek cyclotomic multipliers of controlled relative degree on powers of units of small measure. For Salem inputs test the least matching-sign, delay-one seed through integral interlacers. Track the measure of each remaining factor in cyclotomic perturbations. |
+| priority | Run the genuine-integer fixed-window falsification probe on uncorrected doubling rates via Pisot-to-Salem completions and irreducible cyclotomic-product perturbations. Seek controlled-relative-degree cyclotomic multipliers on dyadic powers with S8 under all-coefficient linear-programming duals, and redirect counterexample constructions to multiscale growing-complexity Type IV and cyclotomic families. |
 
 The current [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) supplies a revisable balance of construction, proof and computational support under the selected research resumption.
 The [prescribed-residue construction](../ledger/Yin_L_G0454_v1.md#prescribed-residue-adaptation) is an uncompleted construction interface, not evidence of a vanishing-measure family.

@@ -9,9 +9,10 @@ author: Yin
 | --- | --- |
 | [Exact Task contract](../tasks/Yin_T_G0001_v1.md#contract) | Retain neutral-completion and graph-compression mechanisms; evaluate candidate constructions or tests against coverage and unbounded-complexity obstructions. |
 
-**Current allocation.** This route is paused and available for selection under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
-Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation), neutral completion, graph compression and integral-minor mechanisms are adaptable structural alternatives for either proof or construction.
-Their priority and effort may be reassessed from the retained obstructions, new mechanisms and complete original-input returns, without a fixed ordering or quota.
+**Current allocation.** This route is active under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision) and the 2026-12-12 [macro-strategic redirection](Yin_S_G0001.md#adaptive-allocation); disposition `paused` -> `active`.
+Reactivated alongside [S1](Yin_S_G0001.md#entropy-gap-route), S6 targets global unnormalized \(\mathbb Z^d\)-lattice growth and companion-minor proliferation mechanisms that inject all-prime integrality and \(\mathbb Q\)-irreducibility without \(1/d\) height normalization or root-discriminant loss.
+The primary discriminating question is whether multi-prime power-support independence ([C147v171](../claims/Yin_C_G0147_v171.md#bounds), [C147v184](../claims/Yin_C_G0147_v184.md#ratio)) forces quantitative proliferation of compatible nonunit companion minors beyond the first regular-matroid witness ([L446v2](../ledger/Yin_L_G0446_v2.md#a-distinct-structural-lead-escape-from-unit-maximal-minors)) and single-step dyadic deletion budget ([L446v3](../ledger/Yin_L_G0446_v3.md#paid-dyadic-gain)), or constructs an explicit nonattaining discrete abelian flow for the [DGB16 finite-set attainment formulation](../tasks/Yin_T_G0001_v1.md#algebraic-entropy-contract) ([DGB16-U004](../audits/literature/DGB16/Yin_U004.md#dgb16-u004)).
+Completed bounded-rank shear and fixed-delay word-length exclusions remain fixed cost floors and are not rerun.
 
 <a id="integral-minor-proliferation-2026-11-05"></a>
 ## Integral minors and the missing proliferation estimate
@@ -84,8 +85,8 @@ The [current two-line continuation](Yin_S_G0001.md#ratio-and-logarithmic-frontie
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Reassess neutral completion, graph compression and integral-minor proliferation as structural proof or construction alternatives, retaining existing cost floors and complete scalar returns |
+| disposition | active |
+| priority | Test unnormalized integer-lattice sumset growth and multi-prime companion-minor proliferation with S1 for the DGB16 finite-set attainment and unnormalized Mahler-gap formulations, bypassing 1/d height normalization and root-discriminant losses while retaining all exact matrix-boundary cost floors. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#route) |
 
 <a id="current-same-input-cost-frontier"></a>

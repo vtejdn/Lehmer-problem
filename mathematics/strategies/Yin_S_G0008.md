@@ -15,6 +15,12 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 <a id="signed-frobenius"></a>
 ## Signed Frobenius pair counts and cyclic matchings
 
+2026-12-12.
+Under the [coordinated redirection](Yin_S_G0001.md#adaptive-allocation), S8 curtails local single-prime divisibility refinements and discriminant-taxed height estimates ([C219v10](../claims/Yin_C_G0219_v10.md#bound)).
+Every proposed upper bound on a fixed positive measure window \(m(Q)\in[u,v]\), whether for \(d^{-1}\log|D_p(Q)|\) ([C911v1](../claims/Yin_C_G0911_v1.md#window)) or for \(L_Q=(m(Q^2+Q_{[2]}^2)-\log 2)/2\) ([C147v58](../claims/Yin_C_G0147_v58.md#limit)), must explicitly pass two entry filters before substantial derivation: global \(\mathbb Z[z]\) integrality across all finite primes, ruling out the one-prime-denominator rational pseudo-Salem countermodels ([C910v6](../claims/Yin_C_G0910_v6.md#range), [C916v5](../claims/Yin_C_G0916_v5.md#model)), and \(\mathbb Q\)-irreducibility of the single Galois orbit, ruling out reducible integer cyclotomic-product countermodels ([C147v27](../claims/Yin_C_G0147_v27.md#gaussian), [C147v125](../claims/Yin_C_G0147_v125.md#tests)).
+Together with [S4](Yin_S_G0004.md#arithmetic-resultant-route), first test whether genuine irreducible integer minima in \([u,v]\) already falsify uncorrected window boundedness of \(L_Q\) or \(d^{-1}\log|D_2(Q)|\).
+Proof work concentrates on input-dependent cyclotomic corrections \(K\) at high dyadic powers \(Q=P_{[2^j]}\) in \([u,v]\) whose 2-adic multiplicity valuation \(t_2(K)\) preserves the [C917v7 congruence floor](../claims/Yin_C_G0917_v7.md#one-power) while global coefficient integrality constrains the [C147v72 circle-grid linear program](../claims/Yin_C_G0147_v72.md#minimum) and the [C923v2 cyclotomic-completion dual](../claims/Yin_C_G0923_v2.md#dual).
+
 For the 2026-12-10 resumption, use the [full integral Frobenius resultant](../claims/Yin_C_G0217_v2.md#statement) on the original irreducible unit orbit.
 The arithmetic derivative supplies a lower bound of \(d\log p\) for its logarithm, with \(d\) the degree.
 For a signed comparison with a common cyclotomic correction, the [first unequal logarithmic coefficient](../claims/Yin_C_G0147_v102.md#discrepancy) gives simultaneous prime divisibility at all inexpensive prime powers in a window.
@@ -362,7 +368,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the quotient heights of consecutive powers on enough primitive orders in one measure interval. For cyclotomic corrections at even powers, track their relative degrees and angular transport costs. |
+| priority | Enforce global Z[z] integrality and Q-irreducibility entry filters on all fixed-window upper-bound candidates, and test uncorrected L_Q and Frobenius-rate boundedness against genuine irreducible integer families. Focus proof work on input-dependent cyclotomic corrections at high dyadic powers preserving the 2-adic congruence floor under all-coefficient linear-programming duals. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>
