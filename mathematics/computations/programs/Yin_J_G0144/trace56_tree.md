@@ -124,13 +124,16 @@ python -B mathematics/computations/programs/Yin_J_G0144/trace56_tree.py controls
 python -B mathematics/computations/programs/Yin_J_G0144/trace56_tree.py generate
 ~~~
 
-The exact retained-input verification command uses only the Python standard library:
+<a id="retained-tree-verification"></a>
+The exact retained-input verification command uses the fixed cell and native proof with the Python standard library.
 
 ~~~text
 python -B mathematics/computations/programs/Yin_J_G0144/trace56_tree.py verify --output mathematics/computations/outputs/Yin_J_G0144/trace56_tree_verification.json
 ~~~
 
 Every explicit checking output must have a fresh path.
+On 2026-12-12, a maintenance run regenerated the pure verification result.
+It reproduced the 1504 internal prefixes, unique strict-cell `qL` leaf and empty frontier, with the original terminal record and supervision read from the archive.
 The one selected generation command has now been executed; the existing identity is occupied and must not be repeated.
 
 ## Actual complete tree and author verification

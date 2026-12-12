@@ -304,6 +304,7 @@ and
 Exact polynomial multiplication agrees with both retained coefficient arrays, and exact rational comparison places their dyadic enclosures strictly within the displayed decimal brackets.
 These are finite observed minima above the near-miss threshold, not new global minimum claims or selected shrinking-measure families.
 
+<a id="primitive-retained-replay"></a>
 ### Retained evidence and reproduction limits
 
 The [gzip native comparison](inputs/primitive_comparison.json.gz) preserves all ten summaries, generation traces, original costs, evaluation observations and incomplete states.
@@ -315,10 +316,17 @@ Its exact coefficient arrays agreed one-to-one with the witness document.
 Portable replay completed for all 20388 generation requests, all 383953 raw attempt inputs and all 20385 journalled whole proposals.
 There are 20378 committed evaluations, seven incomplete whole proposals and three final DP generation requests with no whole proposal.
 No completed raw attempt is represented as an interrupted raw construction.
-The retained-generation replay command above recomputes these counts from the native comparison.
+With python-flint 0.9.0, the `primitive_core_sampling_export.py replay-retained` command above generates the JSON list from the same native comparison.
+The original review read that list as `primitive_retained_replay.json` in the J156 output directory.
+On 2026-12-12, a maintenance run regenerated all ten records and checked each field against the retained replay payload.
 Neither replay, new root certification nor storage compression adds a historical completion or discovery.
 
-The additional reproduction command for the witness check is
+<a id="primitive-witness-verification"></a>
+The witness check uses the exact input vectors in their retained order with python-flint 0.9.0.
+On 2026-12-12, a maintenance run used the same evaluator with FLINT 3.6.0 to recertify all 24425 vectors.
+It checked the full factor products, root multiplicities, cyclotomic status, normalized cores and threshold implications.
+All 67728 retained seed, whole and factor interval references matched the regenerated exact dyadic endpoints.
+To regenerate the report, run the witness command with a fresh destination.
 
 ~~~text
 python -B mathematics/computations/programs/Yin_J_G0156/sampler.py verify-witnesses mathematics/computations/programs/Yin_J_G0156/inputs/primitive_witnesses.json --output mathematics/computations/outputs/Yin_J_G0156/primitive_witness_verification_recheck.json

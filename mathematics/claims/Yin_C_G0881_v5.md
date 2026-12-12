@@ -231,7 +231,7 @@ For each such node it uses
 At the other nodes the product has an exact zero factor, so no uncertain interval zero is discarded.
 The calculation uses 512-bit Arb enclosures for \(\pi\), sine, cosine and all arithmetic and checks both rational bounds in (10).
 It obtains a ball centered near \(-55.8029788490444239\), with radius below \(7\cdot10^{-148}\).
-The finite input, complete program and reproducible [output](../computations/outputs/Yin_J_G0159/grid_certificate.json) remain in J159.
+J159 retains the finite input, complete program and [certificate generation and verification commands](../computations/programs/Yin_J_G0159/readme.md#conductor-401-certificate-replay).
 The strict negative bound contradicts (8), proving real infeasibility.
 
 <a id="limits"></a>

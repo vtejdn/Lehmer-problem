@@ -996,12 +996,19 @@ This parent belongs to the complete closure but is absent from the direct arm's 
 The mutation breaks the substitution symmetry while retaining the neutral divisor \(\Phi_{12}\); it reaches the known degree-eighteen core rather than a new degree-24 primitive core.
 The exact coefficients, seed, proposal and archive replay preserve the observed transition without treating this retrospective example as a preselected training input or a universal explanation of every successful run.
 
+<a id="archive-retained-replay"></a>
 ### Retained replay and verification
 
 Portable replay reconstructed all 352743 proposal vectors, all 2656 state changes and all thirty retry inputs from the native comparison, without the original journals or new root calculations.
-The replay command above computes these counts from the [fixed comparison](inputs/archive_comparison.json).
+With python-flint 0.9.0, the `archive_sampling_export.py replay-retained` command above generates the JSON list from the [fixed comparison](inputs/archive_comparison.json).
+The original review read that list as `archive_retained_replay.json` in the J156 output directory.
+On 2026-12-12, a maintenance run regenerated the complete list and checked every record's proposal counts, state-change count and retry-input count against that same comparison.
+
+<a id="archive-witness-verification"></a>
 The separate verification of all 3386 witness measures completed.
 The witness command above regenerates the verification report from the [fixed coefficient vectors](inputs/archive_witnesses.json).
+On 2026-12-12, a maintenance run recertified all 3386 vectors with python-flint 0.9.0 and FLINT 3.6.0.
+All 4509 directly checked interval references in the fixed comparison matched the regenerated dyadic endpoints.
 Those deterministic checks do not reproduce historical timing or constitute another stochastic experiment.
 The actual-result finding also checks the certificates and every retained role, run and parent association against the original committed observations, within the previously reviewed complete-measure method's scope.
 

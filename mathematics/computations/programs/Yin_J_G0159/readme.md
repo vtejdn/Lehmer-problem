@@ -40,17 +40,17 @@ An integer candidate must be checked with interval signs, its exact endpoint and
 | [prefix_cell.py](prefix_cell.py) | Fixed-cell numerical LP/MIP proposal and interval/exact candidate checks. |
 | [Conductor-nine control](../../outputs/Yin_J_G0159/control.json) | Retained known chamber input, exact lift, endpoint and jet checks, and validated signs. |
 | [Conductor-401 LP](../../outputs/Yin_J_G0159/prefix_cell_lp.json) | Unbounded real-tail optimization and complete numerical observations. |
-| [grid_certificate.py](grid_certificate.py) and [certificate output](../../outputs/Yin_J_G0159/grid_certificate.json) | Exact root-index witness and validated negative functional, independent of the solver output. |
-| [Independent grid checker](checks/grid_polynomial_independent.py) and [independent output](../../outputs/Yin_J_G0159/grid_independent.json) | Standard-library dyadic intervals, monomial expansion and exact arcsine moments, reviewed in [R1107 v30](../../../audits/reviews/Yin_R_G1107_v30.md#integer-jets-grid-certificate-review). |
+| [grid_certificate.py](grid_certificate.py) | Exact root-index witness and validated negative functional, independent of the solver output. [Reproduction](#conductor-401-certificate-replay) |
+| [Independent grid checker](checks/grid_polynomial_independent.py) | Standard-library dyadic intervals, monomial expansion and exact arcsine moments, reviewed in [R1107 v30](../../../audits/reviews/Yin_R_G1107_v30.md#integer-jets-grid-certificate-review). [Reproduction](#conductor-401-certificate-replay) |
 | [Conductor-2003 real LP](../../outputs/Yin_J_G0159/prefix_cell_lp_p2003.json) | Positive numerical margin and validated rational proposal. |
-| [Fixed rational coefficients](inputs/real_p2003_coefficients.json), [verify_real.py](verify_real.py) and [verification](../../outputs/Yin_J_G0159/real_p2003_verification.json) | The exact selected real witness and its optimizer-free sign, endpoint and prefix verification. |
+| [Fixed rational coefficients](inputs/real_p2003_coefficients.json) and [verify_real.py](verify_real.py) | The exact selected real witness and its optimizer-free sign, endpoint and prefix verification. [Reproduction](#retained-rational-witnesses) |
 | [Independent real-cell checker](checks/real_cell_independent.py) and [independent output](../../outputs/Yin_J_G0159/real_cell_independent.json) | Separate full-polynomial construction and 2048-bit Clenshaw verification, with the finite models and limits inspected in [R1107 v31](../../../audits/reviews/Yin_R_G1107_v31.md#j159-finite-real-evidence-review). |
 | [Conductor-2003 integer test](../../outputs/Yin_J_G0159/prefix_cell_integer_p2003.json) | The first coefficient-box search with its actual timeout and absence of a valid solution. |
 | [Specified-jet integer test](../../outputs/Yin_J_G0159/prefix_cell_integer_p2003_Q0_0_Qp_neg1.json) | The same box with Q0 equal to zero and Qprime equal to minus one; a second timeout without a valid solution. |
 | [Q0 lower](../../outputs/Yin_J_G0159/prefix_cell_lp_p2003_q0-min.json), [Q0 upper](../../outputs/Yin_J_G0159/prefix_cell_lp_p2003_q0-max.json), [Qprime lower](../../outputs/Yin_J_G0159/prefix_cell_lp_p2003_qprime-min.json), [Qprime upper](../../outputs/Yin_J_G0159/prefix_cell_lp_p2003_qprime-max.json) | Numerical jet extrema, with Q0 fixed to zero in the two derivative tests. |
 | [jet_lattice.py](jet_lattice.py), [configuration](inputs/jet_lattice.json) and [output](../../outputs/Yin_J_G0159/jet_lattice.json) | Exact selected-jet coordinates, a real branch LP and the completed six-start integer repair. |
-| [Rational branch witness](inputs/jet_lattice_real.json) and [optimizer-free verification](../../outputs/Yin_J_G0159/jet_lattice_real_verification.json) | The retained exact rational point on Q0 equal to zero and Qprime equal to minus one, with all original signs and the endpoint checked. |
-| [Conductor-1009 LP](../../outputs/Yin_J_G0159/prefix_cell_lp_p1009_Q0_0_Qp_neg1.json), [exact correction program](jet_p1009_witness.py), [corrected input](inputs/jet_p1009_witness.json) and [verification](../../outputs/Yin_J_G0159/jet_p1009_verification.json) | The separate lower-dimensional rational branch, exact last-two-coordinate correction and original-domain checks. |
+| [Rational branch witness](inputs/jet_lattice_real.json) | The retained exact rational point on Q0 equal to zero and Qprime equal to minus one, with all original signs and the endpoint checked. [Reproduction](#retained-rational-witnesses) |
+| [Exact correction program](jet_p1009_witness.py) and [corrected input](inputs/jet_p1009_witness.json) | The separate lower-dimensional rational branch and original-domain checks. The historical LP wrote `prefix_cell_lp_p1009_Q0_0_Qp_neg1.json`. [Reproduction](#retained-rational-witnesses) |
 | [Conductor-1009 integer test](../../outputs/Yin_J_G0159/prefix_cell_integer_p1009_Q0_0_Qp_neg1.json) | One bounded coefficient-box test on the verified rational branch, ending at the time limit without a valid solution. |
 | [Independent jet-branch checker](checks/jet_branches_independent.py) and [independent output](../../outputs/Yin_J_G0159/jet_branches_independent.json) | Complete exact lifts, both rational branch witnesses, conductor-1009 applicability and strict interval counterexamples for the six saved repair points, with actual scope in [R1107 v34](../../../audits/reviews/Yin_R_G1107_v34.md#j159-jet-branches-review). |
 
@@ -63,18 +63,14 @@ The executed initial commands are:
 
     python -B mathematics/computations/programs/Yin_J_G0159/prefix_cell.py --mode control
     python -B mathematics/computations/programs/Yin_J_G0159/prefix_cell.py --mode lp
-    python -B mathematics/computations/programs/Yin_J_G0159/grid_certificate.py
     python -B mathematics/computations/programs/Yin_J_G0159/prefix_cell.py --mode lp --p 2003 --seconds 60
-    python -B mathematics/computations/programs/Yin_J_G0159/verify_real.py
     python -B mathematics/computations/programs/Yin_J_G0159/prefix_cell.py --mode integer --p 2003 --seconds 60 --coefficient-bound 16 --margin 0.0000001
     python -B mathematics/computations/programs/Yin_J_G0159/prefix_cell.py --mode integer --p 2003 --seconds 60 --coefficient-bound 16 --margin 0.0000001 --q0 0 --qprime -1
-    python -B mathematics/computations/programs/Yin_J_G0159/checks/grid_polynomial_independent.py --author-output mathematics/computations/outputs/Yin_J_G0159/grid_certificate.json
 
 For the four completed jet optimizations, use the conductor-2003 LP command with --objective q0-min, q0-max, qprime-min or qprime-max.
 The derivative objectives additionally impose the exact linear equality Q0 equal to zero in their numerical model.
 The numerical sign inequalities for jet extrema are closed, and the endpoint is at least one; these relax the strict conditions needed by an integer candidate.
 The second integer branch adds Q0 equal to zero and Qprime equal to minus one.
-The independent grid checker requires only the Python standard library.
 
 The program records actual dependency versions, solver controls, tolerances, requested jets and finite limits in its output.
 It uses one solver thread, seed zero and primal, dual and mixed-integer feasibility tolerances of \(10^{-9}\).
@@ -83,6 +79,33 @@ Their 60-second limit is a solver limit, not a strict end-to-end wall limit.
 Exact integer proposals are rechecked at 256-bit Arb precision and would use the existing [complete J156 evaluator](../Yin_J_G0156/sampler.py) for all factors and root multiplicities.
 No newly found integer proposal has reached that full-measure evaluation branch.
 Default outputs belong to this J's ignored output home and do not depend on the caller's working directory.
+
+<a id="conductor-401-certificate-replay"></a>
+### Reproducing the conductor-401 certificate
+
+Run the author program first with Python and python-flint 0.9.0, then give its generated JSON to the standard-library checker from the repository root.
+Use these default destinations only when they are empty so that neither command replaces an existing record.
+
+    python -B mathematics/computations/programs/Yin_J_G0159/grid_certificate.py
+    python -B mathematics/computations/programs/Yin_J_G0159/checks/grid_polynomial_independent.py --author-output mathematics/computations/outputs/Yin_J_G0159/grid_certificate.json
+
+On 2026-12-12, a maintenance replay with Python 3.14.3 and python-flint 0.9.0 reproduced the 138 root indices, 200 grid signs, 62 evaluated terms and the strict enclosure \(-56<\mathcal F<-55\).
+The independent dyadic enclosure lay inside the newly computed Arb ball.
+This replay verifies the fixed real-cell certificate at the same finite scope, while the two original outputs inspected in [R1107 v30](../../../audits/reviews/Yin_R_G1107_v30.md#integer-jets-grid-certificate-review) are still needed to recover its historical file bindings.
+
+<a id="retained-rational-witnesses"></a>
+### Verifying the retained rational witnesses
+
+These commands use only the retained exact inputs and python-flint 0.9.0.
+Use the default destinations when they are empty to preserve any existing records.
+
+    python -B mathematics/computations/programs/Yin_J_G0159/verify_real.py
+    python -B mathematics/computations/programs/Yin_J_G0159/jet_lattice.py --verify-real mathematics/computations/programs/Yin_J_G0159/inputs/jet_lattice_real.json
+    python -B mathematics/computations/programs/Yin_J_G0159/jet_p1009_witness.py
+
+On 2026-12-12, these fixed-input checks verified all 1001, 1001 and 504 strict signs, respectively, and each positive endpoint.
+Separate full-polynomial and Clenshaw calculations checked the exact endpoints, the two selected jet pairs and containment for every regenerated sine ball.
+The historical LP and MIP observations and the original saved sign-ball comparisons remain at the scope of [R1107 v31](../../../audits/reviews/Yin_R_G1107_v31.md#j159-finite-real-evidence-review) and [v34](../../../audits/reviews/Yin_R_G1107_v34.md#j159-jet-branches-review).
 
 <a id="results"></a>
 ## Results and limits
@@ -179,12 +202,11 @@ The actual comparison with the local integer transformation of the original sine
 Direct monomial controls check both boundary columns and the first seven ordinary columns, and an exact 860-coordinate integer round trip checks the transform, jets, endpoint and full reciprocal lift.
 The repair's proposed finite coordinate moves need not include every improving integer displacement, so failure supplies no coordinatewise optimality theorem.
 
-Run the retained configuration and the optimizer-free witness check from the repository root:
+The historical branch run used the retained configuration from the repository root:
 
     $env:OPENBLAS_NUM_THREADS = '1'
     $env:OMP_NUM_THREADS = '1'
     python -B mathematics/computations/programs/Yin_J_G0159/jet_lattice.py
-    python -B mathematics/computations/programs/Yin_J_G0159/jet_lattice.py --verify-real mathematics/computations/programs/Yin_J_G0159/inputs/jet_lattice_real.json
 
 These were the environment settings used by both branch runs; the program additionally requests one HiGHS thread.
 No separate runtime measurement of the BLAS thread pool was made.
@@ -254,15 +276,15 @@ The [saved corrected input](inputs/jet_p1009_witness.json) passes all 504 origin
 P(-1)=\frac{20721501956983266601}{50000000000000000}>0.
 \]
 Its coefficients are not all integers.
-The preparation result is [retained](../../outputs/Yin_J_G0159/jet_p1009_preparation.json), and the serialized input has passed the [optimizer-free verification](../../outputs/Yin_J_G0159/jet_p1009_verification.json).
+The historical preparation wrote `jet_p1009_preparation.json`.
+The serialized input passes the [optimizer-free verification](#retained-rational-witnesses).
 This proves real rational feasibility at the reduced dimension, without proving strict complete measure for this nonintegral witness or supplying an integer point.
 For an actual integer input satisfying these same original conditions, [C881 v8](../../../claims/Yin_C_G0881_v8.md#construction-consequence) now supplies strict complete measure, so the necessary derivative minus one applies to every integer sign-and-endpoint solution in this cell.
 This new structural implication has its own [complete independent review](../../../audits/reviews/Yin_R_G1107_v35.md#endpoint-nontorsion-nonreal-pair-review), separate from the finite witness review.
 
-The actual LP and fixed-input verification commands are:
+The historical LP command was:
 
     python -B mathematics/computations/programs/Yin_J_G0159/prefix_cell.py --mode lp --p 1009 --q0 0 --qprime -1 --seconds 60
-    python -B mathematics/computations/programs/Yin_J_G0159/jet_p1009_witness.py
 
 The verifier's optional --prepare-from mode reconstructs the selected last-two-coordinate correction from the actual LP output and refuses to overwrite an existing selected input.
 Ordinary reproduction uses the already retained exact input and requires no new LP run or removal of that witness.

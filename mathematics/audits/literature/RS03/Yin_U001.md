@@ -7,10 +7,9 @@ author: Yin
 <a id="rs03-u001"></a>
 ## Inspected scope
 
-Use the [identified five-page author upload](readme.md#author-upload).
-The reading covers Sections 2--4, printed pages 458--461, with the abstract and contents on page 457.
-This is direct inspection of the online PDF's extracted text, with the visual/index limitation below; it is not reproduction of the computations or an independent proof review.
-No new theorem or historical completeness claim is adopted.
+Use the [identified five-page journal edition](readme.md#author-upload).
+The text reading covers Sections 2--4, printed pages 458--461, with the abstract and contents on page 457.
+Visual inspection of the complete journal PDF covered the contents on page 457 and the reciprocal move on page 459.
 
 <a id="statistical-proposal"></a>
 ## Statistical proposal
@@ -38,9 +37,8 @@ Seeds come from the existing list or Section 2's search.
 The source warns of local minima and reports high-degree discovery yield about one tenth of its statistical method, without an equal-budget comparison.
 The degree-ten examples recover Lehmer's known value.
 
-The extracted displayed formula on printed page 459 has \(x^{n-i}+x^i\) for a stated degree \(2n\).
-That pair is not reciprocal at degree \(2n\); the formula above follows the surrounding verbal instruction and uses \(2n-i\).
-Without a successful rendered-page check, this is an unresolved extraction/typesetting ambiguity, not a confirmed author error.
+Printed page 459 displays \(x^{n-i}+x^i\) for a stated degree \(2n\).
+Reciprocity at degree \(2n\) pairs exponents \(i\) and \(2n-i\); the formula above follows the surrounding verbal instruction to move their coefficients together.
 An implementation must state its actual paired indices, treatment of equal measures, inclusion of the current point and numerical comparison rule rather than silently treating those choices as reproduced source code.
 
 <a id="positive-core-boundary"></a>
