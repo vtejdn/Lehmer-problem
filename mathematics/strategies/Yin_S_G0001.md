@@ -42,11 +42,27 @@ The [last nonzero Euler exponent](../claims/Yin_C_G0147_v180.md#traces) forces a
 For an [irreducible reciprocal family with measure tending to two](../claims/Yin_C_G0147_v179.md#concentration), the differences vanish on a set of density tending to one even on superlinear windows, while the mean absolute error of the dyadic difference diverges.
 For general inputs the [coprime divisor tests](../claims/Yin_C_G0147_v180.md#multiples) force every fixed higher absolute moment of the error to diverge on proportional windows past the reduced degree.
 For an irreducible nontorsion unit, [rotation by a primitive \(p\)-th root](../claims/Yin_C_G0147_v181.md#prime) gives the same polynomial growth for the integer \((T_{pn}-T_n)/p\) through \(6d\), uniformly in the prime even when powering lowers the degree.
+For a finite complex circle measure correcting a divided trace to integers, [its atoms already give a finite periodic correction](../claims/Yin_C_G0147_v190.md#atomic).
+At an odd prime of squarefree reduction, group the residue roots by their order \(h\) and let \(s_h\) be the minimum valuation of \(\alpha_i^h-1\) over those local roots.
+For \(g_{e,n}=(t_{p^e n}-t_{p^{e-1}n})/p^e\), the [minimum support](../claims/Yin_C_G0147_v192.md#cost) for correcting \(g_{e,n}/p^b\) is \(\sum_h\varphi(h)(p^{(b+1-s_h)_+}-1)\), for every \(e,b\ge1\).
+At three the [degree-ten Lehmer polynomial](../claims/Yin_C_G0147_v192.md#lehmer) needs exactly \(42(3^b-1)\) such atoms, with positive reciprocal weights possible on the optimum.
+A [finite-group integer increment](../claims/Yin_C_G0147_v191.md#increments) bounds the allowable precision at bounded variation, even at large prime-power exponents.
+At every prime, including those of repeated reduction, [the pole orders of the reduced trace series](../claims/Yin_C_G0147_v193.md#support) determine the exact support and least period at the first residue precision.
+A [ramified Salem family](../claims/Yin_C_G0147_v193.md#salem) requires \(p^h\) support points at the first difference with minimum positive mass one, while all later differences vanish modulo \(p\).
+At high power exponents, [products of conjugates with the same residue](../claims/Yin_C_G0147_v194.md#stable) give the correcting support and period at every prime and precision.
+For a Salem number, a prime loses the difference at every fixed precision eventually exactly when [every residue root equals its inverse](../claims/Yin_C_G0147_v194.md#salem).
+The [norm of a non-self-inverse class product](../claims/Yin_C_G0147_v196.md#norm) bounds its first detecting precision in terms of the Mahler measure, residue order and degree of that product.
+A degree-independent lower bound from this comparison would require control of the local norm contribution relative to the product degree and its residue order.
+For arbitrary exponents and precisions, the [finite support formula](../claims/Yin_C_G0147_v195.md#minimum) gives the minimum cost even at a repeated reduction.
+In the [quartic at five](../claims/Yin_C_G0147_v195.md#example), at precision four the first three normalized differences require respectively 625, 24 and 4 nodes.
+The next quantitative question is whether small positive Mahler measure forces large total variation in these corrections at a precision controlled independently of the degree.
 The [first unequal integral coefficient](../claims/Yin_C_G0917_v15.md#comparison) forces total chord cost at least \(1-5\mu\) for matching all root directions to a cyclotomic comparison, even after adding cyclotomic factors on both sides.
 The [first \(\lfloor1/(24\mu)\rfloor\) powers](../claims/Yin_C_G0917_v15.md#powers) are pairwise separated by at least \(1/2\) in that cost.
 An upper bound for the number of sets of smaller diameter needed to cover those powers would therefore constrain the original measure.
 For a Salem minimum, the [total chord length and the mean absolute boundary logarithm](../claims/Yin_C_G0917_v16.md#separation) are both at least \(c\log(1/(b\mu))\) between powers \(a<b\), even after cyclotomic correction, if \(b\mu\) is small and \((b-a)\mu\ge(b\mu)^2\).
 Thus even the closest corrected pair among the powers \(0,\ldots,\lfloor\mu^{-1/2}\rfloor\) has distance tending to infinity as \(\mu=\log\tau\to0\).
+For two monic unit polynomials with at most \(J\) exterior roots each, both [corrected angular costs](../claims/Yin_C_G0917_v17.md#separation) grow at least as \(c_J\log(1/g)\) if the larger logarithmic house \(g\) tends to zero and exceeds the smaller by at least \(C_Jg/\log(1/g)\).
+An upper bound on one of these costs for strict records would now either rule out the specified comparison or force the expanding count to grow.
 On every sequence of such inputs of increasing degree, each bounded fit to these normalized differences has mean absolute error at least \(1-o(1)\) on some prefix of length between \(\sqrt{6d}/4\) and \(6d\).
 The differences [extracted from a Boyd width density](../claims/Yin_C_G0147_v169.md#spectrum) realize every integer-polynomial Mahler value between one and the plastic number, even with full pole orders for all powers at once and norm tending to infinity.
 For a fixed finite menu of powers and a term budget, [Smith invariant factors](../claims/Yin_C_G0147_v159.md#tests) determine exactly which local precisions can admit a presentation when the rational tests fail.
@@ -130,6 +146,8 @@ It gives the same rate for [the least positive interlacer trace and the specifie
 An upper estimate on these minima from the archimedean position of the trace roots would test whether this rate can actually be attained.
 For a bilateral integral moment representation with weights \(A,B\) at the real pair and total variation \(V\) on the circle, the [geometric mean of the real weights](../claims/Yin_C_G0147_v187.md#tradeoff) satisfies \(\log\sqrt{|AB|}\ge L^2/(12288(1+V))\) when \(L=\log(1/\mu)\ge2048(1+V)\).
 Every fixed Salem number already admits [strictly positive reciprocal weights](../claims/Yin_C_G0147_v187.md#salem) with arbitrarily small total circle variation at the expense of unbounded real weights.
+At trace degree \(m\), the [least possible real weight](../claims/Yin_C_G0914_v26.md#cap) under neutral cap \(2b\) grows as \(b^{-(m-1)}\) for the fixed input.
+A [degree-dependent upper bound](../claims/Yin_C_G0914_v26.md#uniform) holds uniformly in the trace discriminant, and a quartic family gives the exact optimum at each cap.
 At bounded seed norm and bounded ratio of torsion nodes to Salem degree, the [determinant before and after powering](../claims/Yin_C_G0147_v178.md#returns) gives an explicit gap with no condition on their orders.
 For Boyd's negative-sign identity \(zA-A^*=(z-1)T\), the [least norm plus one](../claims/Yin_C_G0914_v22.md#negative) equals the least trace in the positive trace-dual lattice subject to one endpoint inequality and trace at least two.
 For \(T=z^m S(z+z^{-1})\) let \(t(S)\) be the least trace of a totally positive element in the dual of \(\mathbb Z[\tau+\tau^{-1}]\) under the field trace.
@@ -409,6 +427,9 @@ For unrestricted orbits, [sieving primes according to the divisors of \(p-1\)](.
 At a partial fibre of size \(h\), the [omitted roots contribute the divisor \(p^{d((p-1)/h-1)}\)](../claims/Yin_C_G0219_v9.md#joint) to the complementary product, simultaneously at every such prime dividing a squarefree power.
 This gives [\(\mu\ge c\exp(-\sqrt{(2\log2/3)L})\)](../claims/Yin_C_G0219_v9.md#bound) with an effectively computable absolute \(c>0\), using only elementary estimates for primes.
 A [family with fibre size \((p-1)/2\)](../claims/Yin_C_G0219_v9.md#sharp) attains the local divisibility exactly.
+With \(\rho=2\log2/3\), [raising the discriminant threshold in the same power comparison](../claims/Yin_C_G0219_v10.md#overshoot) gives the stronger effective estimate \(\mu\ge cL^{1/4}e^{-\sqrt{\rho L}}\).
+If \(\log(1/\mu)/\log L\to\infty\), [one simultaneous torsion twist](../claims/Yin_C_G0219_v10.md#escape) of the unit after removal of full prime fibres has much smaller positive measure and forces double-exponential degree growth on the stated scale.
+[Simultaneous examples](../claims/Yin_C_G0219_v10.md#simultaneous-sharpness) attain every selected local ramification divisor exactly.
 Dimitrov had already discussed the bounded-\(D\) consequence in his [2018 question on the relative discriminant](https://mathoverflow.net/questions/314703/is-this-a-possible-strengthening-of-the-lehmer-conjecture).
 For the class product \(\beta\) of a root \(\alpha\), the [mixed power basis](../claims/Yin_C_G0219_v5.md#basis) bounds its degree-preserving discriminant parameter by \(D[\mathbb Z[\alpha,\beta]:\mathbb Z[\alpha]]^{2/d}\).
 Keeping that normalized index bounded would give the stronger polylogarithmic lower estimate at the original parameter.

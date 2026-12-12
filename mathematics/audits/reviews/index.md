@@ -1,7 +1,27 @@
 # Reviews Index
 
+- [R1470 v1](Yin_R_G1470_v1.md#finding) checks the Salem class-product degree, its height and the resulting bound on the first detecting precision.
+- [R1469 v1](Yin_R_G1469_v1.md#finding) checks the finite minimum-support formula at every prime and precision and the ramified quartic computation.
+- [R1468 v1](Yin_R_G1468_v1.md#finding) checks the stable local product formula, the Salem detection criterion and the dyadic Lehmer calculation.
+- [R1467 v1](Yin_R_G1467_v1.md#finding) independently checks the cost at every first-residue prime and ramified Salem examples with optimal positive mass.
+- [R1466 v1](Yin_R_G1466_v1.md#finding) independently checks the squarefree-prime formulas and the exact counts for Lehmer's polynomial at three.
+- [R1465 v1](Yin_R_G1465_v1.md#finding) independently checks the exact support and period for all prime-power exponents and the uniform variation obstruction.
+- [R1464 v1](Yin_R_G1464_v1.md#finding) independently checks minimum correcting supports for divided traces and their first arithmetic difference at an inert prime.
+- [R1463 v1](Yin_R_G1463_v1.md#finding) independently checks the second-order discriminant bound, simultaneous twist and many-prime equality examples.
+- [R1462 v1](Yin_R_G1462_v1.md#finding) independently checks the trace-dual cap bounds, the Gaussian estimate and the exact quartic optimum.
+- [R1461 v1](Yin_R_G1461_v1.md#finding) independently checks angular separation for two corrected unit polynomials with bounded exterior counts.
 - [R1460](Yin_R_G1460_v1.md#finding): independent whole-proof review of C0147 v189 on arbitrarily large one-sided logarithmic means for squarefree cyclotomic polynomials with exact unit resultants throughout the original window.
 - [R1459](Yin_R_G1459_v1.md#finding): independent whole-proof review of C0904 v269 on unrestricted higher period jets for Salem pairs at optimal literal-congruence degree and multiplier-one preservation for even \(j\ge4\).
+- [R1458 v1](Yin_R_G1458_v1.md#finding) independently checks the quantitative house bound for several expanding complex frequencies.
+- [R1457 v1](Yin_R_G1457_v1.md#finding) independently checks simultaneous ramification divisors and the sharp single-prime example.
+- [R1456 v1](Yin_R_G1456_v1.md#finding) independently checks the tradeoff between bilateral exterior weights and neutral variation.
+- [R1455 v1](Yin_R_G1455_v1.md#finding) independently checks the shifted-prime sieve and the unrestricted square-root discriminant estimate.
+- [R1454 v1](Yin_R_G1454_v1.md#finding) independently checks discriminant bounds with cyclotomic exclusions and the constant nine quarters.
+- [R1453 v1](Yin_R_G1453_v1.md#finding) independently checks explicit Mahler gaps for Pisot returns of both signs.
+- [R1452 v1](Yin_R_G1452_v1.md#finding) independently checks the finite-window criterion for positivity under a small moment deformation.
+- [R1451 v1](Yin_R_G1451_v1.md#finding) independently checks the descent and distribution of denominators for interlacers of Salem powers.
+- [R1450 v1](Yin_R_G1450_v1.md#finding) independently checks logarithmic angular separation for corrected Salem powers.
+- [R1449 v1](Yin_R_G1449_v1.md#finding) independently checks the unrestricted squarefree-power discriminant estimate and its limiting coefficient.
 - [R562 v1993](Yin_R_G0562_v1993.md) self-reviews the exact arguments and calculations from the remaining public-support returns.
 - R562 v1992 self-reviews the [height-forty-seven divisor test](Yin_R_G0562_v1992.md#height-forty-seven), [height-twenty-three endpoints](Yin_R_G0562_v1992.md#height-twenty-three), [height-seven characters](Yin_R_G0562_v1992.md#height-seven), [height-twenty-three ninth trace](Yin_R_G0562_v1992.md#height-twenty-three-ninth), [height-three returns](Yin_R_G0562_v1992.md#height-three), and [two Salem period modules](Yin_R_G0562_v1992.md#periods).
 - [R562 v1991](Yin_R_G0562_v1991.md#finding) self-reviews the fifth-trace character, endpoint and all-dilation exclusions at height forty-seven.
