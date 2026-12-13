@@ -10,7 +10,6 @@ author: Yin
 | --- | --- |
 | [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Develop a degree-independent global arithmetic rigidity framework over `Spec Z[[z]]` coupling all-prime logarithmic-differential integrality, fractional planar area norms and inverse-thickness nodal accounting without number-field discriminant loss. |
 
-<a id="route"></a>
 ## Route
 
 | Field | Value |
@@ -20,7 +19,7 @@ author: Yin
 
 2026-12-12.
 This root strategy is active under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision) and [macro-strategic allocation](Yin_S_G0001.md#adaptive-allocation).
-It unifies three coupled components of one global arithmetic rigidity mechanism over \(\operatorname{Spec}\mathbb Z[[z]]\) and \(\mathbb G_{m,\mathbb Z}\) rather than splitting untested components into child strategies.
+It unifies three coupled components of one continuous differential-geometric and Arakelov potential-theoretic rigidity mechanism over \(\operatorname{Spec}\mathbb Z[[z]]\) and \(\mathbb G_{m,\mathbb Z}\) rather than splitting untested components into child strategies; the complementary algebraic-combinatorial placed-tensor spectral functional and Witt-jet gluing approach over \(\mathbb Q\) is organized separately under [S12](Yin_S_G0012.md#tensor-witt-rigidity) and its subroutes [S13](Yin_S_G0013.md#two-error-planar-tensors)--[S15](Yin_S_G0015.md#witt-jet-decoding).
 No child route or extended analytic campaign may be opened until the Phase 1 prototype passes both mandatory countermodel filters below.
 
 <a id="design-axioms"></a>

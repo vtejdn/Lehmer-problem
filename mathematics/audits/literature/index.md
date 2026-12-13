@@ -293,6 +293,12 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Ope26b](Ope26b/readme.md) | [Yin_U001](Ope26b/Yin_U001.md) |
 | [Ope26c](Ope26c/readme.md) | [Yin_U001](Ope26c/Yin_U001.md), [Yin_U002](Ope26c/Yin_U002.md), [Yin_U003](Ope26c/Yin_U003.md) |
 | [Ope26d](Ope26d/readme.md) | [Yin_U001](Ope26d/Yin_U001.md) |
+| [Ope26i](Ope26i/readme.md) | Placed tensors in Hilbert space, convex-hull mean-width costs and joint position convexity |
+| [Ope26j](Ope26j/readme.md) | [Planar spectral functionals and two-error tensor stability beyond bipartite cut ranks](Ope26j/Yin_U001.md#ope26j-u001) |
+| [Ope26k](Ope26k/readme.md) | [Adelic comparison inequalities for global geometric and local random tensor functionals](Ope26k/Yin_U001.md#ope26k-u001) |
+| [Ope26l](Ope26l/readme.md) | [Dual-weight Witt-vector jets, placewise tensor choice and residue-field functional gluing](Ope26l/Yin_U001.md#ope26l-u001) |
+| [Ope26m](Ope26m/readme.md) | [Effective truncated Vojta discriminant barrier, single-Witt-variable bucketing and local simulation](Ope26m/Yin_U001.md#ope26m-u001) |
+| [Ope26n](Ope26n/readme.md) | Source and edition notes on effective Zilber--Pink defect bounds for mixed Shimura varieties |
 | [PP08](PP08/readme.md) | [Yin_U001](PP08/Yin_U001.md) |
 | [PR04](PR04/readme.md) | Source and edition notes |
 | [PR04b](PR04b/readme.md) | [The Ronkin function and its torus normalization](PR04b/readme.md#ronkin) |
