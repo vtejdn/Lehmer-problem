@@ -15,11 +15,110 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 <a id="signed-frobenius"></a>
 ## Signed Frobenius pair counts and cyclic matchings
 
+2026-12-13 UTC.
+The [small reduced ideals at simultaneous powers](../claims/Yin_C_G0917_v49.md#statement) coexist with large relative logarithms on an irreducible Salem polynomial of degree larger than each grid.
+Under a [class-number hypothesis](../claims/Yin_C_G0917_v50.md#statement) the sampled factors can even have pairwise coprime ideals with simple valuations.
+Neither construction has small original measure.
+For the intended grid sizes retain [the parity of the sum of coefficients](../claims/Yin_C_G0917_v47.md#parity) when using the relative coset.
+For the unrotated argument seek cancellation among [the signed primitive norm samples](../claims/Yin_C_G0917_v54.md#statement) before taking their absolute values.
+For the rotation, [one common interval of depths](../claims/Yin_C_G0917_v75.md#statement) gives matched numerator and denominator occurrences even for a general integral root of a quotient.
+At simultaneous powers of two the [polygon test](../claims/Yin_C_G0917_v61.md#statement) retains the same labels at every level.
+Charge the [sector resultants](../claims/Yin_C_G0917_v62.md#statement) on the same components in any proposed construction.
+The [rational examples with growing degree](../claims/Yin_C_G0917_v63.md#statement) meet geometric restrictions with nonintegral coefficients, so a contradiction still needs the actual arithmetic input.
+When changing degrees by extracting roots use [the first absolute moment under dilation](../claims/Yin_C_G0917_v76.md#statement) to descend a bounded cyclotomic correction.
+For the full unrotated orbit the [discrepancy estimates](../claims/Yin_C_G0917_v79.md#powers) also apply without a bound on the difference measure.
+For the earlier Euler factors keep the signs and the full grids separate.
+The [regularized determinant for the two signs](../claims/Yin_C_G0917_v83.md#regularized) is necessary at every late occupied order even when the surviving node set is large.
+The [reflected blocks](../claims/Yin_C_G0917_v84.md#orders) give a factor four in the order count only in the sparse regime for the union of complete grids.
+The [integral projection argument](../claims/Yin_C_G0917_v85.md#scales) dispenses with sparsity but still needs an upper bound on the actual minors.
+In [the reflected finite test](../claims/Yin_C_G0917_v86.md#least-squares) the resultant of the integral pair and the contribution of the exterior branches enter separately before minimization over a single column.
+It is the length for the reduced corrected pair that matters at this stage.
+The [weighted determinant](../claims/Yin_C_G0917_v87.md#statement) bounds the sum of prediction losses at every length.
+In particular one bounded witness along a subsequence at the [sum of the two weighted degrees](../claims/Yin_C_G0917_v87.md#powers), rounded up, would suffice if it could be produced on every shrinking family.
+When changing either exponent, retain the resultant and denominator terms in the lower estimate.
+With [the domain chosen from the logarithmic derivative](../claims/Yin_C_G0917_v94.md#discrepancy), the original integral series itself gives a test at any fixed positive fraction of the sum of the weighted degrees.
+The [same domain for real weights](../claims/Yin_C_G0917_v96.md#contact) charges the sum of the measures before weighting separately from the weighted sum.
+This permits [arbitrary corrections of vanishing total measure](../claims/Yin_C_G0917_v96.md#difference) for the unrotated difference as long as the series stays integral and a nontorsion residue survives.
+The [iteration of depth intervals](../claims/Yin_C_G0917_v95.md#angles) only needs the power condition on the original exterior lists.
+For the short rational approximation test, [eliminating at the first discrepancy](../claims/Yin_C_G0917_v97.md#span) permits arbitrary complex linear combinations of a bounded number of integral pairs of bounded coefficient length.
+For a nonlinear equation count [all local roots](../claims/Yin_C_G0917_v98.md#product) and charge each resultant before dividing out its zeros at the center.
+This keeps the full order of the initial agreement and permits a [uniform estimate](../claims/Yin_C_G0917_v98.md#statement) when the two extreme coefficients have no zeros in the open disk.
+For [arbitrary extreme coefficients](../claims/Yin_C_G0917_v99.md#statement), use the first moment on the cylinder.
+The [individual order of a discrepancy](../claims/Yin_C_G0917_v100.md#dilation) determines a dilation which puts the boundary norm inside a logarithm in the elimination step.
+For growing root orders the cost of the product over determinations is still present.
+Compare that problem with [truncating grouped factors before taking the boundary logarithm](../claims/Yin_C_G0917_v93.md#test).
+The [example over one denominator](../claims/Yin_C_G0917_v93.md#arithmetic-limit) confirms the need for the global resultant step when inferring a boundary estimate.
+The [single-cutoff extension](../claims/Yin_C_G0917_v101.md#statement) now controls the quadratic tail of a truncated integer Euler list.
+The [weighted higher-moment variant](../claims/Yin_C_G0917_v102.md#statement) recovers the initial quadratic bound with weight exponent below one.
+The [primitive multiplicity estimate](../claims/Yin_C_G0917_v103.md#statement) then gives the sharp inverse octave ratio and a necessary [mixed trace divergence](../claims/Yin_C_G0917_v103.md#arithmetic).
+The [finite-exponent stability argument](../claims/Yin_C_G0917_v89.md#equivalence) compares all bounded integral extensions with zero extension, separately for each of the two function norms.
+In the [earlier octave test](../claims/Yin_C_G0917_v90.md#orbit) both the exterior interpolation cost and the quadratic bound on each octave entered as hypotheses.
+The [separate measures for weighted prefixes](../claims/Yin_C_G0917_v105.md#measure) need no common extension.
+At dyadic powers the [fixed positive window bound](../claims/Yin_C_G0917_v106.md#application) forces the local norm and the largest octave norm of the reflected coefficients to diverge without a cost assumption on the exterior list.
+At vanishing powered measure the [first energy crossing](../claims/Yin_C_G0917_v104.md#application) gives a quantitative quadratic bound even for arbitrary cyclotomic corrections.
+The [first large exterior coefficient](../claims/Yin_C_G0917_v109.md#exterior) instead gives the lower bound with exponent one tenth and the stated logarithmic loss for separate measures.
+For proposals to change the lattice of the derivative across primes, [the first nonzero coefficient](../claims/Yin_C_G0917_v91.md#statement) already enforces large distortion, even under [unrelated rational corrections in different residue fields](../claims/Yin_C_G0917_v92.md#statement) of the indicated small degree.
+
 2026-12-12.
 Under the [coordinated redirection](Yin_S_G0001.md#adaptive-allocation), S8 curtails local single-prime divisibility refinements and discriminant-taxed height estimates ([C219v10](../claims/Yin_C_G0219_v10.md#bound)).
 Every proposed upper bound on a fixed positive measure window \(m(Q)\in[u,v]\), whether for \(d^{-1}\log|D_p(Q)|\) ([C911v1](../claims/Yin_C_G0911_v1.md#window)) or for \(L_Q=(m(Q^2+Q_{[2]}^2)-\log 2)/2\) ([C147v58](../claims/Yin_C_G0147_v58.md#limit)), must explicitly pass two entry filters before substantial derivation: global \(\mathbb Z[z]\) integrality across all finite primes, ruling out the one-prime-denominator rational pseudo-Salem countermodels ([C910v6](../claims/Yin_C_G0910_v6.md#range), [C916v5](../claims/Yin_C_G0916_v5.md#model)), and \(\mathbb Q\)-irreducibility of the single Galois orbit, ruling out reducible integer cyclotomic-product countermodels ([C147v27](../claims/Yin_C_G0147_v27.md#gaussian), [C147v125](../claims/Yin_C_G0147_v125.md#tests)).
-Together with [S4](Yin_S_G0004.md#arithmetic-resultant-route), first test whether genuine irreducible integer minima in \([u,v]\) already falsify uncorrected window boundedness of \(L_Q\) or \(d^{-1}\log|D_2(Q)|\).
-Proof work concentrates on input-dependent cyclotomic corrections \(K\) at high dyadic powers \(Q=P_{[2^j]}\) in \([u,v]\) whose 2-adic multiplicity valuation \(t_2(K)\) preserves the [C917v7 congruence floor](../claims/Yin_C_G0917_v7.md#one-power) while global coefficient integrality constrains the [C147v72 circle-grid linear program](../claims/Yin_C_G0147_v72.md#minimum) and the [C923v2 cyclotomic-completion dual](../claims/Yin_C_G0923_v2.md#dual).
+For the two initial [S4 tests](Yin_S_G0004.md#arithmetic-resultant-route), both \(L_Q\) and the [normalized Frobenius rate at each fixed prime](../claims/Yin_C_G0147_v202.md#rates) stay bounded on the specified windows.
+On bounded-measure reciprocal minima a uniform absolute logarithm bound after [arbitrary signed cyclotomic corrections](../claims/Yin_C_G0147_v200.md#window) already bounds the uncorrected doubling integral.
+The [dyadic lower bound](../claims/Yin_C_G0147_v58.md#limit) then applies to the original power, so the correction need not preserve a local valuation or have controlled relative degree for this argument.
+Seek a nonzero \(R\in\mathbb Z[z]\) not divisible by \(Q\) with [bounded pair height](../claims/Yin_C_G0147_v199.md#criterion) for the degree-preserving dyadic powers first entering one window \([u,2u)\).
+The [single-orbit test](../claims/Yin_C_G0147_v202.md#equivalence) equivalently asks for bounded height of \(Q(\zeta_{2n})\) at the least power of two \(n\ge d\).
+The norm alone only bounds the signed mean, so any argument using this grid must also control the negative part or produce an independent short comparison.
+For the uncorrected dyadic test, compare the [first coefficient](../claims/Yin_C_G0147_v118.md#coefficient) directly with the [weighted logarithm](../claims/Yin_C_G0147_v95.md#weighted) rather than using only the logarithmic floor from the limiting ideal norms.
+At \(Q=P_{[b]}\) for dyadic \(b\) and \(m(Q)\le M\), that coefficient has modulus at least \(2b\), whereas the upper bound is \(2e^{3M}(1+Y)\) with \(Y\) the centered absolute logarithmic integral for \(Q_{[2]}/Q\).
+Thus a sublinear upper bound for \(Y\) along even one subsequence of every hypothetical shrinking family at first entry would already suffice.
+This uses the original quotient, not a separately corrected one.
+The [compatible change of targets](../claims/Yin_C_G0917_v22.md#statement) now gives a linear bound in \(b\) for the combined costs at \(b,2b\), allowing a formal integral \(b\)-th root of the change in multiplier ratio.
+In particular test [one determinant](../claims/Yin_C_G0917_v22.md#criterion) with independently chosen cyclotomic \(b\)-th powers, even when they cancel an arbitrarily prescribed prefix.
+The [one-prime-denominator example](../claims/Yin_C_G0917_v23.md#statement) distinguishes the two mechanisms and limits conclusions based on initial integrality alone.
+The [integral-root estimate](../claims/Yin_C_G0917_v25.md#determinant) now gives superlinear growth in the root order if that order tends to infinity and the measures of both sides tend to zero.
+This includes [several primes at once](../claims/Yin_C_G0917_v25.md#mixed), with root order \(n/\operatorname{rad}(n)\) and the stated full cost of all powers.
+For an [unrotated prime power](../claims/Yin_C_G0917_v26.md#primes) on a small positive interval the conclusion holds under concentration even when only the prime-to-\(p\) coefficients are integral after division.
+The [rational comparison](../claims/Yin_C_G0917_v27.md#range) controls the radial maximum at a longer prefix under the proposed linear estimate for the actual difference.
+The corresponding [two-sum estimate](../claims/Yin_C_G0917_v25.md#targets) still involves the spacing of the orders.
+For the [full integral root](../claims/Yin_C_G0917_v41.md#statement) the unrotated prime-power conclusion holds with arbitrary exterior distributions at \((p+1)a\mu\le M_0<(\log 2)/8\), with normalization by \(a=p^k\).
+No individual exterior base needs to carry a fixed fraction of the measure.
+The [contour count](../claims/Yin_C_G0917_v34.md#balance) detects a signed imbalance even when direct [separation estimates](../claims/Yin_C_G0917_v30.md#statement) are small.
+The [torus comparison](../claims/Yin_C_G0917_v37.md#statement) counts poles after cancellation.
+Together with [division in the ordered Laurent ring](../claims/Yin_C_G0917_v38.md#statement), [translation through lower weights](../claims/Yin_C_G0917_v39.md#translation) and [removal of the derivative weight](../claims/Yin_C_G0917_v40.md#statement), this excludes a linear determinant cost for that class.
+One can now allow [different primes at different negative occurrences](../claims/Yin_C_G0917_v110.md#statement) under the product bound there.
+For unrotated \(F_j-F_{j/p}\), the [whole power \(j=p^k\)](../claims/Yin_C_G0917_v111.md#statement) can be used as the normalization even for \(k=1\) at growing primes.
+In this form test the substitutions in (3) of v111 or the degree cutoff for the [reflected traces](../claims/Yin_C_G0917_v111.md#local).
+The [cost of omitted harmonics](../claims/Yin_C_G0917_v111.md#missing) uses the smaller indices of an actual integral list.
+The [valuation projection](../claims/Yin_C_G0917_v112.md#classes) removes whole sets of cofactor indices.
+Use the [bound from the second logarithmic derivative](../claims/Yin_C_G0917_v113.md#statement) with the actual projected degree, and distinguish the [simultaneous rounding](../claims/Yin_C_G0917_v114.md#rounding) with every prime selected from partial choices of the correction factors.
+For a common prime window, use [the projected prime differences](../claims/Yin_C_G0917_v116.md#statement) to compare [the weighted mass](../claims/Yin_C_G0917_v117.md#average) after deleting multiples of more than one prime.
+The quantitative bound in that test requires vanishing projected depth.
+The [rational control with a later fractional coefficient](../claims/Yin_C_G0917_v118.md#statement) rules out an upper estimate based solely on a long fixed prefix and the specified real product inequalities.
+On the exterior side the [product-shift estimate](../claims/Yin_C_G0917_v115.md#statement) controls many Taylor orders at once.
+It gives [positive density](../claims/Yin_C_G0917_v119.md#statement) at bounded exterior count and [one interval for many multiples](../claims/Yin_C_G0917_v120.md#multiples).
+For the [weighted local norm with few deep roots](../claims/Yin_C_G0917_v121.md#statement), use a second-order coefficient so the linear frequency can still vary.
+The [remaining denominators on the primes of the exponent](../claims/Yin_C_G0917_v122.md#statement) can be cleared on many starts even when the proportion of indices retained by the sieve tends to zero.
+Thus [independent correction factors](../claims/Yin_C_G0917_v122.md#products) are possible at every divisor under the two depth hypotheses.
+The [two-row argument](../claims/Yin_C_G0917_v127.md#determinant) absorbs the logarithmic loss when the normalized order exceeds a fixed constant.
+The resulting lower bound gains a logarithm in the shorter range of prime powers for \(\mu=O(g)\).
+To pass to the fixed positive window, address the angular distribution of the projected signed list without assuming that each rotated negative label has a higher positive power.
+For more general corrections, locate which of those coefficients remain bounded before applying that estimate.
+In seeking a rotated bound, use [interpolation at every finite order](../claims/Yin_C_G0917_v33.md#interpolation) for the absolute logarithm or the [actual finite objective](../claims/Yin_C_G0917_v33.md#certificate) to include cancellation.
+The [rational examples with small Blaschke coefficients](../claims/Yin_C_G0917_v31.md#statement) require their exact denominator charge.
+For [mixed products at a fixed window](../claims/Yin_C_G0917_v45.md#statement) the angular estimate allows a different power for each negative label at the cost of summing once per resulting multiplier.
+For the negated rotation, the [primitive valuation calculation](../claims/Yin_C_G0917_v44.md#support) forces divisibility by the folded residue degree in the higher real cyclotomic field.
+One split prime can already support [almost the full binary rank](../claims/Yin_C_G0917_v44.md#rank) of the translates, even while the total support is sparse.
+Seek an estimate using more than the number of occupied primes to control the [archimedean norm on the same orbit](../claims/Yin_C_G0917_v43.md#statement).
+For the original polynomial or a surviving quotient of total cost \(\mu\to0\), the [two cutoffs](../claims/Yin_C_G0147_v210.md#statement) and [progression argument](../claims/Yin_C_G0147_v211.md#period) force a [first moment](../claims/Yin_C_G0147_v211.md#statement) of order at least \((\log(1/\mu))^{1/4}/(\log\log(1/\mu))^3\) after any signed cyclotomic correction.
+For [an arbitrary single power](../claims/Yin_C_G0147_v206.md#corrections) at bounded total measure the one-orbit height must diverge as the power tends to infinity, without smoothness or degree preservation.
+The [backward test](../claims/Yin_C_G0147_v206.md#backwards) uses an integral presentation at a smaller power, where division by an unbounded rational denominator would invalidate the norm lower bound.
+It discards the entire torsion part and isolates the surviving orbit of smallest positive height even for a reducible input, so it does not bound the contribution of any appended cyclotomic polynomial.
+For a possible upper estimate on a shrinking irreducible input, allow [arbitrary signed powers](../claims/Yin_C_G0147_v206.md#alternative) and charge the full sum of the two measures, including both signs.
+At small positive measure the [support obstruction](../claims/Yin_C_G0147_v204.md#separation) applies before any choice of powers, even to a complex presentation and in the presence of arbitrary root-of-unity quotients.
+The [rotation argument](../claims/Yin_C_G0147_v204.md#rotations) detects a mixed difference inside the disk; the [proper divisors](../claims/Yin_C_G0147_v204.md#powers) avoid cancellation from higher powers.
+This gives a lower bound, not an upper bound on one orbit or a transfer from a rational model.
+The [integer separation](../claims/Yin_C_G0147_v199.md#separation) can fail at unbounded rational denominator, and [removing common factors](../claims/Yin_C_G0147_v200.md#removal) cannot recover the logarithm of appended cyclotomic factors on a reducible input.
+Test a proposed construction against both failures before using the [circle-grid linear program](../claims/Yin_C_G0147_v72.md#minimum) or the [cyclotomic-completion dual](../claims/Yin_C_G0923_v2.md#dual); matching a finite prefix does not control pair height.
 
 For the 2026-12-10 resumption, use the [full integral Frobenius resultant](../claims/Yin_C_G0217_v2.md#statement) on the original irreducible unit orbit.
 The arithmetic derivative supplies a lower bound of \(d\log p\) for its logarithm, with \(d\) the degree.
@@ -368,7 +467,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Enforce global Z[z] integrality and Q-irreducibility entry filters on all fixed-window upper-bound candidates, and test uncorrected L_Q and Frobenius-rate boundedness against genuine irreducible integer families. Focus proof work on input-dependent cyclotomic corrections at high dyadic powers preserving the 2-adic congruence floor under all-coefficient linear-programming duals. |
+| priority | Seek a bounded corrected pair height for one nonzero combination of powers on each shrinking family, or a sublinear uncorrected doubling estimate at dyadic first entry. Test both countermodels and all coefficients. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>

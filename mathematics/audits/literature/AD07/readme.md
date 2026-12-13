@@ -9,3 +9,4 @@ Theorem 1.3 is on manuscript p. 3 (PDF p. 4), the discriminant convention is on 
 The institutional author postprint has the same theorem number, powers of the logarithms and final equation number (5.26). [Author postprint](https://iris.unito.it/retrieve/2342a197-c1ea-4cca-9494-25db736adef5/RelativoII16.pdf)
 
 [Yin's source unit](Yin_U001.md#rational-base) gives the bound over abelian extensions of \(\mathbb Q\), including the choice of base field that yields a valid absolute constant.
+For Rovera's later discussion of the exceptional prefactor over the rationals and a separate explicit estimate, see [the comparison with Theorem 1.2 of Rov26](../Rov26/Yin_U001.md#comparison).

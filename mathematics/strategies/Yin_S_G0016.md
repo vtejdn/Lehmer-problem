@@ -1,0 +1,92 @@
+---
+author: Yin
+---
+
+# Canonical filtrations of lattices glued by Frobenius congruences
+
+Before integration of commit `8196dd7c`, this strategy had the local address `Yin_S_G0012`, independently issued for the [tensor strategy](Yin_S_G0012.md#tensor-witt-rigidity) upstream.
+For the earlier review digests of the lattice work, the locator `Yin_S_G0016.md#threshold` was then `Yin_S_G0012.md#threshold` and its numeric link label, where present, was `S12`.
+This change of address preserves the reviewed mathematical inputs and scope.
+
+## Task associations
+
+| Task | Scope |
+| --- | --- |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Compare a lower bound from integral subspaces with the total singular expansion, without normalizing the Mahler measure by degree. |
+
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Seek an excess in the reduction ranks of the canonical subspaces at precisions for which the powered measures remain small. Check prime coverage and test a different lattice when that reduction fails. |
+| parent | [Coordinating strategy](Yin_S_G0001.md#route) |
+
+<a id="threshold"></a>
+## A rank-sensitive obstruction and its missing converse
+
+2026-12-13 UTC.
+The [minimum cost of lifting one Gaussian sum](../claims/Yin_C_G0926_v24.md#typical) is \(dq^{2+o(1)}\) in probability at the growing scale.
+The [posterior identity](../claims/Yin_C_G0926_v24.md#window) localizes the missing lower bound to the probability of large cancellation when the differences are assigned to congruence chains.
+For the quotient between two precisions, test the [derivation identity](../claims/Yin_C_G0926_v25.md#derivation) on the same samples as the [collision-entropy bound](../claims/Yin_C_G0926_v25.md#test).
+A polynomial lower bound on the loss per degree along an appropriate subsequence would suffice in that experiment.
+The additive Gaussian comparison alone supplies the opposite bound.
+On the archimedean side even [deleting a growing number of frequencies](../claims/Yin_C_G0926_v23.md#statement) leaves a lower bound for a finite band.
+To estimate its size from above identify a global use of integrality beyond the [bounds on all primitive products](../claims/Yin_C_G0910_v15.md#statement).
+
+The [entropy optimized over lattice-valued laws](../claims/Yin_C_G0926_v5.md#entropy) determines the least slope up to an additive error of one half after taking logarithms.
+On the [prime family](../claims/Yin_C_G0926_v5.md#family), total variation of the full Gaussian law tends to zero uniformly in normal realizations while the Mahler measure has a positive limit.
+The [trace order modulo 1024](../claims/Yin_C_G0926_v6.md#statement) gives a relative probability comparison that retains at least three fifths of total logarithmic measure upon optimizing the metric.
+For the [two powered orders](../claims/Yin_C_G0926_v7.md#threshold), even [Hellinger affinity at least \(10^{-d}\)](../claims/Yin_C_G0926_v8.md#threshold) at scale 16 on one subsequence of every shrinking family would suffice, with the original intertwining constraint.
+The [digit estimate](../claims/Yin_C_G0926_v7.md#digits) excludes certification of the requisite lower Gaussian mass by a linear number of pairwise uncorrelated integer digits.
+The missing estimate must use the relation between the two powers beyond their common finite ring.
+On [one powered order](../claims/Yin_C_G0926_v9.md#statement), the substitution can be singular modulo two and still have enough images for the slope argument.
+At growing precision test the [conditional entropy of two Gaussian inputs](../claims/Yin_C_G0926_v9.md#test) given the sum after applying Frobenius to the first.
+The [upper bound](../claims/Yin_C_G0926_v9.md#precision) is exponentially small per degree in the square root of the modulus.
+A sufficient polynomial lower bound would have to account for the actual conditional law, including possible repetitions among correlated representations.
+The [absolute codifferent metrics](../claims/Yin_C_G0926_v10.md#metrics) minimize the specified trace graph volume under diagonal changes and give a [capacity term on the two powers](../claims/Yin_C_G0926_v10.md#capacity).
+The [combined evaluation and triangular factors](../claims/Yin_C_G0926_v12.md#statement) reduce the error to the sum of the positive total discriminant differences divided by four and a term linear in the degree.
+Even without a separate lower bound for either discriminant, the log volume bound \(O(d)\) would require a partial pairing with maximal cost \(O(d^{-1/2}\log(2d))\).
+On shrinking Salem inputs the [necessary rank to reduce the volume](../claims/Yin_C_G0926_v10.md#salem) grows at least on the scale of the degree times the powered measure.
+For a map whose displacement has rank at most two, all [pairs of polynomials of half the degree](../claims/Yin_C_G0926_v13.md#statement) test the same determinant up to a resultant.
+On the trace isometry this determinant is the square in modulus of one Hankel determinant.
+The [partition bound](../claims/Yin_C_G0926_v13.md#partition) charges clusters of three in fixed degree but supplies no lower bound for that square.
+One should compare other lifts, or the full distribution, before drawing any conclusion about overlap.
+The [two identifications of one cyclotomic order](../claims/Yin_C_G0926_v11.md#torsion) preserve all the stated finite symmetries and have very different affinities.
+The example has coincident minima and its upper bound \(9^{-d}\) alone does not contradict the proposed \(10^{-d}\) test.
+The [conductor-29 example](../claims/Yin_C_G0926_v14.md#statement) gives an upper bound below \(10^{-d}\) for every pairing-compatible intertwiner in its chosen metrics.
+The [two distinct reciprocal orders](../claims/Yin_C_G0926_v15.md#statement) meet the same threshold but fail the prescribed squaring already modulo four.
+Under [actual squaring](../claims/Yin_C_G0926_v16.md#statement) several tests change with the metric, including in a quadratic example of large powered measure.
+For shrinking inputs the [direct graph bounds](../claims/Yin_C_G0926_v17.md#direct) hold under arbitrary shifts, with a separate [comparison in one metric](../claims/Yin_C_G0926_v17.md#transfer) for nearby shifts.
+On one or two degree-preserving orbits the [smoothed energy per point](../claims/Yin_C_G0926_v18.md#statement) grows at least as the inverse cube root of the total measure as that measure vanishes.
+The [optimal volume for the coefficient map](../claims/Yin_C_G0926_v19.md#identity) and the [bound after a small-rank change](../claims/Yin_C_G0926_v20.md#statement) then exclude large families of comparisons at once.
+The [trace isometry itself](../claims/Yin_C_G0926_v21.md#trace) has an excess in log graph volume per degree of at least order \(M^{-1/3}\) even when the half-degree Hankel determinant vanishes.
+In rank two it suffices that the [two minimum degrees of a polynomial relation](../claims/Yin_C_G0926_v21.md#relations) agree.
+The resulting lower bound leaves open the affinity of the full lattice distribution.
+For more than two orders charge the [product of pairwise resultants](../claims/Yin_C_G0926_v22.md#indices) only for simultaneous evaluations of the same integral polynomials, or when the projected indices have been proved separately.
+
+2026-12-12 UTC.
+This strategy takes up the delegated proposal on the [canonical polygon](../claims/Yin_C_G0926_v1.md#statement).
+It differs from [individual companion minors](Yin_S_G0006.md#integral-minor-proliferation-2026-11-05) and [cyclic norms](Yin_S_G0008.md#signed-frobenius) by measuring volumes of rational subspaces in a lattice with a prescribed identification at a finite place.
+One exterior power charges every slope jump with its crossing rank.
+The [quartic example](../claims/Yin_C_G0926_v1.md#quartic) rules out automatic instability of a single normal irreducible realization, even on varying the lattice and metric.
+
+On a degree-preserving shrinking family choose \(a=p^j\) at first entry of \(a\mu\) into a fixed positive interval \([u,pu)\), and let \(q=pa\).
+In the [two-summand lattice](../claims/Yin_C_G0926_v1.md#graph) the only proper invariant rational summands have slope greater than the mean.
+The [sufficient saving](../claims/Yin_C_G0926_v1.md#powers) is \(\tfrac12\log q-H_g(A)\to+\infty\) along a subsequence of every such family, including the actual index of the rational graph.
+The [transverse-iterate estimate](../claims/Yin_C_G0926_v1.md#transverse) shows why the power-basis map alone recovers the resultant cost.
+At the smaller power \(a\asymp\mu^{-1/2}\), even the rank and corank of a possible [volume witness](../claims/Yin_C_G0926_v1.md#ranks) must both exceed every fixed power of \(1/\mu\).
+
+On the original unpowered order with squarefree reduction and the numerical condition in [the precision estimate](../claims/Yin_C_G0926_v2.md#statement), even arbitrary rational lifts pay a leading coefficient of at least \(1/32\) at bounded original measure.
+This holds on [actual Salem inputs](../claims/Yin_C_G0926_v2.md#salem) as degree and precision grow together.
+The [finite precision interval](../claims/Yin_C_G0926_v3.md#window) disproves a lower bound of \(\tfrac12\log q-O(1+\mu)\) there without bounded \(a\mu\).
+In particular, at both primes the [Salem example](../claims/Yin_C_G0926_v3.md#salem) gives unbounded savings for \(d^2<\log_p q\le d^3\), with a guaranteed fraction of order \(1/d\).
+The fixed scalar and the trace difference used to force this saving do not give a contradiction at the much smaller precisions available on shrinking inputs.
+Instead test the [weighted reduction ranks](../claims/Yin_C_G0926_v3.md#instability) directly, before the loss of \(\log(2d)\) in constructing a graph, and address the absence of a prescribed good prime.
+
+The [fixed-field lower coefficient](../claims/Yin_C_G0926_v4.md#statement) tends to one half at fixed prime and bounded original measure when the limit in precision is taken first and degree then grows.
+The Subspace Theorem does not make the threshold uniform in the field.
+For simultaneous growth the [finite estimate](../claims/Yin_C_G0926_v4.md#finite) retains a discriminant cost and gives a limiting lower coefficient of at least one quarter when \(\log q/\log d\to\infty\).
+Neither comparison closes the smaller-precision test.
+For a different lift or subspace, distinguish general integral lattices from the original monogenic order and retain all denominators.
+The [one-prime rational models](../claims/Yin_C_G0910_v6.md#range) do not supply a global lattice automorphism, and the [reducible controls](../claims/Yin_C_G0147_v125.md#tests) do not have just the two irreducible summands used in the filtration argument.

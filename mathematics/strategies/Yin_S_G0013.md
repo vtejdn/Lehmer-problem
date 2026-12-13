@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Formulate an explicit three-point equilateral-triangle tensor Y_P = Z + G + L from dyadic Frobenius or compressed trace data of P in Z[z], and run the log D_Y degree-scaling and pseudo-Salem calibration check before auditing Ope26j Theorem 1.1. |
+| disposition | paused |
+| priority | Defer this standalone test after the trace controls and wire-cost obstruction. Reconsider a new target or an upper bound outside the representation class below. |
 | parent | [Arithmetic tensor geometry and Witt-jet route](Yin_S_G0012.md#route) |
 
 <a id="target-and-mechanism"></a>
@@ -47,19 +47,26 @@ Here a \(k\)-state index shared across all three vertices \(\{x,w,y\}\) has plan
 - **Verified local inputs:** exact dyadic power and trace congruences ([C147v56](../claims/Yin_C_G0147_v56.md#digits), [C147v195](../claims/Yin_C_G0147_v195.md#minimum), [C917v7](../claims/Yin_C_G0917_v7.md#one-power)), dyadic circle-grid linear-programming interpolation costs ([C147v72](../claims/Yin_C_G0147_v72.md#minimum)), two-point 2-adic rational-approximation rank limits ([C860v8](../claims/Yin_C_G0860_v8.md#statement), [L455v2](../ledger/Yin_L_G0455_v2.md#finite-normalized-evaluation)), and one-prime-denominator rational pseudo-Salem countermodels ([C910v6](../claims/Yin_C_G0910_v6.md#range)).
 - **Conditional external premise:** Theorem 1.1 and Corollary 1.2 of [Ope26j-U001](../audits/literature/Ope26j/Yin_U001.md#ope26j-u001) (statement and Corollary 1.2 deduction inspected; internal modular-hypergraph proof in `Ope26j` and spectral existence in `Ope26i` not yet audited).
 - **Obstruction A (Single-modulus odd-denominator horizon vs. Filter 1):**
-  Because \(Z+G\in 2^{-b}\mathbb Z\), an entry with an odd prime denominator \(q_0\ge 3\) (as in \(\mathbb Z[1/q_0][z]\) pseudo-Salem models of [C910v6](../claims/Yin_C_G0910_v6.md#range)) cannot be absorbed into \(2^q\mathbb Z\) (unlike in \(2^q\mathbb Z_2\)) and has Euclidean distance at least \((q_0 2^b)^{-1}\) from \(2^{-b}\mathbb Z\).
-  Thus S13 excludes odd denominators satisfying \(q_0 2^b\ll \|Y\|_F/\|L\|_F\), but **cannot** by itself rule out pseudo-Salem countermodels at arbitrarily large prime denominators \(q_0\to\infty\) once \(b\) and \(\|L\|_F\) are fixed; closing unbounded \(q_0\) requires coupling with all-place adelic comparison in [S14](Yin_S_G0014.md#route).
+  An actual entry of reduced odd denominator \(q_0^u>1\) has distance at least \(1/(q_0^u2^b)\) from \(2^{-b}\mathbb Z\), since a nonzero integer remains after clearing both denominators.
+  Compare this lower bound with the absolute entry error, allowing for the size of the full diagonal in any relative estimate.
+  A denominator of the input need not appear in the array.
+  The [same-degree construction](../claims/Yin_C_G0910_v16.md#filters) preserves all indices of any sufficiently short trace test even for a fixed denominator prime and arbitrarily high powers of it.
 - **Obstruction B (Ambient dimension overhead \(\log_2 D_Y\) vs. Filter 3):**
-  On an uncompressed \(d\times d\times d\) tensor (\(D_Y=d^3\)), the right-hand penalty \(3(\alpha+\beta)\log_2 d\) requires both \(\|L\|_F/\|Y\|_F\ll (\log_2 d)^{-1}\) and \(b/q\ll (\log_2 d)^{-1}\), while the target left-hand gap \(\mathcal P_2(Y)-\mathcal P_2(Z)\) must exceed a positive multiple of \(\log_2(1/\mu)\) or \(\log_2 d\).
+  On an uncompressed \(d\times d\times d\) tensor let \(s=\alpha+\beta\) and \(D_Y=d^3\).
+  To contradict the displayed upper bound, the proposed saving \(B=\mathcal P_2(Y)-\mathcal P_2(Z)\) must satisfy \(s<(B-\tfrac32\log_2 3)/(B+3\log_2 d)\).
+  A bounded target saving therefore needs \(s=O(1/\log d)\), while a saving proportional to \(\log d\) can tolerate a sufficiently small fixed \(s\).
   If raw unit-circle oscillations inflate \(\|L\|_F/\|Y\|_F\) to a constant independent of \(d\) while \(\mathcal P_2(Y)-\mathcal P_2(Z)=O(\log_2(1/\mu))\), the \(3\alpha\log_2 d\) term will swamp the half-perimeter gain unless \(Y\) is built on frequency-compressed packets of dimension \(K=O(\mu^{-c})\) independent of \(d\).
 
 <a id="next-step"></a>
-## Next discriminating step and decision conditions
+## Current result and conditions for reopening
 
-1. **Explicit scaling and small-control calculation:**
-   Write out the exact three-point decomposition \(Y=Z+G+L\) on a compressed \(K\times K\times K\) packet tensor (\(K\asymp 1/\mu\) or dyadic grid packets from [C147v72](../claims/Yin_C_G0147_v72.md#linear)) and compute \(\mathcal P_2(Y)\), an upper bound for \(\mathcal P_2(Z)\) from the exterior-root count or Mahler measure \(\mu\), the relative Euclidean error \(\|L\|_F/\|Y\|_F\), and the congruence ratio \(b/(b+q)\) on:
-   - genuine degree-preserving Salem minima (starting with Lehmer's degree-ten seed and high-degree Salem completions from [C147v156](../claims/Yin_C_G0147_v156.md#least)), and
-   - reducible cyclotomic products \(P_0\prod\Phi_{m_i}\) ([C147v125](../claims/Yin_C_G0147_v125.md#tests), Filter 2).
-2. **Decision gates:**
-   - **Continue and audit `Ope26j`:** if a packet choice makes \((\alpha+\beta)\log_2 D_Y\) strictly smaller than the three-point excess \((1-\alpha-\beta)(\mathcal P_2(Y)-\mathcal P_2(Z))-\frac{3}{2}\log_2 3\) as \(\mu\to 0\) uniformly in \(d\), while collapsing on reducible cyclotomic products, immediately assign a dedicated proof audit of Theorem 1.1 in [Ope26j](../audits/literature/Ope26j/readme.md) and pass the unbounded-odd-denominator bridge to [S14](Yin_S_G0014.md#route).
-   - **Pause:** if every tested three-point contraction either leaves \(\mathcal P_2(Z)\) as large as \(\mathcal P_2(Y)\) (no wire compression from small \(\mu\)) or forces \(\alpha\log_2 D_Y\) to dominate the \(\frac{1}{2}\log_2 k\) triangle surplus across all packet compressions, record the exact scaling barrier in fixed ledger evidence and set S13 to `paused`.
+On 2026-12-13 UTC the [triangle comparison after compression](../ledger/Yin_L_G0465_v1.md#comparison) led to a pause of this standalone route including its packet variations.
+The [integral and rational comparisons](../ledger/Yin_L_G0465_v1.md#controls) test the genuine samples, odd denominators and cyclotomic padding.
+Even with arbitrary errors meeting the dyadic conventions, the [bound for mixed sums of wire products](../claims/Yin_C_G0928_v8.md#decision-triangle-wire-cost) rules out the required strict saving on the literal diagonal as its size increases.
+The bound allows the power and the decomposition to change together.
+It concerns the cost of these representations, leaving the value of the general planar functional open.
+
+For a new target, give the shared factors and compute the total entry count, the two errors and every transport cost.
+For a different upper bound or a finite construction, exhibit the inequality that avoids the [asymptotic obstruction](../ledger/Yin_L_G0465_v1.md#powers).
+Reopen on such evidence and test the [calibration conditions](Yin_S_G0012.md#calibration-gates) before an external proof audit.
+The [place-dependent](Yin_S_G0014.md#next-step) and [Witt](Yin_S_G0015.md#next-step) branches of the parent remain active.

@@ -63,3 +63,21 @@ The source-only final comparison identified the omitted source Notations m>=3 an
 The corrected statement restores those actual hypotheses, particularly for Lemma 3.
 Proposition 1 and the displayed congruences are unchanged.
 The earlier reading did not include these restored hypotheses; its historical inspection scope is not enlarged.
+
+<a id="local-denominator"></a>
+## The finite-place choice in Lemma 1
+
+On 2026-12-13 UTC the [independent review of C345 v921](../../reviews/Yin_R_G1616_v1.md#finding) identified a problem in the proof of Lemma 1 in the [retained author manuscript, printed p. 3, PDF p. 4](../../../literature/pdf/AD00--author.pdf#page=4).
+I checked that passage directly for Yin.
+The approximation to \(\alpha^{-1}\) required at \(\nu\) does not give the asserted absolute value when \(|\alpha|_\nu<1\).
+For example, with \(\alpha=7\) in \(\mathbb Q\) at seven, an error less than one gives \(|\beta|_7=7\) by the ultrametric inequality, whereas the required value is one.
+If the auxiliary finite place is outside the chosen set, its integrality also does not follow from the displayed bounds.
+
+The lemma's conclusion is valid.
+In the ring of integers \(O\), the ideal \(I=O\cap\alpha^{-1}O\) localizes at the prime for \(\nu\) to the elements of valuation at least \(\max(0,-v_\nu(\alpha))\).
+One can clear the two denominators outside that prime simultaneously, so a generator of the localized ideal has the form \(\beta/s\) with \(\beta\in I\) and \(s\) a local unit.
+The numerator has the required valuation, and both \(\beta\) and \(\alpha\beta\) are integral.
+The review verifies the application to Proposition 1 at seven with this choice.
+The accepted statement above is unchanged.
+A bounded title and author search for a correction on 2026-12-13 did not locate one.
+This observation concerns the inspected manuscript and carries no source-author confirmation.

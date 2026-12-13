@@ -9,15 +9,71 @@ author: Yin
 | --- | --- |
 | [Unrestricted Lehmer gap](../tasks/Yin_T_G0001_v1.md#contract) | Seek a degree-independent lower bound, or an intermediate gain, by comparing linear independence over the rational function field in characteristic zero with relations and divisibility at 2 for functions built from the same reciprocal unit. |
 
-<a id="route"></a>
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Reassess joint Taylor evaluation and residual Smith divisibility as proof alternatives, scaling effort by mathematical promise and the complete arithmetic and complex-place costs without a fixed quota |
+| disposition | active |
+| priority | Examine the last invariant factors in the shorter square Taylor window, with explicit control of primes varying with the matrix size. |
 
-**Current allocation.** This route is paused and available for selection under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
+**Current allocation.** The [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision) permits the renewed test of integral roots.
+The [Frobenius congruence](../claims/Yin_C_G0911_v1.md#digits) supplies increasing precision on several powers of a single input.
+When using the [volume for all cyclic characters](../claims/Yin_C_G0858_v22.md#statement), keep the number of blocks separate from the order of the chosen root.
+The [two-block radial estimate](../claims/Yin_C_G0858_v23.md#statement) gives a quadratic contribution even for a single nonconstant character on the signed Salem slit if the log of the root order is small compared with the section length times the depth.
+The [bounded transition](../claims/Yin_C_G0858_v23.md#transition) specifies where that argument ceases to give a large cost.
+None of these determinants fixes the value of one [half-degree square minor](../claims/Yin_C_G0926_v13.md#square).
+On the Salem slit the [projection estimate](../claims/Yin_C_G0858_v24.md#statement) retains a quadratic term after removal of rational directions if their lattice covolume is charged.
+The [one-prime control](../claims/Yin_C_G0858_v24.md#control) has the same growth with a small upper bound for the corrected difference, so a passage to that difference still needs arithmetic information.
+For arbitrary exterior arguments, the [single-character asymptotics](../claims/Yin_C_G0858_v25.md#powers) identify the measure cost of rational Taylor agreement to leading order on the same integral data.
+That cost is [sublinear in the length](../claims/Yin_C_G0858_v25.md#concentration) exactly when the largest scaled exterior depth tends to zero.
+The available error does not transfer a bound at a fixed positive scale.
+At positive limiting lower depth the [degree of a fit below the largest depth](../claims/Yin_C_G0858_v26.md#statement) is asymptotic to the terminal absolute exterior sum when the measure budget stays below that depth by a fixed margin.
+The [slit tradeoff](../claims/Yin_C_G0858_v27.md#statement) gives the full limiting cost on a Salem sequence when the budget is an exponential rate in the length.
+It concerns the limsup rate and does not guarantee attainment for every smaller degree cap with that rate.
+With degree at most a fixed multiple of the length, [the pair height](../claims/Yin_C_G0858_v28.md#statement) has an extra lower term in the reflected boundary logarithm.
+Its summed lower estimate still loses a logarithm per coordinate.
+For a detached real slit in a fixed positive depth window, the [comparison by two contractions](../claims/Yin_C_G0858_v29.md#matrix) estimates the change in log volume from the actual exterior factor.
+The [strict estimate at the circle](../claims/Yin_C_G0858_v29.md#limit) bounds how much of the reflected logarithm can be lost.
+At \(N\ge20V\) on shrinking Salem inputs the [remaining log volume per coordinate](../claims/Yin_C_G0858_v29.md#salem) then tends to infinity.
+Test a linear upper bound on this difference using the integral coefficients at the original degree.
+For a nonnegative reciprocal symbol the [first half-integral coefficient of the formal square root](../claims/Yin_C_G0345_v917.md#root) can force a [strict pressure loss](../claims/Yin_C_G0345_v917.md#parity) relative to its square.
+Seek an upper comparison on strictly positive irreducible symbols retaining all sections of the same symbol.
+The [matrix obstruction](../claims/Yin_C_G0345_v918.md#sections) excludes a proof using only positive definite integral Toeplitz matrices, and the [dyadic example](../claims/Yin_C_G0345_v918.md#counterexample) requires testing actual norm representability.
+The [squarefree product and the coprime quotient](../claims/Yin_C_G0858_v4.md#construction) have integral roots of arbitrarily large dyadic order, with respective measure costs \(b(2^b-1)\mu\) and \(3b\mu\) for the indicated consecutive powers.
+The [exact determinant lower limit](../claims/Yin_C_G0858_v4.md#hankel) at a fixed prime is determined by rational approximation ranks, including the [squarefree dyadic case](../claims/Yin_C_G0858_v4.md#dyadic-profile).
+Large root order increases the [necessary quadratic logarithmic cost](../claims/Yin_C_G0858_v5.md#crossing).
+Nevertheless even the [simultaneous arithmetic estimate](../claims/Yin_C_G0858_v6.md#comparison) on all powers of one radical or on the six specified orbit sums is insufficient against the indicated capacity envelope on shrinking Salem inputs.
+For the shorter window, test the [remaining square directions](../claims/Yin_C_G0858_v5.md#residual) and the residual polynomial on a specified nonzero determinant.
+The same row set must support both the valuation estimate and the archimedean comparison.
+Even [complete simultaneous character systems](../claims/Yin_C_G0858_v7.md#cut) cannot pay the stated absolute contour cost with common rectangular divisibility on a shrinking Salem sequence.
+For the original square the [integral jet calculation](../claims/Yin_C_G0858_v8.md#lifting) identifies every lifting depth.
+The [good-prime limit](../claims/Yin_C_G0858_v9.md#statement) equals the canonical height of the difference of the two points over zero, in the normalization of a single theta divisor.
+For an exterior germ with unit boundary modulus the [finite coefficient volume](../claims/Yin_C_G0858_v21.md#determinant) now has a linear error uniformly in the number and spacing of branch values with bounded total log radius.
+This estimate uses all coefficient rows and a [bounded cost of correcting the character](../claims/Yin_C_G0858_v21.md#surjectivity).
+The [trace isometry on two orders](../claims/Yin_C_G0926_v10.md#capacity) uses it at length equal to the original degree.
+A lower bound for a prescribed square minor would still require an additional argument.
+This proves an upper bound of \(5\mu^2\) for the height without a uniform convergence rate.
+The [Green differential and exterior coordinates](../claims/Yin_C_G0858_v10.md#statement) identify the complex limit superior with the least log capacity of an admissible compact set.
+The [fixed-prime identity](../claims/Yin_C_G0858_v11.md#statement) promotes this to a limit through all the nonzero indices at each input.
+Subtracting the sum of fixed-prime limits gives the height, and the sum subtracted is at most \((\log(2d)+12\mu)/d\).
+In the Salem case the [disk and detached segment](../claims/Yin_C_G0855_v7.md#statement) give the sharp quadratic coefficient and its fourth-order correction as the measure tends to zero.
+In fact, for [powers on different curves](../claims/Yin_C_G0858_v12.md#statement) of a Salem input of sufficiently large degree one has \(h_{2e}<4h_e\) at every exponent \(e\).
+In terms of \(t=e\mu\) the shortfall is comparable to \(\min(t^4,t)\).
+The [actual family](../claims/Yin_C_G0858_v12.md#example) gives a strict discrepancy from the sum of the fixed-prime limits even without a shrinking sequence.
+Thus full-rate lower bounds require more than summing individual prime asymptotics.
+The [matching criterion along powers](../claims/Yin_C_G0858_v13.md#statement) gives \(h_e/e\to4\rho\) for the stated fixed inputs, where \(\rho\) is the largest logarithmic modulus.
+The [finite-place calculation](../claims/Yin_C_G0858_v14.md#statement) gives every quadratic rate as the minimum of an explicit energy on disks, with a different stopping rule at two.
+The [primitive vector of maximal minors](../claims/Yin_C_G0858_v15.md#statement) has height \(hm^2+O_P(m+1)\) even at zero square indices, and the last \(d-1\) Smith factors of the square carry the entire good-prime contribution when the determinant is nonzero.
+The [common good part of consecutive determinants](../claims/Yin_C_G0858_v15.md#question) requires a simultaneous argument at varying primes.
+The [uniform bounds for powers](../claims/Yin_C_G0858_v16.md#statement) distinguish a large-exponent range near the linear slope from an interval of bounded powered measure.
+In the latter range the vanishing mean on a shrinking sequence is equivalent to [partial pairing of the two original orbits](../claims/Yin_C_G0858_v16.md#window) at distance \(o(\mu)\), charging distance to the disk for unpaired points.
+At bounded positive measure the [two integer families](../claims/Yin_C_G0858_v17.md#statement) show that the doubling ratio can approach four or zero already at the first power.
+Each height is on a different Jacobian, so any proposed relation between the two curves must identify its maps and the image of the marked point.
+On the [common cover for doubling](../claims/Yin_C_G0858_v18.md#statement) the cross maps of Jacobians vanish.
+An integral divisor over zero with last coefficient one has minimum height \(h_e/2+h_{2e}/4\), so minimizing there already pays for both heights.
+Even for other geometric correspondences the [two projection degrees](../claims/Yin_C_G0858_v19.md#statement) must both tend to infinity for a nonzero map at bounded positive measure and growing degree, assuming preservation of degree under powers.
+For [Lehmer's degree-ten input](../claims/Yin_C_G0858_v20.md#statement) an [exact calculation](../computations/programs/Yin_J_G0204/readme.md#results) excludes all geometric homomorphisms except zero in either direction on an infinite progression, despite both marked heights being positive.
+Pursue comparisons that do not require a homomorphism, or use the primitive divisors at varying primes directly on one curve.
 The [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) remove its former small-effort cap and fixed ordering behind counterexample construction.
 The retained arithmetic and analytic obstructions make a discriminating comparison on specified actual inputs a useful starting choice, while the agent may change the approach, scale or priority as the research judgment develops.
 An early test need not already prove a quadratic gain or the unrestricted return; evidence beyond the explicit Boolean factors and already covered controls would strengthen the case for greater investment.

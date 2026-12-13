@@ -60,3 +60,48 @@ Equation (12.2) expresses this as a sum over at most \(M\) open subgroups, each 
 For discrete \(G=\mathbb Z\), a representing measure lives on the unit circle and the open subgroups include \(\{0\}\).
 Thus singleton indicators as well as congruence classes can occur.
 This use takes the general locally compact result at statement and application scope.
+
+<a id="local-regularity"></a>
+## Two finite-group estimates before the near-integer iteration
+
+On 2026-12-12 UTC the main research agent for Yin inspected the following statements and conventions in [arXiv v5](readme.md#arxiv-v5).
+The two proposition statements were also checked on the rendered pages.
+The scope is their use on finite abelian groups, with the [Fourier normalization above](#finite-abelian-fourier-algebra-norm).
+No review of their proofs or unrestricted stability theorem is asserted.
+
+Write \(B=(B_\lambda)_{0<\lambda\le1}\) for a Bohr system as on p. 7.
+The sets are symmetric, contain zero and increase with \(\lambda\).
+In \(B'\le B\) the containment holds at each common scale.
+Use Sanders's difference covering number \(\mathcal C^\Delta\) from pp. 5–6 and dimension from §3, rather than the number of characters in one presentation.
+Only the following consequences enter.
+
+* [Proposition 8.1, p. 27](../../../literature/pdf/San20--arxiv-v5.pdf#page=27) applies to a nonempty \(A\) with \(|A+A|\le K|A|\).
+  For \(K\ge2\) it gives \(B\) with
+  \[
+   \log\mathcal C^\Delta(A;B_1)+\dim B
+          \ll\log^3(2K)(\log(2\log(2K)))^4 .
+  \]
+  For every probability \(\beta\) supported on \(B_1\), (8.1) gives
+  \(\|1_A*\beta\|_\infty\ge\exp(-O(\log(2K)\log(2\log(2K))))\).
+* [Proposition 7.1, p. 22](../../../literature/pdf/San20--arxiv-v5.pdf#page=22) applies when \(d\ge\max(1,\dim B)\), \(f\in A(G)\), \(0<\delta,\kappa\le1\) and \(p\ge1\).
+  It gives \(B'\le B\), a \(B'\)-approximately invariant probability \(\rho\) and a probability \(\nu\) supported on \(B'_\kappa\) with
+  \[
+   \sup_x\left(\int|f(x+y)-(f*\rho)(x+y)|^p\,d\nu(y)\right)^{1/p}
+       \le \delta\|f\|_{A(G)} .
+  \]
+  Taking the supremum removes any translation-sign convention.
+  The dimension is at most \(d+O(p\delta^{-2}\log^2(2/\delta))\), and for any nonempty \(A\),
+  \[
+    \log\frac{\mathcal C^\Delta(A;B'_1)}{\mathcal C^\Delta(A;B_1)}
+     \ll \delta^{-1}d\log(2d/\kappa)+p\delta^{-3}\log^3(2p/(\kappa\delta)).
+  \]
+* [Lemma 4.2, p. 15](../../../literature/pdf/San20--arxiv-v5.pdf#page=15) with \(\eta=2\kappa\le1\) bounds the change of \(f*\rho\) under translation by any member of \(B'_\kappa\) by \(2\kappa\|f\|_\infty\).
+  [Lemma 3.8, p. 12](../../../literature/pdf/San20--arxiv-v5.pdf#page=12) bounds \(\mathcal C^\Delta(A;B'_\kappa)\) by \(\mathcal C^\Delta(A;B'_1)(4/\kappa)^{\dim B'}\).
+  If the latter bound is strictly less than \(|A|\), then \(B'_\kappa\) contains a nonzero element.
+
+These are inputs to the smoothing and rounding in the proof of [Lemma 10.2, pp. 43–45](../../../literature/pdf/San20--arxiv-v5.pdf#page=43).
+The two propositions themselves impose no near-integrality condition.
+Using them directly requires obtaining the subset with small doubling separately.
+For the subsequent inspection of selected intermediate estimates on pp. 25–37 see [the source checks in R1516](../../reviews/Yin_R_G1516_v1.md#source-checks-and-limits).
+In particular that review records how to choose the growth parameters and the spectral threshold and how to handle the translated set in the proof of Proposition 8.1.
+The [circle application](../../../claims/Yin_C_G0147_v208.md#regularity) uses the displayed conclusions above.

@@ -41,10 +41,16 @@ Theorem 1.1 asserts two properties:
 Corollary 1.2 deduces from \(Y^{\otimes n}=Z_n+G_n+L_n\) (proof checked directly on printed/PDF p. 3) that if \(b_n/q_n\to 0\) and \(\|L_n\|_F/\|Y\|_F^n\to 0\), then \(\liminf_{n\to\infty}\mathcal P(Z_n)/n\ge w(Y)\); if \(Z_n\) is a sum of \(2^{o(n)}\) tensor restrictions of products of two-point wires on \(S\), at least one wire product has weighted wire length at least \(n w(Y)-o(n)\).
 On a unit equilateral triangle \(S=\{x,w,y\}\), a shared \(d\)-state index \(D_S(d)\) has half-perimeter cost \(\frac{3}{2}\log_2 d\), whereas every bipartite partition of \(S\) into two nonempty subsets collapses \(D_S(d)\) to a \(d\times d\) identity matrix of rank \(d\) and cut cost \(\log_2 d\), missing the additional \(\frac{1}{2}\log_2 d\) geometric cost entirely.
 
-Inspection scope (2026-12-13, for author Yin): direct reading of the exact statements of Theorem 1.1 and Corollary 1.2, the deduction of Corollary 1.2 from equation (1.2), and the three-point equilateral-triangle cut-rank comparison on printed/PDF pp. 1--4.
+For Yin on 2026-12-13 UTC the inspection covered the statements of Theorem 1.1 and Corollary 1.2, the deduction from [equation (1.1) on p. 3](../../../literature/pdf/Ope26j.pdf#page=3) and the triangle comparison on pp. 1–4.
+The coordinating agent checked the displayed label directly.
+For the separate matrix theorem see the independent examination of [Theorem 2.1, p. 6, in R1677](../../reviews/Yin_R_G1677_v1.md#finding), including its diagonal specialization.
 The internal proof of the modular and Euclidean stability estimate in later sections (`Theorem modular:thm:modular-hyper`) and the external planar spectral existence proof in [Ope26i](../Ope26i/readme.md) were not audited here; associated Lean files are excluded under default audit scope.
 Any formal Claim relying on Theorem 1.1 must first audit those uninspected proof sections.
 
 Applicability and limits for Lehmer's problem:
-- Because \(Z+G\) has entries in \(2^{-b}\mathbb Z\), an arbitrary rational entry with an odd prime denominator \(q_0\ge 3\) lies at Euclidean distance at least \((q_0 2^b)^{-1}\) from \(2^{-b}\mathbb Z\); thus a fixed dyadic scale \(b\) detects bounded odd denominators when \(\|L\|_F<(q_0 2^b)^{-1}\), whereas arbitrarily large prime denominators \(q_0\gg (2^b\|L\|_F)^{-1}\) require all-place adelic comparison ([Ope26k-U001](../Ope26k/Yin_U001.md#ope26k-u001), [Ope26l-U001](../Ope26l/Yin_U001.md#ope26l-u001)).
-- The error term \((\alpha+\beta)\operatorname{diam}(S)\log_2 D_Y\) scales linearly in \(\log_2 D_Y\), so applying equation (1.2) to integer-polynomial or Frobenius tensors of unbounded degree \(d\) requires either \(\alpha+\beta=o(1/\log D_Y)\) or packet/trace compression keeping the tensor format \(D_Y\) controlled at the measure scale \(1/m(P)\).
+- For a rational entry of reduced odd denominator \(q_0^u>1\), clearing denominators gives a distance of at least \(1/(q_0^u2^b)\) from \(2^{-b}\mathbb Z\).
+  This test needs a denominator in the actual observed entry.
+  It cannot distinguish an input with [the same observed trace data](../../../claims/Yin_C_G0910_v16.md#filters).
+- Equation (1.1) charges \((\alpha+\beta)\operatorname{diam}(S)\log_2 D_Y\).
+  For a unit triangle with \(D_Y=d^3\) and a proposed saving \(B=\mathcal P(Y)-\mathcal P(Z)\), the [threshold calculation](../../../strategies/Yin_S_G0013.md#inputs-and-obstructions) depends on the size of \(B\) relative to \(\log_2 d\).
+  For a diagonal of size \(K\), the [estimate on sums of wire products](../../../claims/Yin_C_G0928_v8.md#wires) excludes a contradiction via those upper bounds for \(K\) tending to infinity, independently of Theorem 1.1.

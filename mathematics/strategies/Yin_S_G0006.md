@@ -12,10 +12,117 @@ author: Yin
 **Current allocation.** This route is active under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision) and the 2026-12-12 [macro-strategic redirection](Yin_S_G0001.md#adaptive-allocation); disposition `paused` -> `active`.
 Reactivated alongside [S1](Yin_S_G0001.md#entropy-gap-route), S6 targets global unnormalized \(\mathbb Z^d\)-lattice growth and companion-minor proliferation mechanisms that inject all-prime integrality and \(\mathbb Q\)-irreducibility without \(1/d\) height normalization or root-discriminant loss.
 The primary discriminating question is whether multi-prime power-support independence ([C147v171](../claims/Yin_C_G0147_v171.md#bounds), [C147v184](../claims/Yin_C_G0147_v184.md#ratio)) forces quantitative proliferation of compatible nonunit companion minors beyond the first regular-matroid witness ([L446v2](../ledger/Yin_L_G0446_v2.md#a-distinct-structural-lead-escape-from-unit-maximal-minors)) and single-step dyadic deletion budget ([L446v3](../ledger/Yin_L_G0446_v3.md#paid-dyadic-gain)), whether placewise adelic tensor decompositions \(X=E_v+Y_v\) in [S14](Yin_S_G0014.md#placewise-adelic-gluing) glue prime-specific Frobenius probes beyond scalar determinant limits ([Ope26l-U001](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001)), or whether an explicit nonattaining discrete abelian flow exists for the [DGB16 finite-set attainment formulation](../tasks/Yin_T_G0001_v1.md#algebraic-entropy-contract) ([DGB16-U004](../audits/literature/DGB16/Yin_U004.md#dgb16-u004)).
+The [simultaneous relation for random companion columns](../claims/Yin_C_G0924_v1.md#rate) now gives an exact limiting rate for each fixed input with degree preserved under powers.
+Requiring every coefficient to be a unit modulo the same modulus loses no exponential rate in expectation, even after discounting the overlap with a preassigned integer of at most exponential size.
+The test does not remove arbitrary powers of the primes in that integer.
+The [zeros of the signed collision polynomial](../claims/Yin_C_G0927_v1.md#statement) detect the logarithm of the reciprocal of the total measure budget for simultaneous evaluations.
+The [phase comparison](../claims/Yin_C_G0927_v1.md#separation) separates the statistic of an average polynomial from the average of the statistics.
+For the [integer lifting test](../claims/Yin_C_G0927_v2.md#lifting), a [finite Riesz product](../claims/Yin_C_G0927_v3.md#correction) gives a saving of order \(\sigma\) on every interval.
+The [positive integer test](../claims/Yin_C_G0927_v3.md#limit) would need a larger saving, beyond order \(k^{-1/2}\).
+The [finite-grid limits](../claims/Yin_C_G0927_v4.md#limits) differ in the two orders even for an individual admissible input.
+For a fixed-scale comparison on the [congruence lattice of two powers](../claims/Yin_C_G0926_v7.md#powers), the [entropy obstruction for uncorrelated digits](../claims/Yin_C_G0926_v7.md#digits) applies even when the digits need not be independent.
+Test correlated distributions against the [covariance estimate for arbitrary laws](../claims/Yin_C_G0926_v5.md#entropy) before trying to extract a large overlap.
+An exact optimizer must [distinguish many output classes](../claims/Yin_C_G0927_v4.md#gram) at each fixed input once the window passes the stated threshold.
+
+<a id="translated-minimizers"></a>
+### Recovering phases from translations of a single input
+
+On 13 December 2026 UTC, at Yin's request, two separate agent-S delegates inspected recent work in [Yin's other research repository](https://github.com/vtejdn/yin-math-research/blob/82ef391448f4d159cbd53e4298fb36c4531dddfd/mathematics/tasks/index.md) at the same fixed commit.
+The following choices use the source mechanisms as inspiration.
+Each mathematical bridge requires a proof on the Lehmer data.
+
+The algebraic investigation singled out [A455, equations (15)–(16)](https://github.com/vtejdn/yin-math-research/blob/82ef391448f4d159cbd53e4298fb36c4531dddfd/mathematics/claims/Yin_C_A0455_v1.md#a-further-phase-estimate) and the [independent finding there](https://github.com/vtejdn/yin-math-research/blob/82ef391448f4d159cbd53e4298fb36c4531dddfd/mathematics/audits/reviews/Yin_R_A0397_v1.md#diagonal-projections).
+Its phase recovery uses many pairwise independent observations of the same inputs.
+In the [notation of C927 v2](../claims/Yin_C_G0927_v2.md#statement) take independent Haar inputs \(Y,Z\) on \(X_{P_b}\) and use the same minimizing rule at every \(Y+iZ\), with coherent lifts.
+Let \(n_i\) be the minimizing vectors and take their classes in the [Gram quotient](../claims/Yin_C_G0927_v4.md#gram).
+The [second differences alone](../claims/Yin_C_G0927_v5.md#statement) have lower entropy rates \(2\nu\) unconditionally, \(\nu\) given \(Z\), and \(\nu-2\sigma\) given \(Z\) and the first increment.
+Take the length limit at a fixed input before increasing the translate count.
+The [cost of adaptive primary observations](../claims/Yin_C_G0927_v6.md#budget) forces \(2\sigma R+\epsilon\ge\nu-2\sigma\) with both side data, \(R\) readings per component and extra rate \(\epsilon\).
+The [successive estimate](../claims/Yin_C_G0927_v6.md#innovation) controls which responses still contribute positive conditional entropy.
+For reciprocal inputs, [one fixed integer direction](../claims/Yin_C_G0927_v7.md#statement) gives a cyclic subgroup of index \(\exp(o(N))\) for windows of length \(N\).
+The common denominator in the [scalar formula](../claims/Yin_C_G0927_v7.md#derivative) belongs to the second difference modulo one.
+The [finite translate count](../claims/Yin_C_G0927_v8.md#statement) depends on the input and the resolution.
+For lexicographic minimizers the [actual region calculation](../claims/Yin_C_G0927_v9.md#statement) puts both iterated entropy rates given \(Z\) in \([\nu,2(\nu+\sigma)]\).
+Every individual region already has volume at most \(\exp(-\nu N+o(N))\) for this conditioning.
+The [cost of grouping regions with the same replies](../claims/Yin_C_G0927_v9.md#volume) is negligible in the indicated mean and order of limits.
+Set aside the [large region test](../claims/Yin_C_G0927_v7.md#volume-test) on this basis.
+A remaining question is whether exponentially close facets with exponentially small normalized gradient jumps have enough mass to give an [excess over the lower endpoint](../claims/Yin_C_G0927_v9.md#walls).
+This test has a [denominator constraint](../claims/Yin_C_G0927_v9.md#arithmetic) and supplies no uniform gap by itself.
+A [restriction of the lattice](../claims/Yin_C_G0927_v7.md#control) shows what the quadratic part and the jump directions alone leave open.
+A count on separate torsion fibers would not supply that compression.
+
+The other repository's [negative determinant construction](https://github.com/vtejdn/yin-math-research/blob/82ef391448f4d159cbd53e4298fb36c4531dddfd/mathematics/claims/Yin_C_A0462_v1.md#statement) and [full-chain review](https://github.com/vtejdn/yin-math-research/blob/82ef391448f4d159cbd53e4298fb36c4531dddfd/mathematics/audits/reviews/Yin_R_A0404_v1.md#c462-and-a0006-completion-finding) concern a noncommutative group ring.
+The mechanism does not give a small scalar Mahler measure by an integral Laurent specialization.
+A matrix with a rational group-ring inverse specializes under any homomorphism to a free abelian group to a matrix with determinant invertible over the rational Laurent ring.
+Its determinant is an integer times a monomial, since an extreme exponent in a generic direction adds in a product and the width of the product is zero.
+An idempotent over the localization of the integral Laurent ring at a prime has characteristic polynomial \(t^{n-r}(t-1)^r\) at generic rank \(r\).
+That identity survives every residue-field specialization where defined, so the specialized idempotent still has rank \(r\) and cannot factor through fewer columns.
+A different return from a noncommutative auxiliary ring would have to exhibit an arithmetic advantage that survives this obstruction.
+
+<a id="periodic-lift-budget"></a>
+### Degree of a polynomial correction on the cyclic grid
+
+The spectral investigation used [F171, finite certificates](https://github.com/vtejdn/yin-math-research/blob/82ef391448f4d159cbd53e4298fb36c4531dddfd/mathematics/claims/Yin_C_F0171_v2.md#statement), [F170, radial formulas](https://github.com/vtejdn/yin-math-research/blob/82ef391448f4d159cbd53e4298fb36c4531dddfd/mathematics/claims/Yin_C_F0170_v2.md#statement) and the [independent findings](https://github.com/vtejdn/yin-math-research/blob/82ef391448f4d159cbd53e4298fb36c4531dddfd/mathematics/audits/reviews/Yin_R_F0392_v3.md#c-f0171-v2-finding) to motivate two tests.
+First compare exact similarity of a weighted cyclic permutation with the size of its multiplier.
+Second check how much of the [inverse Hankel obstruction](../claims/Yin_C_G0917_v147.md#obstruction) persists after deleting a vanishing fraction of singular directions.
+A spectral identity alone supplies no bound on the degree of an integral correcting polynomial.
+
+For odd \(p\) on a dyadic grid of length \(n\asymp d/p\), let \(\sigma\) act by raising the grid variable to \(p\), and set \(h_p=(pI-\sigma)^{-1}\log|T_{p,n}|\) using the [cyclic transfer](../claims/Yin_C_G0917_v152.md#transfer).
+The [full prime-power comparison](../claims/Yin_C_G0917_v167.md#criterion) shows that a bounded mean error with nonvanishing cyclotomic products of combined degree \(O(n)\) on a suitable subsequence would suffice.
+[Integral similarity](../claims/Yin_C_G0917_v167.md#similarity) alone does not control the size of the multiplier.
+Even a [one-sided bound off \(O(n^{1/2-\delta})\) points](../claims/Yin_C_G0917_v169.md#multiplicities) for some fixed \(0<\delta<1/2\) would suffice on the specified natural grids.
+In the real relaxation use \(V_u=\sum u_m\log|\Phi_m|\) with absolute cost \(\sum_m\varphi(m)|u_m|\).
+The [cluster of primes](../claims/Yin_C_G0917_v175.md#dual) gives simultaneous separation on a class with just one denominator prime.
+For [both signs](../claims/Yin_C_G0917_v176.md#sequence) the error on its linked grids exceeds any fixed threshold at more than the indicated exceptional scale.
+These inputs retain all primitive product lower bounds, prescribed integral prefixes and protected evaluations of any fixed orders.
+The [covering bound](../claims/Yin_C_G0917_v177.md#statement) counts the available corrections in this relaxation without a conductor cutoff.
+With a fixed error target the [separated family](../claims/Yin_C_G0917_v178.md#statement) requires at least a constant times \(d^{3/2}\) in cost on the circle and every allowed complete grid of length at least \(c_0d\).
+The conclusion permits deleting a small fixed fraction of the samples.
+The cost constant and the deletion fraction may depend on the target.
+At [growing primes](../claims/Yin_C_G0917_v178.md#linked) one can exclude any fixed power saving in the exponent even at length comparable to \(d/p\) in the enlarged rational class.
+These examples cannot be transferred to monic integral polynomials by clearing denominators.
+
+For distinct \(j\)-th powers, \(j=p^b\), and bounded \(j\mu\), the [circle approximation](../claims/Yin_C_G0917_v179.md#statement) gives bounded quadratic error with real exponents under its discriminant hypotheses.
+The [complete grid inverse](../claims/Yin_C_G0917_v180.md#application) controls the mean absolute error at natural lengths with the stated restrictions on the prime.
+A [single correction](../claims/Yin_C_G0917_v181.md#statement) gives both bounds at the selected prime power grids with cost at most \(d^{3/2}\) times a fixed power of \(\log(2d)\) in the natural range.
+For an unrestricted period the [real cost with error](../claims/Yin_C_G0917_v182.md#scope) can be bounded by a constant times \(\mu\) on nontorsion inputs.
+At shrinking nontorsion unit minima in the prime-power regime of v111 the integral version must diverge.
+The [rounding argument](../claims/Yin_C_G0917_v182.md#degree) bounds the degree after removing forbidden orders.
+The missing estimate is a bound on the actual residual after integral rounding that holds together with the required cost at a suitable period.
+This question retains the degree cost of passage to the circle and the [linked substitutions](../claims/Yin_C_G0917_v111.md#statement).
+It remains necessary to control both steps on the original integer inputs.
+
+### Earlier interpolation and slope tests
+
+The [initial rounded blocks](../claims/Yin_C_G0927_v2.md#controls) do not determine the rate, and [prescribed affine families](../claims/Yin_C_G0927_v2.md#affine) of subexponential size give no saving.
+Seek sample-dependent divisibility with a lower rate independent of the input, or unnormalized lattice growth for the [DGB16 finite-set attainment formulation](../tasks/Yin_T_G0001_v1.md#algebraic-entropy-contract) ([DGB16-U004](../audits/literature/DGB16/Yin_U004.md#dgb16-u004)).
 Completed bounded-rank shear and fixed-delay word-length exclusions remain fixed cost floors and are not rerun.
+
+For the positive Laurent symbols of [C345 v917](../claims/Yin_C_G0345_v917.md#statement), a one-step equivariant change of variables pays [an index and distortion cost in every matrix rank](../claims/Yin_C_G0345_v921.md#statement).
+The resulting [least slope](../claims/Yin_C_G0345_v921.md#slope) bounds the [mass retained by any one such comparison](../claims/Yin_C_G0345_v922.md#statement), even with the whole integrality domain.
+Seek an argument controlling the full sum, including disjoint contributions if more than one map is used.
+When mixing residues with a larger dyadic step, track [the odd root after powering and the two extension factors](../claims/Yin_C_G0345_v923.md#statement).
+The obstruction for steps greater than one concerns the estimate from index and determinant.
 
 <a id="integral-minor-proliferation-2026-11-05"></a>
 ## Integral minors and the missing proliferation estimate
+
+<a id="permutation-minors"></a>
+### Permutation evaluations at fixed individual degrees
+
+2026-12-13 UTC.
+On strict records the [common divisibility bound](../claims/Yin_C_G0930_v1.md#statement) includes all finite places with their multiplicities.
+Per rank it is \(o(d)\), whereas the [largest minors at infinity](../claims/Yin_C_G0930_v2.md#statement) still cost order \(d\) at fixed box width.
+The [local Taylor test](../claims/Yin_C_G0930_v3.md#statement) addresses the distinct question of a single polynomial whose divisibility persists in prescribed neighborhoods.
+The [block ranks](../claims/Yin_C_G0930_v4.md#statement) and [removal of one old layer](../claims/Yin_C_G0930_v5.md#statement) retain the finite obstruction even when one measures just the new image.
+For [removal of the full old orbit](../claims/Yin_C_G0930_v6.md#statement), use the weighted bound or small integral columns and check positive new rank separately.
+The [one-block test](../claims/Yin_C_G0930_v7.md#statement) and [ordered label interpolation](../claims/Yin_C_G0930_v8.md#statement) handle several actions and rank regimes.
+The [complementary masks](../claims/Yin_C_G0930_v9.md#statement) cover the stated odd widths with even parity kernel and an alternating block subgroup.
+The [two-stabilizer argument](../claims/Yin_C_G0930_v10.md#statement) permits arbitrary block permutations under its local independence hypothesis.
+For smaller parity kernels test first the [longer mask relations](../claims/Yin_C_G0930_v10.md#limits) at the first positive support, retaining the actual group and common power.
+A selected path of low-height rows can already have an exponentially large primitive generator.
+
+### Earlier companion-minor tests
 
 2026-11-05T11:20.
 The [volume-sampling comparison](../ledger/Yin_L_G0446_v2.md#integer-minors-and-the-volume-sampling-probability-law) gives an exact probability decomposition of the existing C209 determinant certificate, with its entire discriminant and finite-window boundary retained.
@@ -23,7 +130,8 @@ The degree-unbounded irreducible cyclotomic control has positive volume entropy 
 The [regular-matroid comparison](../ledger/Yin_L_G0446_v2.md#a-distinct-structural-lead-escape-from-unit-maximal-minors) supplies a concrete new source interface: Heller's column bound, at the inspected modern statement scope, forces a nonunit companion-orbit minor by a quadratic window.
 That author-checked transfer is not an independently reviewed Claim, and one witness or its translates give no uniform exponential gain.
 A uniform-gap conclusion would require quantitative proliferation of compatible nonunit minors, beyond translated copies, that exceeds the full C209 boundary at the original degree.
-Do not prioritize another first-witness bound alone; no independent accessibility argument for the required proliferation has yet been found.
+Do not prioritize another first-witness bound alone: the [deterministic overlap estimate](../claims/Yin_C_G0924_v1.md#fixed) rules out capturing positive normalized expected logarithm by any preassigned divisor with logarithm \(O_P(N)\).
+The [real growth calculation](../claims/Yin_C_G0924_v1.md#infinite) alone cannot give a uniform lower bound, since the computed rate is comparable to the very measure in question.
 Retain this as a structural lead within this route, without a new Strategy or an asserted Mahler gap.
 The completed [local propagation test](../ledger/Yin_L_G0446_v3.md#deletion-budget) identifies the fixed total deletion budget and the exterior recursion's lack of a repeatable degree reset.
 Its [paid dyadic gain](../ledger/Yin_L_G0446_v3.md#paid-dyadic-gain) subtracts the entire window increase exactly, but the obtained integer gap retains the denominator 2^d G_L and supplies no uniform rate.
@@ -32,6 +140,9 @@ A new arithmetic quotient or quantitative metric constraint would make this part
 
 The [two-block cyclotomic test](../ledger/Yin_L_G0133_v2.md#scope-and-family-comparison) allows arbitrary degrees and supports in yA(x)-B(x), but distinct monic cyclotomic blocks have a uniform boundary-log separation by the existing Smyth and Lawton interfaces.
 The resulting raw Euler-truncation obstruction applies to every positive-measure integral unit polynomial: different actual truncations cannot approach each other in boundary L1.
+For an [adjacent pair of full powers](../claims/Yin_C_G0917_v41.md#applications) the linear cost of an actual difference is excluded throughout a fixed small positive measure window, even allowing independent cyclotomic products raised to the lower power.
+For the [negated rotation](../claims/Yin_C_G0917_v33.md#statement) there is a separate finite optimization retaining the complex phase, with the weighted restriction and horizon depending on the degree.
+An estimate at a single fixed horizon does not control either problem in growing degree.
 Thus formal integral factorization does not supply the boundary approximation needed by that attempted cancellation mechanism.
 This finding leaves the v1 delay accounting and graph-completion results at their original scopes, and supplies no new control on selected irreducible factors or a different approximation procedure.
 
@@ -86,7 +197,7 @@ The [current two-line continuation](Yin_S_G0001.md#ratio-and-logarithmic-frontie
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test unnormalized integer-lattice sumset growth and multi-prime companion-minor proliferation with S1 for the DGB16 finite-set attainment and unnormalized Mahler-gap formulations, bypassing 1/d height normalization and root-discriminant losses while retaining all exact matrix-boundary cost floors. |
+| priority | Seek a uniform positive rate for sample-dependent simultaneous companion relations or an independent unnormalized lattice-growth estimate with S1. Retain the matrix boundary costs and the obstruction for preassigned divisors. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#route) |
 
 <a id="current-same-input-cost-frontier"></a>

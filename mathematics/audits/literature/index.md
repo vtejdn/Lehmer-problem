@@ -5,6 +5,12 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Gra84](Gra84/readme.md#edition) | [Canonical lattice slopes and the finite fibres of the exterior lattice assignment](Gra84/Yin_U001.md#gra84-u001). |
+| [For19](For19/readme.md#edition) | Andréief's integration formula for weighted evaluation determinants. |
+| [Fuk19](Fuk19/readme.md#edition) | Blichfeldt's theorem and Minkowski's convex body theorem for the integer lattice. |
+| [Kla22](Kla22/readme.md#edition) | Log-concavity of projections of uniform measures on convex bodies. |
+| [Mes06](Mes06/readme.md) | [Support of the finite Fourier transform](Mes06/Yin_U001.md#mes06-u001) for arbitrary finite abelian groups. |
+| [Tao05](Tao05/readme.md#edition) | Prime cyclic case of the finite Fourier inequality and its normalization. |
 | [Sto10](Sto10/readme.md) | [Source unit](Sto10/Yin_U001.md#sto10-u001) · Individual fibered knots realizing normalized monic Alexander polynomials. |
 | [Tur01](Tur01/readme.md) | [Source unit](Tur01/Yin_U001.md#tur01-u001) · Solid-torus filling and the Alexander deletion formula. |
 | [Sim05](Sim05/readme.md#edition) | Positive circle measures and the Carathéodory integral on the disk. |

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the placewise-choice height balance sum_v n_v ln F_v(E_v) <= -sigma h and single-point difference extraction max_v H(Y_v) on a multi-prime Frobenius probe menu {S^(infty), S^(p_1), ..., S^(p_r)} over Q(i), verifying uniform sensitivity to single-prime denominators q before full-scale assembly with S15. |
+| priority | Pair the full coefficient probes with actual transport and recovery, keeping both approximation errors, the enlarged stack and auxiliary wires. Test which changing row spaces can preserve the local minima and permit recovery. |
 | parent | [Arithmetic tensor geometry and Witt-jet route](Yin_S_G0012.md#route) |
 
 <a id="target-and-mechanism"></a>
@@ -53,9 +53,13 @@ H(X_m)\le \max_v H(Y_v)+w\ln\frac{3}{2^\alpha-1},
 with an additive loss **independent of the number of slots \(m\), the polynomial degree \(d\), and the cardinality \(r=|\mathcal P|\) of the prime menu** as long as \(\sigma\) is bounded away from zero.
 If every probe difference \(S^{(\infty)}-S^{(p_i)}\) enters \(Y_v\) through a local block extraction applied at a *single* planar point \(M\in S\), single-point monotonicity of \(H\) forces \(\max_v H(Y_v)\le m H(U)+O(1)\) uniformly in \(m\).
 
-**Automatic resolution of Filter 1 across all primes.**
-Suppose \(P\) is replaced by a rational pseudo-Salem polynomial in \(\mathbb Z[1/q][z]\setminus\mathbb Z[z]\) ([C910v6](../claims/Yin_C_G0910_v6.md#range), [C916v5](../claims/Yin_C_G0916_v5.md#model)) having a genuine denominator at *any* prime \(q\) (even \(q\notin\mathcal P\) arbitrarily large).
-Then \(X_m\) fails \(\mathbb Z_{(q)}\)-integrality at \(v\mid q\): the non-archimedean term \(\sum_{v\mid q} n_v\ln F_v(E_v)\) jumps from \(\le 0\) to a large positive multiple of \(\ln q\) proportional to the denominator pole order in the Frobenius probes, destroying the negative adelic height sum \(\sum_v n_v\ln F_v(E_v)\le -\sigma h\).
+**Detecting a prime in the denominator of the input.**
+A polynomial with coefficients in \(\mathbb Z[1/q]\) may give integral probes even at \(q\).
+The [rank calculation for a fixed minimum](../claims/Yin_C_G0910_v16.md#rank) shows that the first \(k\) power sums and a joint cyclotomic remainder of degree \(\ell\) can be kept exactly when \(k+\ell<d/2\).
+A genuine denominator can then be introduced at any prescribed prime outside the congruence menu without changing the degree, signature, or any of the observed values.
+Consequently [a test using only those values](../claims/Yin_C_G0910_v16.md#filters) gives the same height sum for the two inputs.
+For a tensor using the whole polynomial, exhibit an entry that still has the denominator after all restrictions and estimate the norm of the actual selected error \(E_v\).
+A positive local contribution needs to be compared with the entire negative sum.
 
 <a id="inputs-and-obstructions"></a>
 ## Verified inputs, conditional premises and exact obstructions
@@ -70,16 +74,38 @@ Then \(X_m\) fails \(\mathbb Z_{(q)}\)-integrality at \(v\mid q\): the non-archi
   Deriving a contradiction requires a matching *lower* bound \(H(X_m)\ge m H(U)+c\ln m-O(1)\) (\(c>0\)), which holds only if the probe differences \(S^{(\infty)}-S^{(p_i)}\) lie in a common kernel under either a characteristic-zero multi-point contraction or a mod-\(p_{\mathrm{cert}}\) Witt-jet decoder supplied by [S15](Yin_S_G0015.md#route), and that kernel nondegeneracy must critically use \(\mathbb Q\)-irreducibility of \(P\) (Filter 2).
 
 <a id="next-step"></a>
-## Next discriminating step and decision conditions
+## Current comparison and next test
 
-1. **Concrete height-budget prototype on \(\mathcal P\subset\{2,3,5,\ldots\}\):**
-   Design an explicit rational probe menu \(\{S^{(\infty)},S^{(p)}:p\in\mathcal P\}\) from divided power-sum trace blocks \((T_{p^e n}-T_{p^{e-1}n})\) or cyclotomic-corrected Frobenius differences of \(P\in\mathbb Z[z]\), and compute the exact ratio
-   \[
-   \sigma = \frac{-\ln F_\infty(E_\infty)-\sum_{p\in\mathcal P}\ln F_p(E_p)}{h}
-   \]
-   as a function of \((d,\mu,|\mathcal P|)\), checking:
-   - whether \(\sigma>0\) stays bounded away from zero as \(d\to\infty\) and \(\mu\to 0\) (for fixed or slowly growing \(\mathcal P\)), and
-   - how \(\sum_v n_v\ln F_v(E_v)\) flips positive on the one-prime-denominator family [C910v6](../claims/Yin_C_G0910_v6.md#range).
-2. **Decision gates:**
-   - **Continue and couple with [S15](Yin_S_G0015.md#route):** if an explicit trace or cyclotomic-packet probe menu achieves \(\sigma\ge\sigma_0>0\) uniformly in \(d\) at small \(\mu\) while keeping \(S^{(\infty)}-S^{(p)}\) extractable at a single planar site \(M\), immediately feed that exact probe family into [S15](Yin_S_G0015.md#route) to test for a mod-\(p_{\mathrm{cert}}\) equalizer giving the \(+\Omega(\ln m)\) GHZ lower bound.
-   - **Redirect or pause:** if every rational probe family whose \(p\)-adic valuations sum to \(-C\ln p\) inevitably incurs an archimedean norm \(\ln F_\infty(E_\infty)\) exceeding \(\sum_{p\in\mathcal P}|\ln F_p(E_p)|\) even at \(\mu\to 0\) (for example, due to uncancelled unit-circle root sums of size \(d\) per trace), record the exact archimedean-versus-adelic norm obstruction in ledger evidence and pause S14 unless a cyclotomic damping multiplier from [S4](Yin_S_G0004.md#arithmetic-resultant-route)/[S8](Yin_S_G0008.md#signed-frobenius) removes the circle sum.
+The [complete powered coefficient lists](../claims/Yin_C_G0928_v2.md#probes) give an explicit three-matrix choice with \(h=tH_i\) in the [four-site insertion](../claims/Yin_C_G0928_v2.md#tensors).
+For the specified decomposition and \(0\le\mu\le1/6\),
+\[
+ \sum_v n_v\log F_v(E_v)\le-(\log 6-6\mu-0.06)h\le-h/2.
+\]
+At a [single denominator prime](../claims/Yin_C_G0928_v2.md#denominator) with least denominator \(q^J\) the same sum is at least \((6J\log q-2\log 6)h>0\).
+A [torsion factor](../claims/Yin_C_G0928_v2.md#torsion) drops the three ranks to one.
+The scale \(H_i\) can be very large compared with \(d\).
+The row count and number of digit variables at a fixed digit parameter have no such dependence.
+
+For the transport of size two in that construction, after four earlier labels a map at the insertion site already produces the [distinguished term from the earlier differences](../claims/Yin_C_G0928_v3.md#extraction).
+The [rank across that site](../claims/Yin_C_G0928_v3.md#rank) precludes the exact matched sum for every \(m\ge2\) with the stated auxiliary wires.
+The [two-error comparison](../claims/Yin_C_G0928_v3.md#errors) also limits approximate recovery under the indicated functional assumptions.
+Changing the transport must address both this obstruction and the [jet test for the original matrices](Yin_S_G0015.md#next-step).
+The [masked Hermite change of nodes](../claims/Yin_C_G0928_v14.md#modification) can separate the slices at the insertion site under its three packet assumptions.
+Its [height comparison](../claims/Yin_C_G0928_v14.md#height) must be made before invoking the further assumption needed to identify the two decoding errors.
+For a fixed mask the [test with two bases](../claims/Yin_C_G0928_v15.md#bases) supplies a criterion for simultaneous extraction.
+Equality in the [valuation test](../claims/Yin_C_G0928_v15.md#equality) alone does not determine whether extraction is possible.
+For symmetric powers, verify that the intended polynomial identities survive the [determinant tensor](../claims/Yin_C_G0928_v13.md#packets) and the [uniform bound on the number of targets](../claims/Yin_C_G0928_v17.md#probe).
+An abstract linear section or independence of the changed slices alone supplies no such identities.
+
+Keep the [two-row resultant comparison](../claims/Yin_C_G0928_v5.md#cost) separate.
+It supplies a negative sum before transport, and repeated trace labels at the target can already prevent recovery.
+For a proposed family compute the term \(m(H(U')-H(U))\) for the enlarged stack, as well as both errors of the actual decoder and the cost of the wires.
+A sufficient upper bound by ranks of cuts need only control the [signed excess](../claims/Yin_C_G0928_v10.md#statement) in the direction required.
+The lower bound must apply to the same tensor with the same charged operations.
+
+### Selection criteria
+
+The [uniform height and denominator test](../claims/Yin_C_G0928_v2.md#statement) meets the condition for coupling with [S15](Yin_S_G0015.md#next-step) at the two primes \(2,3\).
+For a replacement probe menu, retain a positive saving separated from zero as \(d\to\infty\), test prime denominators and cyclotomic padding again, and exhibit the extraction of the difference from a specified stack.
+Prefer an input relation that supplies a recovery identity to increasing the number of primes in a height calculation alone.
+If the cost of the new stacking or correction consumes the saving at all admissible scales, record the quantitative failure before pursuing further transports.

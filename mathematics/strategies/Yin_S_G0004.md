@@ -12,14 +12,135 @@ author: Yin
 
 S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision), with the current Frobenius work assigned to [S8](Yin_S_G0008.md#signed-frobenius).
 
+2026-12-13 UTC.
+
+<a id="section-conjugates"></a>
+### Section embeddings and the delay of a periodic expansion
+
+The [selected inspection of VG24](../audits/literature/VG24/Yin_U001.md#vg24-u001) identifies a joint requirement on the alphabet and the first allowed digit in (4.29)–(4.33).
+The [disk comparison](../claims/Yin_C_G0917_v162.md#statement) works for every dynamical degree \(n\ge32\).
+The [short autocorrelation argument](../claims/Yin_C_G0917_v163.md#statement) gives embeddings at finite sections without irreducibility of the entire nonreciprocal part.
+Those embeddings need not survive in the limit.
+For the prescribed residuals at the section bases, the [minimum digit height](../claims/Yin_C_G0917_v164.md#statement) is comparable to \(R^{-u}\) up through the next occupied position plus any fixed constant, with \(R<1\) the closest uncanceled zero modulus under the given radial hypothesis.
+Every growing delay has unbounded cost.
+A [reciprocal Perron unit](../claims/Yin_C_G0917_v165.md#statement) exhibits the failure at dynamical degree 32 with additional exterior roots.
+The [degree-ten Salem example](../claims/Yin_C_G0917_v166.md#statement) gives both bounds at **all** delays using the moving positive and nonreal poles.
+Its dynamical degree is twelve.
+Neither example decides the numerical assertion in VG24.
+Set aside the periodic replacement argument unless there is a separate constraint specific to a Salem orbit at the proposed threshold that excludes the uncanceled pole.
+
+### A logarithmic cost away from the unit circle
+
+For monic irreducible reciprocal integer polynomials without unit-circle roots, the [two expansions on the same cuts](../claims/Yin_C_G0855_v10.md#statement) give
+\[
+ d\sum_{\alpha}\big(\log^+|\alpha|\big)^2
+ \ge \tfrac25\left(\log(1/(24m))-4m-1\right)_+,\qquad m=m(P).
+\]
+With distinct squares the [capacity version](../claims/Yin_C_G0855_v12.md#statement) applies to all the specified compact competitors and retains the leading term \(2\log(1/m)\) after multiplication by degree.
+These estimates do not apply to a Salem input with unit-circle conjugates.
+The [projected crossing comparison](../claims/Yin_C_G0855_v11.md#statement) has its own hypotheses on the extracted denominator.
+For [coprime integral Laurent quotients](../claims/Yin_C_G0855_v13.md#statement) with finite absolute mean and the given vertex condition, that mean divided by \(\log(1/m(Q))\) has lower limit at least \(1/26\) as the denominator measure tends to zero.
+This leaves the opposite uniform upper bound unproved.
+The [positive integral symbols](../claims/Yin_C_G0855_v14.md#statement) test this mechanism at measures bounded away from zero.
+The [rational comparison without circle roots](../claims/Yin_C_G0855_v15.md#statement) meets the indicated cut and finite product estimates with arbitrarily small monic measure.
+The required integral multiple adds \(\log\ell\) for the exceptional prime \(\ell\).
+A bound based only on these tests would miss this cost.
+
+### What the primitive product comparisons leave undetermined
+
+The [continuous construction on the circle](../claims/Yin_C_G0910_v13.md#statement) and [reciprocal sampling with prescribed evaluations](../claims/Yin_C_G0910_v14.md#statement) allow a [single denominator prime](../claims/Yin_C_G0910_v15.md#statement) to survive simultaneous real product inequalities at every power and primitive rotation order.
+The examples can also have large reflected energy on the indicated prefixes.
+The comparison uses sums over all primitive rotations of a given order.
+To recover integrality one can instead test the [individual evaluations](../claims/Yin_C_G0910_v15.md#detection) through a sufficiently large constant times the square root of the degree.
+A positive argument must explain why its available observations supply enough of this information, or give another use of the complete integer polynomial.
+In the [inverse Hankel comparison](../claims/Yin_C_G0917_v174.md#obstruction), the exceptional prime may exceed \(d^{B_*}\) for any prescribed fixed \(B_*>0\).
+The tested signed energy can already be small at the same prime powers where both inverse expansions exceed the proposed budget.
+The [single-prime construction for linked differences](../claims/Yin_C_G0917_v118.md#statement) shows that long integral prefixes and simultaneous strict floors in a prescribed range are compatible with divergence of both quantities sought to be small.
+The [signed Taylor comparison](../claims/Yin_C_G0917_v131.md#rational) also gives actual large coefficients after the stipulated deletions on rational inputs.
+The [restriction on prime factors](../claims/Yin_C_G0917_v133.md#statement) must be retained for the small-divisor error term when passing from the deep list to the full one.
+Compare an upper bound on the same reflected sums, with the same prime valuations, against the [one-cutoff derivative estimate](../claims/Yin_C_G0917_v129.md#statement) or the [real exterior estimate](../claims/Yin_C_G0917_v134.md#statement).
+For the [permutation minors](Yin_S_G0006.md#permutation-minors) retain the hypotheses on the full orbit and on the powered rows.
+In the [finite prime test](../claims/Yin_C_G0917_v149.md#statement), use the leading Hankel determinant at the number of roots with largest local modulus.
+The [positive polygon length example](../claims/Yin_C_G0917_v149.md#family) has a near-half-degree integral prefix on simultaneous powers but fails the powered order index.
+For two integral orders the [signed Hankel forms](../claims/Yin_C_G0917_v146.md#statement) have identical Smith invariants.
+The [two expansion bounds](../claims/Yin_C_G0917_v147.md#statement) and the [proper-minor test](../claims/Yin_C_G0917_v148.md#minors) single out the extra information needed beyond the full determinant.
+For real exterior roots a [different test using critical values](../claims/Yin_C_G0917_v141.md#statement) retains both signs of small extrema at the same odd power.
+When its additional size condition holds, the selected irreducible factors of the derivative must collectively supply many large values in the compact interval.
+Compare the two successive powers on the same polynomial, since the [cyclotomic examples](../claims/Yin_C_G0917_v142.md#statement) allow large individual losses and cancellation in the quotient.
+
+On the unrotated branch keep the [centered signs of the Möbius function](../claims/Yin_C_G0917_v54.md#statement) when comparing primitive norms on a single conductor interval.
+The [lower bound for absolute deviations](../claims/Yin_C_G0917_v55.md#statement) rules out a uniform replacement by a sum of magnitudes at a neutral conjugate under the indicated degree hypothesis.
+On the rotated branch one [sufficiently large admissible grid](../claims/Yin_C_G0917_v47.md#statement) transfers a bounded distance to the circle with vanishing error.
+One can now test a candidate upper bound [directly on exterior powers](../claims/Yin_C_G0917_v48.md#exterior).
+The [multiplicity bound for products on one cyclic group](../claims/Yin_C_G0345_v916.md#statement) concerns exact products, whereas the exceptional pairs in [the rotated lower estimate](../claims/Yin_C_G0917_v51.md#statement) need only be close.
+Using this bound for approximately matched conjugates would require a separate argument.
+The [transition estimate](../claims/Yin_C_G0917_v75.md#atom) uses exact log moduli of algebraic coefficients of the limiting denominator and leaves a positive depth contribution at strict levels.
+It gives [actual matches covering a positive angular length](../claims/Yin_C_G0917_v75.md#mass) at one interval of depths.
+For the [two moving sums](../claims/Yin_C_G0917_v64.md#statement), each row already has bounded normalized height at the common starting order if the total cost is linear.
+The [arithmetic transfer](../claims/Yin_C_G0917_v65.md#statement) and [exclusion of small rational models](../claims/Yin_C_G0917_v66.md#statement) constrain both rows at the occupied orders.
+The [example with rational multipliers](../claims/Yin_C_G0917_v67.md#statement) makes it essential to count their denominators in any proposed extension.
+The [Sylvester determinant for Taylor sections](../claims/Yin_C_G0917_v77.md#statement) charges denominators through the entire length of agreement.
+For a rational approximation of degree \(r\) this gives [height transfer](../claims/Yin_C_G0917_v78.md#statement) with error of order \(r\log(2+n)/n\) after agreement through order \(n-1\).
+In seeking an approximation to an integral formal root, test the [number of distinct zeros and poles](../claims/Yin_C_G0917_v79.md#statement) before estimating their multiplicities.
+The [two consecutive blocks](../claims/Yin_C_G0917_v82.md#blocks) also impose an angular restriction on any circle model.
+One cannot justify small prediction costs by sparsity of the nodes alone, as shown by [consecutive orders](../claims/Yin_C_G0917_v81.md#block) in the [disjoint arc test](../claims/Yin_C_G0917_v80.md#comparison).
+Using a rational change of variable for a complete orbit costs [at least a linear amount outside signed powers](../claims/Yin_C_G0345_v919.md#statement).
+For a [selected preimage of a strict record](../claims/Yin_C_G0345_v920.md#selection), a different orbit would have to meet the field and degree restrictions there.
+For the original constant-one polynomial of degree \(d\), [a positive gap already holds](../claims/Yin_C_G0917_v97.md#examples) when any fixed initial fraction of its coefficients agrees with a quotient of bounded total support.
+This also treats sums of boundedly many finite arithmetic progressions of monomials, regardless of their lengths, steps or coefficients.
+With a [polynomial equation on the initial interval](../claims/Yin_C_G0917_v98.md#applications), a bounded sum of absolute coefficients and bounded degree in the unknown suffice when the two extreme coefficients are nonzero integers independent of the argument.
+The [complex equation test](../claims/Yin_C_G0917_v100.md#statement) removes the restriction on the two extreme coefficients and needs only a bounded number of terms when the degree in the unknown stays bounded.
+An unshifted term is required after canceling any initial monomial and comparing the remaining length with the original degree.
+For two distinct nontorsion irreducible constant-one polynomials with measures tending to zero, [the first difference](../claims/Yin_C_G0917_v96.md#approximation) occurs at an index negligible compared to the sum of their degrees.
+
 2026-12-12.
 Under the [macro-strategic redirection](Yin_S_G0001.md#adaptive-allocation), S4 suspends fixed-sparsity and bounded-Boyd-seed counterexample scans closed by the multi-prime sparsity lower bounds ([C147v171](../claims/Yin_C_G0147_v171.md#bounds)) and super-polynomial Boyd moment-mass growth ([C147v184](../claims/Yin_C_G0147_v184.md#ratio)).
-Its first discriminating task is a genuine-\(\mathbb Z[z]\) falsification probe on fixed positive measure windows \(m(Q)\in[u,v]\), testing whether Pisot-to-Salem completions ([C147v141](../claims/Yin_C_G0147_v141.md#progression)) or minimal \(\mathbb Q\)-irreducible integer perturbations of \(P_0\prod\Phi_{m_i}\) ([C147v125](../claims/Yin_C_G0147_v125.md#tests)) force uncorrected doubling rates \(L_Q\) ([C147v58](../claims/Yin_C_G0147_v58.md#limit)) or \(|T_2-T_1|\) to diverge.
-On the proof side, S4 pairs with [S8](Yin_S_G0008.md#signed-frobenius) to seek input-dependent cyclotomic multipliers of controlled relative degree on high dyadic powers \(Q=P_{[2^j]}\) in \([u,v]\) that absorb circular phase clustering while preserving the dyadic congruence floor ([C917v7](../claims/Yin_C_G0917_v7.md#one-power)) under all-coefficient linear-programming duals ([C923v2](../claims/Yin_C_G0923_v2.md#dual)), and tests fixed-dimension defect-optimal unlikely-intersection bounds on the three-parameter Type IV locus alongside [S11](Yin_S_G0011.md#adelic-pluriform-rigidity).
+The proposed genuine-integer divergence tests for \(L_Q\) and \(|T_2-T_1|\) fail for [bounded nonreciprocal Pisot seeds with the full nontorsion return](../claims/Yin_C_G0147_v199.md#returns) and for [irreducible perturbations of bounded exponent span](../claims/Yin_C_G0345_v900.md#arithmetic).
+In the first case comparing the nonreciprocal seed with its reversal costs only the seed's measure; in the second, curvature and a derivative bound control cancellation despite arbitrary coefficients and offsets.
+The [linear degree bound for short completions](../claims/Yin_C_G0147_v202.md#rates) now excludes divergence of the normalized Frobenius logarithm at every fixed prime in both tests as well.
+For a reciprocal minimum the reciprocal polynomial itself gives no independent comparison.
+The [intermediate dyadic scale](../claims/Yin_C_G0917_v25.md#dyadic) only requires a linear upper bound in the power for a single corrected determinant to reach a contradiction.
+On a fixed small positive interval, the [concentrated case](../claims/Yin_C_G0917_v26.md#window) uses the angular phases at the first large power sum.
+For the unrotated comparison one may [vary the prime](../claims/Yin_C_G0917_v26.md#primes), retaining prime-to-\(p\) integrality and the limiting argument across the missing progression.
+With the full root order \(a=p^k\) and \((p+1)a\mu\le M_0<(\log 2)/8\), [one unrotated difference](../claims/Yin_C_G0917_v41.md#applications) now suffices without the concentration assumption.
+The normalization is \(a\), so a bound at the larger scale \(pa\) for unbounded \(p\) would require a further argument.
+For the negated rotation the [single-layer rounding](../claims/Yin_C_G0917_v32.md#statement) still incurs a degree loss.
+Test the [finite integer lists](../claims/Yin_C_G0917_v33.md#statement) with the complex cancellation retained, on horizons allowed by the actual degree and power.
+These tests permit independent signed cyclotomic corrections but still require a uniform upper construction on the actual orbit.
+For the [relative unit test](../claims/Yin_C_G0917_v42.md#statement) at a dyadic conductor retain the specified circular-unit subgroup and the condition at two.
+The [transfer from one orbit](../claims/Yin_C_G0917_v43.md#statement) need not pay the degree of the unknown correcting product.
+The [norm computation](../claims/Yin_C_G0917_v44.md#norm) separates a denominator at any prime from the small finite mass on a shrinking integral input under the stated size conditions.
+On the circle, allowing all binomial indices saves [at most a factor of the square root of three](../claims/Yin_C_G0917_v46.md#rotation) in the minimum quadratic norm of the rotated logarithm relative to odd-index corrections.
+Together with [S8](Yin_S_G0008.md#signed-frobenius), seek a substitute on one dyadic window using the [pair criterion](../claims/Yin_C_G0147_v199.md#criterion), or test a growing-width family or an individual reciprocal factor with uncontrolled nontorsion complement for divergence.
+For type IV, [both input radii and the intermediate Pisot root escape](../claims/Yin_C_G0147_v200.md#radii) whenever the Salem output tends to one, so the proposed [bounded limiting triple](../claims/Yin_C_G0914_v20.md#height) cannot occur.
+For [aligned cyclotomic products](../claims/Yin_C_G0345_v901.md#statement) the first active multiplicative band is controlled, but the boundary loss can still depend on the ratio between the full degree and the first scale.
+The [clustered construction](../claims/Yin_C_G0345_v901.md#construction) puts almost all the expanding roots and their logarithmic weight in a shrinking arc with house tending to one.
+Its total logarithmic measure grows as \(n^{20}\), so concentration and house alone are insufficient.
+For [balanced prime partitions](../claims/Yin_C_G0345_v902.md#balanced) of arbitrary prime range the largest prime orbit retains the entire square-root order up to bounded additive error for either sign.
+The [general rotation estimate](../claims/Yin_C_G0345_v902.md#comparison) charges the extreme exponent spacings only on the exceptional fraction.
+With two rows the [first discrepancy in their quotient](../claims/Yin_C_G0345_v903.md#wronskian) removes the degree cost altogether at the radius needed for the [sharp lower limit](../claims/Yin_C_G0345_v903.md#statement).
+The [many-class factorization](../claims/Yin_C_G0345_v904.md#statement) now handles all separated scales for a fixed number of classes at sufficiently large primes.
+Below the resulting threshold, [even a noncyclotomic cofactor](../claims/Yin_C_G0345_v904.md#cofactors) must complete the full rotation orbit of each nontorsion root.
+The threshold can depend on the class count and the sharp two-class limit does not persist at three classes.
+For two classes the [fixed-order argument](../claims/Yin_C_G0345_v906.md#statement) works down to order seven by retaining the first coefficient on the [rescaled half-planes](../claims/Yin_C_G0345_v906.md#charts).
+At [order six](../claims/Yin_C_G0345_v908.md#statement) the [finite transfer](../claims/Yin_C_G0345_v907.md#statement) retains more coefficients, even when their scaled locations coincide.
+The [stationary transfer](../claims/Yin_C_G0345_v909.md#statement) allows the initial monomial to move much more slowly than the first discrepancy.
+At [order five](../claims/Yin_C_G0345_v910.md#statement) the signed translate conclusion now follows at every ratio, with [four test indices](../claims/Yin_C_G0345_v910.md#matrix) controlling the last range.
+The [second-order disk](../claims/Yin_C_G0345_v911.md#disk) gives a separate stationary proof using [Eisenstein integers](../claims/Yin_C_G0345_v911.md#lattice), and its necessary inequality also applies at orders three and four.
+This threshold is [sharp for exact proportionality after translation](../claims/Yin_C_G0345_v912.md#examples).
+For order four with unit leading sign and negligible initial delay, the [theta quotient](../claims/Yin_C_G0345_v913.md#theta) is forced through every fixed normalized range.
+Its simultaneous omissions explain why a finite prefix at that scale cannot by itself exclude an arbitrarily late discrepancy.
+The [reflected coefficient matrix](../claims/Yin_C_G0345_v914.md#matrix) excludes the latter whenever the indicated lift satisfies the compression bound, in particular at simultaneous zero measure.
+The [weighted coefficient transfer](../claims/Yin_C_G0345_v915.md#coefficients) proves this bound even for positive measures tending to zero, with no restriction on the location of the late coefficient.
+The resulting [order-four exclusion](../claims/Yin_C_G0345_v915.md#statement) still requires unit leading sign and negligible initial delay.
+For the positive-gap question below five, distinguish genuine small positive measures from the coprime torsion examples, which at effective order four must be [squarefree with resultant of absolute value one](../claims/Yin_C_G0345_v912.md#rigidity).
+Order two remains the essential test, because it includes the arbitrary parity decomposition and only two omitted values are available.
+At the first discrepancy the [rescaled charts can fail to be normal](../claims/Yin_C_G0917_v21.md#charts) even for a single irreducible cyclotomic polynomial.
+Use instead the [common determinant at two full powers](../claims/Yin_C_G0917_v20.md#determinant), which gives a lower bound with [a common choice of coefficients](../claims/Yin_C_G0917_v20.md#powers) even when the rotation order grows.
 On the refutation and construction side, work moves to the high-complexity multiscale corridor where term counts ([C147v171](../claims/Yin_C_G0147_v171.md#bounds)), Type IV or Boyd seed norms ([C147v184](../claims/Yin_C_G0147_v184.md#ratio)), and simultaneous local residue degrees ([C147v132](../claims/Yin_C_G0147_v132.md#simultaneous)) all grow with degree.
 
 In a genuine type IV representation with output of log measure \(\mu\), [weighted Euler energy](../claims/Yin_C_G0917_v14.md#degree) forces each input degree \(k\) and its own radius \(r\) to satisfy \(k(1+\log r/\log(1/\mu))\gg\mu^{-2}\sqrt{\log(1/\mu)}\) as \(\mu\to0\).
-For bounded limiting inputs in a common Salem field, the [linear form in the limiting radii](../claims/Yin_C_G0914_v21.md#degree) forces doubly exponential growth of the common degree in the order of contact whenever the form is nonzero.
+The earlier conditional analysis for bounded limiting inputs in a common Salem field used the [linear form in the limiting radii](../claims/Yin_C_G0914_v21.md#degree) to force doubly exponential growth of the common degree in the order of contact whenever the form is nonzero.
 For two inputs \(r<R\) with \(r^b=R^a\), the [distinct-output crossing estimate](../claims/Yin_C_G0147_v69.md#separation) gives \(b\gg\mu^{-1/3}\).
 It rules out the [fixed-exponent case](../claims/Yin_C_G0147_v69.md#fields), so the double-exponential degree estimate applies at every sufficiently late common-field index of the specified bounded limiting sequence.
 Along any sequence of Salem outputs tending to one, sufficiently late outputs admit no Boyd representation with a seed equal to a [proper power of a Pisot number](../claims/Yin_C_G0147_v81.md#gap).
@@ -66,7 +187,9 @@ An upper bound for these contributions when both input degrees grow remains open
 For bounded type IV inputs with the [smallest reciprocal quadratic limiting radius](../claims/Yin_C_G0914_v20.md#loci), the two input radii and the intermediate Pisot radius cannot remain on any fixed algebraic surface as the output tends to one.
 At every reciprocal quadratic limiting radius the corresponding exclusion holds for each fixed algebraic curve.
 Determining whether the genuine inputs satisfy a relation of sufficiently small degree and height would extend the [local gap for fixed relations](../claims/Yin_C_G0914_v20.md#height).
-Because effective Subspace, linear-recurrence threshold and unlikely-intersection constants grow exponentially or by iterated towers in ambient dimension—and effective truncated Vojta over \(F=\mathbb Q(\alpha)\) carries the unit root-discriminant penalty \(d(F)\asymp\log d\) ([Ope26m-U001](../audits/literature/Ope26m/Yin_U001.md#ope26m-u001))—those rigidity mechanisms must never be applied directly in \(\mathbb G_m^d\) or over varying degree-\(d\) number fields; instead, S4 applies them exclusively to fixed-dimension projections \(r=O(1)\) over \(\mathbb Q\) independent of \(d\).
+For the current test, use fixed-dimensional projections over \(\mathbb Q\) with dimension bounded independently of \(d\).
+The [field discriminant term](../audits/literature/Ope26m/Yin_U001.md#ope26m-u001) already exceeds \(h(\alpha)=\mu/d\) on shrinking candidates by Minkowski's bound.
+Any direct use in dimension \(d\) or over varying fields would need to control the dependence of the constants and exceptional sets on that dimension or degree.
 First, in the fixed three-dimensional Type IV parameter space \((\theta_i,r_{P,i},r_{Q,i})\) with order-three, four or five contact at one ([C914v9](../claims/Yin_C_G0914_v9.md#contact)), formulate the integral-moment interlacing locus as a mixed exponential-algebraic correspondence and test whether special-subvariety defect optimality \(\operatorname{defect}(W)=\min_{S\supseteq W}\dim S-\dim W\) (compare [Ope26n](../audits/literature/Ope26n/readme.md) after direct hypothesis audit, or dual-weight Witt-jet elimination in [S15](Yin_S_G0015.md#witt-jet-decoding)) bounds the integer cut-out complexity \((D,\log H)\) below the contact-depth threshold \(N_i\asymp 1/\log\tau_i\) required by [C914v20](../claims/Yin_C_G0914_v20.md#height).
 Second, on fixed-\(r\) torus fiber powers \(\mathcal Z_P^r\subset\mathbb G_m^r\) (\(r\in\{2,3,4\}\)) over \(\mathbb Q\)—where base-field discriminant loss vanishes and tuple height \(H_r\le r\mu/d\) tends to zero—combine the fixed-dimension torus Bogomolov and equidistribution interface ([Bil97-U001](../audits/literature/Bil97/Yin_U001.md#bil97-u001), [Bil97-U002](../audits/literature/Bil97/Yin_U002.md#bil97-u002)) with multi-place linear-form frames to test whether Frobenius or interlacing relations trap small-measure irreducible conjugate tuples inside bounded-complexity torsion cosets.
 The [bound transferred to either input](../claims/Yin_C_G0914_v7.md#sparse-inputs) gives a positive gap of order at least the inverse square of the total number of terms in a sparse quotient for its cyclotomic correction.
@@ -564,14 +687,15 @@ For an arbitrary product of cyclotomic polynomials, a [positive-measure divisor 
 At the center every [noncyclotomic factor occurs once](../claims/Yin_C_G0345_v102.md#simple).
 Writing \(d\) for the parent degree, [estimates on arcs in successive radial ranges](../claims/Yin_C_G0345_v103.md#transfer) transfer an established whole-polynomial gap when the complementary noncyclotomic degree is \(o(d/\log^2 d)\).
 If the retained measure is bounded and the complementary noncyclotomic degree is \(O(d/\log^8 d)\), that [complement is eventually cyclotomic](../claims/Yin_C_G0345_v103.md#exact).
-The two remaining questions for this route are a whole-polynomial gap when the number of conductors and the number of required multiplicative intervals both grow, and an estimate for an individual reciprocal factor with a larger complement.
-For the first question the [coefficientwise limit theorem](../claims/Yin_C_G0345_v104.md#classification) gives a finite signed binomial product along any bounded-measure convergent subsequence.
+The [whole-polynomial gap](../claims/Yin_C_G0345_v900.md#gap) now holds with no restriction on conductors or multiplicative intervals, including for any perturbation of bounded exponent span.
+An individual reciprocal factor with a larger nontorsion complement remains outside this conclusion.
+For the earlier whole-polynomial question the [coefficientwise limit theorem](../claims/Yin_C_G0345_v104.md#classification) gives a finite signed binomial product along any bounded-measure convergent subsequence.
 For nonnegative binomial exponents, the presence of [every multiple of a step through length \(N\)](../claims/Yin_C_G0345_v104.md#progression) forces the shifted measure to grow at least as \(c\log\log N-C\).
 On a [divisibility chain](../claims/Yin_C_G0345_v105.md#measure), the normalized signed product is a polynomial exactly when each suffix sum of its exponents is nonnegative.
 With unrestricted divisibility, let \(S=\sum_j |b_j|\) for the signed binomial exponents \(b_j\).
 At bounded shifted measure, some interval \([2^h,2^{h+1})\) must contain at least [a constant times \(S^{1/5}\) occupied indices](../claims/Yin_C_G0345_v106.md#statement), with the constant depending only on the measure bound.
-Together with the interval-count gap, this forces both the number of occupied intervals and the maximum count in a single interval to grow along any sequence of positive measures tending to zero.
-In fact for each fixed occupancy bound the [number of intervals exceeding it](../claims/Yin_C_G0345_v107.md#statement) must grow, as must the [product doubling of the occupied exponents](../claims/Yin_C_G0345_v110.md#rank).
+The earlier necessary conditions for vanishing positive measures included growth of the [number of intervals exceeding any fixed occupancy](../claims/Yin_C_G0345_v107.md#statement) and of the [product doubling of the occupied exponents](../claims/Yin_C_G0345_v110.md#rank).
+The [signed binomial estimate](../claims/Yin_C_G0147_v197.md#endpoint) instead bounds \(S\) itself at bounded shifted measure by the [circle loss estimate](../claims/Yin_C_G0345_v90.md#statement).
 At any moving step of bounded [arithmetic extraction cost](../claims/Yin_C_G0345_v109.md#statement), a full progression of growing length in those signed exponents forces the shifted measure to diverge.
 For the Salem construction branch, a shifted cyclotomic product can supply [only finitely many Salem inputs](../claims/Yin_C_G0345_v108.md#salem), even with arbitrary cofactors.
 Changing the monomial to a translated polynomial of arbitrary height still requires [a growing exponent span](../claims/Yin_C_G0345_v111.md#statement) for any sequence of distinct bounded-measure Salem inputs.
@@ -1183,7 +1307,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Run the genuine-integer fixed-window falsification probe on uncorrected doubling rates via Pisot-to-Salem completions and irreducible cyclotomic-product perturbations. Seek controlled-relative-degree cyclotomic multipliers on dyadic powers with S8 under all-coefficient linear-programming duals, test fixed-dimension defect-optimal unlikely-intersection rigidity on the three-parameter Type IV contact locus and fixed-r torus fiber powers, and redirect counterexample constructions to multiscale growing-complexity Type IV and cyclotomic families. |
+| priority | Seek independent integer comparisons with S8 on one dyadic window. Test growing-width perturbations and individual reciprocal factors with large nontorsion complements for divergence, and require both input radii to escape in any type IV construction with output tending to one. |
 
 The current [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) supplies a revisable balance of construction, proof and computational support under the selected research resumption.
 The [prescribed-residue construction](../ledger/Yin_L_G0454_v1.md#prescribed-residue-adaptation) is an uncompleted construction interface, not evidence of a vanishing-measure family.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate and gate substrategies S13, S14 and S15 on degree-scaling and double-countermodel calibration over Q, testing three-point half-perimeter tensor rigidity, placewise multi-prime Frobenius decompositions and bounded-variable Witt-jet equalizers before auditing external tensor-functional proofs or polishing constants. |
+| priority | Couple the height calculation of S14 with the recovery question of S15 on identical probe matrices. Keep S13 paused at the literal diagonal test. Check the dependence on tuple dimension before using any external obstruction. |
 
 2026-12-13.
 This root strategy is active under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision) and [macro-strategic portfolio](Yin_S_G0001.md#adaptive-allocation).
@@ -32,7 +32,10 @@ Classical determinant, resultant and Padé/Hankel approaches to Lehmer's problem
    At distinct primes \(p\in\mathcal P\), the Frobenius quotients \(Q_p(z)=(P(z^p)-P(z)^p)/p\in\mathbb Z[z]\) and trace differences \((T_{p^e n}-T_{p^{e-1}n})/p^e\in\mathbb Z\) ([C147v171](../claims/Yin_C_G0147_v171.md#bounds), [C147v195](../claims/Yin_C_G0147_v195.md#minimum), [C217v2](../claims/Yin_C_G0217_v2.md#statement)) supply local \(p\)-adic divisibility on prime-specific integral probes, while small \(\mu\) supplies archimedean smallness on a separate exterior-root or cyclotomic-comparison probe.
    Because the minimizing probe changes from place to place, the classical scalar product formula \(\sum_v\ln|N|_v=0\) does not apply, and forcing a characteristic-zero linear equalizer explodes coefficient heights.
 
-At the same time, effective truncated Vojta ([Ope26m-U001](../audits/literature/Ope26m/Yin_U001.md#ope26m-u001), Theorem A) **cannot** be invoked as a black box on a root \(\alpha\) over \(F=\mathbb Q(\alpha)\): its inequality carries the additive root-discriminant penalty \(d(F)=\frac{1}{d}\ln|\operatorname{disc} F|\) with coefficient \(1\), which remains near \(\ln d\) ([C219v10](../claims/Yin_C_G0219_v10.md#bound)) and overwhelms \(h(\alpha)=\mu/d\), alongside tower-type degree constants.
+For the direct substitution \(F=\mathbb Q(\alpha)\) with \(d=[F:\mathbb Q]\to\infty\), the [discriminant in Theorem A of Ope26m](../audits/literature/Ope26m/Yin_U001.md#ope26m-u001) already exceeds \(h(\alpha)=\mu/d\) by the Minkowski lower bound.
+This term uses the field discriminant.
+The [polynomial discriminant of C219 v10](../claims/Yin_C_G0219_v10.md#bound) includes the square of the index of the power basis and gives no such logarithmic growth assertion for the field.
+The degree cap can also enter the constant and exceptional set.
 
 **The rational-base placed-tensor bypass.**
 Every coefficient of \(P(z)\in\mathbb Z[z]\), every power-sum trace \(T_n\in\mathbb Z\), and every Frobenius quotient \(Q_p(z)\in\mathbb Z[z]\) already lives over the fixed rational base \(\mathbb Q\) (embedded as fixed scalars into \(K=\mathbb Q(i)\) when invoking Theorem A.1 of [Ope26k-U001](../audits/literature/Ope26k/Yin_U001.md#ope26k-u001), where no field-discriminant penalty enters).
@@ -45,19 +48,23 @@ Under the [route-selection rule](../../framework/rules/strategies.md#choosing-an
 <a id="branch-roles"></a>
 ## Reuse and branch roles
 
-S12 coordinates three independently selectable substrategies that test distinct mechanisms and can also compose into a single contradiction pipeline:
+S12 coordinates the following three routes, which can also be tested together.
 
 1. **[S13: Multi-point planar tensor functionals and two-error dyadic Frobenius rigidity](Yin_S_G0013.md#route)** *(standalone single-modulus / dyadic test).*
-   Applies the two-error planar stability bound \(Y=Z+G+L\) (\(Z\in 2^{-b}\mathbb Z\), \(G\in 2^q\mathbb Z\), small \(\|L\|_F\); [Ope26j-U001](../audits/literature/Ope26j/Yin_U001.md#ope26j-u001), Theorem 1.1) to three-point equilateral-triangle convolutional and Frobenius tensors built from \(P,P_{[2]},P_{[4]}\), testing whether \(\frac{3}{2}\log_2 r-\log_2 r=\frac{1}{2}\log_2 r\) half-perimeter rigidity overcomes [S9](Yin_S_G0009.md#route)'s bipartite cut-rank ceiling without requiring multi-prime adelic machinery.
+   The [fixed comparison](../ledger/Yin_L_G0465_v1.md#allocation) records the pause after testing compressed traces, two errors and upper bounds from sums of wire products.
+   Revisit an upper bound outside that class or a target with extra shared factors.
 2. **[S14: Placewise adelic tensor choice and multi-prime Frobenius quotient gluing](Yin_S_G0014.md#route)** *(all-place upper-bound glue).*
-   Applies the placewise-choice inequality \(X_m=E_v+Y_v\) ([Ope26l-U001](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001), Proposition 9.3) over \(K=\mathbb Q(i)\) to a menu combining an archimedean small-\(\mu\) probe with multi-prime Frobenius probes \(S^{(p)}\) (\(p\in\mathcal P\)), overcoming [S6](Yin_S_G0006.md#route) and [S11](Yin_S_G0011.md#adelic-pluriform-rigidity)'s cross-prime gluing barrier and enforcing all-prime integrality against arbitrary prime denominators \(q\).
+   Applies the placewise-choice inequality \(X_m=E_v+Y_v\) ([Ope26l-U001](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001), Proposition 9.3) over \(K=\mathbb Q(i)\) to a menu combining an archimedean small-\(\mu\) probe with multi-prime Frobenius probes \(S^{(p)}\) (\(p\in\mathcal P\)).
+   The [two-prime choice from full powers](../claims/Yin_C_G0928_v2.md#statement) achieves the saving, with a sign reversal on a single prime denominator and loss of rank under cyclotomic padding.
+   The [modified Hermite transport](../claims/Yin_C_G0928_v14.md#statement) separates slices under its packet assumptions.
+   Actual recovery is a further requirement, with a [two-basis criterion](../claims/Yin_C_G0928_v15.md#statement) at a fixed mask.
 3. **[S15: Dual-weight Witt-vector Frobenius jets and auxiliary residue-field decoding](Yin_S_G0015.md#route)** *(carry control and mod-\(p_{\mathrm{cert}}\) lower-bound decoder).*
    Applies dual-weight Witt-vector jets (\(\operatorname{wt}(\Delta_j)=p^j\), \(\operatorname{en}(\Delta_j)=j p^j\)) and residue-field functional approximation \(H_p(\overline X_m)=H(X_m)+o(1)\) as an auxiliary certificate prime \(p\to\infty\) ([Ope26l-U001](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001), Proposition 9.4; [Ope26m-U001](../audits/literature/Ope26m/Yin_U001.md#ope26m-u001), Section 6) to window-compressed trace or cyclotomic-packet summaries of dimension \(f=O(1/\mu)\), seeking the multi-point GHZ index-locking lower bound \(H(X_m)\ge m H(U)+c\ln m-O(1)\) that contradicts S14's global upper bound.
 
 <a id="calibration-gates"></a>
 ## Mandatory filters, parameter-choice order and continuation gates
 
-Across all three subroutes, parameters must obey a strict noncircular order:
+On all three routes take the data in the following order.
 \[
 (P\in\mathbb Z[z],\ d,\ \mu=m(P))
 \longrightarrow
@@ -65,9 +72,19 @@ Across all three subroutes, parameters must obey a strict noncircular order:
 \longrightarrow
 \text{auxiliary certificate prime }p_{\mathrm{cert}}\to\infty.
 \]
-Before opening multi-round derivations or full-paper external audits on any subroute, its candidate construction must pass three inexpensive discriminating checks:
-- **Filter 1 (One-prime-denominator rational pseudo-Salems):** identify the exact hypothesis or placewise norm bound that fails on \(\mathbb Z[1/q][z]\) pseudo-Salem models ([C910v6](../claims/Yin_C_G0910_v6.md#range), [C916v5](../claims/Yin_C_G0916_v5.md#model)), distinguishing bounded odd denominators \(q\) (detected at fixed dyadic precision \(b\) in S13) from arbitrarily large prime denominators \(q\) (detected by non-archimedean integrality outside \(\Sigma\) in S14).
+Check the following points before undertaking a full external proof audit.
+- **Filter 1 (One-prime-denominator rational pseudo-Salems).**
+  Locate the precise entry or hypothesis that detects an input denominator, including arbitrarily high powers of a fixed prime as well as arbitrarily large primes.
+  The [fixed-degree comparison](../claims/Yin_C_G0910_v16.md#statement) keeps the whole observed list for any rational linear projection of rank below half the degree.
+  Test the subsequent nonlinear operations at those same values, including all reductions at later certificate primes.
+  Check the [simultaneous resultant controls](../claims/Yin_C_G0910_v6.md#range) separately when the observations include long powers.
+  A [single denominator](../claims/Yin_C_G0910_v15.md#statement) can preserve the required real product inequalities at every power and primitive order in that test.
+  Individual algebraic-integral values at [orders up to an absolute constant times the square root of the degree](../claims/Yin_C_G0910_v15.md#detection) would detect the denominator.
 - **Filter 2 (Reducible integer cyclotomic products):** verify that reducible products \(P_0\prod\Phi_{m_i}\in\mathbb Z[z]\) ([C147v27](../claims/Yin_C_G0147_v27.md#gaussian), [C147v125](../claims/Yin_C_G0147_v125.md#tests)) decouple into block-diagonal or degenerate probe components and fail the transitive index-locking lower bound.
 - **Filter 3 (Ambient-degree cancellation):** confirm that neither the tensor entry-count factor \(\log D_Y\) in S13 nor the Witt variable dimension \(f\) in S15 introduces an uncompensated factor of \(d\) that overwhelms the fixed-\(\mu\) signal as \(d\to\infty\).
+  The [dimension-independent obstruction for small excess](../claims/Yin_C_G0928_v17.md#statement) and the [symmetric power test](../claims/Yin_C_G0928_v13.md#packets) apply to the specified decoding identities.
+  For larger fixed ratios the [label-height requirement](../claims/Yin_C_G0928_v19.md#height-convention) still depends on the dimensions.
+  These are obstructions to the tested identities and parameter choices.
+  No general degree loss after every allowed compression has been established.
 
 Any subroute whose discriminating calculation fails Filter 3 after packet or trace compression must record the exact \(d\)-scaling obstruction in fixed ledger evidence and transition immediately to `paused`.

@@ -44,3 +44,11 @@ Thus \(U=rB_\infty^n\), \(V=sB_1^n\), \(r=\sqrt{\log(8n)/\pi}\), \(s=4n\) give a
 \]
 This is a direct specialization, valid also for \(n=1\).
 I checked the online original's extracted statements and this substitution, not the underlying Gaussian proofs or rendered pages.
+
+<a id="comparison-sign"></a>
+## Sign in the proof of Lemma 1.5
+
+The [independent review for the phase correction](../../reviews/Yin_R_G1518_v1.md#lattice-scale-and-joining) on 2026-12-12 UTC identified a reversed final comparison on p. 222.
+At the parameters above, a point outside the union would give \(\varphi_L(u)\le\beta(U)\) by Lemma 1.3, whereas exclusion in the dual and Lemma 1.1 give \(\varphi_L(u)\ge1-2\alpha(V)>\beta(U)\).
+The strict inequality follows from the budget \(3/4\).
+This preserves the stated cube specialization.

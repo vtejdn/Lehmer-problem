@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Check the Siegel dimension-versus-constraint balance for a dual-weight Witt-jet equalizer G over F_p on a window-compressed trace or Type IV tuple of dimension f = O(1/mu) independent of degree d, verifying failure on reducible cyclotomic products before coupling with S14's four-point tensor assembly. |
+| priority | Determine which data beyond a bounded trace prefix could give simultaneous jets for the same matrices that realize the local minima. Test arbitrary higher-slot degrees, growing matrices and the order of the constants in the interpolation obstruction. |
 | parent | [Arithmetic tensor geometry and Witt-jet route](Yin_S_G0012.md#route) |
 
 <a id="target-and-mechanism"></a>
@@ -58,6 +58,39 @@ OpenAI's \(abc\) and Vojta proofs ([Ope26l-U001](../audits/literature/Ope26l/Yin
 
 <a id="next-step"></a>
 ## Next discriminating step and decision conditions
+
+By the [rank test for joint observations](../claims/Yin_C_G0910_v16.md#rank), adding nonlinear functions of an unchanged trace prefix cannot recover a hidden denominator, including when a later reduction prime is chosen.
+A successful bounded-variable proposal must specify what information reaches the coefficient matrices beyond that prefix.
+The [Witt-coordinate calculation](../claims/Yin_C_G0928_v5.md#chains) treats finite trace lists and their native Frobenius discrepancies.
+At large certificate primes the changes of coordinates are invertible, so this substitution alone gives no excess of base multiplicity.
+The [full doubling resultant](../claims/Yin_C_G0928_v5.md#resultant) can detect the missing information.
+Its [two scalar probes](../claims/Yin_C_G0928_v5.md#interpolation) fail already at a repeated target label with unequal ratios, and the degree of the explicit interpolant at distinct labels grows with their number.
+The [degree count in higher slots](../claims/Yin_C_G0928_v11.md#statement) applies at arbitrary matrix sizes, with a dependence on the ratio between input and output dimensions.
+At fixed tuple dimension and bounded aspect this excludes recovery at unboundedly many targets when the number of those degrees stays below the order by the specified margin.
+The [growth of independent derivative rows](../claims/Yin_C_G0928_v16.md#statement) also treats arbitrary positive-slot degrees for separated spaces of allowed rows.
+In particular, for [disjoint invertible blocks](../claims/Yin_C_G0928_v16.md#square) at one variable the uniform bound on the number of targets uses no height bound on the labels.
+For several variables the earlier labels can lie on a hypersurface.
+Control restriction to that hypersurface and the number of independent columns lost there.
+Track whether the digit parameter has to be chosen after the number of variables or the aspect ratio.
+The [bound with small excess row dimension](../claims/Yin_C_G0928_v17.md#statement) is uniform as the widths grow.
+This excludes long decoder lists for the [corresponding coefficient matrices](../claims/Yin_C_G0928_v17.md#probe).
+In the general rectangular setting the [cyclic iteration of the derivatives](../claims/Yin_C_G0928_v18.md#iteration) transfers the test to ordinary Taylor coefficients at a controlled loss.
+Use the [same testing columns](../claims/Yin_C_G0928_v18.md#valuation) for the different output combinations.
+The [descent on finite covers](../claims/Yin_C_G0928_v19.md#descent) gives a bound for a fixed aspect ratio with the label height sufficiently small after the dimensions are set.
+It leaves open the [reverse order of choices](../claims/Yin_C_G0928_v19.md#limits).
+The [endomorphism bound](../claims/Yin_C_G0928_v20.md#statement) removes the restriction on label heights when maps of sufficiently small rank preserve each required difference space and their sum approximates the identity in rank.
+The [moving blocks of aspect ratio six](../claims/Yin_C_G0928_v21.md#statement) give local savings on integral inputs yet obey this counting obstruction.
+A [single decoder on many lifts](../claims/Yin_C_G0928_v22.md#statement) gives ordinary Taylor conditions even on rectangular probes.
+For square labels the [special linear argument](../claims/Yin_C_G0928_v23.md#statement) uses invariance on geometric fibres.
+At length two the specified finite invariance suffices.
+At greater lengths the [example](../claims/Yin_C_G0928_v23.md#finite) leaves the count with only finite invariance undecided.
+A [common family of rational matrices](../claims/Yin_C_G0928_v24.md#statement) is obstructed if the net saving is a uniform positive fraction of the prescribed height scale.
+A fixed additive saving does not meet that hypothesis.
+The remaining issue is whether the original single-lift data give enough equations without the additional endomorphism, lift or invariance assumptions.
+Set aside repetitions of the counting argument under those additional hypotheses.
+
+For the transport comparison, distinguish an ideal tensor used for comparison from a tensor obtained by applying local maps.
+The [four-label obstruction](../claims/Yin_C_G0928_v3.md#rank) applies to the actual small transport of [S14](Yin_S_G0014.md#next-step).
 
 1. **Monomial-versus-jet dimension test at fixed \(f=O(1/\mu)\):**
    Take a \(K\)-tuple of integer traces or powered resultant differences (\(K\asymp 1/\mu\)) satisfying simultaneous Frobenius congruences \(T_{q^e n}-T_{q^{e-1}n}\in q^e\mathbb Z\) across primes \(q\le Q_0\), and test whether a polynomial in \(W_s(\mathbb F_p)^f\) of degree weight \(\le D P\) and energy weight \(\le B P\) (\(P=p^{s-1}\)) gains a base-slot excess factor large enough to construct a nonzero equalizer \(G\) with \(G(S_1-S_\ell)\equiv 0\) and \(G S_{i_*,1}\equiv I\) at height cost \(o(\text{Frobenius saving})\):
