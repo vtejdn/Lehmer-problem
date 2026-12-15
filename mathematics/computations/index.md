@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J217, ternary lifts of one residue](programs/Yin_J_G0217/readme.md#statement) verifies 17 and 31 distinct classes up to sign at two periods in the degree-eight and degree-ten orders.
+- [J216, congruent cyclotomic corrections](programs/Yin_J_G0216/readme.md#statement) checks every reduced pair for the second and fourth powers of each of 64 powers of two Salem numbers.
 - [J215, integer determinants on prime cyclic groups](programs/Yin_J_G0215/readme.md#statement) compares mixed and endpoint determinants by two exact algorithms.
 - [J214, weighted returns for Lehmer's number](programs/Yin_J_G0214/readme.md#statement) checks the finite interval inequalities and rational estimates for the two-copy moment test.
 - [J213, odd-index tests for two prime squares](programs/Yin_J_G0213/readme.md#statement) compares two exact calculations of the reflection coefficients for 1093 and 3511.

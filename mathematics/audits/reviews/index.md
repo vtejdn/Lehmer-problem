@@ -1,5 +1,27 @@
 # Reviews Index
 
+- [R1952 v1](Yin_R_G1952_v1.md#finding) checks partial agreement at prime periods, exceptional curves, cyclotomic descent and the count of targets in C933 v42.
+- [R1951 v1](Yin_R_G1951_v1.md#finding) checks the separation above a bounded leading coefficient, both derivative tests and their exact examples in C934 v13.
+- [R1950 v1](Yin_R_G1950_v1.md#finding) checks the two limiting groups, transverse integral and power obstruction for rotating grids in C934 v14.
+- [R1949 v1](Yin_R_G1949_v1.md#finding) checks the grid and torsion argument, the uniform norm comparison and the finite lifts of C933 v41 with J217.
+- [R1948 v1](Yin_R_G1948_v1.md#finding) checks the short cyclotomic completion, the bounds through resonances and the scalar equivalence of C934 v12.
+- [R1947 v1](Yin_R_G1947_v1.md#finding) checks the uniform bound on small lifts, the exceptional curve analysis and the sharp limits on ternary representatives in C933 v40.
+- [R1946 v1](Yin_R_G1946_v1.md#finding) checks exponential upper and lower densities for Salem powers in C934 v11 and independently verifies all 128 inputs of J216.
+- [R1945 v1](Yin_R_G1945_v1.md#finding) checks the stopping degree, optimal denominator, prime restrictions and three exact rows in C934 v8.
+- [R1944 v1](Yin_R_G1944_v1.md#finding) checks the congruence, finite order bound and sharp distinction between four and eight in C934 v10.
+- [R1943 v1](Yin_R_G1943_v1.md#finding) checks the classification of integral plane rotations, the trace construction and its consequence for Salem powers in C934 v9.
+- [R1942 v1](Yin_R_G1942_v1.md#finding) checks the gap for all complete monomial specializations at bounded independent measure in C934 v6.
+- [R1941 v1](Yin_R_G1941_v1.md#finding) checks full-rank monomial substitutions and the uniform condition number estimate in C934 v5.
+- [R1940 v1](Yin_R_G1940_v1.md#finding) checks the period theorem and the resulting fixed-polynomial obstruction in C917 v225.
+- [R1939 v1](Yin_R_G1939_v1.md#finding) checks finite quadratic minima for integral series, common factors on specializations and the angular matrix tests in C934 v7.
+- [R1938 v1](Yin_R_G1938_v1.md#finding) checks the uniform comparison, positive moments on an extended interval and arbitrary positive metric in C934 v4.
+- [R1937 v1](Yin_R_G1937_v1.md#finding) checks compatibility at all retained places, the complementary indices and the integral lifting test of C917 v223.
+- [R1936 v1](Yin_R_G1936_v1.md#finding) checks the lower bound across seven binary digits, the variance comparison and the conditional test of C926 v49.
+- [R1935 v1](Yin_R_G1935_v1.md#finding) checks the proof with translated intervals and separated period scales for finitely many expanding bases in C917 v224.
+- [R1934 v1](Yin_R_G1934_v1.md#finding) checks the positive diagonal metric and the rational sum of squared root moduli in C934 v3.
+- [R1933 v1](Yin_R_G1933_v1.md#finding) checks the spectral variation estimate and the loss at every delay in C934 v2.
+- [R1932 v1](Yin_R_G1932_v1.md#finding) checks the denominator argument, both constants and the primitive determinant gap in C934 v1.
+- [R1931 v1](Yin_R_G1931_v1.md#finding) checks the signed share bounds, alignment cost, exceptional sets and shrinking-record implication of C917 v222.
 - [R1930 v1](Yin_R_G1930_v1.md#finding) checks the separation of translates and the obstruction for disjoint and overlapping pairs of cube coordinates in C933 v39.
 - [R1929 v1](Yin_R_G1929_v1.md#finding) checks the distance-eleven bound, compression and distance-eight example for binary code lattices in C917 v220.
 - [R1928 v1](Yin_R_G1928_v1.md#finding) checks both squarefree-factor estimates and the height transfer for polynomial lifts on the dyadic grid in C917 v218.

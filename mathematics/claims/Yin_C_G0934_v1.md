@@ -317,3 +317,54 @@ I checked the spectral radius paragraph in MS12 and used the [recorded classific
 The [Lawton statement checked through Den09](../audits/literature/Den09/Yin_U002.md#den09-u002) is used only for each fixed Laurent factor in (6).
 The proof retains all entries and the entire determinant, with no deletion of factors in its measure.
 The unrestricted gap and the construction of a shrinking sequence both remain open.
+
+## Assessment history
+
+### Decision laurent-matrix-gap
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-15T17:39 |
+| status | proved |
+| reason | The scalar divisibility argument controls the denominators and the norms of the columns of the trace polynomials. Finite symmetric integer matrices then rule out expansion on the torus. The gap for the primitive determinant requires an independent variable. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | The full [pencil theorem](#pencil) in every dimension, including both constants, the separate clearing conditions and the content restriction. |
+| argument | [Pencil](#pencil) | Both integrality assumptions, independent variable, leading and constant terms, both implications (2)–(3), primitivity and Laurent irreducibility. |
+| argument | [Scalar bound](#scalar) | Integrability, powering, (4)–(5), strict threshold for every prime at least five and unreduced clearing modulo the prime. |
+| argument | [Identity](#identity) | Zero case, reduced numerator, divisibility, exponent extremes, second support weight, content and continuity. |
+| argument | [Reciprocity](#reciprocity) | Every Laurent factor, specialization limit, signed support reversal and prime orders in (6). |
+| argument | [Columns](#columns) | All multiplicities, leading factor in (7), convex combinations in (8), column norms in (9) and entrywise cancellation. |
+| argument | [Radius](#radius) | Integer coefficient sums, (10), finite translations, principal blocks, exact constant and zero-measure quotient. |
+| argument | [Moment alternative](#alternative) | Strict rounded cutoff, coordinate visibility, integrality at every power and the classification-free constant. |
+| argument | [Specialization](#scope) | Exact determinant, full logarithmic cost, provenance of comparisons and quantifiers of the proposed transfer. |
+| dependency | [Normalization](../audits/literature/BM05/Yin_U001.md#bm05-u001) | Journal (1–1), normalized Haar integral and logarithmic convention. |
+| dependency | [Quadratic fibers](../audits/literature/BM05/Yin_U001.md#source-quadratic-families) | Journal pp. 406–407, (3–1)–(3–2), real reciprocal quadratic contribution with leading coefficient retained. |
+| dependency | [Jensen](../audits/literature/Den09/Yin_U001.md#mahler-measure) | One-variable Laurent convention, leading coefficient and boundary singularities. |
+| dependency | [Boundary zeros](../audits/literature/Hay59/Yin_U001.md#hay59-u001) | Electronic edition, Part I, §1.2, centered (1.2) with zeros at the center removed by monomials. |
+| dependency | [Root product](../audits/literature/Smy08/Yin_U001.md#smy08-height-normalization) | Multiplicity, leading scalar, constants and full logarithm only. |
+| dependency | [Tonelli](../literature/pdf/Tao11--author-preliminary.pdf#page=216) | Author preliminary version, Theorem 1.7.15, pp. 200–201, measurable nonnegative parts on finite product spaces. |
+| dependency | [Trace convention](Yin_C_G0043_v2.md#chebyshev-damping-reuse-and-source-scope) | Nat26, DLMF 18.5.1, first-kind identity rescaled to twice the value at half the trace. |
+| dependency | [Factorization](../literature/pdf/Hun74.pdf#page=188) | III.6, printed pp. 162–164, Lemmas 6.11–13 and Theorem 6.14, checked on PDF pp. 188–190. |
+| dependency | [Polynomial domain](../literature/pdf/Hun74.pdf#page=190) | Theorem 6.14 for the polynomial ring over the integers before localization. |
+| dependency | [Smyth](../audits/literature/Smy71/Yin_U001.md#smy71-statement-and-conventions) | Strict subplastic hypothesis on each monic irreducible, with zero and one excluded. |
+| dependency | [Lawton](../audits/literature/Den09/Yin_U002.md#den09-u002) | Theorem 14, fixed Laurent polynomial, sup norm of integer relations and allowance of zeros. |
+| dependency | [Spectral decomposition](../audits/literature/Bin22/Yin_U001.md#bin22-u001) | Finite real symmetric case used in the moment bound. |
+| dependency | [Symmetric matrix gap](../audits/literature/MS12/Yin_U001.md#ms12-u001) | Corollary 2 for the entire reciprocal polynomial of any symmetric integer matrix. |
+| dependency | [Radius consequence](../audits/literature/MS12/Yin_U001.md#spectral-radius) | Paragraph after Corollary 2 and minimal principal submatrix argument. |
+| dependency | [Degree-ten polynomial](Yin_C_G0917_v197.md#example) | The polynomial denoted by g only. |
+| dependency | [Exterior interval](Yin_C_G0917_v197.md#records) | Centered quintic, endpoint signs, root count and lower bound on Lehmer’s number. |
+| dependency | [Positive rates](Yin_C_G0917_v221.md#statement) | The minimum in (1) for the finite positive distribution from the coordinate. |
+| dependency | [One vector](Yin_C_G0917_v221.md#operator) | All diagonal moments, visible exterior maximum and (2)–(3) with squared length one. |
+| dependency | [Curvature](Yin_C_G0917_v221.md#curvature) | Crossing, difference interval, twisted sum and convolution exponential giving (1). |
+| dependency | [Spectral weights](Yin_C_G0917_v221.md#spectral) | Even trace powers, both exterior signs, coincident neutral lifts, factor two and single-coordinate proof of (3). |
+| support | [Fixed symbol](Yin_C_G0888_v1.md#statement) | One cyclic variable and fixed symbol, including the scope of its nonuniform bound. |
+| support | [Finite Fourier decomposition](Yin_C_G0888_v1.md#finite-fourier-factorization) | Shift direction, orthogonality, negative powers and full direct sum in one variable. |
+| support | [Principal blocks](Yin_C_G0147_v127.md#deletion) | Comparison with two-sided interlacing in a symmetric integer matrix. |
+| support | [Code comparison](Yin_C_G0917_v220.md#gap) | Motivation from integral compression and the MS12 gap only. |
+| review | [R1932](../audits/reviews/Yin_R_G1932_v1.md#finding) | Independent whole-proof review of both constants, the content conclusion, the input results and the precise limitation on specialization. |
+
+## Current assessment
+
+[Selected decision](#decision-laurent-matrix-gap)

@@ -25,6 +25,13 @@ This change of address preserves the reviewed mathematical inputs and scope.
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
 
+2026-12-15T18:20 UTC.
+Use the [seven successive binary digits](../claims/Yin_C_G0926_v49.md#first-digit) with the metric fixed throughout the block.
+They contribute more than \(0.60\nu\) in the comparison between the two powers.
+A simultaneous [conditional variance bound](../claims/Yin_C_G0926_v49.md#variance) of \(0.08\nu\) on the indicated seven losses at the larger power infinitely often on every shrinking record sequence would suffice.
+The [reflection example](../claims/Yin_C_G0926_v49.md#reflection) and [conditional overlap test](../claims/Yin_C_G0926_v49.md#overlap) require information on the actual residue distributions.
+The arithmetic upper bound remains open.
+
 2026-12-15T11:43 UTC.
 Suspend rounding the minimizing compatible metric to an [integral involution](../claims/Yin_C_G0926_v48.md#involutions) of the invariant form.
 The two energies separate in the stated small-measure range.

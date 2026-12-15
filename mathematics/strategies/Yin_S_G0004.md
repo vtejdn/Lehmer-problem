@@ -13,6 +13,27 @@ author: Yin
 S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
 It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuine integral families](Yin_S_G0019.md#window-falsification-and-multiscale) and the paused [numerical sampling route](Yin_S_G0010.md#question).
 
+<a id="periodic-lifts"></a>
+### Short representatives in periodic quotients
+
+2026-12-15T19:12 UTC.
+Use the [two tests for partial local agreement in C933 v42](../claims/Yin_C_G0933_v42.md#statement) on strict degree records with large prime period.
+In the first test count both the numerator and denominator costs even when all poles avoid the matching primes.
+For units the required agreement can be any fixed positive proportion.
+The [weighted count of targets](../claims/Yin_C_G0933_v42.md#counting) permits an exponentially small fraction to support all the matches, so a count alone does not determine the behavior at the target one.
+Seek a source of nontrivial lifts with the same marked element throughout.
+
+2026-12-15T18:43 UTC.
+The [four-term comparison and exceptional curves in C933 v40](../claims/Yin_C_G0933_v40.md#pullback) give [a uniform list](../claims/Yin_C_G0933_v40.md#lists) for bounded relative height and a fixed saving on the log norm.
+The [unit conclusion](../claims/Yin_C_G0933_v40.md#units) fails for [integral nonunits](../claims/Yin_C_G0933_v40.md#counterexample).
+For reciprocal inputs, at sufficiently large \(n\ge d^{1+\kappa}\) for fixed \(\kappa>0\), [ternary representatives](../claims/Yin_C_G0933_v40.md#words) through degree \(3n/4\) give at most four values up to sign, and fewer at any strictly smaller fixed proportion.
+Use the [relative inequality](../audits/literature/Ope26u/Yin_U001.md#equal-field) at the [external evidence scope](../audits/literature/Ope26u/Yin_U001.md#evidence).
+
+The [proposed supply on strict degree records](../claims/Yin_C_G0933_v40.md#supply) concerns distinct values in the field.
+Test the roles of the period, residue and positions of the word on the same polynomial.
+An abundance of digit strings can count the same value repeatedly.
+For the comparison allowing partial agreement at primes, retain the valuation costs of any denominators and the actual exceptional equation.
+
 <a id="fiber-products"></a>
 ### Products of the actual residue values
 

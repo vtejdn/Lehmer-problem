@@ -15,6 +15,54 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-15T19:12 UTC.
+Use the [exterior separation above the leading coefficient](../claims/Yin_C_G0934_v13.md#statement) for nonreciprocal primitive factors of bounded leading coefficient.
+For the [polar derivative](../claims/Yin_C_G0934_v13.md#polar), test whether the [required bound](../claims/Yin_C_G0934_v13.md#transfer) is compatible with the [exact prime costs](../claims/Yin_C_G0934_v13.md#valuations) under arbitrary cyclotomic padding.
+A different application uses [the relative norm to the field of a record](../claims/Yin_C_G0934_v16.md#norm) and an integer shift.
+Check the [obstruction from real trace embeddings](../claims/Yin_C_G0934_v16.md#limitations) before seeking a uniform transfer of that type.
+The field and matrix arguments await independent review.
+
+The [rotating grid comparison](../claims/Yin_C_G0934_v14.md#statement) rules out a uniformly bounded mean cost for integral corrections at growing periods on mixed inputs retaining degree under all powers.
+A bound for a single chosen grid would require information about its actual placement.
+For the [near-interlacing test](../claims/Yin_C_G0934_v15.md#statement), check the angular cost and the optimization for an arbitrary signature.
+The proposed test needs a uniform arithmetic bound on actual records.
+
+2026-12-15T18:52 UTC.
+A full recovery up to powers and torsion through a [series of bounded finite quadratic minima](../claims/Yin_C_G0934_v12.md#equivalence) would already bound the scalar absolute logarithmic integral on bounded-measure inputs.
+Auxiliary variables and resonances do not weaken that requirement.
+Investigate transfers without this specified factorization, keeping any new factors in the measure.
+For the [derivative comparison](../claims/Yin_C_G0934_v8.md#statement), investigate a single exterior factor and the cost of retaining it, since the [three exact cases](../claims/Yin_C_G0934_v8.md#calibration) exhibit large common denominators.
+
+The [density of successful multipliers](../claims/Yin_C_G0934_v11.md#statement) for the corrected Salem ordering is positive for each fixed input and exponentially small in degree.
+The [two finite records](../claims/Yin_C_G0934_v11.md#records) pass at multiplier one but the square of the degree-ten number fails there even with congruent corrections of arbitrary degree.
+Do not assume success for every Salem number at that multiplier.
+For [small representatives in S4](Yin_S_G0004.md#periodic-lifts), compare [the congruence with an exact cyclic identity](../claims/Yin_C_G0933_v41.md#grid).
+The [17 and 31 values](../claims/Yin_C_G0933_v41.md#single) at two periods are distinct lifts of a single residue.
+The same mechanism is excluded at growing degrees in the prescribed window.
+
+2026-12-15T18:29 UTC.
+The [integral Hermitian determinant](../claims/Yin_C_G0934_v1.md#statement) has a uniform gap when primitive in its independent trace variable.
+Even an arbitrarily large fixed bound on the independent measure [excludes shrinking positive measures for its entire monomial specializations](../claims/Yin_C_G0934_v6.md#statement).
+Stop attempts to use that transfer under such a bound.
+The [two-by-two loss](../claims/Yin_C_G0934_v2.md#polynomial) is one instance.
+A [full-rank substitution in a positive metric](../claims/Yin_C_G0934_v5.md#transfer) already imposes reality after taking powers on every off-circle root.
+The [rational sum of squared moduli](../claims/Yin_C_G0934_v3.md#root-sum) and [uniformly conditioned metric](../claims/Yin_C_G0934_v5.md#gap) give further restricted gaps.
+
+For general integral matrices the [companion transfer](../claims/Yin_C_G0934_v7.md#transfer) has measure exactly twice the original in independent variables.
+Seek an arithmetic reason for the [logarithmic projection bound](../claims/Yin_C_G0934_v7.md#matrices) or for bounded [finite quadratic minima](../claims/Yin_C_G0934_v7.md#statement) for a series seeing expansion.
+In the fixed power basis the full-orbit calculation there is restrictive.
+The [positive mixture test](../claims/Yin_C_G0934_v4.md#statement) controls the mean upper rate through pointwise comparison and a first crossing, even with arbitrarily small visible weights.
+The [finite angular proof](../claims/Yin_C_G0917_v224.md#statement) is an alternative argument for the finite lists in [C147 v201](../claims/Yin_C_G0147_v201.md#moments).
+For fixed mixed inputs the [two-term cyclic numerator](../claims/Yin_C_G0917_v225.md#full-period) has unbounded correction cost at large indices.
+Only a simultaneous finite choice across varying inputs addresses [the record criterion](../claims/Yin_C_G0917_v225.md#criterion).
+
+On Salem inputs, [a real plane rotation](../claims/Yin_C_G0934_v9.md#trace) realizes the count comparison between two powers with two extra trace endpoints.
+For the fourth and second powers, test the [finite set of possible congruent corrections](../claims/Yin_C_G0934_v10.md#statement) rather than searching by an arbitrary degree cutoff.
+Existence at a uniformly bounded multiplier on a given family would give a gap there.
+It remains essential to use extremality or another arithmetic property of the original polynomial.
+The [compatible periodic roots](../claims/Yin_C_G0917_v223.md#components) on a different route cost no extra information when all auxiliary labels are trivial.
+The [integral lift](../claims/Yin_C_G0917_v223.md#lifting) remains the relevant test.
+
 2026-12-15T17:28 UTC.
 The [new conditional residue test](../claims/Yin_C_G0917_v222.md#criterion) asks for a signed sum large enough relative to its absolute weights.
 Review the estimate and test the condition on actual powered root orders.

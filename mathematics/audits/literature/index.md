@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Tao11](Tao11/readme.md#edition) | [Two orders of integration and the repeated display](Tao11/Yin_U001.md#fubini) in the preliminary edition. |
 | [Mil22](Mil22/readme.md#editions) | [Book contents](../../literature/contents/Mil22.md) and page correspondence with the course notes. |
 | [Ked26](Ked26/readme.md#edition) | [The equal-index transform and phase count](Ked26/Yin_U001.md#ked26-u001) and [a unit occurring only once under (3.1)](Ked26/Yin_U002.md#example). |
 | [Ked24](Ked24/readme.md#editions) | [The angles in Lemma 4.1](Ked24/Yin_U001.md#ked24-u001) and [the missing condition on common zeros in Lemma 5.1](Ked24/Yin_U002.md#ked24-u002). |

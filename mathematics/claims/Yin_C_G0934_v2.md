@@ -308,3 +308,43 @@ The [fixed-input Lawton statement](../audits/literature/Den09/Yin_U002.md#specia
 The retained Den09 preprint, arXiv:0905.0604v1, was checked here on pp. 1–2 and 12.
 The original proof of Lawton's theorem was not inspected.
 The references to C934 v1, L133 v7 and C910 v16 supply context only.
+
+## Assessment history
+
+### Decision separation-cost
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-15T17:39 |
+| status | proved |
+| reason | The variation of two spectral counts controls the error at the period endpoints. The separate estimate for a single polynomial gives a positive cost at every delay, even without any lower bound on its positive measure. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Statement](#statement) | All parameters in (1)–(2) and the [specialization of an arbitrary integer polynomial](#polynomial) in (3)–(4), including the limits on transfer. |
+| argument | [Polynomial statement](#polynomial) | All nonzero integer polynomials, every positive delay, fixed positive specialization and both divergences. |
+| argument | [Spectral integral](#proof) | Exact cancellation, sign, nonnegativity, continuity, quadratic factors and integrability in (1) and (5). |
+| argument | [Levels](#levels) | Three ranges, threshold equalities and integration in (6)–(7). |
+| argument | [Crossings](#crossings) | Nonvanishing, root multiplicity, nullity, simultaneous crossings, tangency, seam and constant case in (8). |
+| argument | [Periods](#periods) | Half-open intervals, both signs, variation cost, (9), elimination and the constant in (2). |
+| argument | [Arithmetic](#arithmetic) | Full input, reciprocal recovery, Laurent powers, maximum, positive weight and Jensen bound in (3). |
+| argument | [Loss](#loss) | Fixed specialized value, arc estimate, delay ratio and failure of a uniform multiplicative bound in (4). |
+| argument | [Transfer](#transfer) | Fixed versus varying input, zero control, hypothetical gap, subsequence quantifiers, upper errors and precise exclusions. |
+| argument | [Inputs](#inputs) | Source roles, inspection limits and absence of logical dependence on v1 or the contextual examples. |
+| dependency | [Den09 U001](../audits/literature/Den09/Yin_U001.md#mahler-measure) | Normalized Haar integral, Laurent monomials and integrability for nonzero Laurent polynomials. |
+| dependency | [Smy08 U001](../audits/literature/Smy08/Yin_U001.md#smy08-height-normalization) | Total root formula including multiplicity, leading coefficient, zeros and constant case. |
+| dependency | [Hay59 U001](../audits/literature/Hay59/Yin_U001.md#hay59-u001) | Centered Jensen formula, boundary zeros and the zero-free factor of the weight. |
+| dependency | [R1630 source check](../audits/reviews/Yin_R_G1630_v1.md#source-completeness-and-decision-scope) | Tro22 Corollary 9.9, p. 76, positive order under the two scalar shifts only. |
+| dependency | [R1717 source check](../audits/reviews/Yin_R_G1717_v1.md#evidence-source-completeness-and-limits) | Nat26 §1.3(iv) for an orthonormal eigenbasis of a finite Hermitian matrix only. |
+| support | [Provenance](#origin) | Distinction between the earlier comparisons and the argument reviewed here. |
+| support | [Den09 U002](../audits/literature/Den09/Yin_U002.md#specializations-and-remaining-source-reports) | Theorem 14 for fixed complex Laurent input only, used for comparison. |
+| support | [BM05 U001](../audits/literature/BM05/Yin_U001.md#source-quadratic-families) | Section 3, pp. 406–407, related quadratic Jensen calculation only. |
+| support | [Earlier scalar proposal](Yin_C_G0934_v1.md#scalar) | Context only, with no reliance on a scalar estimate from v1. |
+| support | [Earlier specialization](Yin_C_G0934_v1.md#scope) | Comparison of the displayed substitution only, with no adoption of a v1 gap. |
+| support | [L133 v7](../ledger/Yin_L_G0133_v7.md#universal-central-split-endpoint) | Endpoint cancellation in (33)–(35) for comparison only. |
+| support | [C910 v16](Yin_C_G0910_v16.md#statement) | Fixed-degree reciprocal observation problem for comparison only. |
+| review | [R1933](../audits/reviews/Yin_R_G1933_v1.md#finding) | Independent whole-proof review of the crossing multiplicities, the integral estimates, the example and all specialization quantifiers. |
+
+## Current assessment
+
+[Selected decision](#decision-separation-cost)
