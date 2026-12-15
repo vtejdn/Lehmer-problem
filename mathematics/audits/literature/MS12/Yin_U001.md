@@ -35,3 +35,14 @@ No assertion that every totally real integer has an entropy-preserving symmetric
 
 The exact finite catalogue, its explicit exclusion and the gap are accepted external inputs; a local proof of the classification or numerical reproduction is not supplied.
 The complete local determinant, rational-realization, stable-lattice and metric estimates are separate project deductions, rather than results attributed to this source.
+
+<a id="spectral-radius"></a>
+## Separation of the spectral radius from two
+
+On 2026-12-15 the coordinating researcher for Yin checked the paragraph immediately after Corollary 2 on [p. 3 of arXiv:0907.0371v1](../../../literature/pdf/MS12.pdf#page=3) and the [principal deletion and interlacing conventions on p. 6](../../../literature/pdf/MS12.pdf#page=6).
+For any symmetric integer matrix of spectral radius greater than two, the stated lower bound is \(\sqrt{\lambda_0}+1/\sqrt{\lambda_0}\), with \(\lambda_0\) Lehmer's number.
+For disconnected data the maximum over the blocks gives the same conclusion.
+Indeed restrict to a minimal noncyclotomic principal submatrix.
+After deleting one index its spectrum lies in \([-2,2]\), so by interlacing the submatrix has at most one eigenvalue above two and at most one below minus two.
+Its logarithmic measure is at least \(\log\lambda_0\) by Corollary 2, forcing one absolute eigenvalue at least \(\sqrt{\lambda_0}+1/\sqrt{\lambda_0}\).
+This argument uses no rounding of Table 1 and no new check of the underlying classification.

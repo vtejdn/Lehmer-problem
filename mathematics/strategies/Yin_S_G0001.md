@@ -15,6 +15,63 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-15T17:28 UTC.
+The [new conditional residue test](../claims/Yin_C_G0917_v222.md#criterion) asks for a signed sum large enough relative to its absolute weights.
+Review the estimate and test the condition on actual powered root orders.
+The [fixed-modulus exclusion](../claims/Yin_C_G0917_v221.md#codes) closes the distance-eight construction in [S21](Yin_S_G0021.md#lattice).
+Use [positive moments](../claims/Yin_C_G0917_v221.md#statement) for other constructions only when the weights and the neutral contribution are controlled.
+
+Investigate the [independent-variable determinant in C934](../claims/Yin_C_G0934_v1.md#pencil) as a separate matrix test.
+Its [two-variable specialization](../claims/Yin_C_G0934_v2.md#polynomial) requires control of both the leading coefficient and the cost of making the trace variable independent.
+The initial determinant and specialization proofs await review.
+The question for a genuine shrinking sequence is whether any representation retains a small positive total measure in the independent variables.
+The unrestricted contract still requires the complete polynomial or a full reduction.
+
+2026-12-15T17:06 UTC.
+[For a multiplier of degree at most a constant times the prime exponent](../claims/Yin_C_G0917_v219.md#criterion), the residue test no longer needs a separate bound for the polynomial part.
+The [weighted interpolation formula](../claims/Yin_C_G0917_v219.md#deletion) also permits deleting denominator labels only, keeping every numerator root.
+Seek a simultaneous upper estimate for one of the first ratios of the weighted subset sums using the arithmetic relation between the two whole polynomials.
+The [linear cost example](../claims/Yin_C_G0917_v219.md#necessity) rules out dropping the degree restriction by a general sublinear estimate on both polynomials.
+
+2026-12-15T16:51 UTC.
+For a [companion pair with a multiplier](../claims/Yin_C_G0917_v214.md#costs), estimate both the corrected residues and the polynomial part at infinity.
+In a [fixed-prime Salem example](../claims/Yin_C_G0917_v214.md#example) the uncorrected growth disappears with a fixed quartic multiplier.
+The [simultaneous upper estimate](../claims/Yin_C_G0917_v214.md#criterion) is required on shrinking records for growing primes.
+Test whether one can control the polynomial part independently when the multiplier has a large degree.
+
+2026-12-15T16:48 UTC.
+Use [S21](Yin_S_G0021.md#construction) for the weighted path construction and the remaining conditions on its two ends.
+The [Hankel test](../claims/Yin_C_G0917_v212.md#closure) gives an arithmetic condition for the odd subsequence.
+The [unbounded loss requirement](Yin_S_G0021.md#loss) eliminates bounded perturbations.
+The [weighted angular estimate](../claims/Yin_C_G0917_v213.md#rotations) also applies beyond paths for finitely many rational exterior directions.
+Seek upper bounds from the original integer data on shrinking records, preserving the small measure restriction.
+
+2026-12-15T16:37 UTC.
+[Two coupled maps](../claims/Yin_C_G0917_v207.md#test) characterize simultaneous approximation for any fixed interior list.
+With the binomial padding prescribed in the original condition, [strict interpolation](../claims/Yin_C_G0917_v208.md#statement) gives exact real divisibility with a kernel having simple roots.
+For a source with one simple positive exterior pair, [each target pair costs time](../claims/Yin_C_G0917_v208.md#sharp) even with arbitrary neutral padding.
+The degree-eight record therefore meets the [original condition for the supplied degree-ten target](../claims/Yin_C_G0917_v208.md#records) in all sufficiently large even degrees.
+Stop seeking another realization of this fixed example.
+The arithmetic problem is to supply targets with the required cost on the actual records or find a different estimate on those records.
+The [linear height obstruction](../claims/Yin_C_G0917_v210.md#statement) rules out low initial heights with a proportional coefficient gap for a fixed Salem target.
+
+Develop the [integer weighted path construction](../claims/Yin_C_G0917_v209.md#construction) as a separate test of the negative alternative.
+It requires the same positive integers to give both boundary values, every local divisibility and all weight constraints.
+The [obstruction from integer moments](../claims/Yin_C_G0917_v209.md#moments) rules out keeping a bounded denominator at any interior site.
+The [end cut in v211](../claims/Yin_C_G0917_v211.md#contradiction) contains the [error identified in R1918](../audits/reviews/Yin_R_G1918_v1.md#finding).
+Leave that version unselected.
+Test the full range of total losses using the integral characteristic polynomial.
+
+2026-12-15T16:22 UTC.
+Use the [corrected increasing-degree theorem](../claims/Yin_C_G0917_v206.md#time) and its [exact level crossing](../claims/Yin_C_G0917_v206.md#threshold) for total measure.
+The [common disk maps](../claims/Yin_C_G0917_v203.md#tests) impose simultaneous restrictions on all roots for a fixed pair.
+[Strict interpolation with the identity kernel](../claims/Yin_C_G0917_v205.md#statement) now gives exact divisibility with variable padding at every sufficiently large even degree.
+Test the original input with fixed binomial padding and keep the distinction between root approximation, exact divisibility and an arithmetic supply of targets.
+
+On the [signed-power fibers](../claims/Yin_C_G0917_v204.md#statement), discard attempts to close the generator estimate using shifts of Littlewood multiples alone.
+The [necessary rank](../claims/Yin_C_G0917_v204.md#necessary) for the combined binary differences also applies to more general chosen families.
+Keep the problem for a family passing that rank condition and account for the cost of the new edges.
+
 2026-12-15T15:49 UTC.
 For a [fixed source and target with a single positive exterior pair](../claims/Yin_C_G0917_v199.md#statement), the supremum of the scaled times has a sharp limit.
 It is attainable in the limiting sense without any separation hypothesis on the neutral target angles.

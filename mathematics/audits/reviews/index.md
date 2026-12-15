@@ -1,5 +1,25 @@
 # Reviews Index
 
+- [R1930 v1](Yin_R_G1930_v1.md#finding) checks the separation of translates and the obstruction for disjoint and overlapping pairs of cube coordinates in C933 v39.
+- [R1929 v1](Yin_R_G1929_v1.md#finding) checks the distance-eleven bound, compression and distance-eight example for binary code lattices in C917 v220.
+- [R1928 v1](Yin_R_G1928_v1.md#finding) checks both squarefree-factor estimates and the height transfer for polynomial lifts on the dyadic grid in C917 v218.
+- [R1927 v1](Yin_R_G1927_v1.md#finding) checks the explicit bound from positive rates, the fixed-modulus lattice gap and both path restrictions in C917 v221.
+- [R1926 v1](Yin_R_G1926_v1.md#finding) checks the interior-circle bound, weighted deletion comparisons, degree loss and growing-prime implication of C917 v219.
+- [R1925 v1](Yin_R_G1925_v1.md#finding) checks the consecutive-cut probabilities, arithmetic restrictions at zero and one and the combined path bound of C917 v217.
+- [R1924 v1](Yin_R_G1924_v1.md#finding) checks the simultaneous bounded discrepancies after powering and the unbounded corrected energy at unrestricted measure in C917 v216.
+- [R1923 v1](Yin_R_G1923_v1.md#finding) checks both corrected companion estimates, the growing-prime implication and the separate Salem example in C917 v214.
+- [R1922 v1](Yin_R_G1922_v1.md#finding) checks the corrected endpoint comparison and the whole two-unit exclusion of C917 v215.
+- [R1921 v1](Yin_R_G1921_v1.md#finding) checks the prime lists, weighted discrepancy with signed corrections and growing perturbation bound in C917 v213.
+- [R1920 v1](Yin_R_G1920_v1.md#finding) checks the Hankel determinants, real and arithmetic closure conditions and two-sided example in C917 v212.
+- [R1919 v1](Yin_R_G1919_v1.md#finding) checks the linear height obstruction, two-pair elimination and limits of the gap assumption in C917 v210.
+- [R1918 v1](Yin_R_G1918_v1.md#finding) checks C917 v211 through the endpoint alternatives and identifies an arithmetic error after (16) for an end cut.
+- [R1917 v1](Yin_R_G1917_v1.md#finding) checks the integer recurrence, both ends, spectral bounds and necessary denominator and loss estimates of C917 v209.
+- [R1916 v1](Yin_R_G1916_v1.md#finding) checks the differential operator, exact interpolation at fixed padding, rational approximation and sharp one-source time in C917 v208.
+- [R1915 v1](Yin_R_G1915_v1.md#finding) checks the coupled functions for the two inputs, the finite test for approximation and the individual root cost in C917 v207.
+- [R1914 v1](Yin_R_G1914_v1.md#finding) checks the strict interpolation criterion with variable padding, neutral root equations and complementary factor in C917 v205.
+- [R1913 v1](Yin_R_G1913_v1.md#finding) checks the binary rank obstruction in C917 v204 and identifies a qualification to the converse of BDM07, Theorem 2.4.
+- [R1912 v1](Yin_R_G1912_v1.md#finding) checks the mixed derivative estimates, ratio transport and simultaneous root restrictions in C917 v203.
+- [R1911 v1](Yin_R_G1911_v1.md#finding) checks the corrected degree limits, multiplicities and exact threshold for total measure in C917 v206.
 - [R1910 v1](Yin_R_G1910_v1.md#finding) checks the degree limits for general neutral padding in C917 v202 and gives a counterexample for repeated visits to a bounded degree.
 - [R1909 v1](Yin_R_G1909_v1.md#finding) checks the Hilbert series comparison, both quotient support counts and weighted generator obstruction in C917 v201.
 - [R1908 v1](Yin_R_G1908_v1.md#finding) checks the algebraic degree bound and denominator cost for any positive heat time at a fixed target in C917 v200.

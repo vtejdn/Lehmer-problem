@@ -1,0 +1,78 @@
+---
+author: Yin
+---
+
+# Integral characteristic polynomials of weighted paths
+
+## Task associations
+
+| Task | Scope |
+| --- | --- |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Seek monic integer polynomials with positive total logarithmic Mahler measure tending to zero by choosing rational squared edge weights. |
+
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Seek simultaneous arithmetic closure and the weight bounds with growing total attenuation. Test the complete characteristic polynomial against small-order roots of unity and the integer moment restrictions. |
+| parent | [Coordinating strategy](Yin_S_G0001.md#route) |
+
+<a id="construction"></a>
+## Constructing the polynomial before choosing the roots
+
+2026-12-15T16:48 UTC.
+The [weighted path test in S1](Yin_S_G0001.md#adaptive-allocation) has a separate existence problem.
+Unlike [prescribed-factor interpolation](../claims/Yin_C_G0917_v208.md#records), the [local congruences](../claims/Yin_C_G0917_v209.md#statement) generate a complete integer polynomial without specifying a target.
+The [required lists](../claims/Yin_C_G0917_v209.md#construction) must exist at arbitrarily large integer parameters \(k\).
+One strengthened edge must lie between long almost unweighted segments, and every other squared weight must be at most one.
+The [spectral comparison](../claims/Yin_C_G0917_v209.md#transfer) then places the entire positive measure between \(\log(1+2/(5k))\) and \(\log(1+2/k)\).
+
+The [Hankel parametrization](../claims/Yin_C_G0917_v212.md#statement) permits an equivalent search using moments.
+The final leading determinant must be one, and closing it needs a [quadratic residue](../claims/Yin_C_G0917_v212.md#closure).
+For the same moments the [interval and local residue tests](../claims/Yin_C_G0917_v212.md#interval) must admit one common parameter.
+Changing that parameter keeps the whole output polynomial fixed.
+The [explicit two-ended family](../claims/Yin_C_G0917_v212.md#family) has zero measure and fails the required strengthened-edge conditions.
+The [positive integral lattice](../claims/Yin_C_G0917_v212.md#lattice) acts by the squared spectral variable.
+It supplies no integral orthogonal basis or small-expansion metric for the original reciprocal operator.
+
+<a id="loss"></a>
+## How much weakening is necessary
+
+For Yin the [corrected endpoint estimate](../claims/Yin_C_G0917_v215.md#contradiction) and [independent review](../audits/reviews/Yin_R_G1922_v1.md#finding) resolve the [earlier objection](../audits/reviews/Yin_R_G1918_v1.md#finding) in the replacement version.
+Use [v215](../claims/Yin_C_G0917_v215.md#decision-both-cuts) for the finite bound at \(k\ge50\).
+The old [v211](../claims/Yin_C_G0917_v211.md#contradiction) remains unselected, with no adopted use of its endpoint calculation.
+
+The [weighted angular estimate](../claims/Yin_C_G0917_v213.md#paths) forces net loss at least a constant times \(\sqrt{k}/(\log k)^{3/2}\) as \(k\to\infty\).
+It uses [prime-index congruences](../claims/Yin_C_G0917_v213.md#congruence) on the full integer polynomial and [a phase bound](../claims/Yin_C_G0917_v213.md#count) for all the edges.
+Stop attempts to attain the required window with bounded total loss, including a bounded number of nearly severed edges with bounded remaining loss.
+For the growing-loss case, determine which distributions of the weak edges can satisfy exact evaluations of the characteristic polynomial at several integral spectral values, including possible vanishing and the resulting derivative equations.
+A new construction must respect [divergence of the interior denominators](../claims/Yin_C_G0917_v209.md#moments) as well.
+
+2026-12-15T17:04 UTC.
+[Consecutive random cuts](../claims/Yin_C_G0917_v217.md#statement) give two further constraints at zero and one.
+If losses grow faster than the logarithm of the number of vertices, [almost all the expected count of gaps](../claims/Yin_C_G0917_v217.md#limits) must come from lengths congruent to zero or four modulo six.
+If a positive proportion comes from lengths congruent to two modulo three, the cyclotomic factor \(\Phi_3\) is forced and the number of vertices must be at least exponential in the net loss up to absolute factors in the exponent.
+Use the [supported lower estimate](../claims/Yin_C_G0917_v213.md#decision-weighted-discrepancy) in that implication.
+Test the remaining congruence classes with the same cut probabilities and look for restrictions that also apply when the number of vertices is very large.
+
+A [simultaneous upper estimate for finitely many powered discrepancies](../claims/Yin_C_G0917_v216.md#statement) cannot in general control the original weighted discrepancy, even after allowing arbitrary signed cyclotomic corrections.
+The Salem examples there allow large measure and the comparison with small measure loses integrality.
+Keep both restrictions for any such descent.
+
+<a id="lattice"></a>
+## Bounded diagonal moments cannot supply the construction
+
+2026-12-15T17:13 UTC.
+[For a positive definite integral lattice](../claims/Yin_C_G0917_v221.md#operator), one vector detecting an exterior eigenvalue gives a bound in terms of its squared length.
+The [new explicit constants for positive distributions](../claims/Yin_C_G0917_v221.md#statement) supplement the [qualitative real-rate estimate](../claims/Yin_C_G0904_v199.md#statement).
+On a successful path both the [individual diagonal denominators and the necessary length in the Hankel lattice](../claims/Yin_C_G0917_v221.md#path) grow at least logarithmically in \(k\), with squared length used in the latter assertion.
+
+Close the proposed [distance-eight construction](../claims/Yin_C_G0917_v220.md#construction).
+Even without a distance restriction, [every fixed modulus](../claims/Yin_C_G0917_v221.md#codes) gives a positive gap because all diagonal moments have a common denominator.
+For binary codes with minimum distance at least eleven on the intersection with the dual, [the first Chebyshev doubling](../claims/Yin_C_G0917_v220.md#compression) gives the much larger bound \(1/100\) through the integer symmetric matrix theorem.
+The [zero-measure example](../claims/Yin_C_G0917_v220.md#example) at distance eight illustrates a limitation of that compression alone.
+Leave the original path test open with growing diagonal denominators.
+
+Ruling out the mechanism would require failure of every allowed list at every sufficiently large \(k\).
+That conclusion would leave the unrestricted problem open.

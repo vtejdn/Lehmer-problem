@@ -197,3 +197,10 @@ The [individual lower bound](../claims/Yin_C_G0933_v38.md#maximal) uses all maxi
 A [volume estimate independent of the lattice rank](../claims/Yin_C_G0933_v38.md#lattice) rules out a proof by reaching the Minkowski threshold inside the energy region, even allowing [actual cancellation at the dyadic places](../claims/Yin_C_G0933_v38.md#cancellation).
 The lattice estimate gives no extra control of exceptional individual vectors.
 Pursue irregular supports only with a specific argument for their energy across the same arithmetic embeddings.
+
+2026-12-15T17:24 UTC.
+The [signed translate separation](../claims/Yin_C_G0933_v39.md#statement) now grows in the limit of shrinking measure, with the conductor limit taken first for each fixed input.
+Under the same degree and energy bounds, [fixed pair relations](../claims/Yin_C_G0933_v39.md#pairs) on the support of an array can cover only a vanishing fraction of the coordinates, even allowing overlap or arbitrary dependence among pairs.
+This argument uses the elementary truncation estimate and requires no higher \(abc\) inequality.
+Stop attempts to use a positive fraction of common pair relations.
+For more general supports test relations that may vary with the vertex, subject to the same bounds on the degree, the energy and the distance.

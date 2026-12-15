@@ -15,6 +15,14 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 <a id="signed-frobenius"></a>
 ## Signed Frobenius pair counts and cyclic matchings
 
+2026-12-15T17:24 UTC.
+For a [powered pair on the dyadic grid](../claims/Yin_C_G0917_v218.md#statement), stop seeking the linear height upper estimate by choosing cheaper polynomial representatives of the amplified triple at linear degree.
+[Exact polynomial identities](../claims/Yin_C_G0917_v218.md#proof) already have the full leading cost by differentiation.
+The [modular comparison](../claims/Yin_C_G0917_v218.md#primes), using the accepted [relative theorem](../audits/literature/Ope26u/Yin_U001.md#equal-field), also counts the distribution over primes above each rational prime.
+It covers arbitrary contents.
+The [degree obstruction](../claims/Yin_C_G0917_v218.md#shrinking) leaves other ways to upper bound the height open.
+For the [growing-prime test](../claims/Yin_C_G0917_v219.md#criterion) prioritize actual angular ordering and corrected residue sums with one common multiplier.
+
 2026-12-15T12:19 UTC.
 Suspend attempts to deduce recurring rational primes across rows merely from aggregate power-residue characters.
 For each oriented lift and every allowed order the [complete products cancel](../claims/Yin_C_G0917_v190.md#symbols).

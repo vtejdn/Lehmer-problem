@@ -55,3 +55,17 @@ Their added-in-proof note points to Mukunda's *Littlewood Pisot numbers*, whose 
 The [journal article by Mukunda](https://doi.org/10.1016/j.jnt.2005.05.009) supplies historical context here at the scope of its abstract.
 On 2026-11-19 Yin's research agent checked (6.1), the irreducibility and limit assertions in the proof, and the parameter range, both displayed families and the added-in-proof citation on p. 365 against the [published BDM07 original](../../../literature/pdf/BDM07.pdf#page=19).
 The [project calculation](../../../claims/Yin_C_G0345_v478.md#factors) determines the cofactor and residue orders directly for the lower family and applies the project's criterion for half branch mass.
+
+<a id="odd-multiple"></a>
+## Congruence necessary for an odd multiple with the same measure
+
+For [C917 v204](../../../claims/Yin_C_G0917_v204.md#record), the relevant implication of [Theorem 2.4, printed p. 351](../../../literature/pdf/BDM07.pdf#page=5) is the following.
+If a monic integer polynomial with nonzero constant term divides a polynomial with all coefficients odd and the same Mahler measure, its reduction modulo two is a product of reductions of cyclotomic polynomials.
+The proof of necessity uses the cyclotomic quotient up to sign and the coprimality from Lemma 2.2.
+The coefficient conclusion about the multiple concerns odd integers of arbitrary magnitude.
+
+On 2026-12-15 the coordinating researcher for Yin inspected the theorem and both directions on printed pp. 351–352 of the published article following the [qualification in R1913](../../reviews/Yin_R_G1913_v1.md#finding).
+Under ordinary coefficientwise congruence, the unrestricted converse as printed allows degree loss.
+For example \(2X^2+X+1\) reduces to \(\Phi_2\) modulo two but every nonzero integral multiple has even leading coefficient.
+Also the displayed product on [p. 352](../../../literature/pdf/BDM07.pdf#page=6) has degree \(mp^k\), whereas the preceding definition of \(n\) gives \(mp^k+1\).
+The use here requires only necessity and makes no inference from the converse or from the subsequent numerical test.
