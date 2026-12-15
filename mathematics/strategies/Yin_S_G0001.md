@@ -15,6 +15,33 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-15T22:32 UTC.
+Use the [individual Gaussian criterion on a complete grid](../claims/Yin_C_G0147_v224.md#records) if a construction distinguishes an actual integer point.
+The [volume bound](../claims/Yin_C_G0147_v224.md#variable) persists even for a varying choice of grid.
+The [example in v223](../claims/Yin_C_G0147_v223.md#sharp) claimed an incorrect equality above the endpoint, as recorded in [R1983](../audits/reviews/Yin_R_G1983_v1.md#finding).
+Use [the corrected version](../claims/Yin_C_G0147_v224.md#sharp) throughout, including the distinction between the two displayed inequalities verified by [R1984](../audits/reviews/Yin_R_G1984_v1.md#finding).
+On the binary side, try to obtain the [quotient with bounded numbers of terms](../claims/Yin_C_G0926_v52.md#statement) from the original multiplication matrix.
+The [Toeplitz test for a common extension](../claims/Yin_C_G0926_v53.md#toeplitz) provides a separate formulation of the rank-one problem.
+
+For congruences use the [arithmetic estimates in S4](Yin_S_G0004.md#periodic-lifts).
+Require a nonzero value in the modulus whenever exact relations alone are too cheap.
+The [differential pairing](../claims/Yin_C_G0933_v51.md#joint) now constrains whole spaces of relations using the [direct Jacobian theorem](../audits/literature/Ope26u/Yin_U001.md#jacobian).
+The [cost of a nonzero value](../claims/Yin_C_G0933_v52.md#nonzero) is known for all fixed lengths and arbitrary spacings under the small radical and field hypotheses there.
+Test whether the loss from a prime can be paid by lowering its required orders by one when increasing a rank.
+In parallel seek a supply of nonzero returns with simultaneous restrictions on a large set of cuts.
+A useful argument has to exploit a feature of the digit restrictions beyond [repetition across blocks](../claims/Yin_C_G0933_v49.md#many).
+
+2026-12-15T21:17 UTC.
+For stable deletion, test [an integral normalized sum over the higher orders](../claims/Yin_C_G0934_v21.md#tail-transfer).
+A [common rational dilation](../claims/Yin_C_G0934_v21.md#arithmetic) has exponential cost in the presence of a neutral root under the extra integrality hypotheses there.
+The [determinant calculation](../claims/Yin_C_G0934_v21.md#proof) uses the verified special case despite the two defects identified in the [preprint proof](../audits/literature/BBL09/Yin_U002.md#proof-issues).
+
+On [index-two sublattices](../claims/Yin_C_G0926_v50.md#statement) every rank incurs the strict expansion bound.
+The [two excluded classes](../claims/Yin_C_G0926_v50.md#examples) leave large ranks after reduction modulo two to be tested.
+For [positive maps of a pair](../claims/Yin_C_G0926_v51.md#criterion) prioritize realizations keeping track of the exceptional eigenvalues.
+The [irreducible family](../claims/Yin_C_G0926_v51.md#irreducible) separates the height estimate from the direct pairing cost even when every power preserves degree.
+Try also the [common monic numerator](../claims/Yin_C_G0917_v231.md#cost) for both actual orbits.
+
 2026-12-15T20:45 UTC.
 For a [single eligible factor](../claims/Yin_C_G0934_v22.md#statement), use the negative definite covariance of the original orbit without cyclotomic padding.
 The bound on the positive exterior sum remains uniform up to the open norm boundary.

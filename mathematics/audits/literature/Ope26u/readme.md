@@ -10,4 +10,8 @@ The [toolchain](../../../literature/pdf/Ope26u/lean-toolchain) and [manifest](..
 
 [The equal-field inequality](Yin_U001.md#equal-field) allows the absolute degree to vary.
 [Ope26l](../Ope26l/readme.md) gives a separate written version with absolute degree dependence.
+The [bounded relative extension form for triples](Yin_U001.md#bounded-extension) retains the separate ramification term.
 The [inspection limits and outside verification](Yin_U001.md#evidence) concern the stated revision only.
+
+The [equal-field Jacobian estimate](Yin_U001.md#jacobian) is a direct proof input to Theorem B.
+See the [declaration](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/RelativeJacobian.lean#L10-L12), the [statement](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/Transfer/JacobianInequalities.lean#L42-L65), the [place and height conventions](Yin_U001.md#jacobian-conventions) and the [separate assessment of its use](Yin_U001.md#jacobian-evidence).

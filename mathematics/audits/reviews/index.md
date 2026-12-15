@@ -1,5 +1,26 @@
 # Reviews Index
 
+- [R1992 v1](Yin_R_G1992_v1.md#finding) checks all levels for fixed length, arbitrary spacings, the first nonzero value, counts, prime orders and record application in C933 v52.
+- [R1991 v1](Yin_R_G1991_v1.md#finding) checks the simultaneous lift, uniform delay progression, intersection over presentations and shift test in C917 v232.
+- [R1990 v1](Yin_R_G1990_v1.md#finding) checks the differential pairing, specialization, one prime cost, changing local norms and exact relations at a gap in C933 v51.
+- [R1989 v1](Yin_R_G1989_v1.md#finding) checks the common primes at unequal lengths, the additional order test, the simultaneous example and the sharp denominators in C933 v49.
+- [R1988 v1](Yin_R_G1988_v1.md#finding) checks the prime-order classification, ramification, sharp digit count and surrounding return restrictions of C933 v48.
+- [R1987 v1](Yin_R_G1987_v1.md#finding) checks the separation of minima, complementary spaces, incidence, curve bound and four-entry consequences in C933 v50.
+- [R1986 v1](Yin_R_G1986_v1.md#finding) checks the exceptional curves, unequal steps, primal and dual minima, counts and record test in C933 v47.
+- [R1985 v1](Yin_R_G1985_v1.md#finding) checks the curve estimate over varying fields, local order comparisons, marked map and reduced support in C933 v46.
+- [R1984 v1](Yin_R_G1984_v1.md#finding) checks the corrected equality range, the complementary minors, the volume bounds and the Gaussian criterion in C147 v224.
+- [R1983 v1](Yin_R_G1983_v1.md#finding) finds a false equality in the example for (3) of C147 v223 and distinguishes it from the supported inequalities.
+- [R1982 v1](Yin_R_G1982_v1.md#finding) checks the binary congruence, scalar equivalence, simultaneous rank bounds, inverse restrictions and Salem family of C926 v52.
+- [R1981 v1](Yin_R_G1981_v1.md#finding) checks the Poisson realization, reverse rank bound, common metric minimum and Toeplitz criterion in C926 v53.
+- [R1980 v1](Yin_R_G1980_v1.md#finding) checks the common-numerator dual, global implication and sharp four-zero threshold on the selected family in C917 v231.
+- [R1979 v1](Yin_R_G1979_v1.md#finding) checks the isolated circle poles, single-grid lower bounds and long numerators on primitive orbits in C147 v222.
+- [R1978 v1](Yin_R_G1978_v1.md#finding) checks the congruence minima, fixed-length exceptional equation, exact returns and repeated ideal costs of C933 v45.
+- [R1977 v1](Yin_R_G1977_v1.md#finding) checks the weighted resultant, subset estimates, primitive heights, omission range and converses in C147 v221.
+- [R1976 v1](Yin_R_G1976_v1.md#finding) checks the exclusion of every slope at the plastic seed, the period consequence and the two-term range in C917 v230.
+- [R1975 v1](Yin_R_G1975_v1.md#finding) checks the two tests for a delay, the simultaneous construction and the example at the golden ratio in C917 v229.
+- [R1974 v1](Yin_R_G1974_v1.md#finding) checks the positive map, return identities, conditional estimate and irreducible examples of C926 v51.
+- [R1973 v1](Yin_R_G1973_v1.md#finding) checks the index-two sublattice, strict exterior expansion, two rank tests and attainment in C926 v50.
+- [R1972 v1](Yin_R_G1972_v1.md#finding) checks all four deletion results, the determinant specialization and the normalized higher terms in C934 v21.
 - [R1971 v1](Yin_R_G1971_v1.md#finding) checks the construction, arbitrary polynomial order of the period and sharpness tests in C917 v228.
 - [R1970 v1](Yin_R_G1970_v1.md#finding) checks the uniform comparison, the covariance criterion, the integer rounding and both interpolation examples in C934 v22.
 - [R1969 v1](Yin_R_G1969_v1.md#finding) checks the period theorem for varying mixed inputs, the trace bound and the linear search range in C917 v227.

@@ -5,6 +5,14 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Sil24](Sil24/readme.md#edition) | Height conventions and the [lecture contents](../../literature/contents/Sil24.md). |
+| [SS15b](SS15b/readme.md#edition) | The incidence argument on a surface. |
+| [vF99](vF99/readme.md#edition) | The marked map and counting argument on a curve. |
+| [Voj11](Voj11/readme.md#edition) | Author pagination for Weil functions, heights and marked maps. |
+| [BH89](BH89/readme.md#edition) | Companion matrices and the journal page correspondence. |
+| [GR09](GR09/readme.md#editions) | The normal and unitary perturbation results in two editions. |
+| [LLBS13](LLBS13/readme.md#edition) | Zero-shift lattice Gaussian identity. |
+| [MMNP23](MMNP23/readme.md#edition) | Characteristic polynomial under a rank perturbation. |
 | [Tao11](Tao11/readme.md#edition) | [Two orders of integration and the repeated display](Tao11/Yin_U001.md#fubini) in the preliminary edition. |
 | [Mil22](Mil22/readme.md#editions) | [Book contents](../../literature/contents/Mil22.md) and page correspondence with the course notes. |
 | [Ked26](Ked26/readme.md#edition) | [The equal-index transform and phase count](Ked26/Yin_U001.md#ked26-u001) and [a unit occurring only once under (3.1)](Ked26/Yin_U002.md#example). |
@@ -55,7 +63,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [AZ10](AZ10/readme.md) | [Yin_U001](AZ10/Yin_U001.md) |
 | [AZ90](AZ90/readme.md) | [Yin_U001](AZ90/Yin_U001.md) |
 | [Ban95](Ban95/readme.md) | [Cube covering and the dual first minimum](Ban95/Yin_U001.md#cube-covering) |
-| [BBL09](BBL09/readme.md) | [Yin_U001](BBL09/Yin_U001.md) |
+| [BBL09](BBL09/readme.md#edition) | [Newton inequalities](BBL09/Yin_U001.md#bbl09-u001) · [Determinant stability and the preprint proof](BBL09/Yin_U002.md#determinant) |
 | [BCCT08](BCCT08/readme.md) | [Geometric Brascamp–Lieb data and the Gaussian projection inequality](BCCT08/Yin_U001.md#geometric-data) |
 | [BCP82](BCP82/readme.md) | [Order bound with restricted composition factors](BCP82/Yin_U001.md#composition-factors) |
 | [BDGY21](BDGY21/readme.md) | [Principal angles between cluster subspaces and comparison with time-coordinate leverage](BDGY21/Yin_U001.md#cluster-angles) |
@@ -465,7 +473,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Daw22](Daw22/readme.md#edition) | [Subgroups obtained from a coset-ring set by two-sided translation](Daw22/Yin_U001.md#internal-subgroups) |
 | [Ama25](Ama25/readme.md#edition) | [The Salem endpoint argument](Ama25/Yin_U001.md#endpoint) and [the quartic counterexample to the polynomial exclusion](Ama25/Yin_U001.md#quartic) |
 | [Mar10](Mar10/readme.md#edition) | [First-order compactness and real closed field transfer](Mar10/Yin_U001.md#mar10-u001) |
-| [Ope26u](Ope26u/readme.md#edition) | [Relative higher abc and the equal-field specialization](Ope26u/Yin_U001.md#equal-field), [normalizations](Ope26u/Yin_U001.md#normalization) and [external evidence](Ope26u/Yin_U001.md#evidence). |
+| [Ope26u](Ope26u/readme.md#edition) | [Relative higher abc](Ope26u/Yin_U001.md#equal-field), [triples in bounded extensions](Ope26u/Yin_U001.md#bounded-extension), the [relative Jacobian estimate over the base field](Ope26u/Yin_U001.md#jacobian) and [the scope of its acceptance](Ope26u/Yin_U001.md#jacobian-evidence). |
 | [Sut26](Sut26/readme.md#edition) | MIT comparison of the theorem with the SharpHigherABC specification, at the [inspected scope](Ope26u/Yin_U001.md#evidence). |
 | [The26c](The26c/readme.md#edition) | Multiplicative and logarithmic heights in the [pinned Mathlib revision](Ope26u/Yin_U001.md#normalization). |
 | [ZY26](ZY26/readme.md#edition) | [Equal fields and an arbitrary positive degree exponent](Ope26u/Yin_U001.md#comparisons) in the small-point application. |

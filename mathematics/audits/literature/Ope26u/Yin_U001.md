@@ -79,6 +79,33 @@ For a unit only the primes dividing \(1-x\) contribute.
 There is no exceptional value other than the two exclusions on \(x\) already stated.
 For \(r=3\) the result still allows an exceptional polynomial, and its nonvanishing needs proof in any application to four terms.
 
+<a id="bounded-extension"></a>
+## Triples over bounded relative extensions
+
+On 15 December 2026 UTC I also checked the relative statement at length three in the same [solution entry](../../../literature/pdf/Ope26u/SharpHigherAbc-theorem.lean), using [the ratio field definition](../../../literature/pdf/Ope26u/HigherAbc-HeightInequality.lean), [both field terms](../../../literature/pdf/Ope26u/FieldTerms.lean) and [the height and radical definitions](../../../literature/pdf/Ope26u/ProjectiveRadical.lean).
+Here is the form accepted for separating roots in fields of bounded degree over a varying base.
+
+Fix an integer \(b\ge1\) and real \(\varepsilon,u>0\).
+There exists a constant \(C_{\varepsilon,b,u}\) such that for every extension \(E/F\) of number fields of degree at most \(b\) and every \(z\in E^\times\setminus\{1\}\),
+\[
+ h(z)\le(1+\varepsilon)
+     \left(\operatorname{rad}_E([z:-1:1-z])+
+       \frac{\sum_{\mathfrak P}(e_{\mathfrak P}(E/F)-1)\log N\mathfrak P}
+            {[E:\mathbb Q]}\right)
+   +C_{\varepsilon,b,u}[F:\mathbb Q]^u(1+\delta_F).
+\]
+Here \(\mathfrak P\) runs through the nonzero prime ideals of the integers of \(E\).
+The height and radical are normalized in \(E\) as in [(2)](#normalization).
+The field generated over \(F\) by the coordinate ratios is \(F(z)\), of relative degree at most \(b\).
+For \(r=2\) the exceptional polynomial equals one.
+Using the three-coordinate comparison above proves the displayed form.
+The cost depending on the degree and discriminant uses the base \(F\).
+The separate relative term uses the ramification index minus one, including at a wildly ramified prime.
+No equality to the relative different at such a prime is assumed.
+
+The [same external acceptance and limits](#evidence) apply to this use of the theorem.
+The earlier reviews of the equal-field specialization did not review this additional application.
+
 <a id="evidence"></a>
 ## Basis and extent of acceptance
 
@@ -122,3 +149,86 @@ Neither quoted statement alone supplies (1).
 I checked these passages as comparisons of conventions and parameters.
 In particular, [PM26, reference 28, p. 108](../../../literature/pdf/PM26.pdf#page=108) cites revision `2c4c41bc28c6`.
 The acceptance above uses the version in the MIT report directly and does not assume identity between these revisions.
+
+<a id="jacobian"></a>
+## The relative Jacobian inequality over the base field itself
+
+I also accept the following specialization of the direct proof input [RelativeJacobian, lines 10–12](../../../literature/pdf/Ope26u/RelativeJacobian.lean) as an external mathematical result.
+This use requires the statement of that input in its own right.
+The inequality in (1) alone gives no control over such Jacobians.
+
+Here and below “eventually” in an ultrafilter means on a member of that ultrafilter.
+Let \(\mathcal U\) be a nonprincipal ultrafilter on the positive integers.
+Take number fields \(K_l\) of degrees \(d_l\) and a positive scale \(H_l\to\infty\) along \(\mathcal U\).
+For a fixed \(u>0\) suppose
+\[
+           d_l^u(1+\delta_{K_l})=o_{\mathcal U}(H_l).
+\]
+Let \(L\) be a finitely generated field over \(\mathbb Q\) with evaluations \(x\mapsto x(l)\in K_l\) preserving zero and one eventually and preserving each fixed sum and product eventually.
+Assume \(h(x(l))=O_{x,\mathcal U}(H_l)\) for every \(x\in L\).
+Fix a basis \(b\) of \(\Omega_{L/\mathbb Q}\) of size \(m\ge1\).
+Take any fixed finite nonempty collection of tuples \((f_{a1},\ldots,f_{am})\) in \(L^\times\) such that
+\[
+           J_a=\det_b(d\log f_{a1},\ldots,d\log f_{am})\ne0
+           \qquad\text{for every }a.
+\]
+Use \(d\log z=dz/z\).
+At a place \(v\) of \(K_l\) put \(w_v=[(K_l)_v:\mathbb Q_{v|\mathbb Q}]/d_l\).
+Use the absolute value extending the usual one below it.
+Let \(s_v=0\) at infinity and \(s_v=\log p/e_v\) at a prime over \(p\) of absolute ramification index \(e_v\).
+Define
+\[
+    \pi_v(a)=s_v\,\mathbf 1\{\text{some }|f_{aj}(l)|_v\ne1\}.
+\]
+For every \(\varepsilon>0\), eventually for **every** assignment of an index \(a(v)\) at each place of \(K_l\),
+\[
+ \boxed{\quad
+     \sum_v w_v\left(\log|J_{a(v)}(l)|_v-\pi_v(a(v))\right)
+                              \le\varepsilon H_l .
+       \quad}                                                         \tag{J}
+\]
+Every fixed nonzero element specializes to a nonzero element eventually by multiplying by its inverse.
+One may thus restrict to indices where all these functions and determinants are nonzero.
+At any such index only finitely many places can contribute, even for the maximum over this fixed list.
+
+<a id="jacobian-conventions"></a>
+### Checking the substitution and the prime cost
+
+On 15 December 2026 UTC I read [Transfer.JacobianInequalities, lines 42–65](../../../literature/pdf/Ope26u/Transfer-JacobianInequalities.lean) for this use.
+A finitely generated field is the fraction field of the algebra generated by a finite list of field generators, giving the required essentially finite type algebra.
+Take both fields in the source to equal \(K_l\), with degree bound one.
+The [relative charge](#equal-field) vanishes.
+Taking the source rate function constantly \(u\) works even though the next quantifier ranges over all functions \(C\).
+For each such function the number \(C(u)\) is fixed, so the assumed little-oh estimate implies its eventual bound.
+The condition on evaluations is precisely the one in [ArithmeticJacobian.HeightCriterion, lines 41–46](../../../literature/pdf/Ope26u/ArithmeticJacobian-HeightCriterion.lean).
+Only this definition and the local charges from that file are needed here.
+Its separate bounded-degree assertion would be insufficient.
+[LogDifferential.Basic, lines 24–40](../../../literature/pdf/Ope26u/LogDifferential-Basic.lean) gives the differential convention.
+
+[Arith.AlgHeight.Defs, lines 31–47](../../../literature/pdf/Ope26u/Arith-AlgHeight-Defs.lean) uses the projective height of \((1,x(l))\) normalized in the field it generates.
+The [Mathlib conventions](#normalization) give the same answer computed in \(K_l\).
+At infinity each embedding of the smaller field occurs with the relative degree and at finite places the sum of the relative ramification indices times residue degrees above a prime is the relative degree by [The26b-U001](../The26b/Yin_U001.md#the26b-u001).
+Thus the degree in the denominator cancels those factors.
+
+[Arith.Place.Defs, lines 40–58, 77–83, 95–126 and 170–186](../../../literature/pdf/Ope26u/Arith-Place-Defs.lean) uses multiplicity one or two at infinity and local degree \(e_v f_v\) at a finite prime \(\mathfrak p\), where \(f_v\) is the absolute residue degree.
+The finite absolute value is the \(1/(e_v f_v)\)-th power of the Mathlib value.
+For a nonzero element \(z\) it gives
+\[
+ w_v\log|z|_v=-v_{\mathfrak p}(z)\frac{\log N\mathfrak p}{d_l},
+ \qquad w_v s_v=\frac{\log N\mathfrak p}{d_l}.
+\]
+In particular the weights at infinity sum to one and these conventions give the product formula.
+The [step and penalty, lines 48–55](../../../literature/pdf/Ope26u/ArithmeticJacobian-HeightCriterion.lean) charge only the tuple actually selected, once even if several of its entries are nonunits.
+The place selection is inside the eventual assertion, after the fixed list of functions, its nonzero determinants and \(\varepsilon\) are specified.
+
+<a id="jacobian-evidence"></a>
+### What the evidence for (J) covers
+
+At the [recorded revision](readme.md#edition) I checked the statement, definitions and application of the theorem in [the proof of relative Theorem B](../../../literature/pdf/Ope26u/SharpHigherAbc-theorem.lean).
+The proof entry for the relative Jacobian inequality uses the transfer of the rational inequality obtained from the joint radical bound.
+The [external checks for SharpHigherABC](#evidence) concern the stated solution and the comparison of its final theorem with its own challenge.
+I use them as supporting evidence about a solution that invokes this declaration.
+I have no separate comparison of the declaration with an independent challenge specifying (J).
+I neither reproduced the transitive proof nor ran a local proof assistant.
+The explicit theorem entry, its actual use and the convention checks above support taking (J) as a source input at statement and applicability depth.
+The earlier applications of (1) and the bounded-extension estimate did not require a separate review of (J).

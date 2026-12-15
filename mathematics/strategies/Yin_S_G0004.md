@@ -16,6 +16,40 @@ It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuin
 <a id="periodic-lifts"></a>
 ### Short representatives in periodic quotients
 
+2026-12-15T22:32 UTC.
+For [arbitrary unequal steps in a three-entry row](../claims/Yin_C_G0933_v47.md#dual), the middle regime separates the first minimum from the cost of the longest direction.
+The proof uses [proximity on a fixed curve](../claims/Yin_C_G0933_v46.md#statement).
+For [four entries with equal steps](../claims/Yin_C_G0933_v50.md#dual) the incidence argument suffices.
+For all fixed lengths, the [common determinant of differentials](../claims/Yin_C_G0933_v51.md#joint) and [the nonzero-value formula](../claims/Yin_C_G0933_v52.md#nonzero) resolve the remaining ranks.
+Use the [count of images in a box](../claims/Yin_C_G0933_v52.md#images) to distinguish collisions of values from exact zero relations.
+The [record test](../claims/Yin_C_G0933_v52.md#records) still needs a reason why a shrinking sequence would supply a nonzero value in the modulus.
+No application may pass to increasing arity on the strength of the fixed-length theorem alone.
+The relevant source is [a direct dependency of the higher abc theorem](../audits/literature/Ope26u/Yin_U001.md#jacobian-evidence).
+
+For a [sum of three powers with small coefficients](../claims/Yin_C_G0933_v48.md#statement), bounded denominators in the ratio of the gaps can matter only together with the exact coefficient identity for a loss on the height scale.
+The [four-digit construction](../claims/Yin_C_G0933_v48.md#minimum) achieves the requested excess when the surrounding return is omitted.
+Its [divisibility obstruction](../claims/Yin_C_G0933_v48.md#returns) explains why that construction does not supply the missing return.
+Even the [simultaneous product relations in a single return](../claims/Yin_C_G0933_v49.md#relations) allow almost complete sharing of primes with little excess inside any selected value.
+Check the additional order at the same primes by [evaluation at the common zero](../claims/Yin_C_G0933_v49.md#additional).
+Seek joint restrictions coming from the entire original binary fiber.
+
+For a prescribed Salem polynomial distinguish a lift in one delayed family from [a lift that persists for two presentations](../claims/Yin_C_G0917_v232.md#invariant).
+For a mixed polynomial the [single-grid obstruction](../claims/Yin_C_G0147_v222.md#chosen) confines a bounded mean modulus to a linear range of grid sizes under the stated width restriction.
+The [logarithmic test for individual integer points](../claims/Yin_C_G0147_v224.md#gaussian) remains open on shrinking records.
+
+2026-12-15T21:17 UTC.
+For a fixed Pisot seed, use the [two tests of C917 v229](../claims/Yin_C_G0917_v229.md#tests) to identify the slopes relevant to growing periods.
+The [golden ratio](../claims/Yin_C_G0917_v229.md#golden) gives three simultaneous slopes at bounded variation.
+At the [plastic seed](../claims/Yin_C_G0917_v230.md#periods) the list is empty for both signs.
+Even for that seed the [index restriction in the two-term test](../claims/Yin_C_G0917_v230.md#two-term) matters, as the [period-five example](../claims/Yin_C_G0917_v230.md#shorter) shows.
+These calculations distinguish the two families at positive limiting measure.
+Do not infer a period constraint on an arbitrary Salem minimum from later members of a presentation of it.
+
+For [one whole grid with a chosen numerator](../claims/Yin_C_G0147_v221.md#admission), test whether a small cost can be obtained on the actual irreducible input with width below half the sample size.
+The [single-grid obstruction](../claims/Yin_C_G0147_v222.md#chosen) under review would force bounded ratios of the grid size to the degree if the mean modulus were bounded on mixed inputs.
+Keep the logarithm in the proposed sufficient estimate.
+On the [congruence lattices](../claims/Yin_C_G0933_v45.md#statement), check separately the gains from exact relations and from a nonzero multiple of the modulus.
+
 2026-12-15T20:45 UTC.
 On the mixed branch, [C917 v227](../claims/Yin_C_G0917_v227.md#two-term) confines a simultaneous bound for both two-term costs to indices at most linear in the degree.
 Its [general period theorem](../claims/Yin_C_G0917_v227.md#statement) bounds the prime powers linearly under a bound on the mean positive logarithm.
