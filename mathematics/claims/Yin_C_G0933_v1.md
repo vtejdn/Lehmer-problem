@@ -440,10 +440,7 @@ The unrestricted gap remains undecided by this argument.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Statement](#statement) | Entire claim for nontorsion units in the original field, with total measure, multiplicities and all interval quantifiers. |
-| statement | [Initial excess](#initial-excess) | Exact filters and weights in (1), uniform absolute error and exceptional count in (2). |
-| statement | [Numerical hypothesis](#hypothesis) | Projective conventions, parameter order, uniformity and absence of an exceptional set assumed in (H). |
-| statement | [Application](#application) | Unconditional (3), conditional (4) and the uniform consequence for all interval exponents. |
+| statement | [Statement](#statement) | All nontorsion units in their original fields, the [filters, weighted excess and exceptional count](#initial-excess), and the unconditional and conditional [applications](#application) with the given [numerical hypothesis](#hypothesis). |
 | argument | [Argument](#argument) | Whole proof of (2) by contributions retained at multiples of a common index. |
 | argument | [Archimedean part](#archimedean) | (5)–(6), separation, logarithm estimate, fixed assignments and uniformity down to one. |
 | argument | [Finite part](#finite) | (7)–(10), individual lifts, ties, binary and ramified cases and weighted remainder. |

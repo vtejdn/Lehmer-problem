@@ -15,6 +15,19 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-15T09:36 UTC.
+For the unrestricted problem keep the [actual dyadic upper test](../claims/Yin_C_G0917_v187.md#test) and constructions with complete integer data as the main targets.
+The [radical of the sampled product](../claims/Yin_C_G0917_v188.md#application) is an equivalent test.
+A universal polynomial divisibility assertion without the measure restriction cannot provide the required saving at a nonzero evaluated certificate.
+In [S19](Yin_S_G0019.md#unexcluded-corridors), the [new exclusion for aligned products](../claims/Yin_C_G0345_v934.md#statement) still concerns the entire difference.
+Test cancellation on the long gaps between consecutive primitive fractions only if it can affect the integral or distinguish an actual construction.
+
+In [S16](Yin_S_G0016.md#threshold) the [oblique first returns](../claims/Yin_C_G0926_v36.md#powers) force vanishing of every trace in the prescribed initial window.
+The [separately marked times](../claims/Yin_C_G0926_v37.md#statement) have a stronger restriction under orthogonality.
+Seek a way to control the total cost of successive splittings and a reason that a hypothetical shrinking family must admit a first one, or apply the return criterion directly to data from two powered orders.
+For [S17](Yin_S_G0017.md#next-step) suspend the [two marks on a common exterior action](../claims/Yin_C_G0928_v26.md#placewise) under the indicated functional assumptions and finite-place condition.
+
+
 2026-12-15T07:25 UTC.
 Allocate the main effort to a uniform upper estimate on genuine degree-preserving towers or a genuine family of positive measures tending to zero.
 Both directions use the original integer polynomial.

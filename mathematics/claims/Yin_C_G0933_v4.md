@@ -507,8 +507,7 @@ Neither it nor the corrected estimate decides the unrestricted Lehmer problem.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Statement](#statement) | Degree and height hypotheses, both free twists, uniform (1), the torsion alternatives (2) and the literal exclusion tested. |
-| statement | [Application](#application) | Definition of the dependent count and all ideal weights, (3)–(4), large residue degrees, exact order and both qualifications. |
+| statement | [Statement](#statement) | All degree and height hypotheses, both twists, uniform (1), torsion alternatives (2) and the [residue-degree application](#application) with the stated ideals, orders and weights in (3)–(4). |
 | argument | [Proof inputs](#inputs) | Origin of the method, changed hypotheses and limits of the fixed-field comparison. |
 | argument | [Weights](#weights) | Field extension, norms, positive valuations, projective conventions and (5) for triples and quadruples. |
 | argument | [Counterexample](#counterexample) | All factor, degree, power, measure and diagonal limit checks for even indices. |

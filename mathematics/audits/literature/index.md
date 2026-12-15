@@ -5,6 +5,10 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Mon10](Mon10/readme.md#normalization) | Unaveraged gap moments with the normalization from [MV86](../../literature/contents/MV86.md). |
+| [KMY25](KMY25/readme.md#author-version) | [Zero weights in Lemma 10.1 and the support of the finite sums](KMY25/Yin_U001.md#kmy25-u001). |
+| [Nay18](Nay18/readme.md#edition) | Identification of the Hadamard and Fischer inequalities by arXiv number. |
+| [CC23](CC23/readme.md#editions) | The Gomory–Hu comparison in the journal and preliminary texts. |
 | [Gra84](Gra84/readme.md#edition) | [Canonical lattice slopes and the finite fibres of the exterior lattice assignment](Gra84/Yin_U001.md#gra84-u001). |
 | [For19](For19/readme.md#edition) | Andréief's integration formula for weighted evaluation determinants. |
 | [Fuk19](Fuk19/readme.md#edition) | Blichfeldt's theorem and Minkowski's convex body theorem for the integer lattice. |

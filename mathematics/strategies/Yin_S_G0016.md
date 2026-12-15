@@ -25,6 +25,44 @@ This change of address preserves the reviewed mathematical inputs and scope.
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
 
+2026-12-15T09:36 UTC.
+For an orthogonal integral splitting, the [return polynomial with one variable per time](../claims/Yin_C_G0926_v37.md#statement) becomes constant on deletion of any one time if \(h\mu\le1/800\).
+At \(h\mu\le1/100\) the [level projections](../claims/Yin_C_G0926_v37.md#level-statement) commute even across powers in this range.
+The visit counts omit the order of the visits.
+Test a descent within the original lattice using a return summand as the next input.
+Any argument replacing the original action by the induced map must address the [metric cost](../claims/Yin_C_G0926_v35.md#expansion).
+
+
+2026-12-15T09:13 UTC.
+The [splitting question](../claims/Yin_C_G0926_v31.md#scope) asks whether sufficiently small angle cost and measure force a nontrivial rational decomposition permuted by the companion.
+For power-preserving inputs such a permutation is impossible.
+The [two return series](../claims/Yin_C_G0926_v35.md#statement) now force an integral decomposition by first return times, and both diagonal compressions are nilpotent.
+The [oblique estimate](../claims/Yin_C_G0926_v36.md#statement) allows the original angle cost to approach zero without controlling the sum of all the singular angles.
+Thus a [nonzero power sum in the indicated initial interval](../claims/Yin_C_G0926_v36.md#powers) excludes such a splitting.
+If all those sums vanish, the remaining case has several [return times of greatest common divisor one](../claims/Yin_C_G0926_v35.md#powers).
+To iterate the construction check both the [cost of the new metric](../claims/Yin_C_G0926_v35.md#expansion) and the [lower norm bound for integral maps](../claims/Yin_C_G0926_v35.md#criterion) at every step.
+The return map need not inherit irreducibility by the same reasoning.
+No construction forcing a cheap initial splitting on every shrinking family has been obtained.
+
+
+2026-12-15T09:02 UTC.
+The [two changes of metric](../claims/Yin_C_G0926_v28.md#metrics) extend separation of short lifts to a window of order \(d/\mu\) for the [specified classes](../claims/Yin_C_G0926_v28.md#statement).
+Do not infer the needed almost invariance for forward binary lifts from the [four ranks](../claims/Yin_C_G0926_v30.md#statement), even simultaneously on the finite interval.
+The [Salem example](../claims/Yin_C_G0926_v30.md#salem) distinguishes the two assertions.
+For lifts of Frobenius itself on the original order, the [row bounds](../claims/Yin_C_G0926_v29.md#statement) require mixing many inverse pairs at any fixed prime as the degree grows at bounded measure.
+
+For a nontrivial integral splitting, the [first nonzero commutator](../claims/Yin_C_G0926_v31.md#companion) is nilpotent at small angle cost and measure.
+The [trace-field obstruction](../claims/Yin_C_G0926_v32.md#trace) excludes the trace subfield and any of its lines even with an arbitrary integral complement.
+Keep the [commutator rank](../claims/Yin_C_G0926_v32.md#commutator) separate from the [two ranks for the trace operator](../claims/Yin_C_G0926_v32.md#directions).
+An [ordered quotient](../claims/Yin_C_G0926_v33.md#obstruction) can have exactly the slope spread that permits the nonzero commutator, even for one cyclic companion of small total expansion.
+That example omits normality and irreducibility.
+The [overlapping flags](../claims/Yin_C_G0926_v34.md#statement) can fail to extend at a growing length even on a normal irreducible companion with small log house.
+That example has large total measure.
+Suspend these two inferences without the missing hypotheses.
+Use first returns to the summands to investigate restrictions that see both inverse dynamics and the full singular expansion.
+A separate construction of a cheap splitting would still be needed to apply an exclusion to all shrinking families.
+
+
 2026-12-15T06:55 UTC.
 The [full-period obstruction](../claims/Yin_C_G0926_v27.md#cycle) applies to independently chosen integral lifts, even with forward norm bounds alone.
 The [density estimate](../claims/Yin_C_G0926_v27.md#statement) bounds the proportion of powers having a lift of norm at most \(e^\epsilon\) by \(O(\epsilon+g)\) on a shrinking sequence, where \(g\) is the log house in a common normal metric.

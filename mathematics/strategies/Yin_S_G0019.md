@@ -43,6 +43,21 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 <a id="unexcluded-corridors"></a>
 ## Candidate constructions and the condition for returning to type IV
 
+2026-12-15T09:35 UTC.
+The [gap for a union of primitive orders](../claims/Yin_C_G0345_v934.md#statement) uses the smaller of three parameters, with no bound on the full least common multiple.
+They are [the largest pairwise least common multiple divided by the pole count, the inverse fraction of the largest orbit and the maximum number of orders in a dyadic interval](../claims/Yin_C_G0345_v934.md#orders).
+If any is bounded by a fixed power of one plus the mean positive logarithm of the quotient, the entire reduced difference has a uniform gap.
+The [slit argument](../claims/Yin_C_G0345_v934.md#slit) permits the [unbounded second gap moment](../claims/Yin_C_G0345_v934.md#second-moment) that occurs even for a full interval of orders.
+For further construction tests require all three parameters to escape such bounds together, or separate a target factor from its nontorsion complement.
+
+
+2026-12-15T09:02 UTC.
+Exclude shrinking whole differences of [aligned cyclotomic products](../claims/Yin_C_G0345_v933.md#statement) whose surviving roots occupy a fixed positive proportion of one grid after common factors are removed.
+The [complete coset](../claims/Yin_C_G0345_v932.md#grid) argument estimates the logarithmic derivative by a direct product.
+For arbitrary unions of complete orders, [empty interval probabilities](../claims/Yin_C_G0345_v933.md#tail) and [sampling across complementary arcs](../claims/Yin_C_G0345_v933.md#sampling) suffice even when [every available coset](../claims/Yin_C_G0345_v933.md#example) has vanishing relative size.
+Retain tests on sparse sets of orders and on individual factors only with separate control of the nontorsion complement.
+
+
 2026-12-15T07:40 UTC.
 The [optimal residual cost](../claims/Yin_C_G0933_v7.md#statement) at degree below the original minimum includes both the finite valuation variation and the archimedean variation about a median.
 Requiring [a common multiplier for a fixed number of quotients](../claims/Yin_C_G0933_v7.md#high) still permits the corresponding optimal cost up to the stated error.

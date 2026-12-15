@@ -15,6 +15,13 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 <a id="signed-frobenius"></a>
 ## Signed Frobenius pair counts and cyclic matchings
 
+2026-12-15T09:02 UTC.
+For the [sample of shifts](../claims/Yin_C_G0917_v187.md#test) one can equivalently estimate the [restricted radical of one integer](../claims/Yin_C_G0917_v188.md#radical) with an error \(O_{M_0}(n)\) for the whole sample.
+A polynomial in the original coefficients giving a divisibility test without a measure restriction must contain the [entire product over the selected shifts modulo sign](../claims/Yin_C_G0917_v188.md#divisibility), already for the simple inverse pair condition.
+At a nonzero evaluated certificate the [resulting cost](../claims/Yin_C_G0917_v188.md#application) precludes the desired saving from that divisibility alone.
+Keep the small measure restriction or use arithmetic information about the specialized values themselves.
+
+
 2026-12-15T05:42 UTC.
 Focus on upper estimates using the complete polynomial or an equivalent arithmetic observation.
 A rational linear projection of [rank below \(d/2\)](../claims/Yin_C_G0910_v16.md#statement) on the monic reciprocal space can preserve its values while missing a denominator prime.

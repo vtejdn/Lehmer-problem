@@ -47,6 +47,13 @@ Working over the fixed Gaussian rational base \(K=\mathbb Q(i)\) (where rational
 <a id="next-step"></a>
 ## The masked Taylor test and its remaining alternatives
 
+2026-12-15T09:02 UTC.
+Set aside the [two marks on the same exterior action](../claims/Yin_C_G0928_v26.md#statement) for a strict saving at a finite place in the stated bandwidth.
+The [integral shift chains](../claims/Yin_C_G0928_v26.md#chains) survive reduction, and the [descent calculation](../claims/Yin_C_G0928_v26.md#descent) does not require a large residue field.
+Under the indicated functional hypotheses, the gain is below \(w\log 5\), while the [loss in the placewise estimate](../claims/Yin_C_G0928_v26.md#placewise) exceeds \(w\log 7\).
+A different insertion or an archimedean saving alone still needs the two checks of height and recovery on the same lift.
+
+
 2026-12-15T05:37 UTC.
 Suspend the full monomial lists and the trimmed lists at growing sampling radius.
 The [two-coordinate construction](../claims/Yin_C_G0928_v25.md#statement) recovers the full polynomial with a constant decoder and has no positive-slot cost.

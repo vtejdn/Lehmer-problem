@@ -1,5 +1,20 @@
 # Reviews Index
 
+- [R1837 v1](Yin_R_G1837_v1.md#finding) checks independent marking of return times, support of the determinant, integral levels and their simultaneous commutation in the specified ranges.
+- [R1836 v1](Yin_R_G1836_v1.md#finding) checks the arbitrary-order variance, GCD graphs on positive support, slit calculation, order extraction and the gap under the growth assumption.
+- [R1835 v1](Yin_R_G1835_v1.md#finding) checks the oblique splitting argument with its scalar multiplier, angle control, signed powers and Fourier conventions.
+- [R1834 v1](Yin_R_G1834_v1.md#finding) checks the transfer functions, coefficient criterion, integral levels and cost of taking the return map, including the trace test.
+- [R1833 v1](Yin_R_G1833_v1.md#finding) checks the interval probabilities for unions of orders, the squared gaps and the cancellation estimate for positive density in one grid.
+- [R1832 v1](Yin_R_G1832_v1.md#finding) checks the common radical error and universal divisibility for prime tests on the original coefficients, including the simple inverse pair restriction.
+- [R1831 v1](Yin_R_G1831_v1.md#finding) checks the signed cancellation and gap from a complete coset and the family with many conductor primes.
+- [R1830 v1](Yin_R_G1830_v1.md#finding) checks the trace-field exclusion, both crossing ranks, the dependence of the first lag on a separate rank and the binary reductions.
+- [R1829 v1](Yin_R_G1829_v1.md#finding) checks the normal companion whose overlapping triangularizable families first give an irreducible family at the full degree.
+- [R1828 v1](Yin_R_G1828_v1.md#finding) checks the ordered quotient comparison and the cyclic example with a square-zero first commutator for every order.
+- [R1827 v1](Yin_R_G1827_v1.md#finding) checks the transport and refinement costs for commuting splittings and nilpotence at the first nonzero commutator.
+- [R1826 v1](Yin_R_G1826_v1.md#finding) checks support and norm bounds for Frobenius lifts, including the alternating action on blocks and the distinction between orders.
+- [R1825 v1](Yin_R_G1825_v1.md#finding) checks the simultaneous rank estimate for four products of binary lifts and the finite interval comparison on the Salem family.
+- [R1824 v1](Yin_R_G1824_v1.md#finding) checks the integral exterior chains, restrictions and descent, and the conditional bound on the gain of the marked tensor.
+- [R1823 v1](Yin_R_G1823_v1.md#finding) checks separation of short lifts by two normal metrics and the additional hypotheses at modulus two.
 - [R1822 v1](Yin_R_G1822_v1.md#finding) checks the optimal height for choosing between two powers on trace labels with negligible errors and the list bound on three powered images.
 - [R1821 v1](Yin_R_G1821_v1.md#finding) checks the graph lattice for simultaneous residual polynomials, its scaled covolume and the optimal cost including the weight of the common denominator.
 - [R1820 v1](Yin_R_G1820_v1.md#finding) checks the common-shift comparison, the use of Ope26u with three and four terms, and recovery from distinct primes on a sample of shifts.

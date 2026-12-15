@@ -274,8 +274,7 @@ No assertion here gives a uniform positive lower bound for \(\mu\).
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Statement](#statement) | Minimal polynomial, measure, order and exception hypotheses, both bounds in (2) and the sum over all exponents. |
-| statement | [Labels](#labels) | Trace pairs, (3)–(5), pure powers, restricted weights, competitors and quantifiers. |
+| statement | [Statement](#statement) | The full hypotheses, both bounds in (2), summation over the power tower and the [trace labels](#labels) in (3)–(5) with their weight, order and competitor restrictions. |
 | argument | [Inputs](#inputs) | Dependence on v2, method attributions and comparisons. |
 | argument | [Collision](#collision) | Both Frobenius cases, orbit sizes, (6)–(8), full valuation descent and discriminant. |
 | argument | [Counting](#count) | Characteristic polynomial with multiplicities, ideal pairing, (9)–(10) and the relative error. |

@@ -433,11 +433,7 @@ The high-order asymptotics leave orders comparable to \(d\) untreated.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Statement](#statement) | Nontorsion units, all embeddings, (1)–(3), uniformity, divisibility and nonidentity. |
-| statement | [Pair cost](#pair-cost) | Admissible polynomials, valuation mass, median, empty products and arbitrary shifts and units. |
-| statement | [Common denominator](#tuple) | One simultaneous multiplier and both bounds in (4). |
-| statement | [Tuple costs](#tuple-cost) | Attainment, positive weights, offsets, denominator ideal, weighted gaps and constants. |
-| statement | [High orders](#high) | Signed exponents, column normalization, both formulas in (5), fixed tuple size and invariances. |
+| statement | [Statement](#statement) | All nontorsion units, the [single-pair costs](#pair-cost), the [common denominator](#tuple) with the specified [tuple costs](#tuple-cost), and the [large-order formulas](#high) under all the stated normalization, weight, attainment and uniformity conditions. |
 | argument | [Inputs](#inputs) | Formula (6), source roles, earlier arguments and observation scope. |
 | argument | [Lower bounds](#lower) | Valuation minima, norm direction, pointwise and individual estimates (7)–(8). |
 | argument | [Image index](#index) | Full rank, integral kernel, quotient and suborder inequality (9). |

@@ -670,10 +670,7 @@ These comparisons supply no assumption on noisy conditional lifts and no estimat
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [C0932 v2 statement](#statement) | Exact pair assumptions, two coprimality conditions, probability normalization, all assertions and qualifications in lines 18–126. |
-| statement | [Observations](#experiment) | Both parity classes, block lengths, starting bits, true past, measurable predictors and full two-sided observations. |
-| statement | [Weights and bounds](#weights) | Positive weights, scales, entropy in nats, (13)–(14), monotonicity and single-site interpretation. |
-| statement | [Clean carries](#carries) | Integer representatives, both pairs, (15) including zero noise and both disclosure limits. |
+| statement | [Statement](#statement) | The full pair assumptions, coprimality and probability normalization, the [two parity experiments](#experiment), the [weighted entropy estimates](#weights) and the [clean carry identities and disclosure limits](#carries). |
 | argument | [Clean conditional laws](#joining) | Finite and two-sided conditional independence, uniform parametrization and extra coprimality. |
 | argument | [Three-output characters](#argument) | Complete lattice, degree constraints, joint Gaussian exponent, (16), half translations and conditional uniformity. |
 | argument | [Gaussian sums](#gaussian) | Positive-noise density, projected shifts, monic residuals, triangular summation, constants and (17)–(18). |
