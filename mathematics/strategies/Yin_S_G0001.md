@@ -15,6 +15,14 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-15T14:04 UTC.
+Keep both alternatives in the [unrestricted contract](../tasks/Yin_T_G0002_v1.md#contract) active.
+For [S19](Yin_S_G0019.md#prescribed-factor), seek integer feasibility or an exclusion using both crossing conditions and the actual quotient, with the fourteen central periods and suffix recovery.
+For [S20](Yin_S_G0020.md#independence-actual), use the actual independently supported radical classes and the archimedean logarithms to seek the cost bound.
+The [classification problem](Yin_S_G0020.md#quotients) now has a quotient formulation, distinct from that quantitative estimate.
+The [conditional probability bound](../claims/Yin_C_G0917_v191.md#centers) prevents transfer of the common spectral gap from abundance alone in S8.
+Keep looking for an arithmetic upper estimate on actual records and for other genuine constructions.
+
 2026-12-15T12:34 UTC.
 For [S20](Yin_S_G0020.md#classification), use the exact denominator theorem and the distinction between the constant and varying arithmetic signatures.
 The [actual degree-ten input](../claims/Yin_C_G0933_v16.md#arithmetic) rules out a uniform transfer of the independent predictions.

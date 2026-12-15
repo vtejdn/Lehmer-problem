@@ -1,5 +1,22 @@
 # Reviews Index
 
+- [R1890 v1](Yin_R_G1890_v1.md#finding) checks the dyadic code transfer, obstruction by repowering, degree records and conditional variable-rank criterion in C933 v35.
+- [R1889 v1](Yin_R_G1889_v1.md#finding) checks the sign changes, the two residue forms and the resultant valuations in C345 v944.
+- [R1888 v1](Yin_R_G1888_v1.md#finding) checks the strengthened shift theorem of C345 v945, including strict motion, the direct unit equation and both measure implications.
+- [R1887 v1](Yin_R_G1887_v1.md#finding) checks the exponential cost, sharpness and the distinction between abundance and exceptional choices in C917 v191.
+- [R1886 v1](Yin_R_G1886_v1.md#finding) checks the earlier shift argument of C345 v943, identifying a stronger exclusion of equality and the source correction for transitivity.
+- [R1885 v1](Yin_R_G1885_v1.md#finding) checks the fourteen least periods from the Fourier condition in C345 v941 and the separate fixed-degree resultant test.
+- [R1884 v1](Yin_R_G1884_v1.md#finding) checks the rational evaluation, integer recovery and fixed-quotient list for C345 v942.
+- [R1883 v1](Yin_R_G1883_v1.md#finding) checks the enlarged periodic interval and restrictions on both ends in C345 v940, with the Laurent cutoff qualification.
+- [R1882 v1](Yin_R_G1882_v1.md#finding) checks the finite interval and the general conditional implication from convolution estimates in C345 v939.
+- [R1881 v1](Yin_R_G1881_v1.md#finding) checks the conditional transfer and crossing criterion for C345 v938, including the two source qualifications and limiting law.
+- [R1880 v1](Yin_R_G1880_v1.md#finding) checks the common matching test in odd prime index and both exclusions in C933 v34, including the complete J213 calculations.
+- [R1879 v1](Yin_R_G1879_v1.md#finding) checks the discriminant identity, admissible towers, deletion over all earlier levels and independence for fixed polynomials in C933 v33.
+- [R1878 v1](Yin_R_G1878_v1.md#finding) checks the common matching on all odd grids and the equivalence with a primitive quotient of prime order in C933 v31.
+- [R1877 v1](Yin_R_G1877_v1.md#finding) checks the level-sixteen quadratic test and the density for C933 v32, with existence of a common matching sign and no uniqueness assertion.
+- [R1876 v1](Yin_R_G1876_v1.md#finding) checks the exact-order restrictions and the complete classification for powers of five specified primes in C933 v29, including all seven J212 calculations.
+- [R1875 v1](Yin_R_G1875_v1.md#finding) checks the equivalence on all odd inverse images and the conditional descent to a quotient of prime order in C933 v30.
+- [R1874 v1](Yin_R_G1874_v1.md#finding) checks eventual spanning by the projected sine differences of C933 v28, including the real circular group and the 2-primary class number qualification.
 - [R1873 v1](Yin_R_G1873_v1.md#finding) checks simultaneous mixed derivative vanishing, polynomial divisibility and the normalized prime weight for independent square roots in C933 v27.
 - [R1872 v1](Yin_R_G1872_v1.md#finding) checks the bilinear identity at four independent residues and its extension to all odd inverse images.
 - [R1871 v1](Yin_R_G1871_v1.md#finding) checks the fixed-grid criterion and independently reproduces all 2048 ranks in J211.

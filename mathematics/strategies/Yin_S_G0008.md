@@ -30,6 +30,12 @@ The [arithmetic isolation on a tower](../claims/Yin_C_G0917_v189.md#isolation) a
 Those lifts allow large measure.
 Keep the specialized small-measure condition or a constraint on the actual prime ideals.
 
+2026-12-15T14:04 UTC.
+Suspend the inference from abundant exact ternary multiples to a common open spectral gap in the dyadic output.
+The [conditional probability cost](../claims/Yin_C_G0917_v191.md#centers) is exponential at any positive density of centers even with adaptive choices, and [zero intervals](../claims/Yin_C_G0917_v191.md#sharpness) attain the exponent.
+A [selected nonzero relation of small relative cost](../claims/Yin_C_G0917_v191.md#upper) would still suffice.
+It needs an argument distinguishing exceptional multiples.
+
 2026-12-15T09:02 UTC.
 For the [sample of shifts](../claims/Yin_C_G0917_v187.md#test) one can equivalently estimate the [restricted radical of one integer](../claims/Yin_C_G0917_v188.md#radical) with an error \(O_{M_0}(n)\) for the whole sample.
 A polynomial in the original coefficients giving a divisibility test without a measure restriction must contain the [entire product over the selected shifts modulo sign](../claims/Yin_C_G0917_v188.md#divisibility), already for the simple inverse pair condition.

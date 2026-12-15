@@ -1,5 +1,6 @@
 # Computations Index
 
+- [J213, odd-index tests for two prime squares](programs/Yin_J_G0213/readme.md#statement) compares two exact calculations of the reflection coefficients for 1093 and 3511.
 - [J212, seven primitive quadratic characters](programs/Yin_J_G0212/readme.md#statement) compares the block calculation with a full scan for conductors dividing the product of the five Fermat primes through 65537.
 - [J211, binary ranks on fixed angular grids](programs/Yin_J_G0211/readme.md#statement) tests the two spaces of signatures at conductor 16384 for all 2048 odd denominators up to 4095.
 - [J210, shifted resultants for a reciprocal quartic](programs/Yin_J_G0210/readme.md#scope) compares two exact calculations on all sixteen orientations and checks eight certificates above the prime cutoff.

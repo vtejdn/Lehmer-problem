@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Mil22](Mil22/readme.md#editions) | [Book contents](../../literature/contents/Mil22.md) and page correspondence with the course notes. |
+| [Ked26](Ked26/readme.md#edition) | [The equal-index transform and phase count](Ked26/Yin_U001.md#ked26-u001) and [a unit occurring only once under (3.1)](Ked26/Yin_U002.md#example). |
+| [Ked24](Ked24/readme.md#editions) | [The angles in Lemma 4.1](Ked24/Yin_U001.md#ked24-u001) and [the missing condition on common zeros in Lemma 5.1](Ked24/Yin_U002.md#ked24-u002). |
 | [Mon10](Mon10/readme.md#normalization) | Unaveraged gap moments with the normalization from [MV86](../../literature/contents/MV86.md). |
 | [KMY25](KMY25/readme.md#author-version) | [Zero weights in Lemma 10.1 and the support of the finite sums](KMY25/Yin_U001.md#kmy25-u001). |
 | [Nay18](Nay18/readme.md#edition) | Identification of the Hadamard and Fischer inequalities by arXiv number. |

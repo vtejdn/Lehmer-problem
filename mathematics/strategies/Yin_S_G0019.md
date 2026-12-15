@@ -43,6 +43,39 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 <a id="unexcluded-corridors"></a>
 ## Candidate constructions and the condition for returning to type IV
 
+<a id="prescribed-factor"></a>
+### A prescribed factor and two roots outside the disk
+
+2026-12-15T13:49 UTC.
+Investigate the [integer supply in C345 v938](../claims/Yin_C_G0345_v938.md#scope).
+The [resultant and winding calculation](../claims/Yin_C_G0345_v938.md#inputs) removes a factor of growing positive logarithmic measure.
+A supply with both exterior parameters tending to zero would retain a unit quotient giving positive total logarithmic measures tending to zero.
+The [two crossing tests](../claims/Yin_C_G0345_v938.md#crossings) involve the same integer perturbation.
+The real perturbations in [the comparison](../claims/Yin_C_G0345_v938.md#real) do not meet that requirement.
+For the source precedents distinguish [the winding convention](../audits/literature/Ked24/Yin_U001.md#phase) and [the equal-index transform](../audits/literature/Ked26/Yin_U001.md#ked26-u001).
+Do not infer recurrence of the exterior unit roots from [Ked26, Lemma 3.11(a)](../audits/literature/Ked26/Yin_U002.md#example).
+
+The [common spectral gap for shifted words](../claims/Yin_C_G0345_v939.md#arc) gives a first period in the central interval.
+The [bounds on both ends](../claims/Yin_C_G0345_v940.md#ends) enlarge this interval, and [the Fourier test](../claims/Yin_C_G0345_v941.md#endpoints) leaves fourteen possible least periods.
+For a fixed quotient \(U\), [the evaluation at \(1/5\)](../claims/Yin_C_G0345_v942.md#value) and agreement on the period permit [recovery from the first \(\lceil\alpha d\rceil\) signs](../claims/Yin_C_G0345_v942.md#recovery) on the shrinking tail whenever \(2-\sqrt2<\alpha<1\).
+These reductions give no bound on the number of possible quotients.
+Prioritize joint compatibility of the crossing signs and integral coefficients, including the alternating central word.
+
+The [individual Fourier coefficients of the periodic word](../claims/Yin_C_G0345_v941.md#endpoints) link its least period to the last disagreement on the left.
+Even at the widest allowed range the least period must divide \(14,36,48\) or \(60\).
+The [fourteen possible periods](../claims/Yin_C_G0345_v941.md#statement) describe only the frequency restriction.
+For the shift calculation, keep [v943](../claims/Yin_C_G0345_v943.md#statement) as an earlier candidate with the [source qualification of R1886](../audits/reviews/Yin_R_G1886_v1.md#finding).
+Its transitivity citation does not supply the stated theorem.
+The [strengthened calculation](../claims/Yin_C_G0345_v945.md#repetition) uses an explicit monic unit equation.
+
+2026-12-15T14:13 UTC.
+The [two orientation conditions](../claims/Yin_C_G0345_v944.md#statement) force both [a positive proportion of odd gaps](../claims/Yin_C_G0345_v944.md#changes) and a [strict quadratic-form comparison](../claims/Yin_C_G0345_v944.md#forms).
+Test them together, preserving the two exterior roots in the constraints.
+The [strengthened shift theorem](../claims/Yin_C_G0345_v945.md#statement) shows that the exterior parameters move strictly and that [shifting both inputs](../claims/Yin_C_G0345_v945.md#division) never preserves the prescribed divisibility at a positive index.
+For any fixed input in the theorem the minimum degree of the nonunit factors grows.
+Test whether other growing factors can carry all the nonunit cost while a monic unit factor retains an exterior root.
+The original existence question still allows the input polynomial to vary.
+
 2026-12-15T10:27 UTC.
 The [signed matching estimate](../claims/Yin_C_G0345_v937.md#matching) gives a uniform gap for a whole reduced difference whenever the matching parameter grows at most polynomially in \(1+H\).
 For a shrinking family the [remaining integral](../claims/Yin_C_G0345_v937.md#windows) must come from gaps with many short changes of sign at both ends.

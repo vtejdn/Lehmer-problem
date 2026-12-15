@@ -134,3 +134,46 @@ Use the freedom to vary both factors separately and take the span of their trans
 Test whether a nonconstant choice within an order would also give an exact matching on the cosets of a quotient of prime order.
 This can reduce the number of cases in the classification.
 Even a complete classification would leave the [arithmetic cost](#test) to be controlled, including inputs with no surviving changes.
+
+<a id="quotients"></a>
+## Reduction to a quotient of prime order
+
+2026-12-15T13:19 UTC.
+[Spanning by projected sine differences](../claims/Yin_C_G0933_v28.md#statement) and the bilinear identity now give [one compatible system of matching multipliers](../claims/Yin_C_G0933_v31.md#statement) for all pairs at all odd orders.
+For each fixed base, the projection uses sufficiently large powers of exactly its primes.
+The [exchanged Fourier transforms](../claims/Yin_C_G0933_v29.md#restriction) separate orders.
+In particular, at every product of powers of \(3,5,17,257,65537\) one has the [full converse](../claims/Yin_C_G0933_v29.md#statement), by the character reduction and [seven finite witnesses](../computations/programs/Yin_J_G0212/readme.md#outcome).
+
+In general the support of the isometry supplies [the projected hypothesis](../claims/Yin_C_G0933_v30.md#projected) for every fixed base that is a multiple of the relevant order.
+Consequently [an incomplete pair exists at \(d\)](../claims/Yin_C_G0933_v31.md#alternative) exactly when some conductor \(f\mid d\) greater than 4095 supports a primitive quotient of prime order trivial on doubling and signs with a matching common to all its cosets on every dyadic level.
+A failure for a single coset and level suffices to discard a proposed matching.
+The [lifted tests](../claims/Yin_C_G0933_v30.md#statement) give an equivalent formulation using only dyadic ratios.
+For quadratic quotients at prime conductor, the [test at sixteen](../claims/Yin_C_G0933_v32.md#statement) already discards a set of density \(1/16\) among primes.
+Seek an argument treating unbounded conductors, including composite conductors, instead of testing successive denominators individually.
+Keep the [uniform ideal estimate](#tower) as a separate objective.
+
+At odd prime index use [the common-shift criterion](../claims/Yin_C_G0933_v34.md#criterion) including vanishing Fourier coefficients.
+The [reflection test](../claims/Yin_C_G0933_v34.md#square) fails for [both tested prime squares](../computations/programs/Yin_J_G0213/readme.md#outcome).
+General squarefree and mixed conductors remain in the problem.
+
+<a id="independence-actual"></a>
+## Independent square classes for one input
+
+2026-12-15T13:49 UTC.
+Suspend attempts to deduce a uniform bound on the distinct rational prime weight or on the relative discriminant per rank from the three abstract tower conditions alone.
+The [admissible examples with zero signatures](../claims/Yin_C_G0933_v33.md#examples) can make those costs arbitrarily small, with the original ideal cost still bounded away from zero.
+For an actual fixed polynomial the [simultaneous deletion at all earlier levels](../claims/Yin_C_G0933_v33.md#actual) leaves asymptotically full weight on previously unused singleton primes.
+The weight asymptotic uses the stated higher \(abc\) input.
+This yields [independence of the conjugate classes](../claims/Yin_C_G0933_v33.md#independence) after projection and [uniform costs on all their subspaces](../claims/Yin_C_G0933_v33.md#products).
+Seek an estimate using the actual square-root representatives and their dyadic and archimedean values.
+
+<a id="codes"></a>
+## Sums indexed by binary codes
+
+2026-12-15T14:13 UTC.
+The [code transfer](../claims/Yin_C_G0933_v35.md#statement) uses independent changes of square-root signs at both the dyadic and the infinite places.
+The extra gain in the norm comes from the distance to the dual.
+Curtail the proposed simplex selection on every small input, since [raising the roots to suitable powers](../claims/Yin_C_G0933_v35.md#repowering) would defeat it on a hypothetical shrinking family.
+The argument on [strict degree records](../claims/Yin_C_G0933_v35.md#records) still permits the [variable-rank criterion](../claims/Yin_C_G0933_v35.md#criterion).
+The necessary estimate on the individual logarithms does not supply the required upper bound on the same assignment across all embeddings.
+Seek a structural method of choosing the code and signs, or determine what forces all such choices to be expensive.
