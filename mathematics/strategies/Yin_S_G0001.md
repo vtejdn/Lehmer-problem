@@ -15,6 +15,18 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-15T10:58 UTC.
+Investigate the [new signature question in S20](Yin_S_G0020.md#test) alongside the [sampled prime upper test](../claims/Yin_C_G0917_v187.md#test).
+For fixed polynomial degree and then increasing dyadic conductor, [reciprocity and the full powered values](../claims/Yin_C_G0933_v9.md#transfer) produce a specific family of low-change signatures.
+Test the ideal weight under this arithmetic restriction.
+Do not infer a quantitative prime bound from a distribution obtained by fixing the conductor first.
+The [single subgroup](../claims/Yin_C_G0917_v189.md#graphs) cannot give the required saving for the sampled test through coverage alone.
+
+In [S16](Yin_S_G0016.md#threshold) the [orthogonal exclusion](../claims/Yin_C_G0926_v42.md#statement) and the [identification obstruction for two powers](../claims/Yin_C_G0926_v44.md#orders) still need an argument forcing the tested structure on arbitrary shrinking inputs.
+Prioritize that missing step over better constants in these exclusions.
+For [S19](Yin_S_G0019.md#unexcluded-corridors) a shrinking aligned difference needs the [simultaneous matchings at long gaps](../claims/Yin_C_G0345_v937.md#windows).
+Retain independent constructions with the full integral coefficients.
+
 2026-12-15T09:36 UTC.
 For the unrestricted problem keep the [actual dyadic upper test](../claims/Yin_C_G0917_v187.md#test) and constructions with complete integer data as the main targets.
 The [radical of the sampled product](../claims/Yin_C_G0917_v188.md#application) is an equivalent test.

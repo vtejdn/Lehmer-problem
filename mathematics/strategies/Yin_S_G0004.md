@@ -13,6 +13,18 @@ author: Yin
 S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
 It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuine integral families](Yin_S_G0019.md#window-falsification-and-multiscale) and the paused [numerical sampling route](Yin_S_G0010.md#question).
 
+2026-12-15T10:40 UTC.
+The new [quadratic reciprocity route](Yin_S_G0020.md#transfer) uses the same fixed polynomial along the entire dyadic tower.
+The [signature and ideal-weight transfer](../claims/Yin_C_G0933_v9.md#transfer) is proved, and the [uniform estimate](Yin_S_G0020.md#test) on the admissible ideals is open.
+Test small norms with the actual prime-ideal positions while retaining the separate height and construction questions here.
+
+2026-12-15T10:21 UTC.
+The [synchronized character formula](../claims/Yin_C_G0147_v216.md#formula) uses the complete weighted set of labels for both powered polynomials at the original degree.
+The frequency of its surviving character recovers the first unequal coefficient after normalization.
+The [signed logarithmic comparison](../claims/Yin_C_G0147_v216.md#signed) still has a bounded error, large enough to reverse the sign on a [fixed quartic](../claims/Yin_C_G0147_v216.md#finite-sign).
+In the experiment where the shift is hidden, do not combine separate predictors additively when [each complement retains enough weight](../claims/Yin_C_G0147_v216.md#prediction).
+This leaves simultaneous arithmetic constraints on the full observation to investigate.
+
 2026-12-15T07:26 UTC.
 Use the [trace labels at one order](../claims/Yin_C_G0933_v6.md#labels) for a degree-preserving reciprocal input, for instance at a power of two \(N\ge d^{1+\kappa}\).
 An arbitrary fixed positive fraction of their logarithmic weight already determines the polynomial among monic integral competitors at the original degree and bounded measure.

@@ -1,5 +1,23 @@
 # Reviews Index
 
+- [R1855 v1](Yin_R_G1855_v1.md#finding) checks the transfer by a unit equation, the full sequence of sign identities, the range of distinctness and the conditional lower bound.
+- [R1854 v1](Yin_R_G1854_v1.md#finding) checks common normality over a totally real trace field, the integral restrictions and a Salem family with large rank.
+- [R1853 v1](Yin_R_G1853_v1.md#finding) checks the class group formulas, joint character distribution and J208, restricting the cost comparison to nonempty products that pass the test.
+- [R1852 v1](Yin_R_G1852_v1.md#finding) checks the two diagonal equivalences, the low-rank completion when conjugation moves a label and the integral determinant test.
+- [R1851 v1](Yin_R_G1851_v1.md#finding) checks the residue eigenspace estimate and both modular rank bounds for compressed actions on a graph.
+- [R1850 v1](Yin_R_G1850_v1.md#finding) checks the obstruction for two distinct powers in a common normal metric, the identification of orders and the real examples.
+- [R1849 v1](Yin_R_G1849_v1.md#finding) checks both dual ranges, the invariant symmetric form test and the assumptions needed on trace metrics and lattices.
+- [R1848 v1](Yin_R_G1848_v1.md#finding) checks the dyadic signature calculation, conditional gap, single-prime fibers and comparison with subgroup cliques.
+- [R1847 v1](Yin_R_G1847_v1.md#finding) checks the signed matching condition, simultaneous endpoint restrictions and empty-interval counterexample.
+- [R1846 v1](Yin_R_G1846_v1.md#finding) checks the uniform exclusion of orthogonal integral splittings on every invariant full lattice and both diagonal adjoint tests.
+- [R1845 v1](Yin_R_G1845_v1.md#finding) checks the synchronized character calculation, additive predictor obstruction and finite sign reversal on a quartic.
+- [R1844 v1](Yin_R_G1844_v1.md#finding) checks the common subgroup obstruction, the simultaneous isolation at large primes and the different measure assumptions.
+- [R1843 v1](Yin_R_G1843_v1.md#finding) checks recovery of a stable lattice from the compressed powers and the prescribed denominator across the short powers on both summands.
+- [R1842 v1](Yin_R_G1842_v1.md#finding) checks the revised rank-one argument in C926 v40 under each additional hypothesis and the full graph application.
+- [R1841 v1](Yin_R_G1841_v1.md#finding) checks the single-gap construction, uniform logarithmic costs at the two functions and the divergent total measure.
+- [R1840 v1](Yin_R_G1840_v1.md#finding) refutes the general auxiliary implication (8) of C926 v38 in dimension four and checks the scope of the graph application.
+- [R1839 v1](Yin_R_G1839_v1.md#finding) checks both ordered return towers, the cutoff increments, the orthogonal estimates and the rank-dependent descent.
+- [R1838 v1](Yin_R_G1838_v1.md#finding) checks the cubic tail with small exponent loss, separated endpoint moments and the exceptional range for the aligned difference.
 - [R1837 v1](Yin_R_G1837_v1.md#finding) checks independent marking of return times, support of the determinant, integral levels and their simultaneous commutation in the specified ranges.
 - [R1836 v1](Yin_R_G1836_v1.md#finding) checks the arbitrary-order variance, GCD graphs on positive support, slit calculation, order extraction and the gap under the growth assumption.
 - [R1835 v1](Yin_R_G1835_v1.md#finding) checks the oblique splitting argument with its scalar multiplier, angle control, signed powers and Fourier conventions.

@@ -43,6 +43,14 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 <a id="unexcluded-corridors"></a>
 ## Candidate constructions and the condition for returning to type IV
 
+2026-12-15T10:27 UTC.
+The [signed matching estimate](../claims/Yin_C_G0345_v937.md#matching) gives a uniform gap for a whole reduced difference whenever the matching parameter grows at most polynomially in \(1+H\).
+For a shrinking family the [remaining integral](../claims/Yin_C_G0345_v937.md#windows) must come from gaps with many short changes of sign at both ends.
+It is necessary to control their frequency and strength together.
+The [example at one gap](../claims/Yin_C_G0345_v936.md#limits) precludes the stated universal sublinear estimate there, while its contribution to the whole integral vanishes.
+The [empty-interval example](../claims/Yin_C_G0345_v937.md#empty) also rules out improving the inverse-mean order to little-oh for all order lists.
+Keep the [cubic tail estimate](../claims/Yin_C_G0345_v935.md#statement) for large counts separate from the estimate for holes.
+
 2026-12-15T09:35 UTC.
 The [gap for a union of primitive orders](../claims/Yin_C_G0345_v934.md#statement) uses the smaller of three parameters, with no bound on the full least common multiple.
 They are [the largest pairwise least common multiple divided by the pole count, the inverse fraction of the largest orbit and the maximum number of orders in a dyadic interval](../claims/Yin_C_G0345_v934.md#orders).

@@ -15,6 +15,13 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 <a id="signed-frobenius"></a>
 ## Signed Frobenius pair counts and cyclic matchings
 
+2026-12-15T10:21 UTC.
+For the sampled prime support, suspend attempts to gain by passing to [one torsion subgroup](../claims/Yin_C_G0917_v189.md#graphs) containing the sampled graphs.
+Once both classes modulo eight up to sign occur, every such subgroup contains a representative of every shift up to sign, even when the orientations are chosen after sampling.
+The [arithmetic isolation on a tower](../claims/Yin_C_G0917_v189.md#isolation) also prevents a general containment in individual torsion resultants solely from the power relations.
+Those lifts allow large measure.
+Keep the specialized small-measure condition or a constraint on the actual prime ideals.
+
 2026-12-15T09:02 UTC.
 For the [sample of shifts](../claims/Yin_C_G0917_v187.md#test) one can equivalently estimate the [restricted radical of one integer](../claims/Yin_C_G0917_v188.md#radical) with an error \(O_{M_0}(n)\) for the whole sample.
 A polynomial in the original coefficients giving a divisibility test without a measure restriction must contain the [entire product over the selected shifts modulo sign](../claims/Yin_C_G0917_v188.md#divisibility), already for the simple inverse pair condition.
