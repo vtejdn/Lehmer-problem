@@ -25,6 +25,13 @@ This change of address preserves the reviewed mathematical inputs and scope.
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
 
+2026-12-15T23:27 UTC.
+On the order with its full integral action, the [exponential estimate for angular moments](../claims/Yin_C_G0926_v54.md#estimates) permits arbitrary invariant markings.
+The [two families](../claims/Yin_C_G0926_v54.md#families) exclude a uniform inverse over all degree-preserving inputs in that measure range.
+Restrict any attempt at the [inverse estimate](../claims/Yin_C_G0926_v54.md#transfer) to strict records and identify a use of minimality.
+On fields with more relative units than the powers and torsion, track the [restrictions on the pair of embeddings](../claims/Yin_C_G0926_v54.md#pairing-results) as well.
+A positive absolute bound for one specified family would give no such transfer.
+
 2026-12-15T18:20 UTC.
 Use the [seven successive binary digits](../claims/Yin_C_G0926_v49.md#first-digit) with the metric fixed throughout the block.
 They contribute more than \(0.60\nu\) in the comparison between the two powers.

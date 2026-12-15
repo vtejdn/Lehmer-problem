@@ -16,6 +16,31 @@ It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuin
 <a id="periodic-lifts"></a>
 ### Short representatives in periodic quotients
 
+2026-12-15T23:48 UTC.
+For a diagonal perturbation test [the full lattice](../claims/Yin_C_G0933_v60.md#test) separately from [one short input](../claims/Yin_C_G0933_v60.md#pair).
+Under the stated size and precision bounds the second test already forces both evaluations to vanish.
+Leave this range unless the source of a nonzero value changes.
+
+For [two signs in binary addition](../claims/Yin_C_G0933_v61.md#statement), use the [character estimates](../claims/Yin_C_G0933_v61.md#defects) where a multiple of bounded length is known.
+The [two record calculations](../claims/Yin_C_G0933_v61.md#finite) exclude the original logarithmic-depth bound with no degree cutoff.
+Test the entropy of the actual residue classes through the range in which the quotient can still separate new values.
+Separate a bound on the auxiliary carry law from a bound on the original collision probability.
+
+2026-12-15T23:27 UTC.
+The [change to the next lattice](../claims/Yin_C_G0933_v53.md#transition) now pays for one order per step, giving the [sharp cutoff at one less than the number of summands](../claims/Yin_C_G0933_v53.md#consequences) under the small-norm hypotheses.
+For [powers of conjugates](../claims/Yin_C_G0933_v54.md#conjugates) use the squarefree factors of the Laurent polynomial.
+For coefficients varying with the field, first [restrict to the coset determined by the characters of small height](../claims/Yin_C_G0933_v58.md#classification), and then [separate the factor multiplicities](../claims/Yin_C_G0933_v58.md#factors).
+The [field cost for longer products](../claims/Yin_C_G0933_v58.md#threshold) rules out using that theorem at the same polynomial scale merely by including more labels.
+Any proof requiring the [supply in (21)](../claims/Yin_C_G0933_v58.md#criterion) should give an independent reason for the lower bound.
+
+For [two separated interpolating blocks](../claims/Yin_C_G0933_v57.md#blocks) there are small nontrivial pairs, but the [multiplicity estimates](../claims/Yin_C_G0933_v57.md#quotient) force common factors at the crucial evaluations.
+The [test with moving contours](../claims/Yin_C_G0933_v57.md#limits) shows why improving the choice of circles alone can leave those multiplicities possible.
+Test perturbations against actual local congruences and a nonvanishing condition on both blocks.
+
+The [cost of forcing incidences](../claims/Yin_C_G0933_v55.md#color-cost) distinguishes the information in a color from the saving already implied by the measure.
+For rational primes the [orders in a product](../claims/Yin_C_G0933_v56.md#runs) require a further distinction between consecutive runs and inversion in the field.
+Keep the [ineffective length threshold](../claims/Yin_C_G0933_v56.md#long) explicit when using the rational estimate.
+
 2026-12-15T22:32 UTC.
 For [arbitrary unequal steps in a three-entry row](../claims/Yin_C_G0933_v47.md#dual), the middle regime separates the first minimum from the cost of the longest direction.
 The proof uses [proximity on a fixed curve](../claims/Yin_C_G0933_v46.md#statement).

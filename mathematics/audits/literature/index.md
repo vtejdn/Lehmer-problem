@@ -5,6 +5,13 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [DF09](DF09/readme.md#edition) | Carry process for ordinary addition. |
+| [Sch18](Sch18/readme.md#edition) | Fourth-moment interpolation in the [Caltech notes](../../literature/contents/Sch18.md). |
+| [Ber97](Ber97/readme.md#edition) | Fourth-moment method for weighted signs. |
+| [KRW25](KRW25/readme.md#edition) | Allocation of reciprocal factors for a prescribed autocorrelation. |
+| [Amo04](Amo04/readme.md#edition) | Interpolation and extrapolation in the [Parma survey](../../literature/contents/Amo04.md). |
+| [AV11](AV11/readme.md#edition) | Characteristic-zero recurrence comparison. |
+| [Sch80](Sch80/readme.md#edition) | Leading-coefficient induction and the scope of the available scan. |
 | [Sil24](Sil24/readme.md#edition) | Height conventions and the [lecture contents](../../literature/contents/Sil24.md). |
 | [SS15b](SS15b/readme.md#edition) | The incidence argument on a surface. |
 | [vF99](vF99/readme.md#edition) | The marked map and counting argument on a curve. |

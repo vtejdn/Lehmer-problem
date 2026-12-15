@@ -15,6 +15,20 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-15T23:34 UTC.
+For a [return with a prescribed distribution of equal relative norms](../claims/Yin_C_G0933_v59.md#rates), use the translated quadratic estimate before applying an entropy bound.
+The [excess cost for the mean radical](../claims/Yin_C_G0933_v59.md#records) is already comparable with the total logarithmic measure.
+A further bound obtained by paying the same largest-fiber cost therefore needs a new input to give the [uniform saving](../claims/Yin_C_G0933_v59.md#test).
+Check arithmetic constraints on the carries of an actual sum of words and on a second sign of the same evaluation.
+
+The [truncation for a fixed number of summands](../claims/Yin_C_G0933_v53.md#statement) resolves the question about losing one order per increase of rank.
+For growing lists of conjugates, use [the degree restriction](../claims/Yin_C_G0933_v58.md#degree-cost) before choosing the power and the field.
+Test sums symmetric in a whole block of roots to avoid adjoining all its members.
+Account for finite denominators even when ratios of such sums stabilize at infinity.
+
+For the [lattice approach](Yin_S_G0016.md#threshold) the [angular counterfamily](../claims/Yin_C_G0926_v54.md#counterfamily) requires a genuine use of the record hypothesis in the proposed lower bound.
+Test whether the trace pairing with the inverse different and the finite Fourier transform on the order give additional constraints on the actual binary distributions.
+
 2026-12-15T22:32 UTC.
 Use the [individual Gaussian criterion on a complete grid](../claims/Yin_C_G0147_v224.md#records) if a construction distinguishes an actual integer point.
 The [volume bound](../claims/Yin_C_G0147_v224.md#variable) persists even for a varying choice of grid.
