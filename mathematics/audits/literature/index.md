@@ -61,6 +61,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [BL02](BL02/readme.md) | [Yin_U001](BL02/Yin_U001.md) |
 | [BL96](BL96/readme.md) | [Two powers of independent local units](BL96/Yin_U001.md#bl96-u001) |
 | [BMZ07](BMZ07/readme.md) | [Bounded character relation](../../claims/Yin_C_G0345_v236.md#source) |
+| [BPS14](BPS14/readme.md#edition) | [Toric Arakelov roof-function heights and the Fubini--Study versus canonical degree dichotomy](BPS14/Yin_U001.md#bps14-u001) |
 | [BR06](BR06/readme.md) | [Yin_U001](BR06/Yin_U001.md) |
 | [BR10](BR10/readme.md) | [Yin_U001](BR10/Yin_U001.md), [Yin_U002](BR10/Yin_U002.md) |
 | [BS09](BS09/readme.md) | [Yin_U001](BS09/Yin_U001.md) |
@@ -93,6 +94,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Byo15](Byo15/readme.md) | [Outer automorphisms and projective isometry indices of classical groups](Byo15/Yin_U001.md#classical-outer) |
 | [CDPT26](CDPT26/readme.md) | [Yin_U001](CDPT26/Yin_U001.md) |
 | [CDT24](CDT24/readme.md) | [Yin_U001](CDT24/Yin_U001.md) |
+| [CDT25b](CDT25b/readme.md#edition) | [Quantitative arithmetic holonomy bounds and dihedral two-branch uniformization](CDT25b/Yin_U001.md#cdt25b-u001) |
 | [CFMZ26](CFMZ26/readme.md) | [Yin_U001](CFMZ26/Yin_U001.md), [Yin_U002](CFMZ26/Yin_U002.md), [Yin_U003](CFMZ26/Yin_U003.md) |
 | [CFMZ26b](CFMZ26b/readme.md) | [Yin_U001](CFMZ26b/Yin_U001.md) |
 | [CGL26](CGL26/readme.md) | [Yin_U001](CGL26/Yin_U001.md#cgl26-u001): construction and existing fixed-support coverage |
@@ -118,6 +120,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [DFV13](DFV13/readme.md) | [The reciprocal-block hypothesis in the gap theorem](DFV13/Yin_U001.md#dfv13-u001) |
 | [DGB16](DGB16/readme.md) | [Yin_U001](DGB16/Yin_U001.md), [Yin_U002](DGB16/Yin_U002.md), [Yin_U003](DGB16/Yin_U003.md), [Yin_U004](DGB16/Yin_U004.md) |
 | [DGT20](DGT20/readme.md) | Source and edition notes |
+| [DH24b](DH24b/readme.md#edition) | [Unit-circle root repulsion, cyclotomic averages and atoral torsion-orbit equidistribution](DH24b/Yin_U001.md#dh24b-u001) |
 | [DHKW06](DHKW06/readme.md#edition) | [Exact polynomially weighted lattice-point sums in fixed dimension](DHKW06/Yin_U001.md#sum) |
 | [DJ20](DJ20/readme.md) | [Yin_U001](DJ20/Yin_U001.md) |
 | [DJS18](DJS18/readme.md) | [Finite remainder graph for bounded-digit multiples](DJS18/Yin_U001.md#djs18-u001) |
@@ -186,6 +189,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [GM84](GM84/readme.md) | [Three fixed primes generating the multiplicative group modulo a prime](GM84/Yin_U001.md#gm84-u001) |
 | [GMR18](GMR18/readme.md) | [Yin_U001](GMR18/Yin_U001.md) |
 | [GO08](GO08/readme.md) | [Yin_U001](GO08/Yin_U001.md) |
+| [GR13](GR13/readme.md#edition) | [Absolute minima, maximal Arakelov slopes and tensor products of adelic Hermitian bundles](GR13/Yin_U001.md#gr13-u001) |
 | [GS20](GS20/readme.md) | [Irreducibles with leading coefficients and a finite congruence](GS20/Yin_U001.md#prescribed-irreducibles) |
 | [GW04](GW04/readme.md) | [One-step rotation of regularly spaced punctures](GW04/Yin_U001.md#rotation) |
 | [GW21](GW21/readme.md) | [Yin_U001](GW21/Yin_U001.md), [Yin_U002](GW21/Yin_U002.md) |
@@ -220,6 +224,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [JT26](JT26/readme.md) | [Yin_U001](JT26/Yin_U001.md), [Yin_U002](JT26/Yin_U002.md) |
 | [Jen25](Jen25/readme.md) | [Yin_U001](Jen25/Yin_U001.md) |
 | [Jo13](Jo13/readme.md) | [Yin_U001](Jo13/Yin_U001.md#jo13-u001): primitive full-cycle classification and the actual permutation-action boundaries |
+| [KMZ23](KMZ23/readme.md#edition) | [Geometric rank, border subrank and large-prime analytic rank of integer tensors](KMZ23/Yin_U001.md#kmz23-u001) |
 | [KOR00](KOR00/readme.md) | [Yin_U001](KOR00/Yin_U001.md) |
 | [KP15](KP15/readme.md) | [Yin_U001](KP15/Yin_U001.md#kp15-u001): open continuants, Alexander substitution and the cyclic-boundary applicability limit. |
 | [KPV22](KPV22/readme.md) | [Yin_U001](KPV22/Yin_U001.md) |
@@ -301,10 +306,14 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Ope26d](Ope26d/readme.md) | [Yin_U001](Ope26d/Yin_U001.md) |
 | [Ope26i](Ope26i/readme.md) | Placed tensors in Hilbert space, convex-hull mean-width costs and joint position convexity |
 | [Ope26j](Ope26j/readme.md) | [Planar spectral functionals and two-error tensor stability beyond bipartite cut ranks](Ope26j/Yin_U001.md#ope26j-u001) |
-| [Ope26k](Ope26k/readme.md) | [Adelic comparison inequalities for global geometric and local random tensor functionals](Ope26k/Yin_U001.md#ope26k-u001) |
+| [Ope26k](Ope26k/readme.md) | [Adelic tensor comparison inequalities, the Hilbert--Schmidt bridge recovery and fixed-rank Hodge packet limits](Ope26k/Yin_U001.md#ope26k-u001) |
 | [Ope26l](Ope26l/readme.md) | [Dual-weight Witt-vector jets, placewise tensor choice and residue-field functional gluing](Ope26l/Yin_U001.md#ope26l-u001) |
 | [Ope26m](Ope26m/readme.md) | [Effective truncated Vojta discriminant barrier, single-Witt-variable bucketing and local simulation](Ope26m/Yin_U001.md#ope26m-u001) |
 | [Ope26n](Ope26n/readme.md) | Source and edition notes on effective Zilber--Pink defect bounds for mixed Shimura varieties |
+| [Ope26o](Ope26o/readme.md#edition) | [Four-corner rectangle tensor prices of finite Fourier character tables and Toeplitz contrast](Ope26o/Yin_U001.md#ope26o-u001) |
+| [Ope26p](Ope26p/readme.md#edition) | [Dyadic Galois row translates, mean vanishing orders and fixed-rank exponential packet-mass limits](Ope26p/Yin_U001.md#ope26p-u001) |
+| [Ope26r](Ope26r/readme.md#edition) | [Weak p-adic Schanuel theorem, regulator ranks and ineffective fixed-tuple height thresholds](Ope26r/Yin_U001.md#ope26r-u001) |
+| [Ope26t](Ope26t/readme.md#edition) | [Dual-prime Bombieri--Stepanov digit masking and fixed-field Dedekind prime-excess scaling](Ope26t/Yin_U001.md#ope26t-u001) |
 | [PP08](PP08/readme.md) | [Yin_U001](PP08/Yin_U001.md) |
 | [PR04](PR04/readme.md) | Source and edition notes |
 | [PR04b](PR04b/readme.md) | [The Ronkin function and its torus normalization](PR04b/readme.md#ronkin) |

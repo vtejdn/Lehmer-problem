@@ -14,9 +14,11 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Replace algebraically uncoupled max-coefficient power probes with single-lift rank-at-least-d/2 probes carrying an intrinsic characteristic-zero Frobenius or resultant identity that simultaneously preserves a uniform negative height sum and permits S15 recovery, without adding primes to uncoupled height calculations. |
+| disposition | superseded |
+| priority | Superseded on 2026-12-15 by merging S14 and S15 into S17 for coupled single-lift placewise Frobenius gluing and bounded-variable Witt-jet recovery alongside sibling S18. Carry all active obligations in S17. |
 | parent | [Arithmetic tensor geometry and Witt-jet route](Yin_S_G0012.md#route) |
+
+2026-12-15 UTC: merged with [S15](Yin_S_G0015.md#witt-jet-decoding) into [S17](Yin_S_G0017.md#coupled-gluing-and-witt-recovery) (with Witt-free four-corner Fourier character-table and bridge-inequality probes separated into [S18](Yin_S_G0018.md#rectangle-fourier-bridge)), because [C928v2](../claims/Yin_C_G0928_v2.md#probes)--[C928v24](../claims/Yin_C_G0928_v24.md#statement) proved that designing negative placewise height sums independently of low-variable Witt-jet recovery is mathematically sterile; all retained evidence and rank-\(\ge d/2\) single-lift obligations continue in [S17](Yin_S_G0017.md#merge-lineage).
 
 <a id="target-and-mechanism"></a>
 ## Current question and concrete mechanism

@@ -68,5 +68,5 @@ It concerns the cost of these representations, leaving the value of the general 
 
 For a new target, give the shared factors and compute the total entry count, the two errors and every transport cost.
 For a different upper bound or a finite construction, exhibit the inequality that avoids the [asymptotic obstruction](../ledger/Yin_L_G0465_v1.md#powers).
-Reopen on such evidence and test the [calibration conditions](Yin_S_G0012.md#calibration-gates) before an external proof audit.
-The [place-dependent](Yin_S_G0014.md#next-step) and [Witt](Yin_S_G0015.md#next-step) branches of the parent remain active.
+Reopen on such evidence and test the [calibration conditions](Yin_S_G0012.md#calibration-gates) before an external proof audit; note also that over \(\overline{\mathbb Q}\) a standalone separable commutative algebra multiplication \(3\)-tensor splits into \(I_d\) with equal subrank, geometric rank and tensor rank ([KMZ23-U001](../audits/literature/KMZ23/Yin_U001.md#kmz23-u001)).
+The coupled [placewise-and-Witt](Yin_S_G0017.md#next-step) and Witt-free [four-corner Fourier bridge](Yin_S_G0018.md#next-step) branches of the parent remain active (superseding standalone [S14](Yin_S_G0014.md#route) and [S15](Yin_S_G0015.md#route)).

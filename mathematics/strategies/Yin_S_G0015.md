@@ -14,9 +14,11 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether a single-lift rank-at-least-d/2 probe menu built from an intrinsic characteristic-zero Frobenius or resultant identity admits bounded-variable Witt-jet annihilation and target recovery on the exact matrices giving S14's negative height sum, suspending further multi-lift or invariance counting theorems and closed bounded-parameter Type IV tests. |
+| disposition | superseded |
+| priority | Superseded on 2026-12-15 by merging S14 and S15 into S17 for coupled single-lift placewise Frobenius gluing and bounded-variable Witt-jet recovery alongside sibling S18. Carry all active obligations in S17. |
 | parent | [Arithmetic tensor geometry and Witt-jet route](Yin_S_G0012.md#route) |
+
+2026-12-15 UTC: merged with [S14](Yin_S_G0014.md#placewise-adelic-gluing) into [S17](Yin_S_G0017.md#coupled-gluing-and-witt-recovery) (with Witt-free four-corner Fourier character-table and bridge-inequality probes separated into [S18](Yin_S_G0018.md#rectangle-fourier-bridge)), consolidating single-lift rank-\(\ge d/2\) probe construction and bounded-variable (\(f=O(1/\mu)\)) Witt-jet recovery on one shared functional identity; all retained evidence and obligations continue in [S17](Yin_S_G0017.md#merge-lineage).
 
 <a id="target-and-mechanism"></a>
 ## Current question and concrete mechanism
