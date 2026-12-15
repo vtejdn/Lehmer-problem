@@ -15,6 +15,53 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-15T20:45 UTC.
+For a [single eligible factor](../claims/Yin_C_G0934_v22.md#statement), use the negative definite covariance of the original orbit without cyclotomic padding.
+The bound on the positive exterior sum remains uniform up to the open norm boundary.
+Test the [rounded derivatives](../claims/Yin_C_G0934_v22.md#rounding) for a selection on arbitrary shrinking records.
+The [two-node example](../claims/Yin_C_G0934_v22.md#simultaneous) rules out replacing joint negativity by separate tests for general reciprocal inputs.
+It lies outside the record class.
+The [degree-ten example](../claims/Yin_C_G0934_v22.md#septic) works because the cofactor can carry a large denominator.
+
+On [corrected traces](../claims/Yin_C_G0147_v220.md#applications), the field of a weight has bounded index on the degree-preserving branch whenever the hypotheses of that result hold.
+A construction inside subfields of growing index therefore cannot provide those weights.
+For [powered and rotated traces](../claims/Yin_C_G0147_v218.md#records), the two bounded cost tests would even give attainment.
+Seek a source for the [growing costs](../claims/Yin_C_G0147_v218.md#growing) on the same polynomial.
+For [periods modulo one](Yin_S_G0004.md#periodic-lifts), distinguish the two-term construction from an arbitrary lift of bounded Fourier norm.
+
+2026-12-15T20:16 UTC.
+In [C147 v219](../claims/Yin_C_G0147_v219.md#statement) one nontorsion pole on the circle with bounded residue degree suffices for a power from a finite set when the total variation on torsion poles and the relative count of nontorsion poles are controlled.
+Keep the [earlier factors in the second fraction](../claims/Yin_C_G0147_v219.md#scales) during the grid argument.
+Investigate the [index of the residue field](../claims/Yin_C_G0147_v220.md#statement) without bounding the degree of the residue.
+For the [paired residues of C917 v226](../claims/Yin_C_G0917_v226.md#criterion), the two explicit grids have zero measure.
+A useful upper bound must apply to the actual powered pairs of positive measure.
+
+The [polynomial direction test](../claims/Yin_C_G0934_v20.md#statement) permits the cofactor to carry large denominators.
+On the degree-ten input, [the cubic](../claims/Yin_C_G0934_v20.md#cubic) costs two at norm below four fifths and requires the prime 2411 in the localization for that unpadded polynomial.
+Check whether one can drop the fixed norm margin when estimating the total exterior logarithm.
+In [the binomial construction from a quotient by one linear factor](../claims/Yin_C_G0872_v4.md#division) the full linear denominator cost survives even on the intended input, so this construction gives no such saving on the whole output.
+
+2026-12-15T20:03 UTC.
+A uniform bound on the [minimum total polar cost](../claims/Yin_C_G0934_v17.md#statement) over the indicated strict records is [equivalent to attainment of the least positive logarithmic measure](../claims/Yin_C_G0147_v217.md#attainment).
+Ordinary differentiation suffices for that minimum.
+The [new finite list for short rational functions](../claims/Yin_C_G0147_v217.md#statement) even permits residue fields of varying bounded degree.
+The [resulting divergence](../claims/Yin_C_G0147_v217.md#polar) applies on degree-preserving inputs of bounded measure as their degrees grow, regardless of convergence to zero.
+Test the [extension to a single marked circle pole](../claims/Yin_C_G0147_v219.md#statement) with the full variation of the torsion residues.
+
+Prioritize the [individual exterior factor](../claims/Yin_C_G0934_v13.md#transfer).
+The [finite convex hull](../claims/Yin_C_G0934_v18.md#statement) decides a proposed factor, and the [exact linear example](../claims/Yin_C_G0934_v18.md#multiplicity) shows the scale of the repetitions even at degree ten.
+Test nonconstant polynomial directions, keeping track of the denominator primes of the cofactor.
+The [field criterion](../claims/Yin_C_G0934_v16.md#statement) applies to bounded relative extensions over suitable expanding numbers, with the [trace obstruction](../claims/Yin_C_G0934_v16.md#limitations) on the Salem branch.
+The [exact binomial threshold](../claims/Yin_C_G0872_v2.md#statement) and [number field version](../claims/Yin_C_G0872_v3.md#low) limit universal coefficient multipliers.
+A cancellation at a single input still requires an estimate on that output.
+
+The [stable deletion test](../claims/Yin_C_G0934_v19.md#statement) can use real coefficients subject to integrality of the whole output.
+At degree at most two its [required weight on Salem inputs](../claims/Yin_C_G0934_v19.md#discriminant) diverges on any shrinking sequence.
+Investigate the higher-order terms using the relative positions of all roots.
+The [near-interlacing estimate](../claims/Yin_C_G0934_v15.md#statement) has sharp angular and radial constants for real reciprocal pairs.
+Its [minimum](../claims/Yin_C_G0934_v15.md#minimum) is attained and computable.
+Seek arithmetic supply of a bounded simultaneous choice across the original records.
+
 2026-12-15T19:12 UTC.
 Use the [exterior separation above the leading coefficient](../claims/Yin_C_G0934_v13.md#statement) for nonreciprocal primitive factors of bounded leading coefficient.
 For the [polar derivative](../claims/Yin_C_G0934_v13.md#polar), test whether the [required bound](../claims/Yin_C_G0934_v13.md#transfer) is compatible with the [exact prime costs](../claims/Yin_C_G0934_v13.md#valuations) under arbitrary cyclotomic padding.

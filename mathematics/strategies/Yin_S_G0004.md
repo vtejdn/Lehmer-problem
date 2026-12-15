@@ -16,6 +16,25 @@ It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuin
 <a id="periodic-lifts"></a>
 ### Short representatives in periodic quotients
 
+2026-12-15T20:45 UTC.
+On the mixed branch, [C917 v227](../claims/Yin_C_G0917_v227.md#two-term) confines a simultaneous bound for both two-term costs to indices at most linear in the degree.
+Its [general period theorem](../claims/Yin_C_G0917_v227.md#statement) bounds the prime powers linearly under a bound on the mean positive logarithm.
+In [C917 v228](../claims/Yin_C_G0917_v228.md#statement) arbitrary polynomial orders actually occur as that budget grows.
+The measures in this construction stay away from zero.
+Determine which delays can support large periods at fixed seed by [grouping the residue classes of the defect](../claims/Yin_C_G0917_v225.md#periods) along the ordinary and delayed shifts together.
+In particular, test both reduction at a prime and a factor without any roots on the circle after imposing a relation between the shifts.
+
+2026-12-15T19:47 UTC.
+In [C933 v44](../claims/Yin_C_G0933_v44.md#records) the power order and the full ring together give a necessary condition on the complete reduction of a record at two.
+In degree two modulo four at most two classes survive in the whole period window for sufficiently large eligible records.
+Use the [coefficient criterion](../claims/Yin_C_G0933_v44.md#converse) for the corresponding integral values and test [the digit condition](../claims/Yin_C_G0933_v44.md#ternary) separately.
+There is no argument forcing a third class on shrinking records.
+The example of seventeen and thirty-one lifts in [C933 v41](../claims/Yin_C_G0933_v41.md#single) concerns a different size range.
+
+When using the [two linear forms at even periods](../claims/Yin_C_G0933_v43.md#auxiliaries), further optimization over the same domain cannot improve the [limiting costs](../claims/Yin_C_G0933_v43.md#minima).
+The prescribed residue excludes the exceptional equation independently of record minimality.
+Do not infer the [additional selection on records](../claims/Yin_C_G0933_v43.md#records) from the asymptotic estimate.
+
 2026-12-15T19:12 UTC.
 Use the [two tests for partial local agreement in C933 v42](../claims/Yin_C_G0933_v42.md#statement) on strict degree records with large prime period.
 In the first test count both the numerator and denominator costs even when all poles avoid the matching primes.

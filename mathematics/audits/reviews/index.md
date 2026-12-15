@@ -1,5 +1,24 @@
 # Reviews Index
 
+- [R1971 v1](Yin_R_G1971_v1.md#finding) checks the construction, arbitrary polynomial order of the period and sharpness tests in C917 v228.
+- [R1970 v1](Yin_R_G1970_v1.md#finding) checks the uniform comparison, the covariance criterion, the integer rounding and both interpolation examples in C934 v22.
+- [R1969 v1](Yin_R_G1969_v1.md#finding) checks the period theorem for varying mixed inputs, the trace bound and the linear search range in C917 v227.
+- [R1968 v1](Yin_R_G1968_v1.md#finding) checks the recovery of a power over the residue field and the height estimates in both domains of C147 v220.
+- [R1967 v1](Yin_R_G1967_v1.md#finding) checks the powered trace lattices, universal divisibility, exponent bound and growing costs in C147 v218.
+- [R1966 v1](Yin_R_G1966_v1.md#finding) checks residue pairing, the conditional growing-prime transfer and the degree threshold on two zero-measure grids in C917 v226.
+- [R1965 v1](Yin_R_G1965_v1.md#finding) checks the support-dependent denominator estimates and the sharp divided difference limit in C872 v4.
+- [R1964 v1](Yin_R_G1964_v1.md#finding) checks the removal of large torsion factors and the single-pole and disk-correction conclusions of C147 v219.
+- [R1963 v1](Yin_R_G1963_v1.md#finding) checks polynomial directions, the localized interpolation test and the exact minima two and six of C934 v20.
+- [R1962 v1](Yin_R_G1962_v1.md#finding) checks the fixed lists for short fractions, integral moments and equivalence of bounded total polar cost to attainment in C147 v217.
+- [R1961 v1](Yin_R_G1961_v1.md#finding) checks the stable deletion estimates, exact weights on both records and the Salem discriminant test in C934 v19.
+- [R1960 v1](Yin_R_G1960_v1.md#finding) checks the finite convex hull, exact interpolation, variable directions and minimum repetition count of C934 v18.
+- [R1959 v1](Yin_R_G1959_v1.md#finding) checks the field-independent alternatives, single root of the relation and sharp odd-degree bound of C872 v3.
+- [R1958 v1](Yin_R_G1958_v1.md#finding) checks both dyadic branches, the coefficient converse, the ternary tests and the restriction in degrees two modulo four in C933 v44.
+- [R1957 v1](Yin_R_G1957_v1.md#finding) checks the reduction to ordinary differentiation, the exact trace modulus and the finite total-cost algorithm in C934 v17.
+- [R1956 v1](Yin_R_G1956_v1.md#finding) checks the exact high-degree minimum and the classification at subexponential measure in C872 v2.
+- [R1955 v1](Yin_R_G1955_v1.md#finding) checks the exclusion of the exceptional equation and the sharp radical costs for the two auxiliary forms of C933 v43.
+- [R1954 v1](Yin_R_G1954_v1.md#finding) checks the sharp angular and radial constants, the finite minimum and the two corrected power tests in C934 v15.
+- [R1953 v1](Yin_R_G1953_v1.md#finding) checks the norm estimate, real translates, matrix cycles and the two field obstructions in C934 v16.
 - [R1952 v1](Yin_R_G1952_v1.md#finding) checks partial agreement at prime periods, exceptional curves, cyclotomic descent and the count of targets in C933 v42.
 - [R1951 v1](Yin_R_G1951_v1.md#finding) checks the separation above a bounded leading coefficient, both derivative tests and their exact examples in C934 v13.
 - [R1950 v1](Yin_R_G1950_v1.md#finding) checks the two limiting groups, transverse integral and power obstruction for rotating grids in C934 v14.
