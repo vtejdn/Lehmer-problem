@@ -15,6 +15,19 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-15T12:34 UTC.
+For [S20](Yin_S_G0020.md#classification), use the exact denominator theorem and the distinction between the constant and varying arithmetic signatures.
+The [actual degree-ten input](../claims/Yin_C_G0933_v16.md#arithmetic) rules out a uniform transfer of the independent predictions.
+Pursue the [arithmetic cost estimate](Yin_S_G0020.md#tower) and the [conditional parity moments](Yin_S_G0020.md#parities).
+Investigate the remaining classification at general orders alongside these quantitative questions.
+
+For [S4](Yin_S_G0004.md#fiber-products), the entropy estimate reaches growing supports but is sublinear.
+Keep the doubling problem open for larger terminal lengths.
+The [moment alternative](../claims/Yin_C_G0933_v21.md#criterion) requires a nonzero value from a short integral solution under a genuinely small-measure hypothesis.
+Stop the proposed class relation test at the [disproved scale](../claims/Yin_C_G0933_v23.md#proposal).
+In [S8](Yin_S_G0008.md#signed-frobenius) restrict further prime tests to deductions using more than the aggregate power symbols.
+Keep a separate search for genuine constructions in [S19](Yin_S_G0019.md#unexcluded-corridors).
+
 2026-12-15T10:58 UTC.
 Investigate the [new signature question in S20](Yin_S_G0020.md#test) alongside the [sampled prime upper test](../claims/Yin_C_G0917_v187.md#test).
 For fixed polynomial degree and then increasing dyadic conductor, [reciprocity and the full powered values](../claims/Yin_C_G0933_v9.md#transfer) produce a specific family of low-change signatures.

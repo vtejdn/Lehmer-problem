@@ -1,5 +1,23 @@
 # Reviews Index
 
+- [R1873 v1](Yin_R_G1873_v1.md#finding) checks simultaneous mixed derivative vanishing, polynomial divisibility and the normalized prime weight for independent square roots in C933 v27.
+- [R1872 v1](Yin_R_G1872_v1.md#finding) checks the bilinear identity at four independent residues and its extension to all odd inverse images.
+- [R1871 v1](Yin_R_G1871_v1.md#finding) checks the fixed-grid criterion and independently reproduces all 2048 ranks in J211.
+- [R1870 v1](Yin_R_G1870_v1.md#finding) checks the exact denominator theorem, divergence on both split factors of order seventeen and the classification of constant arithmetic signatures.
+- [R1869 v1](Yin_R_G1869_v1.md#finding) checks the odd-prime pushforward identity, including primes dividing either conductor, and equality of the two prime supports.
+- [R1868 v1](Yin_R_G1868_v1.md#finding) checks the cost of recombined principal relations and the Salem counterexamples at the proposed scale.
+- [R1867 v1](Yin_R_G1867_v1.md#finding) checks the moment divisibility argument, both obstructions to nonvanishing and the exact scope of the remaining criterion.
+- [R1866 v1](Yin_R_G1866_v1.md#finding) checks the parity moments for actual labelled sums, the limiting sampling argument and the degree-ten exception.
+- [R1865 v1](Yin_R_G1865_v1.md#finding) checks the angular cuts, the doubling action and orbit criterion under the explicit rationality hypothesis.
+- [R1864 v1](Yin_R_G1864_v1.md#finding) checks independence at auxiliary orders and the square-root entropy bound for growing supports at every terminal length.
+- [R1863 v1](Yin_R_G1863_v1.md#finding) checks the rationality of the jump labels and real limits and specifies the binomial convention for the attribution to Sinnott.
+- [R1862 v1](Yin_R_G1862_v1.md#finding) checks the power-residue products and multiplicities for the full rows and independently verifies J210 on the quartic.
+- [R1861 v1](Yin_R_G1861_v1.md#finding) checks the independent model threshold, the quantifiers for attaining it and the strict arithmetic exception from the degree-ten polynomial.
+- [R1860 v1](Yin_R_G1860_v1.md#finding) checks the integral sign and Gram obstructions, the two real minima and the exact degree-ten example.
+- [R1859 v1](Yin_R_G1859_v1.md#finding) checks the number of subsets of prescribed size, the prime estimate and the construction of compatible zero signatures at fixed positive cost.
+- [R1858 v1](Yin_R_G1858_v1.md#finding) checks the binary transform and projections and independently verifies J209, including both exhaustive searches.
+- [R1857 v1](Yin_R_G1857_v1.md#finding) checks uniform separation of bounded collections of fibers, the conditional entropy estimate and the two failed terminal lengths.
+- [R1856 v1](Yin_R_G1856_v1.md#finding) checks the projective character bound, the descent of constant signatures and the equivalence with a restricted subgroup clique problem.
 - [R1855 v1](Yin_R_G1855_v1.md#finding) checks the transfer by a unit equation, the full sequence of sign identities, the range of distinctness and the conditional lower bound.
 - [R1854 v1](Yin_R_G1854_v1.md#finding) checks common normality over a totally real trace field, the integral restrictions and a Salem family with large rank.
 - [R1853 v1](Yin_R_G1853_v1.md#finding) checks the class group formulas, joint character distribution and J208, restricting the cost comparison to nonempty products that pass the test.

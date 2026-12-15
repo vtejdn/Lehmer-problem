@@ -25,6 +25,13 @@ This change of address preserves the reviewed mathematical inputs and scope.
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
 
+2026-12-15T11:43 UTC.
+Suspend rounding the minimizing compatible metric to an [integral involution](../claims/Yin_C_G0926_v48.md#involutions) of the invariant form.
+The two energies separate in the stated small-measure range.
+Moreover, on inputs preserving degree at all powers an [integral definite splitting](../claims/Yin_C_G0926_v48.md#sign-projections) must deviate ever more from orthogonality in every normal metric if the measure tends to zero.
+[Integral positive forms](../claims/Yin_C_G0926_v48.md#gram-bound) of nearly unit determinant per dimension cannot have expansion tending to zero either.
+Keep the search for projections unrelated to a definite summand and for congruent powers open.
+
 2026-12-15T11:12 UTC.
 When every inverse pair is fixed by conjugation, the [two trace lines](../claims/Yin_C_G0926_v47.md#statement) give a complete description in the large-degree range.
 In the [integral Salem examples](../claims/Yin_C_G0926_v47.md#example-statement) the rank of the commutator with the trace operator equals \(m-1\) in degree \(2m\), even with one block of labels.

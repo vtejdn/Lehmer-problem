@@ -1,5 +1,9 @@
 # Computations Index
 
+- [J212, seven primitive quadratic characters](programs/Yin_J_G0212/readme.md#statement) compares the block calculation with a full scan for conductors dividing the product of the five Fermat primes through 65537.
+- [J211, binary ranks on fixed angular grids](programs/Yin_J_G0211/readme.md#statement) tests the two spaces of signatures at conductor 16384 for all 2048 odd denominators up to 4095.
+- [J210, shifted resultants for a reciprocal quartic](programs/Yin_J_G0210/readme.md#scope) compares two exact calculations on all sixteen orientations and checks eight certificates above the prime cutoff.
+- [J209, two trace orbits of order seventeen](programs/Yin_J_G0209/readme.md#statement) checks the angular signatures, the projections for one integral polynomial and the minimum numbers of changes under two norm bounds.
 - [J208, four rational primes at conductor 128](programs/Yin_J_G0208/readme.md#statement) tests the low-change signatures of all 1,185,921 choices of at most one label per prime for this fixed tuple.
 - [J201, cyclotomic negative returns at delays four through seven](programs/Yin_J_G0201/readme.md#run) enumerates the nine Pisot minima and all sixteen return factorizations.
 - [J200, one-direction integral complements on the 45 Boyd inputs](programs/Yin_J_G0200/readme.md#census) enumerates 181 complete interlacers and tests the two endpoints for negative-constant matching seeds.

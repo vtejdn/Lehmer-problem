@@ -15,6 +15,14 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 <a id="signed-frobenius"></a>
 ## Signed Frobenius pair counts and cyclic matchings
 
+2026-12-15T12:19 UTC.
+Suspend attempts to deduce recurring rational primes across rows merely from aggregate power-residue characters.
+For each oriented lift and every allowed order the [complete products cancel](../claims/Yin_C_G0917_v190.md#symbols).
+The [corrections after sampling](../claims/Yin_C_G0917_v190.md#sampling) use primes of total distinct weight within the budget.
+Their character values do not control the weight of the surviving primes.
+[The exact quartic test](../computations/programs/Yin_J_G0210/readme.md#certificate) separates the supports up to inversion, outside the small-measure range.
+Any new estimate must use additional information on the distribution of the actual points and on the small measure.
+
 2026-12-15T10:21 UTC.
 For the sampled prime support, suspend attempts to gain by passing to [one torsion subgroup](../claims/Yin_C_G0917_v189.md#graphs) containing the sampled graphs.
 Once both classes modulo eight up to sign occur, every such subgroup contains a representative of every shift up to sign, even when the orientations are chosen after sampling.

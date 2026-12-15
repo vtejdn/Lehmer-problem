@@ -72,3 +72,65 @@ At a single level the [identification by square classes](../claims/Yin_C_G0933_v
 [Tuples of any fixed even length](../claims/Yin_C_G0933_v10.md#patterns) can require every rational prime in the tuple, even if labels on a proper subset may be chosen afresh.
 For the [instance of four primes](../computations/programs/Yin_J_G0208/readme.md#outcome) and the general [cost comparison](../claims/Yin_C_G0933_v10.md#decision-joint-character-cancellation), minimize only among nonempty products satisfying the variation bound.
 Investigate simultaneous residue character cancellation with a cost bound, including products of growing length, and test the effect of requiring the same sign data on all levels.
+
+<a id="independence"></a>
+## Actual prime characters and a comparison with independent vectors
+
+2026-12-15T11:43 UTC.
+Use the [binary transform](../claims/Yin_C_G0933_v12.md#transform) to evaluate the dyadic signs.
+For compatible data the [first sign equations on all levels](../claims/Yin_C_G0933_v12.md#projection) imply the rest.
+Keep the [common real function](../claims/Yin_C_G0933_v12.md#grids), the separation and the prime budget.
+The [two split orbits at order seventeen](../computations/programs/Yin_J_G0209/readme.md#orbits) and [bounded searches](../computations/programs/Yin_J_G0209/readme.md#search) test only the specified finite ranges.
+
+A constant signature over one rational prime in the tower yields a [zero signature one level down](../claims/Yin_C_G0933_v13.md#descent).
+The [restricted equivalence](../claims/Yin_C_G0933_v13.md#tower) still requires a size estimate for the actual primes.
+For many primes, zero signatures are attainable on every high level at a prescribed [positive limiting cost](../claims/Yin_C_G0933_v15.md#statement), even with every rational prime used at most once.
+The construction with subexponential individual prime sizes attains \(2\log2\).
+It does not establish a lower bound.
+
+In the [independent assignment preserving projections and parities](../claims/Yin_C_G0933_v16.md#model), almost surely every admissible sequence has lower limiting cost at least \(\log2\) and this value is [attained](../claims/Yin_C_G0933_v16.md#attainment).
+The [arithmetic exception in degree ten](../claims/Yin_C_G0933_v16.md#arithmetic) lies strictly below this threshold at every sufficiently large conductor.
+Consequently the model's small-event estimates cannot be carried over uniformly to the actual primes.
+Seek an arithmetic lower bound compatible with this exception, or a mechanism producing arbitrarily small eventual cost.
+
+<a id="parities"></a>
+## Parities of binary sums at actual primes
+
+2026-12-15T12:28 UTC.
+A [second moment for the actual labelled sums](../claims/Yin_C_G0933_v20.md#statement) detects the behavior of the [degree-ten input](../claims/Yin_C_G0933_v20.md#lehmer) without any assumption of independence among primes.
+Study the [lower estimate on conditional biases](../claims/Yin_C_G0933_v20.md#criterion) at a fixed number of translates before increasing their number.
+The sampling averages concern one tuple held fixed throughout each word.
+The separate [mask when there are no unit-circle roots](../claims/Yin_C_G0933_v20.md#masks) uses a circular unit, since the paired ideal signs vanish.
+An application using only the paired signs must retain that limitation.
+
+<a id="classification"></a>
+## Which dyadic signs have bounded variation
+
+2026-12-15T12:34 UTC.
+When the number of changes is bounded, [the surviving jumps have rational labels](../claims/Yin_C_G0933_v17.md#statement).
+This supplies the hypothesis of the [fixed angular description](../claims/Yin_C_G0933_v19.md#statement).
+The two corresponding finite sets remain paired after [raising roots to an odd prime power and folding the multiplied cuts](../claims/Yin_C_G0933_v22.md#pushforward), with multiplicities taken modulo two.
+The [full fibers at a highest prime power](../claims/Yin_C_G0933_v24.md#denominators) then force equality of the least common denominator of the angles and the least common multiple of the orders of the residue roots of odd multiplicity.
+
+In particular, the two separate order-seventeen trace factors each have [unbounded variation](../claims/Yin_C_G0933_v24.md#seventeen).
+This conclusion uses only the row at conductor 128 as a finite witness.
+More generally, the [exact denominator](../claims/Yin_C_G0933_v24.md#statement) supplies the fixed-grid hypothesis in [C933 v25](../claims/Yin_C_G0933_v25.md#variation).
+For every odd least common multiple through 4095 the [rank test](../claims/Yin_C_G0933_v25.md#range) therefore forces complete cyclotomic parity classes away from \(X\) whenever variation is bounded.
+Such classes give [bounded variation](../claims/Yin_C_G0933_v12.md#complete) without an order bound.
+The converse at unbounded orders remains to be determined.
+
+For the original fixed inputs the [signature is constant infinitely often](../claims/Yin_C_G0933_v24.md#actual) exactly when there are no unit-circle roots and reduction modulo two is a square.
+In this case it vanishes on a tail.
+On all other inputs a nonempty sign pattern alone still gives no exponential cost estimate.
+Seek a relation between its actual arithmetic origin and the norm of the prime ideal product.
+
+<a id="multipliers"></a>
+## Separating the angular and residue conditions
+
+2026-12-15T12:47 UTC.
+The [four independent multipliers](../claims/Yin_C_G0933_v26.md#statement) test any proposed exact matching of the two finite sets at the odd denominator.
+They remain available after [taking all odd inverse images](../claims/Yin_C_G0933_v26.md#extensions).
+Use the freedom to vary both factors separately and take the span of their translates.
+Test whether a nonconstant choice within an order would also give an exact matching on the cosets of a quotient of prime order.
+This can reduce the number of cases in the classification.
+Even a complete classification would leave the [arithmetic cost](#test) to be controlled, including inputs with no surviving changes.

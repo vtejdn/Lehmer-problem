@@ -13,6 +13,43 @@ author: Yin
 S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
 It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuine integral families](Yin_S_G0019.md#window-falsification-and-multiscale) and the paused [numerical sampling route](Yin_S_G0010.md#question).
 
+<a id="fiber-products"></a>
+### Products of the actual residue values
+
+2026-12-15T11:43 UTC.
+Test the [collision probabilities](../claims/Yin_C_G0933_v14.md#criterion) for the products of trace values at all lifts of a prescribed label.
+For a fixed original input of sufficiently large degree, the [weight of the surviving primes](../claims/Yin_C_G0933_v14.md#deletion) uses the [relative height inequality](../audits/literature/Ope26u/Yin_U001.md#evidence) at its accepted external scope.
+The [bounded products](../claims/Yin_C_G0933_v14.md#statement) have a uniform separation as the length of each fiber tends to infinity, even when the lower conductor varies.
+The lower bound for the original problem would follow from a summable loss in the normalized entropy when a fiber splits.
+The [large-degree examples](../claims/Yin_C_G0933_v14.md#obstruction) preclude the proposed estimate through terminal lengths one and two.
+Investigate products of growing numbers of fibers and the last levels at larger fixed lengths.
+Do not infer their behavior from a fixed initial level.
+
+2026-12-15T12:28 UTC.
+[Primitive primes at auxiliary orders](../claims/Yin_C_G0933_v18.md#proof) give multiplicatively independent lifts for a set of indices of positive density.
+For [the genuine collision entropy](../claims/Yin_C_G0933_v18.md#statement) the resulting lower bound is proportional to the square root of the number of indices at fixed input, even at fiber length one.
+The sum of the index weights in the norm estimate grows quadratically with the number selected.
+
+The [moment equations](../claims/Yin_C_G0933_v21.md#statement) give high powers of the prime ideals at the cost of imposing many linear constraints.
+Their [nonvanishing requirement](../claims/Yin_C_G0933_v21.md#criterion) is indispensable.
+Neither multiplicative independence nor the surplus of columns over the number of moments guarantees it, as shown on the [degree-ten example](../claims/Yin_C_G0933_v21.md#full) and [a family of unbounded degrees](../claims/Yin_C_G0933_v21.md#density).
+Retain only proposals using a further constraint from the small measure or a different construction of a nonzero value.
+
+2026-12-15T12:48 UTC.
+Short relations with the prescribed growth also have [many vanishing mixed derivatives](../claims/Yin_C_G0933_v27.md#mixed), even separately on each color.
+Changing a smaller number of coordinates cannot produce a nonzero value.
+[Independent square roots](../claims/Yin_C_G0933_v27.md#radicals) force an exponential loss of normalized prime weight for any short nonvanishing relation with the new simultaneous colors.
+This applies even to [asymmetric prime selections](../claims/Yin_C_G0933_v27.md#limits).
+Keep the distinction between those colors and a separate relation at each prime.
+
+Suspend [the ideal class collision criterion](../claims/Yin_C_G0933_v23.md#proposal) at the scale there.
+The [cost after recombination](../claims/Yin_C_G0933_v23.md#combination) and the [Salem examples](../claims/Yin_C_G0933_v23.md#family) preclude the required statement.
+Exact cancellation at every unit-circle embedding does not settle the finite or remaining infinite costs.
+
+
+### Earlier comparisons
+
+
 2026-12-15T10:40 UTC.
 The new [quadratic reciprocity route](Yin_S_G0020.md#transfer) uses the same fixed polynomial along the entire dyadic tower.
 The [signature and ideal-weight transfer](../claims/Yin_C_G0933_v9.md#transfer) is proved, and the [uniform estimate](Yin_S_G0020.md#test) on the admissible ideals is open.
