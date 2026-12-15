@@ -1,5 +1,21 @@
 # Reviews Index
 
+- [R1805 v1](Yin_R_G1805_v1.md#finding) checks the finite Fourier test and the radial obstruction to arbitrary continuations after the prescribed coefficient range.
+- [R1804 v1](Yin_R_G1804_v1.md#finding) checks the third noisy channel, conditional entropy of integer carries, infinite observation limit and rational tests of the residual integral.
+- [R1803 v1](Yin_R_G1803_v1.md#finding) checks separation at the rational primes of all tower levels and shifts up to sign, the exact orbit rank, and the order of the limits.
+
+- [R1802 v1](Yin_R_G1802_v1.md#finding) checks the mean logarithmic size of signed products on progressions, changes in the tails, and both signs of the aligned theta truncation.
+
+- [R1801 v1](Yin_R_G1801_v1.md#finding) checks prime ideal support, the height error, recovery with positive reciprocity and the two sufficient boundedness tests.
+
+- [R1800 v1](Yin_R_G1800_v1.md#finding) checks the conditional likelihood, entropy estimates, converse and arithmetic examples for predicting relative bits of two noisy outputs.
+
+- [R1799 v1](Yin_R_G1799_v1.md#finding) checks the two-coordinate masks, exact recovery, degree budgets and obstruction to savings for the specified row choices.
+- [R1798 v1](Yin_R_G1798_v1.md#finding) checks the aggregate cost of clipping, the squarefree counterexample for bounded sets of powers and the signed test on a dyadic tower.
+- [R1797 v1](Yin_R_G1797_v1.md#finding) checks cyclotomic padding at all dyadic orders, comparison at equal degree and the conditional estimates for three placements of the bridge.
+- [R1796 v1](Yin_R_G1796_v1.md#finding) checks the reduction ranks, the mass of shifted powers after conditioning on a collision and the remaining role of cancellation.
+- [R1795 v1](Yin_R_G1795_v1.md#finding) checks simultaneous irreducibility and uniform exterior-root estimates on type IV rays over any fixed Salem number.
+
 - [R1470 v1](Yin_R_G1470_v1.md#finding) checks the Salem class-product degree, its height and the resulting bound on the first detecting precision.
 - [R1469 v1](Yin_R_G1469_v1.md#finding) checks the finite minimum-support formula at every prime and precision and the ramified quartic computation.
 - [R1468 v1](Yin_R_G1468_v1.md#finding) checks the stable local product formula, the Salem detection criterion and the dyadic Lehmer calculation.

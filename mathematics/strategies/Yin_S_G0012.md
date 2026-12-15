@@ -15,12 +15,13 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate active children S17 (merging superseded S14 and S15 onto single-lift rank-at-least-d/2 probes with bounded-variable Witt-jet recovery) and S18 (Witt-free four-corner Fourier character-table tensors with Ope26k Proposition A.12 Hilbert--Schmidt norm recovery) over fixed base Q(i), keeping S13 paused and excluding growing-rank Hodge-packet or ineffective p-adic Schanuel shortcuts. |
+| priority | Coordinate the remaining S17 question on one integral lift with filtered rows or positive Witt slots. S13 and S18 are paused. |
 
 2026-12-15.
 Following primary-source audits of [Ope26k-U001](../audits/literature/Ope26k/Yin_U001.md#bridge-inequality), [Ope26o-U001](../audits/literature/Ope26o/Yin_U001.md#ope26o-u001), [Ope26p-U001](../audits/literature/Ope26p/Yin_U001.md#ope26p-u001), [Ope26r-U001](../audits/literature/Ope26r/Yin_U001.md#ope26r-u001), [Ope26t-U001](../audits/literature/Ope26t/Yin_U001.md#ope26t-u001) and [KMZ23-U001](../audits/literature/KMZ23/Yin_U001.md#kmz23-u001), S12 reorganizes its subroutes under the [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation):
 1. Former standalone children [S14](Yin_S_G0014.md#placewise-adelic-gluing) and [S15](Yin_S_G0015.md#witt-jet-decoding) are marked `superseded` and merged into [S17](Yin_S_G0017.md#coupled-gluing-and-witt-recovery), because [C928v2](../claims/Yin_C_G0928_v2.md#probes)--[C928v24](../claims/Yin_C_G0928_v24.md#statement) established that uncoupled max-coefficient height savings without an intrinsic low-variable (\(f=O(1/\mu)\)) characteristic-zero recovery identity hit rank and target-count ceilings; all multi-lift, endomorphism and \(SL\)-invariance counting repetitions remain suspended.
-2. A new Witt-free (\(f=0\)) full-rank (\(N=2n\ge 2d\)) substrategy [S18](Yin_S_G0018.md#rectangle-fourier-bridge) is activated to combine four-corner rectangle character-table price maximality and low-rank-plus-sparse rigidity ([Ope26o-U001](../audits/literature/Ope26o/Yin_U001.md#ope26o-u001), Theorem 2.2, Lemma 3.1 and Theorem 1.2) with the Hilbert--Schmidt-to-operator-norm Bridge inequality ([Ope26k-U001](../audits/literature/Ope26k/Yin_U001.md#bridge-inequality), Proposition A.12) on weighted Fourier intertwiners \(V_Q=\operatorname{diag}(Q(\zeta))F_G\).
+2. The Witt-free Fourier proposal in [S18](Yin_S_G0018.md#rectangle-fourier-bridge) compared the rectangle price of a weighted character table with the bridge inequality for the same places.
+   The [three displacement calculations](../claims/Yin_C_G0931_v1.md#bridge) and [equal-degree controls](../claims/Yin_C_G0931_v1.md#controls) justify pausing this proposal.
 3. [S13](Yin_S_G0013.md#route) remains `paused` (further confirmed by [KMZ23-U001](../audits/literature/KMZ23/Yin_U001.md#kmz23-u001), since any standalone separable single-algebra multiplication \(3\)-tensor splits over \(\overline{\mathbb Q}\) into \(I_d\)), while growing-rank Hodge/period packet comparisons ([Ope26k-U001](../audits/literature/Ope26k/Yin_U001.md#presentation-cloud-and-hodge-limit) Theorem H.1; [Ope26p-U001](../audits/literature/Ope26p/Yin_U001.md#ope26p-u001)), ineffective fixed-tuple \(p\)-adic logarithm bounds ([Ope26r-U001](../audits/literature/Ope26r/Yin_U001.md#ope26r-u001)) and fixed-field Hilbert-class-field prime-excess thresholds ([Ope26t-U001](../audits/literature/Ope26t/Yin_U001.md#ope26t-u001)) are explicitly excluded from unbounded-degree Lehmer arguments.
 
 2026-12-13.
@@ -54,14 +55,19 @@ Under the [route-selection rule](../../framework/rules/strategies.md#choosing-an
 <a id="branch-roles"></a>
 ## Reuse and branch roles
 
-S12 coordinates two active complementary mechanisms and one paused standalone subroute (with former [S14](Yin_S_G0014.md#route) and [S15](Yin_S_G0015.md#route) `superseded` by [S17](Yin_S_G0017.md#route)).
+As of 2026-12-15T05:37 UTC, S12 retains [S17](Yin_S_G0017.md#next-step) as the active successor to [S14](Yin_S_G0014.md#route) and [S15](Yin_S_G0015.md#route).
+The two other tests below have explicit conditions for reopening.
 
 1. **[S13: Multi-point planar tensor functionals and two-error dyadic Frobenius rigidity](Yin_S_G0013.md#route)** *(paused standalone single-modulus / dyadic test).*
    The [fixed comparison](../ledger/Yin_L_G0465_v1.md#allocation) and single-algebra \(\overline{\mathbb Q}\)-splitting ([KMZ23-U001](../audits/literature/KMZ23/Yin_U001.md#kmz23-u001)) keep this standalone three-point diagonal route paused unless an upper bound outside wire-product sums is found.
 2. **[S17: Coupled placewise Frobenius gluing and bounded-variable Witt-jet recovery](Yin_S_G0017.md#route)** *(active merged successor of S14 and S15).*
    Couples placewise choice \(X_m=E_v+Y_v\) ([Ope26l-U001](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001), Proposition 9.3) and bounded-variable (\(f=O(1/\mu)\)) dual-weight Witt-jet recovery ([Ope26l-U001](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001), Proposition 9.4; [Ope26m-U001](../audits/literature/Ope26m/Yin_U001.md#ope26m-u001), Section 6; [Ope26t-U001](../audits/literature/Ope26t/Yin_U001.md#ope26t-u001), dual-prime digit masking) on a *single* rank-\(\ge d/2\) characteristic-zero Frobenius or resultant identity over \(K=\mathbb Q(i)\).
-3. **[S18: Four-corner Fourier character-table tensors and bridge-inequality norm recovery](Yin_S_G0018.md#route)** *(active Witt-free full-rank character-table route).*
-   Places weighted cyclic/negacyclic Fourier intertwiners \(V_Q=\operatorname{diag}(Q(\zeta))F_G\) at dyadic length \(2n\ge 2d\) onto the four corners of an \(L\times 1\) rectangle ([Ope26o-U001](../audits/literature/Ope26o/Yin_U001.md#ope26o-u001), Theorem 2.2 and Lemma 3.1) and applies the Bridge inequality ([Ope26k-U001](../audits/literature/Ope26k/Yin_U001.md#bridge-inequality), Proposition A.12) over \(K=\mathbb Q(i)\) to recover the \(\frac{\lambda}{2}\ln(2n)\) Hilbert--Schmidt dimension penalty without introducing Witt-vector carry variables.
+   The [tested two-coordinate masks](../claims/Yin_C_G0928_v25.md#statement) recover the entries but fail the signed inequality.
+   Further work requires a different row selection or a positive-slot decoding mechanism on a lift whose height is controlled.
+3. [S18](Yin_S_G0018.md#next-step) is paused.
+   The indicators of nonzero rows agree on irreducible and padded examples.
+   Moving both copies of each index loses the price gain.
+   The remaining one-copy question needs a new arithmetic estimate.
 
 <a id="calibration-gates"></a>
 ## Mandatory filters, parameter-choice order and continuation gates
@@ -82,7 +88,10 @@ Check the following points before undertaking a full external proof audit.
   Check the [simultaneous resultant controls](../claims/Yin_C_G0910_v6.md#range) separately when the observations include long powers.
   A [single denominator](../claims/Yin_C_G0910_v15.md#statement) can preserve the required real product inequalities at every power and primitive order in that test.
   Individual algebraic-integral values at [orders up to an absolute constant times the square root of the degree](../claims/Yin_C_G0910_v15.md#detection) would detect the denominator.
-- **Filter 2 (Reducible integer cyclotomic products):** verify that reducible products \(P_0\prod\Phi_{m_i}\in\mathbb Z[z]\) ([C147v27](../claims/Yin_C_G0147_v27.md#gaussian), [C147v125](../claims/Yin_C_G0147_v125.md#tests)) decouple into block-diagonal or degenerate probe components and fail the transitive index-locking lower bound.
+- **Filter 2 (reducible inputs).**
+  Compare the proposed arithmetic estimate on the [cyclotomic products](../claims/Yin_C_G0147_v125.md#tests) and the [equal-degree controls](../claims/Yin_C_G0931_v1.md#controls).
+  Decoupling or a loss of rank must be proved for the chosen construction.
+  On the tested dyadic Fourier matrices the [additional factors are units](../claims/Yin_C_G0931_v1.md#padding).
 - **Filter 3 (Ambient-degree cancellation):** confirm that neither the tensor entry-count factor \(\log D_Y\) in S13 nor the Witt variable dimension \(f\) in S15 introduces an uncompensated factor of \(d\) that overwhelms the fixed-\(\mu\) signal as \(d\to\infty\).
   The [dimension-independent obstruction for small excess](../claims/Yin_C_G0928_v17.md#statement) and the [symmetric power test](../claims/Yin_C_G0928_v13.md#packets) apply to the specified decoding identities.
   For larger fixed ratios the [label-height requirement](../claims/Yin_C_G0928_v19.md#height-convention) still depends on the dimensions.

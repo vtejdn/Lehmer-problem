@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test single-lift rank-at-least-d/2 probe menus carrying an explicit characteristic-zero Frobenius, resultant or dual-prime Bombieri--Stepanov masking relation simultaneously for S14-type negative placewise height sums and S15-type bounded-variable Witt-jet slice separation, pausing S17 if every algebraic recovery relation either forfeits the negative height margin or pulls in Omega(d) independent Witt coordinates. |
+| priority | Keep the same integral lift for the signed height and for recovery. Investigate filtered rows escaping the selected-row estimate or a decoder using positive Witt slots. |
 | parent | [Arithmetic tensor geometry and Witt-jet route](Yin_S_G0012.md#route) |
 
 <a id="merge-lineage"></a>
@@ -32,8 +32,12 @@ S17 unites both halves into a single coupled design requirement on the *same* si
 Working over the fixed Gaussian rational base \(K=\mathbb Q(i)\) (where rational tensors embed with zero root-discriminant tax under Theorem A.1 of [Ope26k-U001](../audits/literature/Ope26k/Yin_U001.md#ope26k-u001)), S17 requires one finite probe menu \(\{S^{(\infty)},S^{(p_1)},\ldots,S^{(p_r)}\}\) of rational matrices built from \(P\in\mathbb Z[z]\) (monic, reciprocal, irreducible, degree \(d\), \(P(0)=\pm 1\), logarithmic Mahler measure \(\mu=m(P)>0\)) satisfying four simultaneous conditions:
 1. **Half-degree denominator observation gate ([C910v16](../claims/Yin_C_G0910_v16.md#statement)):**
    Before compression or mod-\(p_{\mathrm{cert}}\) reduction, the characteristic-zero linear data entering the probe menu must have combined observation rank at least \(d/2\) (or include individual primitive evaluations up to order \(C\sqrt d\), [C910v15](../claims/Yin_C_G0910_v15.md#detection)) so that every one-prime-denominator rational pseudo-Salem model in \(\mathbb Z[1/q][z]\) ([C910v6](../claims/Yin_C_G0910_v6.md#range)) causes a sign-reversing non-archimedean jump at \(q\).
-2. **Placewise adelic upper-bound margin ([Ope26l-U001](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001), Proposition 9.3; [Ope26k-U001](../audits/literature/Ope26k/Yin_U001.md#bridge-inequality), Proposition A.12):**
-   Inserting the menu into an \(m\)-slot planar tensor \(X_m=E_v+Y_v\) on a four-point configuration \(S\subset\mathbb R^2\) of convex-hull half-perimeter \(w=W(S)>0\) must satisfy \(\sum_v n_v\ln F_v(E_v)\le -\sigma h\) and \(\max\{\sum_v n_v\ln^+ F_v(E_v),\sum_v n_v\ln^+ F_v(Y_v)\}\le 10 h\) with \(\sigma>0\) bounded away from zero uniformly as \(d\to\infty\) (using the Bridge inequality of [Ope26k-U001](../audits/literature/Ope26k/Yin_U001.md#bridge-inequality) when \(d\times d\) operator probes inflate \(F_\infty\) by \(\sqrt d\) relative to circle operator norm), yielding \(H(X_m)\le\max_v H(Y_v)+w\ln\frac{3}{2^\alpha-1}\).
+2. **Placewise comparison.**
+   For the insertion \(X_m=E_v+Y_v\) on a four-point configuration \(S\) of convex-hull half-perimeter \(w=W(S)>0\), check the hypotheses of [Ope26l Proposition 9.3](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001).
+   These include \(\sum_v n_v\ln F_v(E_v)\le -\sigma h\) and \(\max\{\sum_v n_v\ln^+ F_v(E_v),\sum_v n_v\ln^+ F_v(Y_v)\}\le 10h\) with \(\sigma\) bounded away from zero in the application.
+   The target is \(H(X_m)\le\max_v H(Y_v)+w\ln(3/(2^\alpha-1))\).
+   The [bridge inequality](../audits/literature/Ope26k/Yin_U001.md#bridge-inequality) has its own geometric and dyadic terms.
+   Any proposal to use it needs a derivation relating its local functionals to the required entry norms.
 3. **Bounded-variable Witt-jet equalizer and single-lift slice recovery ([Ope26l-U001](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001), Proposition 9.4; [Ope26m-U001](../audits/literature/Ope26m/Yin_U001.md#ope26m-u001), Lemmas 6.2--6.3):**
    The differences \(S^{(\infty)}-S^{(p_i)}\) must arise from an explicit characteristic-zero polynomial Frobenius, resultant-bucket or dual-prime Bombieri--Stepanov digit-masking relation \(y=u+q^k(v-b^k)+(q b)^k\) ([Ope26t-U001](../audits/literature/Ope26t/Yin_U001.md#ope26t-u001), Section 1.2.2) parameterized by \(f=O(1/\mu)\) (or \(f=O(1)\)) Witt variables in \(W_s(\mathbb F_{p_{\mathrm{cert}}})^f\) (\(\operatorname{wt}(\Delta_j)=p_{\mathrm{cert}}^j\), \(\operatorname{en}(\Delta_j)=j p_{\mathrm{cert}}^j\) as \(p_{\mathrm{cert}}\to\infty\)), producing a mod-\(p_{\mathrm{cert}}\) equalizer \(G(S^{(\infty)}-S^{(p_i)})\equiv 0\) with \(G S^{(\infty)}_{i_*}\equiv I\) that locks all four planar sites and forces \(H(X_m)\ge m H(U)+c\ln m-O(1)\) (\(c>0\)) on \(\mathbb Q\)-irreducible \(P\) while degenerating on reducible cyclotomic products \(P_0\prod\Phi_{m_j}\) ([C147v125](../claims/Yin_C_G0147_v125.md#tests)).
 4. **Audited exclusions from December 2026 primary sources:**
@@ -41,8 +45,17 @@ Working over the fixed Gaussian rational base \(K=\mathbb Q(i)\) (where rational
    - Cohomological Hodge-filtration packet comparison ([Ope26k-U001](../audits/literature/Ope26k/Yin_U001.md#presentation-cloud-and-hodge-limit) Theorem H.1; [Ope26p-U001](../audits/literature/Ope26p/Yin_U001.md#ope26p-u001) Proposition 7.1) cannot be applied at rank \(r_0\asymp d\to\infty\) because binary lattice marking incurs \(2^{m r_0^2}\) packet-mass dilution, and weak \(p\)-adic Schanuel bounds ([Ope26r-U001](../audits/literature/Ope26r/Yin_U001.md#ope26r-u001) Theorem 3.5) have ineffective fixed-tuple height thresholds; neither may be invoked as an unverified shortcut in S17.
 
 <a id="next-step"></a>
-## Next discriminating step and pause gate
+## The masked Taylor test and its remaining alternatives
 
-Execute one decisive algebraic compatibility calculation before any multi-prime expansion or external proof audit of `Ope26k`/`Ope26l`:
-1. Test on a concrete single-lift rank-\(\ge d/2\) Frobenius-quotient or resultant-compressed probe menu (such as masked Hermite or dual-prime Bombieri--Stepanov packets built from \(Q(z^p)-Q(z)^p=p R_p(z)\) on first-entry window powers \(m(Q)\in[u,2u)\), building on [C928v5](../claims/Yin_C_G0928_v5.md#resultant), [C928v14](../claims/Yin_C_G0928_v14.md#modification) and [C928v15](../claims/Yin_C_G0928_v15.md#bases)) whether positive-slot Witt energy \(\operatorname{en}(\Delta_j)=j p_{\mathrm{cert}}^j\) stays bounded by \(O(1/\mu)\) variables without Newton's symmetric-power identities pulling in \(\Omega(d)\) independent coordinates, while retaining a strictly negative placewise height sum \(\sum_v n_v\ln F_v(E_v)\le -\sigma h\).
-2. **Pause gate:** if every rank-\(\ge d/2\) characteristic-zero functional identity either consumes the negative placewise height margin at all admissible scales or requires \(f\asymp d\) Witt variables to control positive-slot carries, record the quantitative failure in fixed ledger/claim evidence and set S17 to `paused`, concentrating placed-tensor work on the Witt-free rectangle character-table route [S18](Yin_S_G0018.md#rectangle-fourier-bridge).
+2026-12-15T05:37 UTC.
+Suspend the full monomial lists and the trimmed lists at growing sampling radius.
+The [two-coordinate construction](../claims/Yin_C_G0928_v25.md#statement) recovers the full polynomial with a constant decoder and has no positive-slot cost.
+The [full height sum](../claims/Yin_C_G0928_v25.md#height) is at least \(H_i/16>0\), and the [trimmed estimate](../claims/Yin_C_G0928_v25.md#trimmed) precludes a uniform negative fraction as the radius grows.
+The [width bound](../claims/Yin_C_G0928_v25.md#width) for other selections requires (11).
+
+Keep the original question for a single characteristic-zero identity using the full reciprocal coefficient space.
+A proposed selection needs to account for the surviving extremal rows and the actual number of witnesses on each line.
+A decoder with positive Witt slots must fit the energy budget for \(f=O(1/\mu)\) variables while the same lift has \(\sum_v n_v\ln F_v(E_v)\le-\sigma h\) for fixed \(\sigma>0\).
+The denominator and cyclotomic comparisons of [S12](Yin_S_G0012.md#calibration-gates) are still required.
+The tested lists give no impossibility theorem for all such identities.
+The separate [Fourier test](Yin_S_G0018.md#next-step) is paused.

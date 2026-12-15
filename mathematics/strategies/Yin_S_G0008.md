@@ -15,11 +15,49 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 <a id="signed-frobenius"></a>
 ## Signed Frobenius pair counts and cyclic matchings
 
-2026-12-15 UTC.
-Under the [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation), S8 suspends further one-sided prime-power difference and corrected-moment lower-bound refinements ([C917v111](../claims/Yin_C_G0917_v111.md#statement), [C147v211](../claims/Yin_C_G0147_v211.md#statement)), which already establish degree-independent divergence as \(\mu\to0\) without providing an opposing upper estimate.
-With genuine-\(\mathbb Z[z]\) fixed-window divergence and escaping-radius falsification now split into sibling [S19](Yin_S_G0019.md#window-falsification-and-multiscale) under [parent S4](Yin_S_G0004.md#arithmetic-resultant-route), S8 owns the positive upper-bound side on \(m(Q)\in[u,2u)\), calibrated by the primary-source torsion-orbit audit [DH24b-U001](../audits/literature/DH24b/Yin_U001.md#dh24b-u001):
-- For off-circle roots, Mahler--Mignotte repulsion ([DH24b-U001](../audits/literature/DH24b/Yin_U001.md#dh24b-u001), Lemma 4.3 and Proposition 4.5) still leaves an \(O\bigl((\log D)^4 d_0(2n)\bigr)\) Vandermonde error at the critical dyadic grid \(2n\asymp D=\deg Q\), while for Salem polynomials the \(D-2\) nontorsion unit-circle roots hit the exact open diophantine barrier isolated in Conjecture 1.5 of [DH24b-U001](../audits/literature/DH24b/Yin_U001.md#dh24b-u001) (\(\log|\zeta-z|\ge -c(B,\varepsilon)D^{1+\varepsilon}N^\varepsilon\) at \(h(z)\le B/D\)).
-- Consequently, any viable upper bound in S8—whether for \(h(Q(\zeta_{2n}))\) at the least dyadic \(n\ge d\) ([C147v202](../claims/Yin_C_G0147_v202.md#equivalence), paired with the four-corner Fourier intertwiner test of [S18](Yin_S_G0018.md#rectangle-fourier-bridge)) or for corrected pair height across signed power combinations ([C147v206](../claims/Yin_C_G0147_v206.md#alternative))—must engage full-polynomial \(\mathbb Z[z]\) arithmetic data of rank at least \(d/2\) ([C910v16](../claims/Yin_C_G0910_v16.md#statement)) to control the negative part of \(\log|Q(\zeta_{2n})|\) or bypass single-grid resonance via multi-power cancellation.
+2026-12-15T05:42 UTC.
+Focus on upper estimates using the complete polynomial or an equivalent arithmetic observation.
+A rational linear projection of [rank below \(d/2\)](../claims/Yin_C_G0910_v16.md#statement) on the monic reciprocal space can preserve its values while missing a denominator prime.
+Full rank permits detection but supplies no estimate by itself.
+Keep one-sided refinements of the [prime-power](../claims/Yin_C_G0917_v111.md#statement) and [absolute-moment](../claims/Yin_C_G0147_v211.md#statement) lower bounds suspended.
+
+**What needs cancellation.**
+The [clipping estimate](../claims/Yin_C_G0147_v214.md#clipping) controls the total error from replacing each distance below \(1/n\) by \(1/n\) on the full dyadic grid.
+[Dimitrov–Habegger Proposition 4.5](../audits/literature/DH24b/Yin_U001.md#dh24b-u001) concerns a signed logarithmic mean, includes a coefficient height in its error and excludes nontorsion circle roots.
+Individual repulsion as in their Conjecture 1.5 is a different question.
+The [squarefree controls](../claims/Yin_C_G0147_v214.md#countertest) exhibit large positive and negative contributions even where no exceptional distances occur.
+For a first entry \(Q=P_{[b]}\), the [specific signed correlation](../claims/Yin_C_G0147_v214.md#scope) would suffice if it were \(o(b)\) along a subsequence for a suitable bounded nonzero row.
+The more general [pair test](../claims/Yin_C_G0147_v206.md#alternative) allows choices beyond those rows.
+Keep the [genuine integer construction tests](Yin_S_G0019.md#split-lineage) separate from the proof of these bounds.
+
+**Two ways to seek the same upper estimate.**
+For \(A=F_j,B=F_{j/2}\) in the small window of [C917 v111](../claims/Yin_C_G0917_v111.md#statement), use \(j\) the largest admissible dyadic power.
+Seek a subsequence with \(H(A,B)=O(j)\), for every proposed shrinking sequence.
+The [shifted-power test](../claims/Yin_C_G0917_v183.md#pair) asks for \(\log N D_{T,k}(A(\zeta)/B(\zeta))=O(nTj)\) with \(n>d\), retaining every multiplicity.
+The free choice of \(T\) can remove all primes in any fixed list from this sum.
+Bounding the count of such primes without their multiplicities is insufficient.
+
+2026-12-15T06:04 UTC.
+The [fixed-tower comparison](../claims/Yin_C_G0917_v184.md#statement) rules out a required positive proportion of shared rational prime powers across levels for arbitrary large common powers.
+It retains the actual relative norms and the same splitting modulus.
+Only opposite shifts have to agree.
+The [order of limits](../claims/Yin_C_G0917_v184.md#limits) allows the common power to grow after each input and finite tower are fixed.
+Restrict further overlap tests to an arithmetically chosen scale, or give an upper estimate on the mass that occurs at a single label.
+
+The [relative-bit experiment](../claims/Yin_C_G0932_v1.md#experiment) uses the same Haar input for both integral maps.
+Its [converse](../claims/Yin_C_G0932_v1.md#converse) and [criterion](../claims/Yin_C_G0932_v1.md#criterion) put a fixed prediction advantage at noise \(\sigma\ge e^{-Cj}\) on the same scale as \(H(A,B)=O(j)\), since \(H\le\log K\le H+\frac12\log2\).
+A new predictor would have to use arithmetic beyond the joint likelihood or a coefficient norm.
+The true previous bits and any extra carry information must be accounted for explicitly.
+The strategic analogies were integer combinations modulo a lattice in [Ordentlich and Erez, arXiv v1, (8), p. 4](https://arxiv.org/pdf/1308.6552#page=4) and finite-output entropy in [Derpich, Müller and Østergaard, arXiv v1, pp. 1–2 and 22–23](https://arxiv.org/pdf/1512.03655#page=22).
+Neither is used as a recovery theorem.
+
+2026-12-15T06:05 UTC.
+The [third noisy observation](../claims/Yin_C_G0932_v2.md#experiment) includes the common product on both parity classes.
+It still fails on the [integral cyclotomic inputs](../claims/Yin_C_G0932_v2.md#collapse), even with the whole past and all output sites.
+Knowing the clean carries supplies additional information.
+On the [degree-preserving tower](../claims/Yin_C_G0932_v2.md#tower), the residual integral in (20) must be \(O(j)\) for sustained prediction advantage.
+The [one-prime rational examples](../claims/Yin_C_G0932_v2.md#comparison) separate this requirement from the original pair test.
+Suspend this use of the signed product until a predictor recovers the missing carries from the integral input with the stated noise tolerance or an independent bound controls (20).
 
 2026-12-13 UTC.
 The [small reduced ideals at simultaneous powers](../claims/Yin_C_G0917_v49.md#statement) coexist with large relative logarithms on an irreducible Salem polynomial of degree larger than each grid.
@@ -473,7 +511,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Focus strictly on rank-at-least-d/2 upper-bound mechanisms for corrected pair height across signed power combinations (C147v206) or single-orbit dyadic grid height h(Q(zeta_{2n})) overcoming the DH24b Conjecture 1.5 circle-root resonance barrier alongside sibling S19's genuine-Z[z] window-divergence probes and S18's Fourier intertwiner test, suspending one-sided prime-power lower bounds. |
+| priority | Seek cancellation of the signed primitive-orbit correlation or a pair-height upper estimate on genuine dyadic powers. Test the latter via split prime multiplicities or prediction with the true past. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>

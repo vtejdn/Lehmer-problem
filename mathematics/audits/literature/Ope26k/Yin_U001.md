@@ -44,8 +44,14 @@ Proposition A.12 states that
 \sum_{v\in\Sigma_2} n_v\bigl(\mathbb E P_v(T)-H(T)\bigr)+\lambda\sum_{v\notin\Sigma_2} n_v\ln F_v(T)
 \ge \frac{\lambda}{2}\ln d-2m-g\log_2 d\,\ln\cosh\Bigl(\frac{\lambda\ln 2}{g}\Bigr).
 \]
-Its proof (checked directly on pp. 26--27) inserts an explicit dyadic Hadamard-butterfly bridge tensor across \(\lceil\log_2 d\rceil\) stages that has isometric operator norm at archimedean places, integral entries outside \(\Sigma_2\), and controlled \(2\)-adic and geometric cost.
-Since \(\ln\cosh(x)\le x^2/2\), choosing \(g=\lambda\sqrt{\ln d}\) bounds the final subtracted term by \(O(\lambda\sqrt{\ln d})=o(\ln d)\), so the full \(\frac{\lambda}{2}\ln d\) Hilbert--Schmidt-to-operator-norm gap is recovered whenever leg separation loses \(m=o(\ln d)\) in global geometric price.
+The proof on pp. 26–27 inserts one bit labelled by \(c\) with coefficient \((-1)^{c(a+b)}/2\) for the existing bits \(a,b\).
+The operation has norm \(2^{-1/2}\) at infinity.
+This gives an increase of at most \(g\ln 2-(\lambda/2)\ln 2\) in the archimedean functional.
+Above two the two sign matrices have Smith form \(\operatorname{diag}(1,2)\) and the scalar \(1/2\) contributes \(\lambda\ln 2\).
+At the remaining places the maximum norm cannot increase.
+The proof treats general dimensions by tensor powers and padding the designated legs, bounding the change of margin by \(O(g)\) before division by the power.
+Since \(\ln\cosh s\le s^2/2\), for fixed \(\lambda>0\) the choice \(g=\lambda\sqrt{\ln d}\) gives a final subtracted term \(O(\lambda\sqrt{\ln d})\) as \(d\to\infty\).
+The resulting lower bound has leading term \((\lambda/2)\ln d\) if separation at this choice of \(g\) has \(m=o(\ln d)\).
 
 <a id="presentation-cloud-and-hodge-limit"></a>
 ## Modular presentation valuation and fixed-rank packet-mass limits of Theorem H.1

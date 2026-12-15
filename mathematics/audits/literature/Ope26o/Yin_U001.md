@@ -38,8 +38,17 @@ Combining Lemma 3.1 with Lemma 3.2 and time-step state nilpotency yields Theorem
 Part II and Part III construct matching upper-bound circuits over arbitrary fields \(K\): Theorem 8.1 gives binary linear circuits of size \(O_\alpha(N(1+\log_2 N)^\alpha)\) for every fixed \(\alpha>1/2\), and Corollary 7.5 (proof checked on p. 36) shows that any fixed-operand polynomial convolution—and hence any \(n\times n\) Toeplitz matrix—already admits a binary linear circuit over \(K\) of size \(O_\alpha(n(1+\log_2 n)^\alpha)\).
 Conversely, Corollary 8.2 (proof checked on pp. 38--39) uses Bluestein's chirp specialization \(b(k)=k(k-1)/2\) and gate-by-gate homogeneous linearization to embed \(J\) independent cyclic Fourier transforms of order \(m\asymp n/2\) (coprime to \(\operatorname{char} K\)) into \(J\) formal degree-\(<n\) polynomial products, establishing \(c J n\sqrt{\log_2 n}\le S_K(J,n)\le C_\alpha J n(1+\log_2 n)^\alpha\) over every field \(K\).
 
-Applicability to Lehmer tensor constructions: Corollary 7.5 shows that a single fixed-polynomial Toeplitz or circulant multiplication matrix \(M_Q\) on \(\mathbb Z[z]/(z^{2n}\pm 1)\) cannot by itself carry maximal character-table complexity because \(F_G^{-1}M_Q F_G=\operatorname{diag}(Q(\zeta))\) is diagonal in the Fourier basis.
-To engage Theorem 2.2 and Lemma 3.1 at full rank \(2n\ge 2d\) without Witt-vector variables, a placed-tensor probe must retain the Fourier intertwiner \(F_G\) itself—for example via \(V_Q=\operatorname{diag}(Q(\zeta))F_G\) comparing the coefficient-basis Frobenius congruence \(Q(z^p)-Q(z)^p=p R_p(z)\) against root-of-unity circle evaluations \(Q(\zeta)\)—so that any certificate prime \(p_{\mathrm{cert}}\nmid 2n\) sees the full character-table rectangle gap over \(\overline{\mathbb F}_{p_{\mathrm{cert}}}\).
+Corollary 7.5 gives a circuit upper bound for a fixed operand.
+The Fourier change of coordinates diagonalizes cyclic multiplication over a splitting field in characteristic prime to the order.
+Such a change on the matrix alone need not act separately on the four legs of \(C_M\).
+Consequently diagonalization by itself gives no comparison of the two rectangle prices.
+
+For the application in [S18](../../../strategies/Yin_S_G0018.md#rectangle-fourier-bridge), the unweighted character table of order \(2n\) is invertible in any characteristic prime to \(2n\).
+For a weighted matrix \(\operatorname{diag}(Q(\zeta))F_G\) the row scaling is invertible only if every weight is nonzero in the chosen field.
+This is an additional condition at a prime of reduction.
+For example \(Q(X^p)-Q(X)^p\) for \(Q\in\mathbb Z[X]\) vanishes identically in characteristic \(p\), even when \(p\nmid 2n\).
+The [four-leg comparison](../../../claims/Yin_C_G0931_v1.md#prices) identifies the conditions for transferring Theorem 2.2 by individual row and column scalings.
+The list in Lemma 3.1 has its own two specified blocks.
 
 Inspection scope (2026-12-15, for author Yin): direct reading of Theorems 1.1, 1.2, 2.1 and 8.1, and direct proof checks of Theorem 2.2, Lemma 2.3, Proposition 2.4, Lemma 3.1, Corollary 7.5 and Corollary 8.2.
 Theorem 2.1 relies on [Ope26i](../Ope26i/readme.md), whose internal spectral-point existence proof was not audited here; associated Lean files are excluded under default audit scope.

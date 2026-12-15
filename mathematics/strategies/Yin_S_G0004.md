@@ -10,11 +10,22 @@ author: Yin
 | --- | --- |
 | [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Supply arithmetic inequalities to the algebraic-entropy and affine-growth routes, or certify a small-positive-Mahler family, under the same unrestricted gap objective. |
 
-S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision), coordinating positive Frobenius and pair-height upper bounds in [S8](Yin_S_G0008.md#signed-frobenius), genuine-\(\mathbb Z[z]\) fixed-window falsification and escaping-radius multiscale constructions in [S19](Yin_S_G0019.md#window-falsification-and-multiscale), and paused numerical sampling in [S10](Yin_S_G0010.md#route).
+S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
+It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuine integral families](Yin_S_G0019.md#window-falsification-and-multiscale) and the paused [numerical sampling route](Yin_S_G0010.md#question).
 
-2026-12-15 UTC.
-Under the [portfolio convergence](Yin_S_G0001.md#adaptive-allocation), S4 suspends further one-sided prime-power and reflected-norm lower-bound variants, enforces the half-degree observation threshold ([C910v16](../claims/Yin_C_G0910_v16.md#statement)) on every proposed upper bound, and splits out its genuine-\(\mathbb Z[z]\) refutation and fixed-window divergence arm into dedicated child [S19](Yin_S_G0019.md#window-falsification-and-multiscale).
-While [S19](Yin_S_G0019.md#unexcluded-corridors) tests whether growing-width cyclotomic perturbations, large-nontorsion-cofactor reciprocal factors or escaping-radius Type IV sequences ([C147v200](../claims/Yin_C_G0147_v200.md#radii)) force \(\|\log|Q|\|_{L^1(S^1)}\) and \(h(Q(\zeta_{2n}))\) to diverge on \(m(Q)\in[u,2u)\) (which would eliminate all five equivalent fixed-window upper-bound targets of [C147v200](../claims/Yin_C_G0147_v200.md#window), [C147v202](../claims/Yin_C_G0147_v202.md#equivalence), [C925v1](../claims/Yin_C_G0925_v1.md#trace) and [BPS14-U001](../audits/literature/BPS14/Yin_U001.md#fubini-study-vs-canonical-scaling)), S4 directly retains fixed-\(r\) torus auxiliary and fiber-power mechanisms over \(\mathbb Q\) (\(r\in\{2,3,4\}\)), now sharpened by [DH24b-U001](../audits/literature/DH24b/Yin_U001.md#atoral-multivariate-equidistribution) (Theorems 1.1 and 8.8): passing from univariate \(S^1\) roots (blocked by Conjecture 1.5 of `DH24b`) to asymmetric or codimension-\(\ge 2\) essentially atoral Laurent auxiliaries \(F\in\mathbb Z[X_1^{\pm 1},\ldots,X_r^{\pm 1}]\) yields power-saving torsion-orbit equidistribution to \(m(F)\) with exponent \(\kappa(r,k)>0\) depending only on dimension \(r\) and sparsity \(k\), free of any number-field discriminant penalty.
+2026-12-15T05:41 UTC.
+The [shifted-power construction](../claims/Yin_C_G0917_v183.md#statement) converts the height of a real value on a dyadic orbit into a sum over individually specified prime ideals above primes \(p\equiv1\bmod 2nT\).
+The error in (1) is uniform for arbitrarily large dyadic \(T\).
+Use the [pair criterion](../claims/Yin_C_G0917_v183.md#pair) with the same input and the actual multiplicities.
+A restriction to a preassigned finite set of primes cannot control that sum.
+On the reciprocal polynomial itself, retain the ideal labels required by [the reconstruction](../claims/Yin_C_G0917_v183.md#recovery).
+
+A separate option is to use a fixed number of torus variables over \(\mathbb Q\).
+[Theorem 1.1 and Corollary 8.9 of Dimitrov–Habegger](../audits/literature/DH24b/Yin_U001.md#atoral-multivariate-equidistribution) apply to a fixed essentially atoral auxiliary.
+For a changing polynomial, [Theorem 8.8](../audits/literature/DH24b/Yin_U001.md#admissibility) requires nonvanishing, all the slice checks and (8.4), with exponent and threshold constants depending on the term count as well as dimension.
+The estimated average is signed.
+Keep the [integral clipping estimate](../claims/Yin_C_G0147_v214.md#clipping) separate from the positive-part question.
+In [S19](Yin_S_G0019.md#split-lineage) a counterexample to an unrestricted window estimate leaves smaller classes of actual powers to test.
 
 2026-12-13 UTC.
 
@@ -195,7 +206,10 @@ For the current test, use fixed-dimensional projections over \(\mathbb Q\) with 
 The [field discriminant term](../audits/literature/Ope26m/Yin_U001.md#ope26m-u001) already exceeds \(h(\alpha)=\mu/d\) on shrinking candidates by Minkowski's bound.
 Any direct use in dimension \(d\) or over varying fields would need to control the dependence of the constants and exceptional sets on that dimension or degree.
 First, because [both Type IV input radii and the intermediate Pisot root escape to infinity](../claims/Yin_C_G0147_v200.md#radii) (\(\theta_i\to\infty\), \(r_{P,i}=\theta_i+1+O(1/\theta_i)\), \(r_{Q,i}=2r_{P,i}+O(1)\)) whenever a monic Type IV representation has Salem output \(\tau_i\to1\), the earlier bounded-parameter three-dimensional contact-order-three, four or five defect and Witt-jet test around a finite limiting triple ([C914v9](../claims/Yin_C_G0914_v9.md#contact), [C914v20](../claims/Yin_C_G0914_v20.md#height)) is closed; any low-dimensional Type IV projection must instead test rescaled asymptotic coordinates \((1/\theta_i,r_{P,i}-\theta_i-1,r_{Q,i}-2r_{P,i})\) as \(\theta_i\to\infty\) while accounting for growing input degrees.
-Second, on fixed-\(r\) torus fiber powers \(\mathcal Z_P^r\subset\mathbb G_m^r\) (\(r\in\{2,3,4\}\)) over \(\mathbb Q\)—where base-field discriminant loss vanishes and tuple height \(H_r\le r\mu/d\) tends to zero—combine the fixed-dimension torus Bogomolov and equidistribution interface ([Bil97-U001](../audits/literature/Bil97/Yin_U001.md#bil97-u001), [Bil97-U002](../audits/literature/Bil97/Yin_U002.md#bil97-u002)) and quantitative essentially-atoral torsion-orbit equidistribution ([DH24b-U001](../audits/literature/DH24b/Yin_U001.md#atoral-multivariate-equidistribution), Theorems 1.1 and 8.8, whose decay exponent \(\kappa(r,k)>0\) depends only on \(r\) and sparsity \(k\) and avoids the one-dimensional \(S^1\setminus\mu_\infty\) circle-root obstruction) to test whether asymmetric bivariate/multivariate Frobenius or interlacing relations trap small-measure irreducible conjugate tuples.
+Second, on fiber powers \(\mathcal Z_P^r\subset\mathbb G_m^r\), \(r\in\{2,3,4\}\), distinguish the nontorsion conjugate tuples of height at most \(r\mu/d\) from a torsion orbit used to sample an auxiliary.
+The [Bilu comparison](../audits/literature/Bil97/Yin_U001.md#bil97-u001) and [its scope](../audits/literature/Bil97/Yin_U002.md#bil97-u002) concern small points.
+The [Dimitrov–Habegger estimate](../audits/literature/DH24b/Yin_U001.md#admissibility) concerns torsion points.
+An application using both must say how values on the two sets are related and how the singularities are controlled.
 The [bound transferred to either input](../claims/Yin_C_G0914_v7.md#sparse-inputs) gives a positive gap of order at least the inverse square of the total number of terms in a sparse quotient for its cyclotomic correction.
 For arbitrary real off-circle pairs the [common crossing interval](../claims/Yin_C_G0909_v5.md#real-crossing) controls the tail at a power of the inverse logarithmic house.
 The [nonreal crossing estimate](../claims/Yin_C_G0909_v6.md#complex-tail) gives the same order when the sum of squared relative logarithmic radii is bounded or only boundedly many logarithmic radii reach the indicated threshold.
@@ -1311,7 +1325,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate child S19 (genuine-Z[z] fixed-window divergence and escaping-radius multiscale falsification) and child S8 (rank-at-least-d/2 pair-height and dyadic-grid upper bounds calibrated by DH24b Conjecture 1.5), while testing fixed-r essentially-atoral torus auxiliaries on G_m^r (DH24b Theorem 8.8) over Q without field-discriminant loss and keeping bounded-parameter Type IV contact tests and one-sided lower bounds suspended. |
+| priority | Seek an upper bound on the weighted sum over split primes for an actual power pair. Test varying torus auxiliaries only with nonvanishing, admissibility and a transfer to the original input. Coordinate the height tests in S8 and the constructions in S19. |
 
 The current [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) supplies a revisable balance of construction, proof and computational support under the selected research resumption.
 The [prescribed-residue construction](../ledger/Yin_L_G0454_v1.md#prescribed-residue-adaptation) is an uncompleted construction interface, not evidence of a vanishing-measure family.

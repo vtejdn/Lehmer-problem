@@ -7,6 +7,15 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept group | Contents |
 | --- | --- |
+| [Three observations of the same torus input](../claims/Yin_C_G0932_v2.md#experiment) | [Two logarithmic weights](../claims/Yin_C_G0932_v2.md#weights), the [clean carry parities](../claims/Yin_C_G0932_v2.md#carries) and the [residual integral](../claims/Yin_C_G0932_v2.md#residual) on a dyadic tower. |
+| [Shifted ideals along a dyadic tower](../claims/Yin_C_G0917_v184.md#labels) | Representatives modulo sign at one common power, absolute norms and the [multiplicative rank of the top orbit](../claims/Yin_C_G0917_v184.md#rank). |
+| [Signed binomial products on distinct residue classes](../claims/Yin_C_G0345_v926.md#statement) | Unequal lengths, moving period, weighted logarithms and the [aligned truncation of the theta quotient](../claims/Yin_C_G0345_v926.md#theta). |
+| [Shifted powers of a real dyadic value](../claims/Yin_C_G0917_v183.md#statement) | Odd numerator ideal \(D_{T,k}\), denominator ideal and normalized logarithm \(B_{T,k}\), with [individual root labels at split primes](../claims/Yin_C_G0917_v183.md#recovery). |
+| [Successive prediction of relative bits](../claims/Yin_C_G0932_v1.md#experiment) | Two noisy images of the same torus input, true previous bits and the [conditional likelihood](../claims/Yin_C_G0932_v1.md#likelihood). |
+| [Distances below the mesh of a primitive dyadic orbit](../claims/Yin_C_G0147_v214.md#statement) | Aggregate clipping and [signed interpolation weights](../claims/Yin_C_G0147_v214.md#weights) for a combination of full powers. |
+| [Collision ratios on a rational subspace](../claims/Yin_C_G0926_v26.md#statement) | A pair of independent discrete Gaussians at one precision and [the conditional law of their difference](../claims/Yin_C_G0926_v26.md#posterior). |
+| [Weighted Fourier matrices over signed grids](../claims/Yin_C_G0931_v1.md#argument) | Gaussian normalization, [base-field coordinates](../claims/Yin_C_G0931_v1.md#coordinates) and [the dimensions assigned to the moving legs](../claims/Yin_C_G0931_v1.md#bridge). |
+| [Weighted Taylor blocks on two integer coordinates](../claims/Yin_C_G0928_v25.md#packet) | A fixed lift for every label and [the radius of an integral sample](../claims/Yin_C_G0928_v25.md#radius) in the weighted monomial convention. |
 | [Analytic zeros of lacunary sections](../claims/Yin_C_G0917_v162.md#statement) | [Minimal factor of the positive zero](../claims/Yin_C_G0917_v163.md#statement), [digit height at a prescribed delay](../claims/Yin_C_G0917_v164.md#statement) and [moving pole moduli](../claims/Yin_C_G0917_v166.md#statement). |
 | [Corrections on a cyclic grid](../claims/Yin_C_G0917_v167.md#correction) | [Integral similarity of weighted permutations](../claims/Yin_C_G0917_v167.md#similarity), [real cyclotomic coefficients and cost](../claims/Yin_C_G0917_v175.md#statement), [covering numbers](../claims/Yin_C_G0917_v177.md#statement) and [the inverse on the circle](../claims/Yin_C_G0917_v179.md#statement). |
 | [Shifted positive logarithm](../claims/Yin_C_G0917_v169.md#threshold) | [Retention after fractional deletion](../claims/Yin_C_G0917_v169.md#trim), [skew Toeplitz matrix and principal minors](../claims/Yin_C_G0917_v171.md#skew) and [elements at consecutive squarings](../claims/Yin_C_G0917_v171.md#dyadic). |
@@ -216,6 +225,8 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept and entry | Exact home | Convention and boundary |
 | --- | --- | --- |
+| Essentially atoral polynomials and torsion orbits | [Dimitrov–Habegger, pp. 2–5](../audits/literature/DH24b/Yin_U001.md#atoral-multivariate-equidistribution) | Zariski closure of the compact-torus zeros, proper torsion cosets and shortest relation in the maximum norm. |
+| Admissibility of a polynomial and a torsion point | [Dimitrov–Habegger, Definitions 6.1 and 8.2](../audits/literature/DH24b/Yin_U001.md#admissibility) | Nonzero specializations in every unimodular coordinate system and bounds on relations for all nontorsion circle directions. |
 | Circle height of a polynomial pair | [Integral of the log maximum](../claims/Yin_C_G0147_v199.md#height) | Probability arclength and no degree normalization; used for [signed products of powers](../claims/Yin_C_G0147_v206.md#powers) after the reduction specified there. |
 | Generic small sequences and geometric Galois-orbit measures | [Yuan, Section 3.1](../audits/literature/Yua08/Yin_U001.md#small-generic-orbits) | Curve height and counting measure in the completed algebraic closure at a place. |
 | Adelic real divisors, semipositivity, and the absolute and essential minima | [Ballaÿ and Sombra, Section 4](../audits/literature/BS26/Yin_U001.md#adelic-divisors) | Green functions from a common model outside finitely many places and normalized global point heights. |
