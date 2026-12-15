@@ -15,7 +15,12 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Couple the height calculation of S14 with the recovery question of S15 on identical probe matrices. Keep S13 paused at the literal diagonal test. Check the dependence on tuple dimension before using any external obstruction. |
+| priority | Couple S14 and S15 strictly on single-lift probe matrices of observation rank at least d/2 built from an intrinsic characteristic-zero functional identity, keeping S13 paused and suspending abstract multi-lift or invariance Witt-counting repetitions. |
+
+2026-12-15.
+Under the [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation), S12 keeps [S13](Yin_S_G0013.md#route) `paused` and suspends further general Witt-jet and minor-counting obstruction variants under added multi-lift, endomorphism or fiber-invariance hypotheses ([C928v11](../claims/Yin_C_G0928_v11.md#statement), [C928v20](../claims/Yin_C_G0928_v20.md#statement), [C928v22](../claims/Yin_C_G0928_v22.md#statement), [C928v23](../claims/Yin_C_G0928_v23.md#statement), [C928v24](../claims/Yin_C_G0928_v24.md#statement)).
+Those results establish that because the [full powered coefficient probes](../claims/Yin_C_G0928_v2.md#probes) achieve their negative placewise height sum by sampling max-modulus coefficients at separate high powers without an algebraic functional equation linking the placewise slices, generic linear transports and multi-target Witt decoders hit rank and target-count ceilings ([C928v3](../claims/Yin_C_G0928_v3.md#rank), [C928v17](../claims/Yin_C_G0928_v17.md#probe), [C928v24](../claims/Yin_C_G0928_v24.md#statement)).
+Continuation in [S14](Yin_S_G0014.md#route) and [S15](Yin_S_G0015.md#route) is therefore restricted to one joint discriminating test: construct single-lift characteristic-zero probe matrices of observation rank at least \(d/2\) ([C910v16](../claims/Yin_C_G0910_v16.md#statement)) carrying an intrinsic full-polynomial Frobenius or resultant identity across \(S^{(\infty)}\) and \(S^{(p)}\), verify that the constrained probes retain a uniform negative placewise height sum, and test whether that identity supplies single-lift mod-\(p_{\mathrm{cert}}\) slice separation without pulling in \(\Omega(d)\) independent Witt variables; otherwise pause S14 and S15.
 
 2026-12-13.
 This root strategy is active under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision) and [macro-strategic portfolio](Yin_S_G0001.md#adaptive-allocation).

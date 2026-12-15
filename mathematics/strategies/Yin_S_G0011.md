@@ -15,7 +15,11 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a comparison between the planar area and a finite Frobenius intersection term that is nonzero on integral minima. Test the comparison on both arithmetic controls and the growing-degree Salem family before any slope amplification. |
+| priority | Couple the planar differential area at Phase 1 to a strictly positive boundary or resultant Frobenius intersection term (>= log p per degree on integral minima, passing the half-degree denominator gate), suspending prime-set enlargement and one-sided area lower bounds and pausing S11 if every coupling restores an uncompensated factor of d. |
+
+2026-12-15 UTC.
+Under the [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation), S11 suspends further one-sided planar-area lower-bound refinements ([C925v2](../claims/Yin_C_G0925_v2.md#statement)) and prime-set expansions on uncoupled open-disk differentials.
+Because the open-disk finite pole sum of the fourth differential vanishes identically on all integral units while bounded corrected area on \(m(Q)\in[u,2u)\) is already equivalent to bounded uncorrected \(\|\log|Q|\|_1\) ([C925v1](../claims/Yin_C_G0925_v1.md#trace), [C925v1](../claims/Yin_C_G0925_v1.md#converse)), S11 remains strictly gated at [Phase 1](#staged-roadmap) on one discriminating construction: couple the archimedean \(L^{2/m}\) differential norm to a unit-circle, resultant or Arakelov Frobenius intersection term of effective observation rank at least \(d/2\) ([C910v16](../claims/Yin_C_G0910_v16.md#statement)) that contributes at least \(\log p\) per degree on irreducible integral minima while remaining degree-uniformly bounded on the growing-degree Salem control family; trigger the Phase 1 gate and set S11 to `paused` if every such coupling restores a factor of \(d\) in the archimedean norm.
 
 2026-12-13 UTC.
 The [rotated derivative after translation](../claims/Yin_C_G0917_v51.md#witness) sees a [limiting pole of order at most the negative multiplicity](../claims/Yin_C_G0917_v51.md#multiplicity) in a balanced cluster strictly above the transition.

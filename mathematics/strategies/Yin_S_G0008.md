@@ -15,6 +15,10 @@ Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discr
 <a id="signed-frobenius"></a>
 ## Signed Frobenius pair counts and cyclic matchings
 
+2026-12-15 UTC.
+Under the [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation), S8 suspends further one-sided prime-power difference and corrected-moment lower-bound refinements ([C917v111](../claims/Yin_C_G0917_v111.md#statement), [C147v211](../claims/Yin_C_G0147_v211.md#statement)), which already establish degree-independent divergence as \(\mu\to0\) without providing an opposing upper estimate.
+Work in S8 narrows to the decisive two-way test on one dyadic window \(m(Q)\in[u,2u)\): with [S4](Yin_S_G0004.md#arithmetic-resultant-route), test whether genuine \(\mathbb Z[z]\) growing-width perturbations, large-nontorsion-cofactor reciprocal factors or escaping-radius Type IV sequences ([C147v200](../claims/Yin_C_G0147_v200.md#radii)) force \(\|\log|Q|\|_1\) and \(h(Q(\zeta_{2n}))\) to diverge ([C147v200](../claims/Yin_C_G0147_v200.md#window), [C147v202](../claims/Yin_C_G0147_v202.md#equivalence)); on the proof side, require any candidate upper bound for corrected pair height across signed power combinations ([C147v206](../claims/Yin_C_G0147_v206.md#alternative)) or for \(h(Q(\zeta_{2n}))\) at the least dyadic \(n\ge d\) to engage full-polynomial arithmetic data of rank at least \(d/2\) ([C910v16](../claims/Yin_C_G0910_v16.md#statement)) and control the negative part of \(\log|Q(\zeta_{2n})|\) beyond the resultant norm.
+
 2026-12-13 UTC.
 The [small reduced ideals at simultaneous powers](../claims/Yin_C_G0917_v49.md#statement) coexist with large relative logarithms on an irreducible Salem polynomial of degree larger than each grid.
 Under a [class-number hypothesis](../claims/Yin_C_G0917_v50.md#statement) the sampled factors can even have pairwise coprime ideals with simple valuations.
@@ -467,7 +471,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a bounded corrected pair height for one nonzero combination of powers on each shrinking family, or a sublinear uncorrected doubling estimate at dyadic first entry. Test both countermodels and all coefficients. |
+| priority | Pair genuine-Z[z] fixed-window divergence probes in S4 with rank-at-least-d/2 upper-bound mechanisms for corrected pair height across signed powers or single-orbit height h(Q(zeta_{2n})) at dyadic first entry, while suspending further one-sided prime-power lower-bound variants. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>

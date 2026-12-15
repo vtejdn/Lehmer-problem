@@ -12,6 +12,11 @@ author: Yin
 
 S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision), with the current Frobenius work assigned to [S8](Yin_S_G0008.md#signed-frobenius).
 
+2026-12-15 UTC.
+Under the [portfolio convergence](Yin_S_G0001.md#adaptive-allocation), S4 suspends further one-sided prime-power and reflected-norm lower-bound variants and enforces the half-degree observation threshold ([C910v16](../claims/Yin_C_G0910_v16.md#statement)) on every proposed upper bound.
+Because [C147v200](../claims/Yin_C_G0147_v200.md#window), [C147v202](../claims/Yin_C_G0147_v202.md#equivalence) and [C925v1](../claims/Yin_C_G0925_v1.md#trace) identify bounded fixed-window \(\|\log|Q|\|_1\), uncorrected \(L_Q\), signed cyclotomic-corrected logarithmic means, single-orbit height \(h(Q(\zeta_{2n}))\) and corrected differential area on \(m(Q)\in[u,2u)\), the highest-leverage discriminating action in S4 is a direct genuine-\(\mathbb Z[z]\) window-divergence probe across the three remaining unexcluded regimes: irreducible growing-width perturbations of cyclotomic products, individual reciprocal factors whose cofactors carry large nontorsion measure, and escaping-radius Type IV sequences with \(\theta\to\infty\), \(r_P=\theta+1+O(1/\theta)\) and \(r_Q=2r_P+O(1)\) ([C147v200](../claims/Yin_C_G0147_v200.md#radii)).
+Verified divergence of \(\|\log|Q|\|_1\) on \([u,2u)\) along any genuine \(\mathbb Z[z]\) sequence would simultaneously eliminate all five fixed-window upper-bound proof targets, whereas uniform boundedness on these extreme families isolates the rank-\(\ge d/2\) cancellation mechanism required by [S8](Yin_S_G0008.md#signed-frobenius).
+
 2026-12-13 UTC.
 
 <a id="section-conjugates"></a>
@@ -190,7 +195,7 @@ Determining whether the genuine inputs satisfy a relation of sufficiently small 
 For the current test, use fixed-dimensional projections over \(\mathbb Q\) with dimension bounded independently of \(d\).
 The [field discriminant term](../audits/literature/Ope26m/Yin_U001.md#ope26m-u001) already exceeds \(h(\alpha)=\mu/d\) on shrinking candidates by Minkowski's bound.
 Any direct use in dimension \(d\) or over varying fields would need to control the dependence of the constants and exceptional sets on that dimension or degree.
-First, in the fixed three-dimensional Type IV parameter space \((\theta_i,r_{P,i},r_{Q,i})\) with order-three, four or five contact at one ([C914v9](../claims/Yin_C_G0914_v9.md#contact)), formulate the integral-moment interlacing locus as a mixed exponential-algebraic correspondence and test whether special-subvariety defect optimality \(\operatorname{defect}(W)=\min_{S\supseteq W}\dim S-\dim W\) (compare [Ope26n](../audits/literature/Ope26n/readme.md) after direct hypothesis audit, or dual-weight Witt-jet elimination in [S15](Yin_S_G0015.md#witt-jet-decoding)) bounds the integer cut-out complexity \((D,\log H)\) below the contact-depth threshold \(N_i\asymp 1/\log\tau_i\) required by [C914v20](../claims/Yin_C_G0914_v20.md#height).
+First, because [both Type IV input radii and the intermediate Pisot root escape to infinity](../claims/Yin_C_G0147_v200.md#radii) (\(\theta_i\to\infty\), \(r_{P,i}=\theta_i+1+O(1/\theta_i)\), \(r_{Q,i}=2r_{P,i}+O(1)\)) whenever a monic Type IV representation has Salem output \(\tau_i\to1\), the earlier bounded-parameter three-dimensional contact-order-three, four or five defect and Witt-jet test around a finite limiting triple ([C914v9](../claims/Yin_C_G0914_v9.md#contact), [C914v20](../claims/Yin_C_G0914_v20.md#height)) is closed; any low-dimensional Type IV projection must instead test rescaled asymptotic coordinates \((1/\theta_i,r_{P,i}-\theta_i-1,r_{Q,i}-2r_{P,i})\) as \(\theta_i\to\infty\) while accounting for growing input degrees.
 Second, on fixed-\(r\) torus fiber powers \(\mathcal Z_P^r\subset\mathbb G_m^r\) (\(r\in\{2,3,4\}\)) over \(\mathbb Q\)—where base-field discriminant loss vanishes and tuple height \(H_r\le r\mu/d\) tends to zero—combine the fixed-dimension torus Bogomolov and equidistribution interface ([Bil97-U001](../audits/literature/Bil97/Yin_U001.md#bil97-u001), [Bil97-U002](../audits/literature/Bil97/Yin_U002.md#bil97-u002)) with multi-place linear-form frames to test whether Frobenius or interlacing relations trap small-measure irreducible conjugate tuples inside bounded-complexity torsion cosets.
 The [bound transferred to either input](../claims/Yin_C_G0914_v7.md#sparse-inputs) gives a positive gap of order at least the inverse square of the total number of terms in a sparse quotient for its cyclotomic correction.
 For arbitrary real off-circle pairs the [common crossing interval](../claims/Yin_C_G0909_v5.md#real-crossing) controls the tail at a power of the inverse logarithmic house.
@@ -1307,7 +1312,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek independent integer comparisons with S8 on one dyadic window. Test growing-width perturbations and individual reciprocal factors with large nontorsion complements for divergence, and require both input radii to escape in any type IV construction with output tending to one. |
+| priority | Prioritize genuine-Z[z] fixed-window divergence tests on growing-width irreducible perturbations, reciprocal factors with large nontorsion cofactors and escaping-radius Type IV sequences alongside S8's rank-at-least-d/2 pair-height and single-orbit dyadic-grid upper-bound tests. Suspend bounded-parameter Type IV contact tests and one-sided lower-bound refinements. |
 
 The current [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) supplies a revisable balance of construction, proof and computational support under the selected research resumption.
 The [prescribed-residue construction](../ledger/Yin_L_G0454_v1.md#prescribed-residue-adaptation) is an uncompleted construction interface, not evidence of a vanishing-measure family.

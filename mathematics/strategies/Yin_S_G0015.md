@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine which data beyond a bounded trace prefix could give simultaneous jets for the same matrices that realize the local minima. Test arbitrary higher-slot degrees, growing matrices and the order of the constants in the interpolation obstruction. |
+| priority | Test whether a single-lift rank-at-least-d/2 probe menu built from an intrinsic characteristic-zero Frobenius or resultant identity admits bounded-variable Witt-jet annihilation and target recovery on the exact matrices giving S14's negative height sum, suspending further multi-lift or invariance counting theorems and closed bounded-parameter Type IV tests. |
 | parent | [Arithmetic tensor geometry and Witt-jet route](Yin_S_G0012.md#route) |
 
 <a id="target-and-mechanism"></a>
@@ -54,10 +54,14 @@ OpenAI's \(abc\) and Vojta proofs ([Ope26l-U001](../audits/literature/Ope26l/Yin
   For a polynomial \(P\in\mathbb Z[z]\) of unbounded degree \(d\), encoding all \(d+1\) coefficients as independent Witt variables would set \(f\asymp d\), causing the monomial count \(\binom{D+f}{f}\) and Hermite packet-transport height cost to explode exponentially in \(d\) and destroy any fixed-\(\mu\) saving.
   **Mandatory structural restriction:** S15 must *never* assign one Witt variable per polynomial coefficient of \(P\); instead, \(f\) must be bounded exclusively in terms of the target measure threshold \(1/\mu\) by operating on one of two fixed-dimension projections over \(\mathbb Q\):
   1. **Short-window trace / Frobenius-exponent buckets (\(f=O(1/\mu)\)):** encode the first \(K=\lceil C/\mu\rceil\) power-sum traces or logarithmic coefficients along a finite power window \([u/\mu,v/\mu]\), where exterior-root dominance concentrates the discrepancy ([C147v102](../claims/Yin_C_G0147_v102.md#discrepancy), [C147v118](../claims/Yin_C_G0147_v118.md#coefficient)) and prime-ideal Frobenius divisors can be grouped into capped valuation buckets as in Lemma 6.2 of [Ope26m-U001](../audits/literature/Ope26m/Yin_U001.md#ope26m-u001).
-  2. **Fixed-dimension Type IV moment tuples (\(f=O(1)\)):** in coordination with [S4](Yin_S_G0004.md#arithmetic-resultant-route), apply dual-weight Witt-jet elimination directly to the bounded-parameter Type IV interlacing coordinates \((\theta,r_P,r_Q)\) and their low-order contact prefix of length \(N\asymp 1/\mu\) ([C914v9](../claims/Yin_C_G0914_v9.md#contact), [C914v10](../claims/Yin_C_G0914_v10.md#prefix)).
+  2. **Asymptotic escaping-radius Type IV or resultant-bucket projections (\(f=O(1)\)):** because [both Type IV input radii and the intermediate Pisot root escape to infinity](../claims/Yin_C_G0147_v200.md#radii) whenever the Salem output tends to one, the earlier bounded-parameter Type IV contact triple \((\theta,r_P,r_Q)\) ([C914v9](../claims/Yin_C_G0914_v9.md#contact), [C914v10](../claims/Yin_C_G0914_v10.md#prefix)) is closed; any fixed-dimension Type IV Witt-jet test must operate on normalized escaping-radius coordinates \((1/\theta,r_P-\theta-1,r_Q-2r_P)\) in coordination with [S4](Yin_S_G0004.md#arithmetic-resultant-route), and priority shifts to rank-\(\ge d/2\) Frobenius-packet or resultant identities shared directly with [S14](Yin_S_G0014.md#next-step).
 
 <a id="next-step"></a>
 ## Next discriminating step and decision conditions
+
+2026-12-15 UTC.
+Under the [parent convergence](Yin_S_G0012.md#tensor-witt-rigidity), S15 suspends all further abstract counting obstructions under multi-lift, endomorphism or \(SL\)-fiber invariance hypotheses ([C928v11](../claims/Yin_C_G0928_v11.md#statement), [C928v16](../claims/Yin_C_G0928_v16.md#statement), [C928v20](../claims/Yin_C_G0928_v20.md#statement), [C928v22](../claims/Yin_C_G0928_v22.md#statement), [C928v23](../claims/Yin_C_G0928_v23.md#statement), [C928v24](../claims/Yin_C_G0928_v24.md#statement)), which have settled the impossibility of generic multi-target decoding on algebraically uncoupled rational matrices.
+S15 narrows strictly to testing single-lift Witt-jet annihilation and target recovery on rank-\(\ge d/2\) ([C910v16](../claims/Yin_C_G0910_v16.md#rank)) probe matrices supplied by [S14](Yin_S_G0014.md#next-step) that satisfy an explicit characteristic-zero Frobenius or resultant functional identity, pausing immediately if every such identity either requires \(f\asymp d\) Witt variables or forfeits S14's negative height sum.
 
 By the [rank test for joint observations](../claims/Yin_C_G0910_v16.md#rank), adding nonlinear functions of an unchanged trace prefix cannot recover a hidden denominator, including when a later reduction prime is chosen.
 A successful bounded-variable proposal must specify what information reaches the coefficient matrices beyond that prefix.

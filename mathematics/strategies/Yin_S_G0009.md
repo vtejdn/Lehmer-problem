@@ -14,9 +14,11 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Examine the last invariant factors in the shorter square Taylor window, with explicit control of primes varying with the matrix size. |
+| priority | Narrow strictly to testing either an original-degree integral linear upper bound opposing the detached-slit log-volume divergence (with rank-at-least-d/2 input engagement) or a non-homomorphism varying-prime divisibility excess in the last invariant factors of the shorter square Taylor matrix, suspending further one-sided slit lower bounds and pausing S9 if neither crosses the barrier. |
 
-**Current allocation.** The [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision) permits the renewed test of integral roots.
+**Current allocation.** 2026-12-15 UTC: under the [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation), S9 suspends further one-sided detached-slit and cyclic-character log-volume lower-bound extensions ([C858v22](../claims/Yin_C_G0858_v22.md#statement), [C858v25](../claims/Yin_C_G0858_v25.md#powers), [C858v29](../claims/Yin_C_G0858_v29.md#salem)), since divergence of the remaining log volume per coordinate at \(N\ge20V\) is already established while fixed-prime two-point rational-approximation ranks remain capped below the slit-capacity envelope ([C860v8](../claims/Yin_C_G0860_v8.md#statement), [C855v6](../claims/Yin_C_G0855_v6.md#statement)).
+Work in S9 is restricted to a single discriminating gate passing the half-degree observation threshold ([C910v16](../claims/Yin_C_G0910_v16.md#statement)): either establish a linear upper bound on the slit log-volume difference of [C858v29](../claims/Yin_C_G0858_v29.md#salem) from the integral coefficients at the original degree, or isolate a non-homomorphism varying-prime divisibility excess in the last Smith invariant factors of the shorter square Taylor matrix ([C858v5](../claims/Yin_C_G0858_v5.md#residual), [C858v15](../claims/Yin_C_G0858_v15.md#question)) with full archimedean return; if neither test yields a degree-uniform bridge, set S9 to `paused`.
+The [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision) permits the renewed test of integral roots.
 The [Frobenius congruence](../claims/Yin_C_G0911_v1.md#digits) supplies increasing precision on several powers of a single input.
 When using the [volume for all cyclic characters](../claims/Yin_C_G0858_v22.md#statement), keep the number of blocks separate from the order of the chosen root.
 The [two-block radial estimate](../claims/Yin_C_G0858_v23.md#statement) gives a quadratic contribution even for a single nonconstant character on the signed Salem slit if the log of the root order is small compared with the section length times the depth.

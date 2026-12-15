@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Pair the full coefficient probes with actual transport and recovery, keeping both approximation errors, the enlarged stack and auxiliary wires. Test which changing row spaces can preserve the local minima and permit recovery. |
+| priority | Replace algebraically uncoupled max-coefficient power probes with single-lift rank-at-least-d/2 probes carrying an intrinsic characteristic-zero Frobenius or resultant identity that simultaneously preserves a uniform negative height sum and permits S15 recovery, without adding primes to uncoupled height calculations. |
 | parent | [Arithmetic tensor geometry and Witt-jet route](Yin_S_G0012.md#route) |
 
 <a id="target-and-mechanism"></a>
@@ -75,6 +75,11 @@ A positive local contribution needs to be compared with the entire negative sum.
 
 <a id="next-step"></a>
 ## Current comparison and next test
+
+2026-12-15 UTC.
+Under the [parent convergence](Yin_S_G0012.md#tensor-witt-rigidity), S14 suspends prime-menu expansions on algebraically uncoupled coefficient rows and generic transport tweaks lacking an underlying polynomial relation.
+Because the [uncoupled powered-coefficient menu](../claims/Yin_C_G0928_v2.md#probes) samples separate maximum-modulus indices at distinct high powers \(6H_i,7H_i,8H_i\), its slices share no characteristic-zero functional identity and force transport extraction or decoder target-count obstructions ([C928v3](../claims/Yin_C_G0928_v3.md#extraction), [C928v17](../claims/Yin_C_G0928_v17.md#probe), [C928v24](../claims/Yin_C_G0928_v24.md#statement)).
+The next test in S14 must build single-lift probe matrices of rank at least \(d/2\) ([C910v16](../claims/Yin_C_G0910_v16.md#rank)) directly from an intrinsic characteristic-zero Frobenius or resultant equation—such as \(P(z^p)-P(z)^p=pQ_p(z)\) evaluated on cyclotomic-corrected packets or companion factorizations—and verify that a uniform negative placewise height sum survives on the exact matrices handed to [S15](Yin_S_G0015.md#next-step); pause S14 if enforcing an algebraic recovery relation eliminates the negative height margin at all admissible scales.
 
 The [complete powered coefficient lists](../claims/Yin_C_G0928_v2.md#probes) give an explicit three-matrix choice with \(h=tH_i\) in the [four-site insertion](../claims/Yin_C_G0928_v2.md#tensors).
 For the specified decomposition and \(0\le\mu\le1/6\),

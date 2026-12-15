@@ -19,11 +19,15 @@ This change of address preserves the reviewed mathematical inputs and scope.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an excess in the reduction ranks of the canonical subspaces at precisions for which the powered measures remain small. Check prime coverage and test a different lattice when that reduction fails. |
+| priority | Test whether weighted canonical-subspace reduction ranks or the two-precision derivation and collision-entropy comparison detect rank-at-least-d/2 Frobenius gluing at small powered measure, suspending further one-sided smoothed-energy and graph-volume lower bounds. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#route) |
 
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
+
+2026-12-15 UTC.
+Under the [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation), S16 suspends further one-sided smoothed-energy and trace-isometry graph-volume lower bounds ([C926v18](../claims/Yin_C_G0926_v18.md#statement), [C926v21](../claims/Yin_C_G0926_v21.md#trace), [C926v23](../claims/Yin_C_G0926_v23.md#statement)), which already diverge as powered measure vanishes while leaving full lattice-distribution affinity open.
+Work narrows to one discriminating test using full-polynomial arithmetic data of rank at least \(d/2\) ([C910v16](../claims/Yin_C_G0910_v16.md#statement)) at first entry \(a\mu\in[u,pu)\): determine whether weighted canonical-subspace reduction ranks ([C926v3](../claims/Yin_C_G0926_v3.md#instability)) or the two-precision derivation identity paired with collision entropy ([C926v25](../claims/Yin_C_G0926_v25.md#derivation), [C926v25](../claims/Yin_C_G0926_v25.md#test)) forces a polynomial-per-degree cancellation loss along a subsequence without field-discriminant dependence, and pause S16 if no such upper/lower coupling holds on the growing-degree Salem controls.
 
 2026-12-13 UTC.
 The [minimum cost of lifting one Gaussian sum](../claims/Yin_C_G0926_v24.md#typical) is \(dq^{2+o(1)}\) in probability at the growing scale.
