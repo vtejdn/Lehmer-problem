@@ -1,5 +1,22 @@
 # Reviews Index
 
+- [R1822 v1](Yin_R_G1822_v1.md#finding) checks the optimal height for choosing between two powers on trace labels with negligible errors and the list bound on three powered images.
+- [R1821 v1](Yin_R_G1821_v1.md#finding) checks the graph lattice for simultaneous residual polynomials, its scaled covolume and the optimal cost including the weight of the common denominator.
+- [R1820 v1](Yin_R_G1820_v1.md#finding) checks the common-shift comparison, the use of Ope26u with three and four terms, and recovery from distinct primes on a sample of shifts.
+- [R1819 v1](Yin_R_G1819_v1.md#finding) checks the reciprocal-order Frobenius estimate and the resulting uniform ranges for prime powers and products with boundedly many prime factors.
+- [R1818 v1](Yin_R_G1818_v1.md#finding) checks the torsion-product example, common valuations of twisted conjugate powers and the limits of averaging over decomposition orbits.
+- [R1817 v1](Yin_R_G1817_v1.md#finding) checks the exceptional-ideal discriminant bound, trace labels, single-order reconstruction and prime-size estimate, including the sieve constant.
+- [R1816 v1](Yin_R_G1816_v1.md#finding) checks recovery from an interval of orders and the simultaneous changes by cyclic units on an enlarged class.
+- [R1815 v1](Yin_R_G1815_v1.md#finding) checks the isolated contacts, exact circle roots and separation of powers of the aligned family, with the additional bounded-measure Galois consequences.
+- [R1814 v1](Yin_R_G1814_v1.md#finding) checks the conditional four-term argument, uniform exclusion of fixed curves and the transfer to repeated reductions on the moving grid.
+- [R1813 v1](Yin_R_G1813_v1.md#finding) checks the variation for arbitrary products, the largest-order argument and the exclusion of bounded-measure factors in the aligned construction.
+- [R1812 v1](Yin_R_G1812_v1.md#finding) checks the relative asymptotics for simple primitive ideals and the signed cyclotomic mean, with the normalization and external evidence for Ope26u.
+- [R1811 v1](Yin_R_G1811_v1.md#finding) checks the exceptional-exponent count, the contributions of first returns and the conditional test for large powers.
+- [R1810 v1](Yin_R_G1810_v1.md#finding) checks the conditional reduction to distinct grid points, the contribution from simple valuations and labelled recovery.
+- [R1809 v1](Yin_R_G1809_v1.md#finding) checks the norm and radical estimates for the fast binomials and the implication of the indicated variable-field inequality.
+- [R1808 v1](Yin_R_G1808_v1.md#finding) checks both height estimates for monomial sections of moving curves and the component, simplicity and torsion calculations for the aligned parent.
+- [R1807 v1](Yin_R_G1807_v1.md#finding) checks the density and separation of short lifts of companion powers, including the exterior construction and the two examples.
+- [R1806 v1](Yin_R_G1806_v1.md#finding) checks the degree share, angular concentration and absolute logarithmic means separately for every irreducible factor of the aligned parent.
 - [R1805 v1](Yin_R_G1805_v1.md#finding) checks the finite Fourier test and the radial obstruction to arbitrary continuations after the prescribed coefficient range.
 - [R1804 v1](Yin_R_G1804_v1.md#finding) checks the third noisy channel, conditional entropy of integer carries, infinite observation limit and rational tests of the residual integral.
 - [R1803 v1](Yin_R_G1803_v1.md#finding) checks separation at the rational primes of all tower levels and shifts up to sign, the exact orbit rank, and the order of the limits.

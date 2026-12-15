@@ -43,16 +43,33 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 <a id="unexcluded-corridors"></a>
 ## Candidate constructions and the condition for returning to type IV
 
-2026-12-15T05:39 UTC.
-The first two constructions below remain active.
-They provide tests of the bounds, with no claim that every possible failure belongs to these classes.
+2026-12-15T07:40 UTC.
+The [optimal residual cost](../claims/Yin_C_G0933_v7.md#statement) at degree below the original minimum includes both the finite valuation variation and the archimedean variation about a median.
+Requiring [a common multiplier for a fixed number of quotients](../claims/Yin_C_G0933_v7.md#high) still permits the corresponding optimal cost up to the stated error.
+Suspend using these degree restrictions alone to force a contradiction for an arbitrary unit.
+A new construction would need a further constraint on the residual polynomials or a different relation.
+
+2026-12-15T07:19 UTC.
+Stop testing the [aligned parent with a shrinking arc](../claims/Yin_C_G0345_v901.md#construction) as a source of small factors.
+The [orbit calculation](../claims/Yin_C_G0345_v928.md#statement) gives \(m(Q)/\deg Q\sim1/(2n^{41})\) for each nontorsion irreducible factor.
+The [independent moving-curve calculation](../claims/Yin_C_G0345_v929.md#statement) improves the relative error, proves simplicity and bounds the degree of the entire cyclotomic divisor.
+The [contact calculation](../claims/Yin_C_G0345_v931.md#statement) gives actual circle roots and separates the rational powers of roots within and across parents without a higher \(abc\) input.
+None of these statements alone controls the least nontorsion degree.
+
+The new [largest-order argument](../claims/Yin_C_G0933_v3.md#aligned) gives \(\deg Q\gg_\epsilon n^{60-\epsilon}\) and \(m(Q)\gg_\epsilon n^{19-\epsilon}\) for each \(\epsilon>0\).
+It uses [simple primitive divisors at every sufficiently large order](../claims/Yin_C_G0933_v2.md#statement), relying on [the accepted equal-field theorem](../audits/literature/Ope26u/Yin_U001.md#evidence).
+The [single fast power comparison](../claims/Yin_C_G0345_v930.md#application) also gives the measure exclusion since the [unit triple](../audits/literature/Ope26u/Yin_U001.md#normalization) with \(\varepsilon=1\) supplies (3) there.
+
+For a new parent formed from two cyclotomic products, cancel the common factors before selecting the largest order.
+If that order exceeds the proposed degree to a fixed power greater than one, [the unit relation is impossible](../claims/Yin_C_G0933_v3.md#maximal).
+With additional factors \(F,G\), compare their actual lengths and degrees with [the variation inequality](../claims/Yin_C_G0933_v3.md#statement).
+Keep the first two construction questions open outside those exclusions.
 
 2026-12-15T06:04 UTC.
 Exclude the [two aligned truncations of the theta product](../claims/Yin_C_G0345_v926.md#theta) and the [continuations with the specified initial agreement](../claims/Yin_C_G0345_v927.md#theta) as sources of bounded total measure for the whole polynomial.
 The first calculation gives growth of order \((\log n)^2\).
 In the second, even a fixed sufficiently long multiple of the last progression exponent forces growth with no restriction on the eventual degree.
 This leaves changes within the required coefficient range, or the extraction of an irreducible factor with a large nontorsion complement.
-Prioritize the latter question for the [parent with many expanding roots in a shrinking arc](../claims/Yin_C_G0345_v901.md#construction).
 
 1. **Growing-width irreducible perturbations of multiscale cyclotomic products:**
    Allow both the perturbation exponent span and the number of active prime conductors to grow with \(d\) (escaping the bounded-width derivative control of [C345v900](../claims/Yin_C_G0345_v900.md#arithmetic) and the two-class / order-\(\ge 5\) rigidity of [C345v903](../claims/Yin_C_G0345_v903.md#consequences), [C345v910](../claims/Yin_C_G0345_v910.md#statement)), testing whether arc fluctuations of [C905v7](../claims/Yin_C_G0905_v7.md#cost) can be held inside a fixed measure window \(m(Q)\in[u,2u)\) while \(\|\log|Q|\|_{L^1(S^1)}\) or \(h(Q(\zeta_{2n}))\) grows.

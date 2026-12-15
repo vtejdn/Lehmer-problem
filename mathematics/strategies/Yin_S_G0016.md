@@ -25,6 +25,15 @@ This change of address preserves the reviewed mathematical inputs and scope.
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
 
+2026-12-15T06:55 UTC.
+The [full-period obstruction](../claims/Yin_C_G0926_v27.md#cycle) applies to independently chosen integral lifts, even with forward norm bounds alone.
+The [density estimate](../claims/Yin_C_G0926_v27.md#statement) bounds the proportion of powers having a lift of norm at most \(e^\epsilon\) by \(O(\epsilon+g)\) on a shrinking sequence, where \(g\) is the log house in a common normal metric.
+Retain the [lower-density test](../claims/Yin_C_G0926_v27.md#tests) if a construction can give a larger proportion on a subsequence of every hypothetical shrinking sequence.
+The interval supplied by actual powers has no such guarantee.
+The [prime family](../claims/Yin_C_G0926_v27.md#prime) shows that small house and vanishing Gaussian displacement alone do not ensure it.
+Its limiting measure is positive.
+Do not transfer the [exterior permutation action](../claims/Yin_C_G0926_v27.md#exterior) to a lift of the companion without checking compression and the common norm.
+
 2026-12-15T05:39 UTC.
 The [two-precision test](../claims/Yin_C_G0926_v25.md#test) asks for a lower bound on the loss of collision entropy at the actual width on the powered order.
 [Counting the carry values](../claims/Yin_C_G0926_v26.md#slopes) can use all the reduction ranks on a rational subspace, even for singular substitution.

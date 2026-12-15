@@ -9,6 +9,13 @@ author: Yin
 | --- | --- |
 | [Exact Task contract](../tasks/Yin_T_G0001_v1.md#contract) | Retain neutral-completion and graph-compression mechanisms; evaluate candidate constructions or tests against coverage and unbounded-complexity obstructions. |
 
+2026-12-15T07:40 UTC.
+Suspend independent reconstruction followed by choosing between two powers on macroscopic parts of the [trace labels](../claims/Yin_C_G0933_v6.md#labels).
+The [necessary height](../claims/Yin_C_G0933_v8.md#lower) is of order \(N\mu/d\), beyond the required \(O(j)\), and a [matching construction](../claims/Yin_C_G0933_v8.md#construction) allows a negligible exceptional weight.
+On three images the [bounded list](../claims/Yin_C_G0933_v8.md#lists) also precludes an unbounded supply of distinct low-height functions matching fixed positive fractions.
+This does not test cancellation between expensive terms before estimating the actual output.
+A return needs a concrete cancellation mechanism for the [original powered pair](../claims/Yin_C_G0917_v187.md#test).
+
 **Current allocation.** This route is active under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision) and the 2026-12-12 [macro-strategic redirection](Yin_S_G0001.md#adaptive-allocation); disposition `paused` -> `active`.
 2026-12-15 UTC: under the [portfolio convergence](Yin_S_G0001.md#adaptive-allocation), S6 suspends further translated-minimizer region-volume refinements ([C927v9](../claims/Yin_C_G0927_v9.md#volume)) and fixed-box permutation-minor variants ([C930v1](../claims/Yin_C_G0930_v1.md#statement), [C930v2](../claims/Yin_C_G0930_v2.md#statement)) whose common finite-place divisibility remains \(o(d)\) per rank against \(\Theta(d)\) archimedean minor growth.
 Work in S6 narrows to two rank-\(\ge d/2\) ([C910v16](../claims/Yin_C_G0910_v16.md#statement)) closure questions: controlling the actual integral-rounding residual on natural cyclic grids simultaneously with linear degree cost ([C917v182](../claims/Yin_C_G0917_v182.md#degree))—calibrated against the fixed-convolution Toeplitz circuit upper bound versus Fourier-intertwined rectangle lower bound of [Ope26o-U001](../audits/literature/Ope26o/Yin_U001.md#convolution-and-applicability) and [S18](Yin_S_G0018.md#rectangle-fourier-bridge)—or establishing a sample-dependent simultaneous companion-column common divisor with positive exponential rate uniform across inputs beyond preassigned-divisor overlap ([C924v1](../claims/Yin_C_G0924_v1.md#rate), [C924v1](../claims/Yin_C_G0924_v1.md#fixed)).

@@ -457,3 +457,10 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Daw22](Daw22/readme.md#edition) | [Subgroups obtained from a coset-ring set by two-sided translation](Daw22/Yin_U001.md#internal-subgroups) |
 | [Ama25](Ama25/readme.md#edition) | [The Salem endpoint argument](Ama25/Yin_U001.md#endpoint) and [the quartic counterexample to the polynomial exclusion](Ama25/Yin_U001.md#quartic) |
 | [Mar10](Mar10/readme.md#edition) | [First-order compactness and real closed field transfer](Mar10/Yin_U001.md#mar10-u001) |
+| [Ope26u](Ope26u/readme.md#edition) | [Relative higher abc and the equal-field specialization](Ope26u/Yin_U001.md#equal-field), [normalizations](Ope26u/Yin_U001.md#normalization) and [external evidence](Ope26u/Yin_U001.md#evidence). |
+| [Sut26](Sut26/readme.md#edition) | MIT comparison of the theorem with the SharpHigherABC specification, at the [inspected scope](Ope26u/Yin_U001.md#evidence). |
+| [The26c](The26c/readme.md#edition) | Multiplicative and logarithmic heights in the [pinned Mathlib revision](Ope26u/Yin_U001.md#normalization). |
+| [ZY26](ZY26/readme.md#edition) | [Equal fields and an arbitrary positive degree exponent](Ope26u/Yin_U001.md#comparisons) in the small-point application. |
+| [PM26](PM26/readme.md#edition) | [Three-coordinate convention](Ope26u/Yin_U001.md#comparisons) and the use of small-order twists to isolate a cyclotomic factor. |
+| [PM26b](PM26b/readme.md#edition) | Bounds for the total primitive weight and their degree dependence. |
+| [MV73](MV73/readme.md#edition) | Brun–Titchmarsh inequality for a segment of a reduced arithmetic progression. |

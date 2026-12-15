@@ -13,6 +13,27 @@ author: Yin
 S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
 It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuine integral families](Yin_S_G0019.md#window-falsification-and-multiscale) and the paused [numerical sampling route](Yin_S_G0010.md#question).
 
+2026-12-15T07:26 UTC.
+Use the [trace labels at one order](../claims/Yin_C_G0933_v6.md#labels) for a degree-preserving reciprocal input, for instance at a power of two \(N\ge d^{1+\kappa}\).
+An arbitrary fixed positive fraction of their logarithmic weight already determines the polynomial among monic integral competitors at the original degree and bounded measure.
+The [full valuation bound](../claims/Yin_C_G0933_v6.md#collision) sums all excluded local actions over the tower before applying any height asymptotic.
+For more general indices the [conjugate comparison](../claims/Yin_C_G0933_v4.md#statement) requires excluding torsion products as well as torsion quotients.
+The [reciprocal-weight Frobenius estimate](../claims/Yin_C_G0933_v5.md#statement) limits large local degrees when the index is sufficiently large relative to degree and the number of prime factors.
+
+Suspend further local-degree and prime-size improvements unless they imply an upper bound on the actual pair or decide a proposed family.
+The coefficients are recoverable, but a [modification by compatible units](../claims/Yin_C_G0147_v215.md#signed) preserves all the indicated mean and conductor relations on the enlarged class.
+Any use of those relations to control an individual signed coefficient must also exploit the [original degree](../claims/Yin_C_G0147_v215.md#degree) or another condition excluding that modification.
+
+2026-12-15T07:19 UTC.
+At every \(N\ge d^{1+\kappa}\), for fixed \(\kappa>0\) and \(N\to\infty\), [C933 v2](../claims/Yin_C_G0933_v2.md#statement) gives total log norm \((1+o(1))\varphi(N)m(P)\) already at the prime ideals of residue order exactly \(N\) and valuation one.
+The earlier [exceptional-exponent count](../claims/Yin_C_G0933_v1.md#statement) needs no higher \(abc\) input.
+For the new uniform statement we rely on [Ope26u](../audits/literature/Ope26u/Yin_U001.md#equal-field) with the [specified external evidence](../audits/literature/Ope26u/Yin_U001.md#evidence).
+The choices of the rate and the twisting order in [the transfer proof](../claims/Yin_C_G0933_v2.md#transfer) require a fixed separation from degree scale.
+Do not infer a rate at \(N\asymp d\) or an estimate for positive logarithms from this signed mean.
+The [variation of signed products](../claims/Yin_C_G0933_v3.md#orders) excludes high-order cancellation modulo units and [settles the aligned construction](Yin_S_G0019.md#unexcluded-corridors).
+For the full problem, seek an upper estimate using the original degree together with the actual reductions.
+An assertion of compulsory excess from repeated valuations at large powers needs a separate structural reason on the proposed shrinking sequence.
+
 2026-12-15T05:41 UTC.
 The [shifted-power construction](../claims/Yin_C_G0917_v183.md#statement) converts the height of a real value on a dyadic orbit into a sum over individually specified prime ideals above primes \(p\equiv1\bmod 2nT\).
 The error in (1) is uniform for arbitrarily large dyadic \(T\).

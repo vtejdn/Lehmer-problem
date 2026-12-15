@@ -15,7 +15,7 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
-2026-12-15T05:42 UTC.
+2026-12-15T07:25 UTC.
 Allocate the main effort to a uniform upper estimate on genuine degree-preserving towers or a genuine family of positive measures tending to zero.
 Both directions use the original integer polynomial.
 A [rational linear projection](../claims/Yin_C_G0910_v16.md#statement) of rank below \(d/2\) on monic reciprocal degree \(d\) can leave a denominator prime invisible even after further processing of its values.
@@ -24,16 +24,20 @@ Meeting this observation threshold supplies no automatic bound.
 Further one-sided refinements of the [prime-power](../claims/Yin_C_G0917_v111.md#statement), [absolute-moment](../claims/Yin_C_G0147_v211.md#statement), [planar](../claims/Yin_C_G0925_v2.md#statement), [slit-volume](../claims/Yin_C_G0858_v29.md#salem) and [Gaussian energy](../claims/Yin_C_G0926_v18.md#statement) lower bounds remain suspended.
 
 **Arithmetic upper estimates.**
-[S4](Yin_S_G0004.md#arithmetic-resultant-route) and [S8](Yin_S_G0008.md#signed-frobenius) now have a [reconstruction from split prime ideals](../claims/Yin_C_G0917_v183.md#recovery).
-In the pair version the open estimate is \(\log N D_{T,k}=O(nTj)\) for some choice on a subsequence of every hypothetical shrinking sequence, under the [specific power and measure conditions](../claims/Yin_C_G0917_v183.md#pair).
-A second formulation uses [conditional prediction of relative bits](../claims/Yin_C_G0932_v1.md#criterion).
-Both are equivalent at this scale to an upper estimate for the actual pair.
-Prioritize an arithmetic mechanism for controlling multiplicities or recovering carries beyond those equivalences.
+Use the [full grid of distinct reductions](../claims/Yin_C_G0917_v185.md#residual) in [S8](Yin_S_G0008.md#signed-frobenius) or an upper estimate for the actual pair by a different mechanism.
+The [relative higher \(abc\) input](../audits/literature/Ope26u/Yin_U001.md#equal-field) now supplies the required numerical inequalities, at the [accepted external scope](../audits/literature/Ope26u/Yin_U001.md#evidence).
+The missing bound on an admissible grid of a subsequence of every shrinking sequence is \(\sum_p r_p\log p=O(n^2j)\).
+High multiplicities and [frequent repetitions at a common relative exponent](../claims/Yin_C_G0917_v186.md#statement) cannot force the saving.
+The [single-order trace data for the original polynomial](../claims/Yin_C_G0933_v6.md#labels) in [S4](Yin_S_G0004.md#arithmetic-resultant-route) recover it under a degree and measure bound.
+Keep that degree constraint when trying to control signed averages, since [compatible cyclic units](../claims/Yin_C_G0147_v215.md#degree) preserve the conductor identities while changing the signed test in the larger class.
+Do not optimize the prime-size constant or refine the distribution over local degrees without a way to control the signed test or settle an integer construction.
+A separate option is the [conditional prediction of relative bits](../claims/Yin_C_G0932_v1.md#criterion) with an arithmetic bound on the actual cost of recovering carries.
 The [bounded clipping error](../claims/Yin_C_G0147_v214.md#clipping) shifts the grid question to cancellation outside exceptional distances.
 For a varying torus auxiliary, check [nonvanishing and admissibility](../audits/literature/DH24b/Yin_U001.md#admissibility) as well as a transfer from the torsion orbit.
 
 **Constructions and scope.**
-[S19](Yin_S_G0019.md#unexcluded-corridors) tests growing-width perturbations and individual reciprocal factors with large nontorsion cofactors.
+[S19](Yin_S_G0019.md#unexcluded-corridors) now excludes [every bounded-measure factor of the aligned parent](../claims/Yin_C_G0933_v3.md#aligned).
+Test growing-width perturbations and other individual factors only after checking the [largest surviving order and the actual cost of any residual factors](../claims/Yin_C_G0933_v3.md#statement).
 The [integral rays over every Salem number](../claims/Yin_C_G0901_v616.md#statement) remove simultaneous type IV escape and irreducibility as a selection rule.
 One divergent sequence tests the equivalent [circle](../claims/Yin_C_G0147_v200.md#window), [primitive-orbit](../claims/Yin_C_G0147_v202.md#equivalence) and [planar](../claims/Yin_C_G0925_v1.md#trace) bounds on the family that contains it.
 A different window or a restriction to actual first entries still requires its own test.

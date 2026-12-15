@@ -37,6 +37,27 @@ The [shifted-power test](../claims/Yin_C_G0917_v183.md#pair) asks for \(\log N D
 The free choice of \(T\) can remove all primes in any fixed list from this sum.
 Bounding the count of such primes without their multiplicities is insufficient.
 
+2026-12-15T07:34 UTC.
+There is now a [sampled version of the upper test](../claims/Yin_C_G0917_v187.md#test).
+Take \(\lceil\sqrt n\rceil\) uniformly random odd shifts with replacement on the same grid at \(T=4\).
+Count each represented rational prime \(p>n^2j\) just once with weight \(\log p\), using the actual reductions.
+An \(O(nj)\) bound with probability bounded away from zero on a subsequence and one chosen grid per term of every shrinking sequence would suffice.
+The [recovery calculation](../claims/Yin_C_G0917_v187.md#sample) uses one point per selected prime and the height restriction.
+Even a [fixed fraction of the labelled weight at a single order](../claims/Yin_C_G0933_v6.md#labels) suffices for the separate problem of identifying the original polynomial.
+Neither uniqueness result bounds the cost of the observed data.
+Suspend refinements of sample size and repetition bounds unless they yield the upper test.
+
+2026-12-15T07:19 UTC.
+In the full grid test use [distinct points modulo rational primes](../claims/Yin_C_G0917_v185.md#statement) at \(T=4\), \(n>2d\).
+The [equal-field inequality](../audits/literature/Ope26u/Yin_U001.md#equal-field) with \(r=2,\ b=1\) supplies the triple hypothesis, with the [single degree divisor](../audits/literature/Ope26u/Yin_U001.md#normalization) in both height and radical.
+The simple part alone has the [required relative weight](../claims/Yin_C_G0917_v185.md#residual) on every hypothetical shrinking sequence.
+For four terms use \(r=3,\ b=1\) and the [exclusion of a fixed exceptional curve](../claims/Yin_C_G0917_v186.md#curves).
+The [moving-grid estimate](../claims/Yin_C_G0917_v186.md#statement) excludes a positive fraction of the weight at a prescribed nontrivial relative exponent, even one chosen afresh at each grid.
+This includes the [opposite point and its image at the next level](../claims/Yin_C_G0917_v186.md#cascade).
+Suspend the use of forced recurrence at these positions and of high prime-power multiplicity alone.
+Retain the upper test \(\sum_p r_p\log p=O(n^2j)\) for one grid on a subsequence of every shrinking sequence.
+It must control sparse prime-dependent sets of points as well.
+
 2026-12-15T06:04 UTC.
 The [fixed-tower comparison](../claims/Yin_C_G0917_v184.md#statement) rules out a required positive proportion of shared rational prime powers across levels for arbitrary large common powers.
 It retains the actual relative norms and the same splitting modulus.
