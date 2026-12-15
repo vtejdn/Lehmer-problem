@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J215, integer determinants on prime cyclic groups](programs/Yin_J_G0215/readme.md#statement) compares mixed and endpoint determinants by two exact algorithms.
+- [J214, weighted returns for Lehmer's number](programs/Yin_J_G0214/readme.md#statement) checks the finite interval inequalities and rational estimates for the two-copy moment test.
 - [J213, odd-index tests for two prime squares](programs/Yin_J_G0213/readme.md#statement) compares two exact calculations of the reflection coefficients for 1093 and 3511.
 - [J212, seven primitive quadratic characters](programs/Yin_J_G0212/readme.md#statement) compares the block calculation with a full scan for conductors dividing the product of the five Fermat primes through 65537.
 - [J211, binary ranks on fixed angular grids](programs/Yin_J_G0211/readme.md#statement) tests the two spaces of signatures at conductor 16384 for all 2048 odd denominators up to 4095.

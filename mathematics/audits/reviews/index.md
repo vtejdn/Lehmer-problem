@@ -1,5 +1,25 @@
 # Reviews Index
 
+- [R1910 v1](Yin_R_G1910_v1.md#finding) checks the degree limits for general neutral padding in C917 v202 and gives a counterexample for repeated visits to a bounded degree.
+- [R1909 v1](Yin_R_G1909_v1.md#finding) checks the Hilbert series comparison, both quotient support counts and weighted generator obstruction in C917 v201.
+- [R1908 v1](Yin_R_G1908_v1.md#finding) checks the algebraic degree bound and denominator cost for any positive heat time at a fixed target in C917 v200.
+- [R1907 v1](Yin_R_G1907_v1.md#finding) checks the mixed determinant test in C917 v198 and independently reconstructs all nine signed determinants of J215.
+- [R1906 v1](Yin_R_G1906_v1.md#finding) checks the simultaneous linear tests, finite-place normalization and absolute-error obstruction in C345 v951.
+- [R1905 v1](Yin_R_G1905_v1.md#finding) checks the Poisson interpolation, angle law and sharp limit of scaled times for fixed pairs in C917 v199.
+- [R1904 v1](Yin_R_G1904_v1.md#finding) checks both directions of the two-interval characterization, rational choices and the arithmetic obstruction in C917 v197.
+- [R1903 v1](Yin_R_G1903_v1.md#finding) checks the exact integral factor of the heated padded degree-eight record and the sufficient single-pair criterion of C917 v196.
+- [R1902 v1](Yin_R_G1902_v1.md#finding) checks the maximal Walsh bounds, lattice volume and one-unit cancellation estimate in C933 v38.
+- [R1901 v1](Yin_R_G1901_v1.md#finding) checks the time estimates in C917 v195 and distinguishes additive errors from a relative asymptotic.
+- [R1900 v1](Yin_R_G1900_v1.md#finding) checks the torsion sign balance, nontorsion fraction and power-degree-preserving factor of C345 v950.
+- [R1899 v1](Yin_R_G1899_v1.md#finding) checks the completion of torsion factors, moving phase estimates and smooth perturbations in C345 v949.
+- [R1898 v1](Yin_R_G1898_v1.md#finding) checks the failure of the universal scalar estimate at Lehmer's polynomial in C917 v194, with independent reconstruction of J214.
+- [R1897 v1](Yin_R_G1897_v1.md#finding) checks the penalized degree records, heat-flow estimates and finite tests of both endpoint paddings in C917 v193.
+- [R1896 v1](Yin_R_G1896_v1.md#finding) checks the full integer array bound, ternary construction, sparsity requirement and forced face identities of C933 v37.
+- [R1895 v1](Yin_R_G1895_v1.md#finding) checks the local excess of matching signs for a sublinear initial defect, including the weighted interpolation in C345 v948.
+- [R1894 v1](Yin_R_G1894_v1.md#finding) checks the parity cutoff, simultaneous divisibility and necessary degree ratios of C345 v946.
+- [R1893 v1](Yin_R_G1893_v1.md#finding) checks the conditional gap, the variance comparison and the switching obstruction for C917 v192.
+- [R1892 v1](Yin_R_G1892_v1.md#finding) checks the reciprocal elimination for fixed shifts, including the prime case and the conditional specialization implication in C345 v947.
+- [R1891 v1](Yin_R_G1891_v1.md#finding) checks the covering-radius bound, translate separation, geometric blocks and the angular example of C933 v36.
 - [R1890 v1](Yin_R_G1890_v1.md#finding) checks the dyadic code transfer, obstruction by repowering, degree records and conditional variable-rank criterion in C933 v35.
 - [R1889 v1](Yin_R_G1889_v1.md#finding) checks the sign changes, the two residue forms and the resultant valuations in C345 v944.
 - [R1888 v1](Yin_R_G1888_v1.md#finding) checks the strengthened shift theorem of C345 v945, including strict motion, the direct unit equation and both measure implications.

@@ -46,6 +46,33 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 <a id="prescribed-factor"></a>
 ### A prescribed factor and two roots outside the disk
 
+2026-12-15T15:48 UTC.
+On the nontorsion part, [the linear phases](../claims/Yin_C_G0345_v951.md#linear) are equidistributed in the stated ranges.
+The [two square-root estimates](../claims/Yin_C_G0345_v951.md#sign-test) exclude direct transfer by summing absolute errors.
+Stop that transfer.
+Any use of those tests to bound the actual nonlinear phases must exploit [the signs of the local discrepancies](../claims/Yin_C_G0345_v951.md#signed) or a different joint mechanism.
+
+2026-12-15T15:22 UTC.
+The [torsion contribution to the sign excess](../claims/Yin_C_G0345_v950.md#balance) is negligible on each fixed arc, even with an unbounded sublinear initial defect.
+Consequently [at most two nontorsion factors](../claims/Yin_C_G0345_v950.md#factors) must account for more than \(1/30\) of the quotient degree in the limit.
+The reciprocal resultant then has a noncyclotomic irreducible factor of degree proportional to \(d\) preserving its degree under every power.
+Keep the moving sign test on those factors.
+Curtail attempts to obtain a supply in this regime by taking the total nontorsion degree sublinear.
+The case of a positive limiting initial defect remains separate.
+
+2026-12-15T15:07 UTC.
+For a [sublinear initial defect](../claims/Yin_C_G0345_v948.md#statement), use the [positive integral in the residue identity](../claims/Yin_C_G0345_v948.md#moments) and the [two size estimates](../claims/Yin_C_G0345_v948.md#weights).
+They force a strict excess of one sign near the upper endpoint, where the minimum angular density of the quotient occurs.
+The [moving frequencies for torsion nodes](../claims/Yin_C_G0345_v949.md#statement) have a joint law involving the angular density, even when the lower frequency grows arbitrarily slowly.
+Investigate the distribution of the remaining nodes under the same high angular frequency and the exact integer restriction.
+
+For a fixed shifted input \(H\), the [even constant term](../claims/Yin_C_G0345_v946.md#proof) precludes infinitely many shifts carrying an exterior unit factor.
+With odd constant term, use [divisibility in the integral quotient](../claims/Yin_C_G0345_v946.md#divisibility) and the [simultaneous degree ratios](../claims/Yin_C_G0345_v946.md#density).
+An infinite supply would [contradict a rational specialization conjecture](../claims/Yin_C_G0345_v947.md#schinzel) for a particular quadratic eliminant.
+The reciprocal specialization remains open.
+Curtail general sparse irreducibility searches based on the nonreciprocal part.
+For the original construction prioritize the varying inputs, since [the fixed exterior limits](../claims/Yin_C_G0345_v946.md#scope) are positive.
+
 2026-12-15T13:49 UTC.
 Investigate the [integer supply in C345 v938](../claims/Yin_C_G0345_v938.md#scope).
 The [resultant and winding calculation](../claims/Yin_C_G0345_v938.md#inputs) removes a factor of growing positive logarithmic measure.

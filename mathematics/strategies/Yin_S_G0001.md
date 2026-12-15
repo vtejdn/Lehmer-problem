@@ -15,6 +15,53 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-15T15:49 UTC.
+For a [fixed source and target with a single positive exterior pair](../claims/Yin_C_G0917_v199.md#statement), the supremum of the scaled times has a sharp limit.
+It is attainable in the limiting sense without any separation hypothesis on the neutral target angles.
+This resolves the corresponding fixed-pair interpolation test on the open interval and leaves the [degree cost on the actual records](../claims/Yin_C_G0917_v199.md#penalty) open.
+For [two short coefficient intervals](../claims/Yin_C_G0917_v200.md#statement), allowing arbitrary real times preserves the necessary order of the rational denominator at bounded width for a fixed target with both types of roots.
+Test multiple exterior pairs together and distinguish the unrestricted real parameters from the integral restrictions.
+
+The [quadratic-residue determinant](../claims/Yin_C_G0917_v198.md#columns) detects the cost of the powered pair on a full grid.
+The [two endpoint determinants](../claims/Yin_C_G0917_v198.md#witnesses) alone fail to control it.
+Investigate the [upper estimate on actual shrinking minima](../claims/Yin_C_G0917_v198.md#criterion) only through simultaneous constraints on the two sets of columns.
+
+For equal sums of signed powers, [count necessary binomial generators](../claims/Yin_C_G0917_v201.md#generators).
+The [sparse quotient bounds](../claims/Yin_C_G0917_v201.md#quotients) account for a negligible part of the loss on hypothetical shrinking records.
+Seek an upper estimate on the [remaining components](../claims/Yin_C_G0917_v201.md#criterion) using the actual quotient and the available shorter changes of representation.
+
+2026-12-15T15:55 UTC.
+Keep [v202](../claims/Yin_C_G0917_v202.md#time) unselected pending a precise formulation of the fourth assertion.
+[R1910](../audits/reviews/Yin_R_G1910_v1.md#finding) supports limits as the ambient degree tends to infinity and gives a counterexample for an unbounded sequence revisiting degree four infinitely often.
+Use only limits in increasing degree when testing simultaneous exterior roots.
+
+2026-12-15T15:38 UTC.
+The degree-eight record gives the degree-ten record as an exact integer factor for every sufficiently large even ambient degree in two ways.
+[Concentrated padding](../claims/Yin_C_G0917_v196.md#statement) leaves four adjustable neutral pairs.
+[Two bounded intervals of coefficients](../claims/Yin_C_G0917_v197.md#statement) also allow rational choices and correct the equations at every neutral root.
+Neither construction requires a variable convolution kernel.
+A [large denominator](../claims/Yin_C_G0917_v197.md#convolution) is necessary when the exponential of the negative time is rational.
+Test the arithmetic cost at arbitrary times for a fixed target, and test the time available when both records vary.
+Supplying an already specified target leaves the existence of smaller positive integer measures under the degree comparison open.
+
+2026-12-15T15:22 UTC.
+Use the [time to reach the unit circle](../claims/Yin_C_G0917_v195.md#statement) in the higher-degree integral factor question.
+The estimate in the original degree is additive, as the [relative counterexample in R1901](../audits/reviews/Yin_R_G1901_v1.md#finding) shows.
+If the target degree stays a factor greater than one above the original degree on a shrinking sequence, [the ambient degree ratio](../claims/Yin_C_G0917_v195.md#application) must grow at least as fast as the inverse two-thirds power of the logarithmic measure.
+Test whether one can achieve exact integer factors using larger ambient degrees and isolate the arithmetic cost of doing so.
+Continue the [nontorsion sign test](../claims/Yin_C_G0345_v950.md#mass) and investigate alternative arithmetic upper bounds.
+
+2026-12-15T15:07 UTC.
+The [two-copy moment argument](../claims/Yin_C_G0917_v192.md#operator) gives a conditional bound of \(3/32\).
+The full-domain hypothesis fails already for [Lehmer's polynomial](../claims/Yin_C_G0917_v194.md#statement) at every sufficiently large window, by the [weighted returns in J214](../computations/programs/Yin_J_G0214/readme.md#outcome) and the [truncated variance comparison](../claims/Yin_C_G0917_v194.md#proof).
+Stop seeking that universal estimate with constant eight and complete sign-switching on individual fibers.
+Keep the restricted problem on records of sufficiently small measure open.
+
+For the [degree penalty and circular heat flow](../claims/Yin_C_G0917_v193.md#statement), test whether the same kernel and padding can satisfy all the equations for [a higher-degree integer factor](../claims/Yin_C_G0917_v193.md#condition).
+The [finite obstruction](../claims/Yin_C_G0917_v193.md#finite) leaves mixed padding and larger degrees open.
+For [S19](Yin_S_G0019.md#prescribed-factor), the sign excess near the right endpoint makes the phase distribution of nontorsion factors a priority.
+For [S20](Yin_S_G0020.md#codes), keep the simultaneous arithmetic and archimedean constraints on individual arrays.
+
 2026-12-15T14:04 UTC.
 Keep both alternatives in the [unrestricted contract](../tasks/Yin_T_G0002_v1.md#contract) active.
 For [S19](Yin_S_G0019.md#prescribed-factor), seek integer feasibility or an exclusion using both crossing conditions and the actual quotient, with the fourteen central periods and suffix recovery.

@@ -177,3 +177,23 @@ Curtail the proposed simplex selection on every small input, since [raising the 
 The argument on [strict degree records](../claims/Yin_C_G0933_v35.md#records) still permits the [variable-rank criterion](../claims/Yin_C_G0933_v35.md#criterion).
 The necessary estimate on the individual logarithms does not supply the required upper bound on the same assignment across all embeddings.
 Seek a structural method of choosing the code and signs, or determine what forces all such choices to be expensive.
+
+2026-12-15T15:07 UTC.
+The [covering-radius calculation](../claims/Yin_C_G0933_v36.md#statement) bounds the allowed mean absolute logarithm for variable rank.
+The [isolated geometric blocks](../claims/Yin_C_G0933_v36.md#blocks) cannot carry a positive fraction of the rank in the proposed upper estimate on a shrinking sequence.
+The [angular example](../claims/Yin_C_G0933_v36.md#calibration) omits the original polynomial.
+Curtail that block construction.
+
+Allow [integer coefficients on the entire cube](../claims/Yin_C_G0933_v37.md#statement).
+For each fixed input there are many [ternary choices meeting the energy estimate](../claims/Yin_C_G0933_v37.md#abundance).
+The [Fourier support requirement](../claims/Yin_C_G0933_v37.md#obstruction) prevents inferring a sufficient gain at two from abundance.
+Neither low degree alone nor using the [unsquared trace values on faces](../claims/Yin_C_G0933_v37.md#vanishing) solves the [joint selection problem](../claims/Yin_C_G0933_v37.md#criterion).
+The selection is a contradiction target on a hypothetical shrinking sequence of records.
+Finding vectors on a fixed polynomial that violate the proved norm inequality is impossible.
+
+2026-12-15T15:22 UTC.
+Stop testing complete Walsh layers for the [simultaneous selection](../claims/Yin_C_G0933_v37.md#criterion).
+The [individual lower bound](../claims/Yin_C_G0933_v38.md#maximal) uses all maximal coefficients in any translation.
+A [volume estimate independent of the lattice rank](../claims/Yin_C_G0933_v38.md#lattice) rules out a proof by reaching the Minkowski threshold inside the energy region, even allowing [actual cancellation at the dyadic places](../claims/Yin_C_G0933_v38.md#cancellation).
+The lattice estimate gives no extra control of exceptional individual vectors.
+Pursue irregular supports only with a specific argument for their energy across the same arithmetic embeddings.
