@@ -25,6 +25,14 @@ This change of address preserves the reviewed mathematical inputs and scope.
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
 
+2026-12-16T03:54 UTC.
+Use the [signed expectations after adjoining a cyclotomic factor](../claims/Yin_C_G0926_v57.md#operators) to test lower bounds for the same spectral projection as in the concentration theorem.
+For [moduli two and three](../claims/Yin_C_G0926_v57.md#three) the remaining arithmetic comparison is between translates of the original order in the specified metric.
+A gap in their masses sufficient for the [strict-record test](../claims/Yin_C_G0926_v57.md#records) still needs proof.
+Before varying the twist, test the [common finite ring](../claims/Yin_C_G0926_v57.md#gluing).
+A [unit resultant](../claims/Yin_C_G0926_v57.md#splitting) makes the proposed observation vanish.
+The [control family](../claims/Yin_C_G0926_v57.md#control) also excludes an inverse on the enlarged class without strict minimality.
+
 2026-12-16T03:02 UTC.
 For a reciprocal input with simple roots, the [theta estimate](../claims/Yin_C_G0926_v56.md#estimates) localizes the signed vector for every unit of the trace order.
 Look for lower bounds on the [three quantities on strict records](../claims/Yin_C_G0926_v56.md#inverse).

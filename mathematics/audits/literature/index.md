@@ -5,6 +5,14 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [BF04](BF04/readme.md#edition) | Ordinary autocorrelations of a complementary pair. |
+| [RS17](RS17/readme.md#edition) | Gaussian masses of lattice translates. |
+| [FSV24](FSV24/readme.md#edition) | Dissociation on a sublattice. |
+| [RV08](RV08/readme.md#edition) | Esséen’s concentration inequality. |
+| [OS23](OS23/readme.md#edition) | Logarithmic tests in several variables. |
+| [Kni14](Kni14/readme.md#edition) | Expansion over minors. |
+| [IWK20](IWK20/readme.md#edition) | Finite maximal leakage. |
+| [FP07](FP07/readme.md#edition) | The hard-core partition function. |
 | [HHK+09](HHK%2B09/readme.md#edition) | Cyclic carries for a modular sum. |
 | [vL82](vL82/readme.md#edition) | Cyclic nonadjacent forms. |
 | [Zag93](Zag93/readme.md#edition) | Zagier's lower bound for two absolute heights. |

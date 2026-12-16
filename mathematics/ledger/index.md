@@ -5,6 +5,7 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0466_v1](Yin_L_G0466_v1.md#question) | Two tests for joint colorings after reduction at a period | Proposed probability scales for a relative norm residual and for the outer coefficients of signed autocorrelations. |
 | [Yin_L_G0465_v1](Yin_L_G0465_v1.md#comparison) | Limits of the dyadic triangle comparison after trace compression | Three Salem controls, two arithmetic comparisons and the cost of sums of wire products on arbitrary grouped powers. |
 | [Yin_L_G0462_v332](Yin_L_G0462_v332.md#answer) | Can the exact trace pole force many conjugates of small dyadic degree? | The discriminant cost, the constraints on residue orders at three coefficients, and separated models retaining the full even modulus. |
 | [Yin_L_G0462_v331](Yin_L_G0462_v331.md#answer) | Does a real trace pole force a fourth root in a dyadic disk? | Two conjugates per open half-radius disk, an integral control with one additional nonreal pair, and restrictions on local degrees and residue orders. |

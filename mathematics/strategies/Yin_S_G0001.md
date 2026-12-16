@@ -13,7 +13,42 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
+The [individual Task](../tasks/Yin_T_G0001_v1.md#current-decision) concerns the original polynomial throughout.
+The following priorities apply on authorized resumption.
+
+2026-12-16T04:05 UTC.
+The [unrestricted question](../tasks/Yin_T_G0002_v1.md#contract) is open.
+The first issue to reassess on resumption is whether the [required cofactor](../claims/Yin_C_G0147_v226.md#records) can avoid the exceptional factor at the same time as it meets the coefficient bound.
+The [arithmetic comparison](Yin_S_G0004.md#periodic-lifts) specifies the order of the limits and the alternative test using the two integral orders.
+The [forced multiplicity estimate](../claims/Yin_C_G0147_v228.md#multiplicity) identifies a quantitative obstruction to stripping the factor from a short vector.
+It does not establish that the obstruction occurs along strict records.
+
+The [logarithmic test with one omitted factor](../claims/Yin_C_G0147_v225.md#finite) leaves a question about a single irreducible polynomial in a fixed positive interval.
+The denominator in the [degree charge](../claims/Yin_C_G0147_v225.md#cost) is the degree of that polynomial times its required multiplicity.
+The [tower bound](../claims/Yin_C_G0147_v225.md#tower) allows the two rows to contain arbitrary integral cofactors.
+Consequently any shrinking sequence of strict records needs an unbounded score on its first dyadic powers of total logarithmic measure at least one.
+A uniform bound on the [larger test class](../claims/Yin_C_G0147_v225.md#criterion) would suffice for the unrestricted question.
+Its failure on a family without the required ancestors would leave the original question open.
+
+For [several valid colorings](../claims/Yin_C_G0933_v89.md#products) use the rank of the chosen equations, even when the number of cells is too large for [individual cell estimates](../claims/Yin_C_G0933_v88.md#statement).
+On the smaller range of cells, the [conditional law of the word](../claims/Yin_C_G0933_v88.md#color) is essential.
+The [interpolation bound](../claims/Yin_C_G0933_v88.md#elimination) permits all rational linear combinations in a prescribed space.
+A contradictory equation must therefore use more information, for instance the [involution after modular reduction](../ledger/Yin_L_G0466_v1.md#residual).
+The two tests there are provisional.
+For minimal subsums the [multiplicity on one support](../claims/Yin_C_G0933_v87.md#radial) already has matching order when one radial exponent supplies a fixed proportion of the measure and the interval is long enough.
+Set aside uncorrected [counts of disjoint families](../claims/Yin_C_G0933_v87.md#polymer) and [independence on small sets alone](../claims/Yin_C_G0933_v87.md#cyclotomic).
+
+For the [sum over the full periodic group](../claims/Yin_C_G0933_v85.md#applications), the [integrated estimate](../claims/Yin_C_G0933_v85.md#integration) now accounts for all trajectories and for arbitrarily slow expanding directions in the stated range of exterior multiplicities.
+Test actual lower bounds at the [smaller powers allowed there](../claims/Yin_C_G0933_v85.md#consequences).
+Set aside the [determinant and information estimate for reset positions](../claims/Yin_C_G0933_v86.md#records).
+The [uniform obstruction](../claims/Yin_C_G0933_v86.md#restriction) covers arbitrary lists with a common pairing and permits adaptive selection.
+It does not bound the [original word-dependent maximum](../claims/Yin_C_G0933_v86.md#experiment) from above.
+
+For sparse digits the [Fourier integral](../claims/Yin_C_G0933_v90.md#statement) now gives a uniform transition in the intensity.
+With a fixed density ratio and fixed finite entropy order, the [independent block argument](../claims/Yin_C_G0933_v91.md#statement) also reaches Shannon entropy and orders between one and two.
+These conclusions require a fixed bound on the number of exterior roots counted with multiplicity.
+They describe necessary behavior in that range and supply no contradiction by themselves.
+Do not use the [shared-mask collision law](../claims/Yin_C_G0933_v90.md#digits) for the different experiment with independently biased words.
 
 2026-12-16T03:02 UTC.
 For the [prime-period sum](../claims/Yin_C_G0933_v76.md#statement) look for a quantitative lower bound on the same polynomial at arbitrarily large prime periods.

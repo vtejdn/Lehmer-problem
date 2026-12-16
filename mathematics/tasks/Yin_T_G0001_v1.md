@@ -188,7 +188,7 @@ The Task remains mathematically unresolved.
 The [responsible strategy entrance](../strategies/Yin_S_G0001.md#entropy-gap-route) locates the retained allocation across all routes and their inquiries and review limits; the selected decision below owns lifecycle.
 
 ## Current decision
-[Selected decision](#decision-resume-adjacent-and-trace)
+[Selected decision](#decision-pause-after-annular-and-entropy-round)
 
 ## Lifecycle and completion
 
@@ -741,6 +741,19 @@ The [99.5 percent shared weekly usage threshold](#decision-consecutive-unit-cons
 | Relation | Target | Scope |
 | --- | --- | --- |
 | contract | [Lehmer's problem](#contract) | The unrestricted positive logarithmic Mahler measure gap. |
+
+### Decision pause-after-annular-and-entropy-round
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-16T04:06 |
+| status | paused |
+| authority | Yin instructed the main researcher to finish the current round and pause. |
+| reason | The annular resultant comparison and the entropy bounds leave the unrestricted problem open. The short multiple construction still requires control of the prescribed factor. Research on this individual Task is suspended until Yin authorizes resumption. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Lehmer's problem](#contract) | The unrestricted positive gap or a sequence of positive total logarithmic Mahler measures tending to zero. |
 
 ## Execution boundary
 

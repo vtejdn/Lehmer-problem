@@ -16,6 +16,26 @@ It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuin
 <a id="periodic-lifts"></a>
 ### Short representatives in periodic quotients
 
+2026-12-16T04:00 UTC.
+Preserve the order of quantifiers in the [annular test](../claims/Yin_C_G0147_v226.md#records).
+For the minimum polynomial \(F\) at the first dyadic power of each strict record with \(1\le m(F)<2\), the auxiliary degree \(n\) goes to infinity with \(F\) fixed.
+The [restricted subfamily](../claims/Yin_C_G0147_v226.md#statement) already tests the cost of the [two polynomial rows](../claims/Yin_C_G0147_v225.md#cost) to within a factor of four.
+For every such \(Q\), [a short multiple](../claims/Yin_C_G0147_v228.md#statement) exists.
+A proof still needs the required size **and** a cofactor avoiding \(F\), or a way around this requirement.
+A sublinear multiplicity at fixed \(F\) can be [removed](../claims/Yin_C_G0147_v228.md#removal).
+The [first nonzero derivative](../claims/Yin_C_G0147_v228.md#multiplicity) gives a quantitative obstruction when the resultant is large.
+Keep the [simultaneous rank constraint](../claims/Yin_C_G0147_v226.md#multiplicity) in this comparison.
+
+For the converse construction from [successive principal parts](../claims/Yin_C_G0147_v227.md#rounding), the cost now accounts for the simultaneous discriminants and the cross-resultants.
+The [conductor of the two orders](../claims/Yin_C_G0147_v227.md#conductor) gives a candidate ideal in which to find the required value.
+The [two-factor test](../claims/Yin_C_G0147_v227.md#one-cofactor) also bounds the degree, measure and discriminant loss of the auxiliary polynomial.
+The annular test and this latter test have different degree ranges and different requirements on the resultant.
+Do not infer the supply of either cofactor from the other.
+
+For [several colors on the original word](../claims/Yin_C_G0933_v88.md#color), ordinary rational relations are already tightly restricted.
+The [two further probability tests](../ledger/Yin_L_G0466_v1.md#question) require the conditional law itself.
+The residual size under a relative norm congruence and the cost of an exact autocorrelation identity remain provisional.
+
 2026-12-16T03:02 UTC.
 Set aside the [late Euler test for double divisibility](../claims/Yin_C_G0933_v83.md#transfer).
 The [conditional cost](../claims/Yin_C_G0933_v84.md#test) gives the strict negation throughout its proposed interval.
