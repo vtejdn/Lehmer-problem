@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R2012 v1](Yin_R_G2012_v1.md#finding) verifies the new time intervals of C798 v4, the weighted norm estimate and both the general and Salem costs.
+- [R2011 v1](Yin_R_G2011_v1.md#finding) checks prime weights conditional on other powers, growing cutoffs and the lattice obstruction of C933 v67.
+- [R2010 v1](Yin_R_G2010_v1.md#finding) checks thinning, the adaptive character estimate, prescribed omissions and the Laurent completion of C933 v68.
+- [R2009 v1](Yin_R_G2009_v1.md#finding) identifies the invalid lower growth ratio in C798 v3 and separates the supported one-mode calculation.
+- [R2008 v1](Yin_R_G2008_v1.md#finding) checks the Gaussian majorization, exponential errors on masks and periodic Fourier estimates of C933 v66.
+- [R2007 v1](Yin_R_G2007_v1.md#finding) checks the correction through second order for each of the frequency and rational radical costs in C933 v63.
+- [R2006 v1](Yin_R_G2006_v1.md#finding) checks the common residue, scale changes, finite entropy and the prime family of C926 v55.
+- [R2005 v1](Yin_R_G2005_v1.md#finding) checks the block fields, middle rank, shifted minors, rational prime weights and denominators in C933 v65.
+- [R2004 v1](Yin_R_G2004_v1.md#finding) checks saturation for fixed groups, sparse corrections and the two arithmetic tests of C933 v64.
+- [R2003 v1](Yin_R_G2003_v1.md#finding) checks the min-entropy bound on arbitrary finite masks, the two conditional laws, cubic errors and nested ideals of C933 v62.
 - [R2002 v1](Yin_R_G2002_v1.md#finding) checks the finite test, lifted recurrences, delayed interpolation and the individual-pair obstruction of C933 v60.
 - [R2001 v1](Yin_R_G2001_v1.md#finding) checks both carry chains, character estimates, the two Salem families and finite and asymptotic failures of the depth tests in C933 v61.
 - [R2000 v1](Yin_R_G2000_v1.md#finding) checks the translated norm fibers, sharp frequency costs, excess over the limiting exponent and equivalence in C933 v59.

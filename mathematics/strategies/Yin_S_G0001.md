@@ -15,6 +15,31 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-16T00:48 UTC.
+The [random omission theorem](../claims/Yin_C_G0933_v68.md#interior) now gives small variation in the interior at densities large relative to the measure.
+Its [Laurent completion](../claims/Yin_C_G0933_v68.md#laurent) permits prescribed integer coefficients at positions of our choice.
+Test how far the length of the completion can be reduced and whether the same arguments resolve the boundary cost at an end of an interval.
+Check the rank of the actual retained powers as well as their measure.
+
+For a proposed lower bound on the deficit, compare the [cost of one localized packet](../claims/Yin_C_G0798_v4.md#placement) and the [number of expanding modes](../claims/Yin_C_G0798_v4.md#many-modes).
+The lower growth ratio in [v3 (11)](../claims/Yin_C_G0798_v3.md#intervals) fails for several modes, as identified by [R2009](../audits/reviews/Yin_R_G2009_v1.md#finding).
+Use [v4](../claims/Yin_C_G0798_v4.md#intervals) at the [verified scope of R2012](../audits/reviews/Yin_R_G2012_v1.md#finding).
+On shrinking Salem inputs the stated one-packet certificate is too small to contradict the exponential estimate.
+An improvement needs collective information or another way of producing mass.
+
+2026-12-16T00:39 UTC.
+Use the [exponential bound on the largest binary class](../claims/Yin_C_G0933_v66.md#statement) for all finite masks.
+The [cubic estimate](../claims/Yin_C_G0933_v62.md#cost) separately measures deviations of the conditional means and the remaining entropy of a specified set of digits.
+The [five frequency costs](../claims/Yin_C_G0933_v63.md#frequency) and the [two radical corrections](../claims/Yin_C_G0933_v63.md#primes) now have known coefficients through order two.
+Pursue actual obstructions to the resulting concentration in the original order.
+In particular, test characters chosen after erasing positions and compare an endpoint observation with one deep in the word.
+For a proposed lower bound on the entropy deficit, specify which family of nonzero Fourier terms supplies enough total mass.
+The [periodic sum](../claims/Yin_C_G0933_v66.md#periodic) has a remainder allowed to depend on the input.
+
+Do not infer a uniform lower bound by maximizing a fixed number of symmetric observations.
+The [rectangular minors in a block](../claims/Yin_C_G0933_v65.md#statement) do supply simple primes, but with a slope controlled by the original measure and an onset depending on the polynomial.
+For the [weighted paths](Yin_S_G0021.md#construction), seek an actual integral sequence subject to the known losses in the weak edges.
+
 2026-12-15T23:34 UTC.
 For a [return with a prescribed distribution of equal relative norms](../claims/Yin_C_G0933_v59.md#rates), use the translated quadratic estimate before applying an entropy bound.
 The [excess cost for the mean radical](../claims/Yin_C_G0933_v59.md#records) is already comparable with the total logarithmic measure.

@@ -25,6 +25,13 @@ This change of address preserves the reviewed mathematical inputs and scope.
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
 
+2026-12-16T00:39 UTC.
+The [sum and difference of two Gaussian inputs](../claims/Yin_C_G0926_v55.md#split) retain common parity.
+Conditioning on it before estimating variation leaves the [cost of shifting that residue](../claims/Yin_C_G0926_v55.md#reciprocity).
+Suspend this bound before averaging.
+The [growing interval of scales on the prime family](../claims/Yin_C_G0926_v55.md#scales) shows why the proposed stronger implication on general inputs fails.
+For [the strict record test](../claims/Yin_C_G0926_v55.md#transfer) one needs cancellation between summands associated to different common residues on the actual order.
+
 2026-12-15T23:27 UTC.
 On the order with its full integral action, the [exponential estimate for angular moments](../claims/Yin_C_G0926_v54.md#estimates) permits arbitrary invariant markings.
 The [two families](../claims/Yin_C_G0926_v54.md#families) exclude a uniform inverse over all degree-preserving inputs in that measure range.

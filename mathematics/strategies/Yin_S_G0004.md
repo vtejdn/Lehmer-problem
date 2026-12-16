@@ -16,6 +16,20 @@ It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuin
 <a id="periodic-lifts"></a>
 ### Short representatives in periodic quotients
 
+2026-12-16T00:48 UTC.
+For [one word returning at selected powers](../claims/Yin_C_G0933_v67.md#statement), use the [conditional prime estimate](../claims/Yin_C_G0933_v67.md#tail) at polynomial lengths on the other powers.
+The [exponential atom estimate](../claims/Yin_C_G0933_v66.md#statement) extends the range of [prime cutoffs](../claims/Yin_C_G0933_v67.md#cutoffs).
+No contradiction follows just from divisibility by the common resultant.
+The [actual lattice in the embedding box](../claims/Yin_C_G0933_v67.md#lattice) leaves room even at zero atom error in the example there.
+Require an additional restriction on the attainable evaluations.
+
+2026-12-16T00:39 UTC.
+Use the [mixed radix construction](../claims/Yin_C_G0933_v64.md#groups) to distinguish fixed groups from a growing number of positions.
+The [sparse correction theorem](../claims/Yin_C_G0933_v64.md#sparse) uses freedom to change the higher lifts.
+Further use requires controlling [the total cost or canonical choice](../claims/Yin_C_G0933_v64.md#canonical) of those lifts.
+For [rectangular determinants](../claims/Yin_C_G0933_v65.md#condensation) the coefficients do remain in the block field.
+The [prime costs of the ratios](../claims/Yin_C_G0933_v65.md#exclusive) require a finite-time argument controlling denominators before the fixed-record asymptotic range.
+
 2026-12-15T23:48 UTC.
 For a diagonal perturbation test [the full lattice](../claims/Yin_C_G0933_v60.md#test) separately from [one short input](../claims/Yin_C_G0933_v60.md#pair).
 Under the stated size and precision bounds the second test already forces both evaluations to vanish.

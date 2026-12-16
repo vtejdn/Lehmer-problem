@@ -5,6 +5,19 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Tao08b](Tao08b/readme.md#edition) | June article on consecutive shifts and its distinction from the January lecture. |
+| [MMT12](MMT12/readme.md#edition) | Submodularity for independent discrete summands. |
+| [Sut21d](Sut21d/readme.md#edition) | Factorization of ideals in a Dedekind domain. |
+| [Sut21e](Sut21e/readme.md#edition) | The ring of integers and the prime degree formula. |
+| [GL01](GL01/readme.md#edition) | Product rule for Newton polytopes. |
+| [Wu20](Wu20/readme.md#edition) | Hellinger affinity and total variation. |
+| [Mat26](Mat26/readme.md#edition) | Formula for the Bohman window. |
+| [Kas07](Kas07/readme.md#edition) | Leading degrees of characters. |
+| [ADRS15](ADRS15/readme.md#edition) | Sums of discrete Gaussians. |
+| [TZ23](TZ23/readme.md#edition) | Generation in quotients of rings of integers. |
+| [Ale12](Ale12/readme.md#edition) | Rectangular Schur polynomials. |
+| [CK09](CK09/readme.md#edition) | Factorization at the middle rank. |
+| [DK10](DK10/readme.md#edition) | Discrete Wronskians. |
 | [DF09](DF09/readme.md#edition) | Carry process for ordinary addition. |
 | [Sch18](Sch18/readme.md#edition) | Fourth-moment interpolation in the [Caltech notes](../../literature/contents/Sch18.md). |
 | [Ber97](Ber97/readme.md#edition) | Fourth-moment method for weighted signs. |
