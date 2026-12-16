@@ -19,7 +19,7 @@ This change of address preserves the reviewed mathematical inputs and scope.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an arithmetic reason forcing a splitting or identification on every shrinking sequence, or use the related restrictions on the original action directly. Keep the question about cancellation in the congruence lattice open. |
+| priority | Focused supporting proof route behind S22 and S23. Test strict-record translate mass imbalance on the original order at moduli two and three after adjoining cyclotomic trace extensions (C926v57) or conditional cancellation mass in congruence-chain lifts; keep non-record degree-preserving inverse claims, carry counts and shifted single-sample power differences closed. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#route) |
 
 <a id="threshold"></a>

@@ -14,8 +14,14 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Coordinate the remaining S17 question on one integral lift with filtered rows or positive Witt slots. S13 and S18 are paused. |
+| disposition | paused |
+| priority | Paused together with all live subroutes (S13, S17, S18; S14 and S15 remain superseded) after C928v25--v26 and C931v1 showed persistent placewise height-loss and cyclotomic-unit equivalence barriers across tested placed-tensor probes; unbounded-degree Ope26u Jacobian applications continue in S23 and S8. Reopen only on a concrete single-lift identity or non-split Gaussian placement overcoming those barriers. |
+
+2026-12-16 UTC.
+Disposition `active` -> `paused`, including all non-superseded child routes ([S13](Yin_S_G0013.md#route), [S17](Yin_S_G0017.md#route) and [S18](Yin_S_G0018.md#route) are all `paused`; [S14](Yin_S_G0014.md#route) and [S15](Yin_S_G0015.md#route) remain `superseded`).
+After [C931v1](../claims/Yin_C_G0931_v1.md#statement) paused the Witt-free four-corner Fourier rectangle route [S18](Yin_S_G0018.md#next-step) (due to dyadic cyclotomic-unit equivalence, Gaussian power-basis price collapse and negative two-copy bridge displacement) and [C928v25](../claims/Yin_C_G0928_v25.md#statement)--[C928v26](../claims/Yin_C_G0928_v26.md#placewise) showed that both masked Taylor monomial lifts and two-mark exterior shift chains in [S17](Yin_S_G0017.md#pause-decision) incur net placewise height losses whenever full-polynomial recovery is enforced on the same lift, further open-ended searches for positive-Witt-slot decoders enter diminishing returns relative to the self-contained annular-resultant cofactor-avoidance front in [S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance) and the `Ope26u`-backed word-coloring involution front in [S23](Yin_S_G0023.md#colored-returns-and-involution).
+Meanwhile, OpenAI's unbounded-degree relative higher-\(abc\) and relative arithmetic Jacobian theorem ([Ope26u-U001](../audits/literature/Ope26u/Yin_U001.md#jacobian)) does survive \(d\to\infty\) without placed-tensor encoding and continues actively in [S23](Yin_S_G0023.md#established-baseline) and [S8](Yin_S_G0008.md#signed-frobenius).
+**Reconsideration condition:** reopen S12 and the relevant child route only if a concrete single-lift characteristic-zero identity passes both the \(\sum_v n_v\ln F_v(E_v)\le-\sigma h\) threshold and \(f=O(1/\mu)\) Witt recovery in [S17](Yin_S_G0017.md#pause-decision), or if a one-copy Gaussian coordinate statistic in [S18](Yin_S_G0018.md#next-step) separates equal-degree cyclotomic-padded controls across all places including \(2\).
 
 2026-12-15.
 Following primary-source audits of [Ope26k-U001](../audits/literature/Ope26k/Yin_U001.md#bridge-inequality), [Ope26o-U001](../audits/literature/Ope26o/Yin_U001.md#ope26o-u001), [Ope26p-U001](../audits/literature/Ope26p/Yin_U001.md#ope26p-u001), [Ope26r-U001](../audits/literature/Ope26r/Yin_U001.md#ope26r-u001), [Ope26t-U001](../audits/literature/Ope26t/Yin_U001.md#ope26t-u001) and [KMZ23-U001](../audits/literature/KMZ23/Yin_U001.md#kmz23-u001), S12 reorganizes its subroutes under the [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation):
@@ -55,19 +61,19 @@ Under the [route-selection rule](../../framework/rules/strategies.md#choosing-an
 <a id="branch-roles"></a>
 ## Reuse and branch roles
 
-As of 2026-12-15T05:37 UTC, S12 retains [S17](Yin_S_G0017.md#next-step) as the active successor to [S14](Yin_S_G0014.md#route) and [S15](Yin_S_G0015.md#route).
-The two other tests below have explicit conditions for reopening.
+As of 2026-12-16 UTC, S12 and all three surviving subroutes ([S13](Yin_S_G0013.md#route), [S17](Yin_S_G0017.md#route) and [S18](Yin_S_G0018.md#route)) are `paused`, while [S14](Yin_S_G0014.md#route) and [S15](Yin_S_G0015.md#route) remain `superseded`.
+Each paused subroute has an explicit mathematical condition for reopening.
 
 1. **[S13: Multi-point planar tensor functionals and two-error dyadic Frobenius rigidity](Yin_S_G0013.md#route)** *(paused standalone single-modulus / dyadic test).*
    The [fixed comparison](../ledger/Yin_L_G0465_v1.md#allocation) and single-algebra \(\overline{\mathbb Q}\)-splitting ([KMZ23-U001](../audits/literature/KMZ23/Yin_U001.md#kmz23-u001)) keep this standalone three-point diagonal route paused unless an upper bound outside wire-product sums is found.
-2. **[S17: Coupled placewise Frobenius gluing and bounded-variable Witt-jet recovery](Yin_S_G0017.md#route)** *(active merged successor of S14 and S15).*
+2. **[S17: Coupled placewise Frobenius gluing and bounded-variable Witt-jet recovery](Yin_S_G0017.md#route)** *(paused merged successor of S14 and S15).*
    Couples placewise choice \(X_m=E_v+Y_v\) ([Ope26l-U001](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001), Proposition 9.3) and bounded-variable (\(f=O(1/\mu)\)) dual-weight Witt-jet recovery ([Ope26l-U001](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001), Proposition 9.4; [Ope26m-U001](../audits/literature/Ope26m/Yin_U001.md#ope26m-u001), Section 6; [Ope26t-U001](../audits/literature/Ope26t/Yin_U001.md#ope26t-u001), dual-prime digit masking) on a *single* rank-\(\ge d/2\) characteristic-zero Frobenius or resultant identity over \(K=\mathbb Q(i)\).
-   The [tested two-coordinate masks](../claims/Yin_C_G0928_v25.md#statement) recover the entries but fail the signed inequality.
-   Further work requires a different row selection or a positive-slot decoding mechanism on a lift whose height is controlled.
-3. [S18](Yin_S_G0018.md#next-step) is paused.
-   The indicators of nonzero rows agree on irreducible and padded examples.
-   Moving both copies of each index loses the price gain.
-   The remaining one-copy question needs a new arithmetic estimate.
+   Both the [tested two-coordinate masks](../claims/Yin_C_G0928_v25.md#statement) and the [two-mark exterior shift chains](../claims/Yin_C_G0928_v26.md#placewise) fail the signed placewise inequality when recovery is required on the same lift.
+   Reopening requires a new explicit characteristic-zero full-reciprocal identity achieving \(\sum_v n_v\ln F_v(E_v)\le-\sigma h\) (\(\sigma>0\)) and \(f=O(1/\mu)\) Witt recovery simultaneously.
+3. **[S18: Four-corner Fourier character-table tensors and bridge-inequality norm recovery](Yin_S_G0018.md#next-step)** *(paused Witt-free rectangle test).*
+   The indicators of nonzero rows agree on irreducible and padded examples ([C931v1](../claims/Yin_C_G0931_v1.md#controls)).
+   Moving both copies of each index loses the price gain ([C931v1](../claims/Yin_C_G0931_v1.md#bridge)).
+   Reopening requires a one-copy arithmetic estimate surviving passage to \(K=\mathbb Q(i)\) across all places.
 
 <a id="calibration-gates"></a>
 ## Mandatory filters, parameter-choice order and continuation gates

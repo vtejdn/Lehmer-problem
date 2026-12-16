@@ -568,7 +568,7 @@ This is preparation for a future explicitly authorized resumption.
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek cancellation of the signed primitive-orbit correlation or a pair-height upper estimate on genuine dyadic powers. Test the latter via split prime multiplicities or prediction with the true past. |
+| priority | Supporting arithmetic proof route behind sibling S22. Focus on medium-range cancellation of signed primitive-orbit correlations (C147v214), sampled-shift restricted radicals (C917v187) or angular-ordered growing-prime residue sums (C917v219) on genuine dyadic powers; keep linear-degree amplified-triple representatives (C917v218) and uncorrected three-channel product noise (C932v2) suspended. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>

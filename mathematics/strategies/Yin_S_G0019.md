@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test growing-width perturbations and reciprocal factors with large nontorsion cofactors. Revisit type IV only for an invariant of the target or an independent construction of the targets themselves. |
+| priority | Focused refutation probe alongside S21. Concentrate strictly on isolated irreducible reciprocal factors with growing-nontorsion-measure cofactors (coupling C934v22 polar-derivative Hermitian criteria and S22 large-discriminant-deficit annular probes) and varying-input two-crossing integer unit quotients (C345v938--v951); keep Type IV rays, aligned theta truncations, sublinear-nontorsion quotients and fixed-shift nonreciprocal searches closed. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -45,6 +45,14 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 
 <a id="prescribed-factor"></a>
 ### A prescribed factor and two roots outside the disk
+
+2026-12-16 UTC.
+Under the [macro-strategic tightening](Yin_S_G0001.md#adaptive-allocation), S19 eliminates further sprawl across closed templates (Type IV rays in [C901v616](../claims/Yin_C_G0901_v616.md#statement), whole-polynomial aligned theta truncations and arbitrary cyclotomic-quotient continuations in [C345v926](../claims/Yin_C_G0345_v926.md#theta)--[C345v927](../claims/Yin_C_G0345_v927.md#theta), fixed-shift nonreciprocal sparse shifts in [C345v946](../claims/Yin_C_G0345_v946.md#proof)--[C345v947](../claims/Yin_C_G0345_v947.md#schinzel), sublinear-nontorsion-degree quotients in [C345v950](../claims/Yin_C_G0345_v950.md#factors), and unsigned square-root phase error sums in [C345v951](../claims/Yin_C_G0345_v951.md#sign-test)).
+Active refutation effort in S19 is confined to two sharp probes:
+1. **Isolated irreducible reciprocal factors with large-nontorsion-measure cofactors and polar-derivative directions:**
+   Combine the uniform exterior-measure polar-derivative bound and single-factor Hermitian criterion of [C934v22](../claims/Yin_C_G0934_v22.md#statement) (controlling cofactor denominators on strict records beyond the septic degree-ten example of [C934v22](../claims/Yin_C_G0934_v22.md#septic)) with the large-discriminant-deficit (\(\Delta_F>0\)) thin-annulus falsification probe of [S22](Yin_S_G0022.md#next-step) ([C147v225](../claims/Yin_C_G0147_v225.md#criterion), [C147v228](../claims/Yin_C_G0147_v228.md#multiplicity)).
+2. **Varying-input two-crossing integer unit quotients ([C345v938](../claims/Yin_C_G0345_v938.md#scope), [C345v950](../claims/Yin_C_G0345_v950.md#factors), [C345v951](../claims/Yin_C_G0345_v951.md#signed)):**
+   Restrict directly to varying inputs where at most two nontorsion factors carry more than \(1/30\) of the quotient degree and test joint crossing-sign compatibility with integral coefficients using signed local phase discrepancies.
 
 2026-12-15T15:48 UTC.
 On the nontorsion part, [the linear phases](../claims/Yin_C_G0345_v951.md#linear) are equidistributed in the stated ranges.

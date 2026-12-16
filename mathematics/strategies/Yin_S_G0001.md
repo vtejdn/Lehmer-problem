@@ -16,6 +16,23 @@ author: Yin
 The [individual Task](../tasks/Yin_T_G0001_v1.md#current-decision) concerns the original polynomial throughout.
 The following priorities apply on authorized resumption.
 
+2026-12-16T07:45 UTC.
+Following the ACME `0.14.3` upgrade and post-round assessment of commits `23bb965e`--`cab2a32c`, the strategy forest is consolidated around two primary proof-and-duality fronts, two focused genuine-integer refutation probes, and three bounded supporting proof routes, while diminishing-return branches are paused:
+1. **Primary proof fronts ([S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance) and [S23](Yin_S_G0023.md#colored-returns-and-involution)):**
+   - **[S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance) (split from [S4](Yin_S_G0004.md#arithmetic-resultant-route)):**
+     Elevates the external-dependency-free three-way duality of [C147v225](../claims/Yin_C_G0147_v225.md#statement), [C147v226](../claims/Yin_C_G0147_v226.md#statement) and [C147v228](../claims/Yin_C_G0147_v228.md#statement) to first priority: test whether short integral lattice multiples \(Q C\) (\(\deg C<n\), \(\log\|Q C\|_1\le 4n/d+o_F(n/d)\)) of thin-annulus irreducibles \(Q\in\mathcal Q_d(F)\) can avoid the fixed first-window dyadic power \(F=P_j\) of a strict record (or whether strict-record minimality and two-order conductor rounding in [C147v227](../claims/Yin_C_G0147_v227.md#conductor) prevent forced linear multiplicity \(s\,\Delta_F\ge\eta\)).
+   - **[S23](Yin_S_G0023.md#colored-returns-and-involution) (split under S1 and separated from [S20](Yin_S_G0020.md#pause-and-separation)):**
+     Consolidates the `Ope26u` relative-Jacobian ([Ope26u-U001](../audits/literature/Ope26u/Yin_U001.md#jacobian)) and multi-colored signed binary return-word line ([C933v51](../claims/Yin_C_G0933_v51.md#joint)--[C933v91](../claims/Yin_C_G0933_v91.md#statement)).
+     Because [C933v88](../claims/Yin_C_G0933_v88.md#elimination) rules out ordinary \(K\)-linear and bounded-degree polynomial relations of dimension \(\le(1-\eta)d\) among free cells under color-sum vanishing, work concentrates strictly on the two non-polynomial tests in [L466v1](../ledger/Yin_L_G0466_v1.md#question): fiber/residual bounds for the reciprocal-involution relative-norm quotient \(R=(Q(Y)-Q(Z))/s\) and modulo-two endpoint-difference bounds for unreduced high-lag polynomial autocorrelations.
+2. **Focused genuine-integer refutation probes ([S19](Yin_S_G0019.md#prescribed-factor) and [S21](Yin_S_G0021.md#construction)):**
+   - **[S19](Yin_S_G0019.md#prescribed-factor):**
+     Confined to isolated irreducible reciprocal factors with growing-nontorsion-measure cofactors (coupling the polar-derivative Hermitian criterion of [C934v22](../claims/Yin_C_G0934_v22.md#statement) with large-\(\Delta_F\) annular probes in [S22](Yin_S_G0022.md#next-step)) and varying-input two-crossing integer unit quotients ([C345v938](../claims/Yin_C_G0345_v938.md#scope), [C345v950](../claims/Yin_C_G0345_v950.md#factors)--[C345v951](../claims/Yin_C_G0345_v951.md#signed)), keeping Type IV rays ([C901v616](../claims/Yin_C_G0901_v616.md#statement)) and aligned theta truncations ([C345v926](../claims/Yin_C_G0345_v926.md#theta)--[C345v927](../claims/Yin_C_G0345_v927.md#theta)) closed.
+   - **[S21](Yin_S_G0021.md#construction):**
+     Confined to non-affine primitive integer moment prefixes with growing diagonal denominators tested against the exact two-parameter affine-lattice completion equations of [C917v233](../claims/Yin_C_G0917_v233.md#statement) and compact sign-change moment bounds of [C917v234](../claims/Yin_C_G0917_v234.md#finite), keeping bounded-attenuation paths, bounded-denominator Hankel lattices and all affine prefixes closed.
+3. **Supporting proof routes and newly paused branches:**
+   - **[S8](Yin_S_G0008.md#signed-frobenius), [S16](Yin_S_G0016.md#threshold) and compressed [S6](Yin_S_G0006.md#route)** remain active only on their unexcluded strict-record targets (medium-range dyadic-grid signed correlations and sampled-shift radicals in S8; mod-\(2/3\) translate mass imbalance on cyclotomic-extended strict-record orders in S16 via [C926v57](../claims/Yin_C_G0926_v57.md#three); single-step linear-cost cyclic-grid integral rounding or sample-dependent companion-column divisor rates in S6).
+   - **[S20](Yin_S_G0020.md#pause-and-separation), [S17](Yin_S_G0017.md#pause-decision) and root [S12](Yin_S_G0012.md#tensor-witt-rigidity)** transition to `paused` alongside previously paused [S2](Yin_S_G0002.md#affine-growth-route) ([S7](Yin_S_G0007.md#route)), [S3](Yin_S_G0003.md#determinant-lehmer-route), [S5](Yin_S_G0005.md#raw-ghost-contracted-tail-frontier), [S9](Yin_S_G0009.md#route), [S10](Yin_S_G0010.md#route), [S11](Yin_S_G0011.md#adelic-pluriform-rigidity), [S13](Yin_S_G0013.md#route) and [S18](Yin_S_G0018.md#next-step) (with [S14](Yin_S_G0014.md#route)--[S15](Yin_S_G0015.md#route) `superseded`).
+
 2026-12-16T04:05 UTC.
 The [unrestricted question](../tasks/Yin_T_G0002_v1.md#contract) is open.
 The first issue to reassess on resumption is whether the [required cofactor](../claims/Yin_C_G0147_v226.md#records) can avoid the exceptional factor at the same time as it meets the coefficient bound.
@@ -4875,7 +4892,7 @@ All eight routes and the Task remain paused, with no computation or proof-review
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate upper estimates for the actual dyadic pair via split prime divisors or conditional prediction, and genuine integer constructions in S19. Keep the full arithmetic input and require new information on each alternate route. |
+| priority | Coordinate primary proof fronts S22 (thin-annulus resultants and short-multiple cofactor avoidance) and S23 (multi-colored return words with reciprocal-involution norms and pre-quotient autocorrelations), focused integer refutation probes S19 and S21, and bounded supporting routes S8, S16 and compressed S6; S12 (with S13, S17, S18) and S20 are paused. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

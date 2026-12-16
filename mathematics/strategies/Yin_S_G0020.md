@@ -14,9 +14,19 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the ideal norm bound on the actual trace values, and test the stronger formulation on low-cost squarefree ideals. Controlling the number of primes alone does not address the bound. |
+| disposition | paused |
+| priority | Paused after the degree-ten Lehmer exception refuted independent-prime threshold transfers (C933v16), zero-signature ideal models made distinct-prime weights arbitrarily small (C933v33), and Walsh-layer volume and pair-relation bounds stalled uniform cube selections (C933v38--v39); word-coloring Jacobian and involution tests continue in S23. Reopen only on an arithmetic lower bound for actual polynomial prime-ideal norms compatible with the degree-ten exception. |
 | parent | [Arithmetic heights and resultants](Yin_S_G0004.md#arithmetic-resultant-route) |
+
+<a id="pause-and-separation"></a>
+## Pause of dyadic signature tower and separation of word-coloring route `S23`
+
+2026-12-16 UTC.
+Disposition `active` -> `paused` (this subroute has no child routes), while the multi-colored signed binary return-word and `Ope26u` relative-Jacobian line developed in [C933v46](../claims/Yin_C_G0933_v46.md#statement)--[C933v91](../claims/Yin_C_G0933_v91.md#statement) and [L466v1](../ledger/Yin_L_G0466_v1.md#question) is organized independently under [S23](Yin_S_G0023.md#colored-returns-and-involution).
+On the dyadic trace-field quadratic-reciprocity mechanism itself ([C933v1](../claims/Yin_C_G0933_v1.md#statement)--[C933v39](../claims/Yin_C_G0933_v39.md#statement)):
+1. Lehmer's degree-ten polynomial already achieves asymptotic cost strictly below the \(\log 2\) lower limit of the independent-prime projection-and-parity model ([C933v16](../claims/Yin_C_G0933_v16.md#arithmetic)), while abstract admissible zero-signature sequences make distinct rational-prime weight arbitrarily small ([C933v33](../claims/Yin_C_G0933_v33.md#examples)).
+2. Bounded-variation dyadic signature classification reduces incomplete pairs to conductors \(f>4095\) with prime-order quotients ([C933v31](../claims/Yin_C_G0933_v31.md#alternative)), which leaves actual prime-ideal norm costs unproved even if completed, and binary-code cube transfers hit both the rank-independent Minkowski volume barrier on Walsh layers ([C933v38](../claims/Yin_C_G0933_v38.md#lattice)) and the vanishing-fraction barrier for fixed pair relations ([C933v39](../claims/Yin_C_G0933_v39.md#pairs)).
+**Reconsideration condition:** reopen S20 only if an explicit arithmetic lower bound on the odd prime-ideal norm \(\log\mathrm N I\ge\delta D\) for actual trace evaluations of a single shrinking record tower (compatible with the degree-ten exception) or a vertex-varying cube code bypassing [C933v38](../claims/Yin_C_G0933_v38.md#lattice)--[C933v39](../claims/Yin_C_G0933_v39.md#pairs) is identified; primary arithmetic effort shifts to [S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance).
 
 <a id="transfer"></a>
 ## From the original polynomial to quadratic characters

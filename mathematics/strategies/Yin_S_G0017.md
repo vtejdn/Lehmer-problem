@@ -14,9 +14,17 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Keep the same integral lift for the signed height and for recovery. Investigate filtered rows escaping the selected-row estimate or a decoder using positive Witt slots. |
+| disposition | paused |
+| priority | Paused after both two-coordinate Bombieri--Stepanov masked Taylor packets (C928v25) and two-mark exterior shift chains (C928v26) failed the signed placewise height-sum threshold on a single integral lift. Reopen only on a concrete full-reciprocal characteristic-zero identity over Q(i) achieving a uniform negative placewise height sum and bounded-variable Witt-jet recovery on the same lift. |
 | parent | [Arithmetic tensor geometry and Witt-jet route](Yin_S_G0012.md#route) |
+
+<a id="pause-decision"></a>
+## Pause after single-lift height-versus-recovery deficits
+
+2026-12-16 UTC.
+Disposition `active` -> `paused` along with [parent S12](Yin_S_G0012.md#tensor-witt-rigidity) under the [diminishing-returns rule](../../framework/rules/strategies.md#choosing-and-revising-a-route) and [macro-strategic reallocation](Yin_S_G0001.md#adaptive-allocation).
+Across [C928v2](../claims/Yin_C_G0928_v2.md#statement)--[C928v26](../claims/Yin_C_G0928_v26.md#statement), every tested single-lift probe menu over \(K=\mathbb Q(i)\) has hit the same structural tradeoff: uncoupled powered-coefficient slices achieve negative placewise height sums without bounded-variable Witt recovery ([C928v3](../claims/Yin_C_G0928_v3.md#rank), [C928v17](../claims/Yin_C_G0928_v17.md#probe)), two-coordinate base-\(5\) masked monomial packets achieve constant-decoder recovery with positive placewise height sums \(\Sigma_i^{\mathrm{full}}\ge H_i/16>0\) and no uniform trimmed negative fraction ([C928v25](../claims/Yin_C_G0928_v25.md#statement)), and two-mark exterior shift chains gain less than \(w\log 5\) at finite places against a placewise loss exceeding \(w\log 7\) ([C928v26](../claims/Yin_C_G0928_v26.md#placewise)).
+**Reconsideration condition:** reopen S17 only if a new explicit characteristic-zero polynomial or resultant identity on the full reciprocal coefficient space is exhibited whose single integral lift simultaneously satisfies \(\sum_v n_v\ln F_v(E_v)\le-\sigma h\) for fixed \(\sigma>0\) and fits the \(f=O(1/\mu)\) Witt-slot energy budget while separating one-prime rational pseudo-Salems and reducible cyclotomic controls.
 
 <a id="merge-lineage"></a>
 ## Merge lineage and carried obligations
