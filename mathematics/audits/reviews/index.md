@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R2021 v1](Yin_R_G2021_v1.md#finding) checks the two dyadic precisions, exact supports and low depths of C933 v75, distinguishing the contributions after the two thresholds.
+- [R2020 v1](Yin_R_G2020_v1.md#finding) checks the two-coordinate reduction, entropy growth under addition and the arithmetic tests of C933 v76.
+- [R2019 v1](Yin_R_G2019_v1.md#finding) checks the prime descent, image bounds, six growth tests and irreducible family of C933 v72.
+- [R2018 v1](Yin_R_G2018_v1.md#finding) checks the integer cubes, the signed loss on reduction and the low-frequency constants for both mask laws in C933 v74.
+- [R2017 v1](Yin_R_G2017_v1.md#finding) checks the exponential moment for sign agreement and runs, the frequency laws and both prime applications of C933 v73.
+- [R2016 v1](Yin_R_G2016_v1.md#finding) checks the Gaussian propagation, adaptive targets and interval bounds for the two digit laws of C933 v71.
+- [R2015 v1](Yin_R_G2015_v1.md#finding) checks the arithmetic inverse, affine offset, all lengths and sextic in C917 v233.
+- [R2014 v1](Yin_R_G2014_v1.md#finding) checks the rank and relation costs of C933 v70, including all real offsets and the estimates for zero runs.
+- [R2013 v1](Yin_R_G2013_v1.md#finding) checks the adaptive character estimates and the leading nonlinear error of the first-digit prediction in C933 v69.
 - [R2012 v1](Yin_R_G2012_v1.md#finding) verifies the new time intervals of C798 v4, the weighted norm estimate and both the general and Salem costs.
 - [R2011 v1](Yin_R_G2011_v1.md#finding) checks prime weights conditional on other powers, growing cutoffs and the lattice obstruction of C933 v67.
 - [R2010 v1](Yin_R_G2010_v1.md#finding) checks thinning, the adaptive character estimate, prescribed omissions and the Laurent completion of C933 v68.

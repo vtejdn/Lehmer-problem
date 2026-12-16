@@ -5,6 +5,19 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [EP17](EP17/readme.md#edition) | Divided differences for edges of a simple graph. |
+| [Sha20](Sha20/readme.md#edition) | Degree and edge weights. |
+| [Tao10d](Tao10d/readme.md#edition) | The entropic Ruzsa triangle inequality. |
+| [Sch21b](Sch21b/readme.md#edition) | Degree by iterated differences. |
+| [GMR08](GMR08/readme.md#edition) | Growth with several different summands. |
+| [Pet12](Pet12/readme.md#edition) | A subset with minimal relative growth. |
+| [GW17](GW17/readme.md#edition) | Extracting independent fair steps. |
+| [LMP10](LMP10/readme.md#edition) | Sufficiently many generating sets. |
+| [AVR12](AVR12/readme.md#edition) | Characteristic functions and linear estimation. |
+| [MT10](MT10/readme.md#edition) | Chain rule in the paper of Madiman and Tetali. |
+| [BHR14](BHR14/readme.md#edition) | Connection formulas and zeros. |
+| [Kra23](Kra23/readme.md#edition) | Polynomial modification of moments. |
+| [VZ26](VZ26/readme.md#edition) | Removing extreme spectral points. |
 | [Tao08b](Tao08b/readme.md#edition) | June article on consecutive shifts and its distinction from the January lecture. |
 | [MMT12](MMT12/readme.md#edition) | Submodularity for independent discrete summands. |
 | [Sut21d](Sut21d/readme.md#edition) | Factorization of ideals in a Dedekind domain. |

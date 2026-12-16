@@ -15,6 +15,33 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-16T01:56 UTC.
+Use the [exponential moment on two segments](../claims/Yin_C_G0933_v73.md#statement) for questions involving a dense set of equal relative norms.
+Its extra charge for hits without sign agreement and for changes of the four runs is already paid in the upper probability.
+The [frequency estimates](../claims/Yin_C_G0933_v73.md#frequency) attain this cost with few exceptions.
+Seek a source of further restrictions on the actual evaluations.
+
+For the [two-coordinate reduction](../claims/Yin_C_G0933_v76.md#statement), use the [entropy growth test](../claims/Yin_C_G0933_v76.md#entropy) on the same law as the one that supplies the claimed pressure.
+A family counted at a common cost needs substantial growth under addition.
+Test parameter laws separately, including polynomial maps and the [rational function of the residue parameter](../claims/Yin_C_G0933_v76.md#family).
+For a target depending on the degree keep the [order of the two limits](../claims/Yin_C_G0933_v76.md#records).
+The [parity criterion](../claims/Yin_C_G0933_v74.md#records) alone would give a logarithmic improvement.
+The [positive integer decomposition](../claims/Yin_C_G0933_v74.md#counts) and [loss in passing to a smaller quotient](../claims/Yin_C_G0933_v74.md#descent) rule out using isolated missing neighbors or an unsigned average to obtain it.
+
+2026-12-16T01:23 UTC.
+For [arbitrary ordered columns](../claims/Yin_C_G0933_v70.md#statement), use the [rank contribution](../claims/Yin_C_G0933_v70.md#polynomials) on each return to zero.
+For an event prescribing only a relative norm, use [Gaussian propagation through the intervening intervals](../claims/Yin_C_G0933_v71.md#hits).
+Test how much of the cost remains after summing over unspecified times and over both possible signs of an equality.
+Charge the entire description, including singletons.
+
+The [first-bit experiment](../claims/Yin_C_G0933_v69.md#statement) separates the [exponentially small parity term](../claims/Yin_C_G0933_v69.md#characters) from the [cubic nonlinear residual](../claims/Yin_C_G0933_v69.md#posterior).
+Seek a lower bound specifically on the parity term or on an arithmetic event detecting it.
+A large nonlinear residual alone is compatible with a shrinking sequence.
+For a family of candidate characters, check the overlaps of the [sets of omitted digits](../claims/Yin_C_G0933_v69.md#packing).
+
+In the [weighted path strategy](Yin_S_G0021.md#construction), replace the affine prefixes.
+Use the [inverse and offset obstruction](../claims/Yin_C_G0917_v233.md#statement) to distinguish a new family from changes of representation.
+
 2026-12-16T00:48 UTC.
 The [random omission theorem](../claims/Yin_C_G0933_v68.md#interior) now gives small variation in the interior at densities large relative to the measure.
 Its [Laurent completion](../claims/Yin_C_G0933_v68.md#laurent) permits prescribed integer coefficients at positions of our choice.

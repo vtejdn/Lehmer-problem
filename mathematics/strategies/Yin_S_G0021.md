@@ -21,6 +21,15 @@ author: Yin
 <a id="construction"></a>
 ## Constructing the polynomial before choosing the roots
 
+2026-12-16T01:23 UTC.
+Use the [two-parameter inverse](../claims/Yin_C_G0917_v233.md#inverse) to seek new primitive lists of moments.
+The [full criterion](../claims/Yin_C_G0917_v233.md#statement) covers the specified squarefree trace polynomials, with one root immediately above four.
+Check the [translate of the lattice](../claims/Yin_C_G0917_v233.md#offset) before testing the size of the difference between two completions.
+For the [affine prefixes](../claims/Yin_C_G0917_v233.md#calibration) even varying both real terminal parameters gives just the [sextic](../claims/Yin_C_G0917_v233.md#sextic) in the required ranges, by the [all-length calculation](../claims/Yin_C_G0917_v233.md#exclusion) verified in [R2015](../audits/reviews/Yin_R_G2015_v1.md#finding).
+End the search over this family.
+A constructive answer to the [remaining existence question](../claims/Yin_C_G0917_v233.md#scope) would give a negative answer to the full problem.
+An exclusion for all prefixes would address the Salem signature.
+
 2026-12-15T16:48 UTC.
 The [weighted path test in S1](Yin_S_G0001.md#adaptive-allocation) has a separate existence problem.
 Unlike [prescribed-factor interpolation](../claims/Yin_C_G0917_v208.md#records), the [local congruences](../claims/Yin_C_G0917_v209.md#statement) generate a complete integer polynomial without specifying a target.

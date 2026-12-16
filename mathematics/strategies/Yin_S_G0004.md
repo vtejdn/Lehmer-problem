@@ -16,6 +16,13 @@ It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuin
 <a id="periodic-lifts"></a>
 ### Short representatives in periodic quotients
 
+2026-12-16T01:56 UTC.
+For [simple primes of the composition with a sum of powers](../claims/Yin_C_G0933_v72.md#statement), account for collisions on descent with the [local discriminant inequality](../claims/Yin_C_G0933_v72.md#descent).
+The [obstruction for other moving supports](../claims/Yin_C_G0933_v72.md#obstruction) persists for irreducible polynomials with small integral coefficients, already over a fixed field.
+In the [growth tests](../claims/Yin_C_G0933_v72.md#gap), occupying almost the entire logarithmic size of the residue space in the original generator is consistent with small measure.
+Investigate the involution of the [two orders](../claims/Yin_C_G0933_v72.md#order) and what is forced by the existence of the original power root inside the same field.
+For [radicals in two segments](../claims/Yin_C_G0933_v73.md#primes), keep the ineffective length threshold even with the exponentially accurate rate formula.
+
 2026-12-16T00:48 UTC.
 For [one word returning at selected powers](../claims/Yin_C_G0933_v67.md#statement), use the [conditional prime estimate](../claims/Yin_C_G0933_v67.md#tail) at polynomial lengths on the other powers.
 The [exponential atom estimate](../claims/Yin_C_G0933_v66.md#statement) extends the range of [prime cutoffs](../claims/Yin_C_G0933_v67.md#cutoffs).

@@ -25,6 +25,13 @@ This change of address preserves the reviewed mathematical inputs and scope.
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
 
+2026-12-16T01:56 UTC.
+The [two precisions on the same support](../claims/Yin_C_G0933_v75.md#rates) keep the contribution of the larger component after the smaller one has saturated.
+At equal depths the first threshold marks the onset of a loss, and beyond the second both components can contribute at leading order as in [R2021](../audits/reviews/Yin_R_G2021_v1.md#finding).
+Use the [lift determined by the parent residue](../claims/Yin_C_G0933_v75.md#ranks) in tests for a further loss.
+The [small moduli](../claims/Yin_C_G0933_v75.md#low) already admit nearly full coverage after fixing parity.
+Test the depth range of the [rank criterion](../claims/Yin_C_G0933_v75.md#transfer) and distinguish affine dimension from cardinality there.
+
 2026-12-16T00:39 UTC.
 The [sum and difference of two Gaussian inputs](../claims/Yin_C_G0926_v55.md#split) retain common parity.
 Conditioning on it before estimating variation leaves the [cost of shifting that residue](../claims/Yin_C_G0926_v55.md#reciprocity).
