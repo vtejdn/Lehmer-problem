@@ -21,6 +21,12 @@ author: Yin
 <a id="construction"></a>
 ## Constructing the polynomial before choosing the roots
 
+2026-12-16T03:02 UTC.
+For a proposed prefix, apply the [compact comparison and sign test](../claims/Yin_C_G0917_v234.md#statement) after cancelling common factors.
+When the surviving degree ratio and the number of sign changes are in the range of the [moment estimate](../claims/Yin_C_G0917_v234.md#finite), the first moments already incur a large cost.
+For a [sparse multiplier](../claims/Yin_C_G0917_v234.md#multipliers) test how much cancellation leaves the sign pattern intact.
+Keep the full integral polynomial in any new attempt to close a weighted path.
+
 2026-12-16T01:23 UTC.
 Use the [two-parameter inverse](../claims/Yin_C_G0917_v233.md#inverse) to seek new primitive lists of moments.
 The [full criterion](../claims/Yin_C_G0917_v233.md#statement) covers the specified squarefree trace polynomials, with one root immediately above four.

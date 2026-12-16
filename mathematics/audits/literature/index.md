@@ -5,6 +5,14 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [HHK+09](HHK%2B09/readme.md#edition) | Cyclic carries for a modular sum. |
+| [vL82](vL82/readme.md#edition) | Cyclic nonadjacent forms. |
+| [Zag93](Zag93/readme.md#edition) | Zagier's lower bound for two absolute heights. |
+| [Ram30](Ram30/readme.md#edition) | The finite theorem on combinations. |
+| [NS94](NS94/readme.md#edition) | Degree and the number of relevant variables. |
+| [Lev18](Lev18/readme.md#edition) | Edge boundaries for independent generators. |
+| [Nic21](Nic21/readme.md#edition) | Primitive Gauss sums over a finite local ring. |
+| [DPvG09](DPvG09/readme.md#edition) | Projective action on second-order theta constants. |
 | [EP17](EP17/readme.md#edition) | Divided differences for edges of a simple graph. |
 | [Sha20](Sha20/readme.md#edition) | Degree and edge weights. |
 | [Tao10d](Tao10d/readme.md#edition) | The entropic Ruzsa triangle inequality. |
@@ -435,7 +443,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Tot12](Tot12/readme.md) | [Prescribed boundary zeros and the supremum norm](Tot12/Yin_U001.md#tot12-u001) |
 | [TV07](TV07/readme.md) | [Yin_U001](TV07/Yin_U001.md) |
 | [Tao09](Tao09/readme.md) | Source and edition notes |
-| [Tao10](Tao10/readme.md) | [Quadratic progressions and the character criterion](Tao10/Yin_U001.md#tao10-u001) |
+| [Tao10](Tao10/readme.md) | [Quadratic progressions and the character criterion](Tao10/Yin_U001.md#tao10-u001) and [the error in a Fejér estimate](Tao10/Yin_U001.md#fejer-rate) |
 | [Tao26](Tao26/readme.md) | [Yin_U001](Tao26/Yin_U001.md), [Yin_U002](Tao26/Yin_U002.md), [Yin_U003](Tao26/Yin_U003.md) |
 | [Tay92](Tay92/readme.md) | [Witt's extension theorem](Tay92/Yin_U001.md#witt-extension) and [finite-field Witt indices](Tay92/Yin_U001.md#finite-indices) |
 | [The26](The26/readme.md) | [Yin_U001](The26/Yin_U001.md) |

@@ -15,6 +15,19 @@ author: Yin
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-adjacent-and-trace) concerns the original polynomial throughout.
 
+2026-12-16T03:02 UTC.
+For the [prime-period sum](../claims/Yin_C_G0933_v76.md#statement) look for a quantitative lower bound on the same polynomial at arbitrarily large prime periods.
+The [sharp entropy estimate](../claims/Yin_C_G0933_v82.md#statement) now applies in every fixed degree, and [the product constraint](../claims/Yin_C_G0933_v81.md#periods) also applies on a subset of the parameter group.
+A search on the [norm-one chart](../claims/Yin_C_G0933_v76.md#family) should retain the rational denominator.
+Bounded-degree extensions on [additive cosets](../claims/Yin_C_G0933_v82.md#residue) require a nilpotent ideal.
+The [maximal modulus has negligible repeated factors](../claims/Yin_C_G0933_v81.md#application).
+For multiplicative rotations, a large overlap requires [many nonzero corrections at one source](../claims/Yin_C_G0933_v80.md#records).
+Test the norm distribution or a family with this property before estimating separate products.
+
+The [cost of a localized packet](../claims/Yin_C_G0798_v4.md#statement) concerns one choice of forcing.
+Investigate how much of that cost is compulsory when the whole trajectory is integrated, allowing several arbitrarily slow expanding directions.
+A bound for the whole sum must also account for the times and multiplicity of the possible changes.
+
 2026-12-16T01:56 UTC.
 Use the [exponential moment on two segments](../claims/Yin_C_G0933_v73.md#statement) for questions involving a dense set of equal relative norms.
 Its extra charge for hits without sign agreement and for changes of the four runs is already paid in the upper probability.

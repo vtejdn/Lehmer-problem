@@ -25,6 +25,12 @@ This change of address preserves the reviewed mathematical inputs and scope.
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
 
+2026-12-16T03:02 UTC.
+For a reciprocal input with simple roots, the [theta estimate](../claims/Yin_C_G0926_v56.md#estimates) localizes the signed vector for every unit of the trace order.
+Look for lower bounds on the [three quantities on strict records](../claims/Yin_C_G0926_v56.md#inverse).
+The [comparison family](../claims/Yin_C_G0926_v56.md#control) rules out the wider class even with full degree under powers.
+A test using two twists should address [the square classes](../claims/Yin_C_G0926_v56.md#twists) and keep the signed amplitudes when the spectral estimate needs them.
+
 2026-12-16T01:56 UTC.
 The [two precisions on the same support](../claims/Yin_C_G0933_v75.md#rates) keep the contribution of the larger component after the smaller one has saturated.
 At equal depths the first threshold marks the onset of a loss, and beyond the second both components can contribute at leading order as in [R2021](../audits/reviews/Yin_R_G2021_v1.md#finding).

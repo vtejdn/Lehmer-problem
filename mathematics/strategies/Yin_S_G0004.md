@@ -16,6 +16,18 @@ It coordinates [pair heights](Yin_S_G0008.md#signed-frobenius), [tests on genuin
 <a id="periodic-lifts"></a>
 ### Short representatives in periodic quotients
 
+2026-12-16T03:02 UTC.
+Set aside the [late Euler test for double divisibility](../claims/Yin_C_G0933_v83.md#transfer).
+The [conditional cost](../claims/Yin_C_G0933_v84.md#test) gives the strict negation throughout its proposed interval.
+For modified tests, compare the cost of the new multiplicity with the [joint bounds for derivatives and first divisors](../claims/Yin_C_G0933_v84.md#statement) before invoking any extra trace condition.
+The [two separate intervals](../claims/Yin_C_G0933_v83.md#refinement) retain the same leading count.
+
+The [labelled prime estimate](../claims/Yin_C_G0933_v79.md#selection) charges all extra orders at a selected prime.
+In its range the [product over prime power divisors](../claims/Yin_C_G0933_v79.md#frobenius) cannot supply a fixed proportion of the logarithmic size from the designated primes.
+Smaller exponents still need a separate argument in view of the [field cost](../claims/Yin_C_G0933_v79.md#threshold).
+For the [reflected differences](../claims/Yin_C_G0933_v78.md#images), retain the extraction of every prime in the exponent in the next test.
+The [comparison with one missing prime](../claims/Yin_C_G0933_v78.md#control) already permits large growth.
+
 2026-12-16T01:56 UTC.
 For [simple primes of the composition with a sum of powers](../claims/Yin_C_G0933_v72.md#statement), account for collisions on descent with the [local discriminant inequality](../claims/Yin_C_G0933_v72.md#descent).
 The [obstruction for other moving supports](../claims/Yin_C_G0933_v72.md#obstruction) persists for irreducible polynomials with small integral coefficients, already over a fixed field.
