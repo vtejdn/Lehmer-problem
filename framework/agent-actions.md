@@ -30,8 +30,8 @@ Keep Task selection in the research action and use the [inquiry-to-research boun
 #### Start or continue research
 
 Route an inquiry or proposal through the [preliminary lookup and approval rule](rules/workflow.md#from-an-inquiry-to-approved-research).
-Use the actual Task and effective execution boundary, or the applicable joint arrangement. [Task decisions](rules/tasks.md#task-records) · [Execution](rules/execution.md#responsibility-and-version-boundary) · [Joint Tasks](rules/tasks.md#joint-tasks-and-participation)
-For an authorized start or continuation under effective limits, use the [host-supported continuous execution rule](rules/execution.md#host-supported-continuous-execution).
+Use the actual Task and applicable joint arrangement. [Task decisions](rules/tasks.md#task-records) · [Joint Tasks](rules/tasks.md#joint-tasks-and-participation)
+For an authorized start or continuation, apply the [continuous execution and stop rules](rules/workflow.md#continuous-execution-and-stop-boundaries).
 To resume, read the current decision, necessary inputs and continued authority. [Starting and continuing work](rules/workflow.md#starting-and-continuing-work)
 Direct work toward the Task's decisive bottlenecks and curtail branches with diminishing returns. [Research coordination](rules/workflow.md#research-coordination) · [Route selection](rules/strategies.md#choosing-and-revising-a-route)
 
@@ -49,14 +49,13 @@ Fixed cross-repository programs follow the [J intake boundary](rules/intake.md#c
 
 #### Complete, pause or stop a Task
 
-Apply the actual Task decision and effective execution conditions. [Task decisions](rules/tasks.md#task-records) · [Task and execution responsibility](rules/execution.md#responsibility-and-version-boundary) · [Execution limits](rules/execution.md#current-contents-and-retained-limits)
-Apply the [host stop safeguards](rules/execution.md#host-supported-continuous-execution) when an effective stop applies to a host run.
-Complete the [required independent full-chain review](rules/proof-audits.md#independent-review-obligations) before recording proof Task completion.
+Apply the actual Task decision and handle the affected host run under its effective limits and stop conditions. [Task decisions](rules/tasks.md#task-records) · [Continuous execution and stops](rules/workflow.md#continuous-execution-and-stop-boundaries)
+Complete the [required independent full-chain review](rules/proof-audits.md#independent-review-obligations) before recording completion by proof or refutation.
 Retain active status and report the review obligation when independence is unavailable.
 
 #### Enable public research contributions
 
-Qualify the chosen site and maintain the project guide, invitation anchors and forwarding sentence. [Participation and invitations](rules/public-support.md#open-and-maintain-participation) · [Guide example](templates/public-support/invitation.md)
+Qualify the chosen site and maintain the project guide, invitation anchors and forwarding sentence. [Site checklist](templates/public-support/contract.md) · [Participation and invitations](rules/public-support.md#open-and-maintain-participation) · [Guide example](templates/public-support/invitation.md)
 
 #### Work on a public research invitation
 
@@ -72,6 +71,7 @@ Recheck the thread before retrying an uncertain send.
 #### Collect public research contributions
 
 Review actual posts and preserve applicable evidence, adoption and verified refutations under the [board review rule](rules/public-support.md#review-adopt-and-deliver).
+Number and acknowledge sponsors under the [sponsor attribution rule](rules/public-support.md#number-and-acknowledge-sponsors).
 Use the [shared handoff](rules/public-support.md#research-board-worklist-and-handoff) for unfinished steps.
 
 ### Literature, review and verification

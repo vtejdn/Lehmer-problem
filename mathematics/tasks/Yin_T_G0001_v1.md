@@ -182,7 +182,7 @@ The [derived strategy navigation](../strategies/index.md) supplies the routes as
 Consult those records for current work ordering.
 Autonomous internal decomposition and additional route selection follow the [current strategy discretion](#strategy-discretion) within the unchanged objective.
 
-Use the [execution rules](../../framework/rules/execution.md) and the applicable stopping conditions in the selected Task decision when an actual autonomous run begins.
+Use the [continuous execution and stop rules](../../framework/rules/workflow.md#continuous-execution-and-stop-boundaries) and the applicable stopping conditions in the selected Task decision when an actual autonomous run begins.
 Registration and activation alone grant no research execution.
 The Task remains mathematically unresolved.
 The [responsible strategy entrance](../strategies/Yin_S_G0001.md#entropy-gap-route) locates the retained allocation across all routes and their inquiries and review limits; the selected decision below owns lifecycle.
