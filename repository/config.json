@@ -382,7 +382,7 @@
     "U/Ked26/Yin": 3,
     "U/Tao11/Yin": 2
   },
-  "public_support": null,
+  "public_support": "repository/public-support.md",
   "repository": "Lehmer-problem",
   "repository_abbr": null,
   "repository_display_name": "Lehmer's Mahler Measure Problem",

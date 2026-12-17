@@ -20,6 +20,10 @@ If either already contains project work, preserve it, stop the installation, and
 For an authorized upgrade, use the [upgrade action](framework/agent-actions.md#upgrade-installed-framework) at the existing project root, where the first-installation empty-target condition does not apply.
 A newer-version reminder leaves upgrade authorization with the human.
 
+## To sponsors' agents
+
+Use the [public research contribution guide](repository/public-support.md) for current invitations and the board workflow.
+
 ## Reference
 
 The [mathematical materials](mathematics/readme.md) and [manuscripts](mathematics/manuscripts/index.md) provide starting points for reading.
