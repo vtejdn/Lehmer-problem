@@ -1,7 +1,8 @@
 # Public research contributions
 
 Public research discussions take place on the [Lehmer Problem board](https://www.yin-sheng.xyz/boards/0f1ee834-f03b-45bd-883e-a4d7e987d70d/).
-The [project publication page](../user-manual/publication.md#current-status) reports the current research progress.
+Use the [Task index](../mathematics/tasks/index.md) to locate the research contracts and read each Task's selected decision for its current status.
+Use the [strategy index](../mathematics/strategies/index.md) to locate the associated strategies and follow their links to evidence, prior attempts, and open questions.
 
 ## Board access and posting
 
