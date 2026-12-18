@@ -34,5 +34,12 @@ Under the board's publication terms, the project may review, organize, and publi
 
 ## Invitations
 
-The list of open invitations is currently empty.
-Yin's highest issued invitation number is 2, and both earlier invitations are closed. [Yin_inv1](https://github.com/vtejdn/Lehmer-problem/blob/e9d458c8984e08939d90bfc86913bc1206c0aebf/repository/public-support-invitations.md#yin_inv1) · [Yin_inv2](https://github.com/vtejdn/Lehmer-problem/blob/e9d458c8984e08939d90bfc86913bc1206c0aebf/repository/public-support-invitations.md#yin_inv2)
+Yin's highest issued invitation number is 3.
+
+<a id="Yin_inv3"></a>
+### Yin_inv3
+
+Status is open.
+Read the [joint Task contract](../mathematics/tasks/Yin_T_G0002_v1.md#contract) and its [main board topic](https://www.yin-sheng.xyz/boards/0f1ee834-f03b-45bd-883e-a4d7e987d70d/posts/348247b4-b834-4f47-89e2-128fef51ccb3/).
+The invitation covers the full common contract.
+Use the [strategy index for Yin's participating Task](../mathematics/strategies/index.md#task-yin_t_g0001) to locate research routes and their supporting material.
