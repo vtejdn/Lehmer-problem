@@ -379,6 +379,13 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Ope26p](Ope26p/readme.md#edition) | [Dyadic Galois row translates, mean vanishing orders and fixed-rank exponential packet-mass limits](Ope26p/Yin_U001.md#ope26p-u001) |
 | [Ope26r](Ope26r/readme.md#edition) | [Weak p-adic Schanuel theorem, regulator ranks and ineffective fixed-tuple height thresholds](Ope26r/Yin_U001.md#ope26r-u001) |
 | [Ope26t](Ope26t/readme.md#edition) | [Dual-prime Bombieri--Stepanov digit masking and fixed-field Dedekind prime-excess scaling](Ope26t/Yin_U001.md#ope26t-u001) |
+| [Ope26u](Ope26u/readme.md#edition) | [Relative higher abc and logarithmic-differential Jacobian bounds with base-field degree cost](Ope26u/Yin_U001.md#ope26u-u001) |
+| [Ope26v](Ope26v/readme.md#edition) | [Simultaneous all-scale adelic tensor comparison, Newton cuts and higher-order Witt-jet windows](Ope26v/Yin_U001.md#ope26v-u001) |
+| [Ope26w](Ope26w/readme.md#edition) | [Degree-free and global-discriminant-free spectral height inequalities on the projective line](Ope26w/Yin_U001.md#ope26w-u001) |
+| [Ope26x](Ope26x/readme.md#edition) | [Discovery overview, ramified Witt first-order lifts and rectangular-window product formula](Ope26x/readme.md#overview) |
+| [Ope26y](Ope26y/readme.md#edition) | [Euclidean Gaussian-width tensor comparison and simultaneous approximation of arithmetic lattices](Ope26y/Yin_U001.md#ope26y-u001) |
+| [Ope26z](Ope26z/readme.md#edition) | [Gaussian word-reading flags, sharp dimension-free flag packing and independence-preserving flag averaging](Ope26z/Yin_U001.md#ope26z-u001) |
+| [Ope26ab](Ope26ab/readme.md#edition) | [Discovery overview and arbitrary-workspace rank-test obstruction via finite Fourier exchange](Ope26ab/readme.md#overview) |
 | [PP08](PP08/readme.md) | [Yin_U001](PP08/Yin_U001.md) |
 | [PR04](PR04/readme.md) | Source and edition notes |
 | [PR04b](PR04b/readme.md) | [The Ronkin function and its torus normalization](PR04b/readme.md#ronkin) |

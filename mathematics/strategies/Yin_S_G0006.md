@@ -9,6 +9,17 @@ author: Yin
 | --- | --- |
 | [Exact Task contract](../tasks/Yin_T_G0001_v1.md#contract) | Retain neutral-completion and graph-compression mechanisms; evaluate candidate constructions or tests against coverage and unbounded-complexity obstructions. |
 
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | paused |
+| priority | Paused after closing standalone translated-minimizer region-volume refinements (C927v9), noncommutative group-ring specializations, fixed-box permutation minors (C930v1--v2) and macroscopic two-power trace-label selection (C933v8). Reopen only for a direct single-step bound on the integral-rounding residual at linear degree on natural cyclic grids (C917v182, feeding S8 or S22) or a uniform multi-prime power-removing companion-column divisor rate with rank-at-least-d/2 data beyond C924v1. |
+| parent | [Coordinating strategy](Yin_S_G0001.md#route) |
+
+2026-12-20 UTC.
+Disposition `active` -> `paused` under the [route-revision rule](../../framework/rules/strategies.md#choosing-and-revising-a-route) and [updated S1 portfolio](Yin_S_G0001.md#adaptive-allocation): because all standalone S6 campaigns are closed and placed-tensor gluing routes [S12](Yin_S_G0012.md#tensor-witt-rigidity), [S17](Yin_S_G0017.md#pause-decision), and [S18](Yin_S_G0018.md#next-step) remain `paused` ([L467v1](../ledger/Yin_L_G0467_v1.md#tensor-gluing-reassessment)), S6 is held in `paused` reserve rather than occupying an active slot, ready for immediate single-step invocation if [S8](Yin_S_G0008.md#signed-frobenius) or [S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance) requires linear-degree cyclic-grid rounding residual control ([C917v182](../claims/Yin_C_G0917_v182.md#degree)) or if a multi-prime power-removing companion-column divisor mechanism beyond [C924v1](../claims/Yin_C_G0924_v1.md#rate) is identified.
+
 2026-12-15T07:40 UTC.
 Suspend independent reconstruction followed by choosing between two powers on macroscopic parts of the [trace labels](../claims/Yin_C_G0933_v6.md#labels).
 The [necessary height](../claims/Yin_C_G0933_v8.md#lower) is of order \(N\mu/d\), beyond the required \(O(j)\), and a [matching construction](../claims/Yin_C_G0933_v8.md#construction) allows a negligible exceptional weight.
@@ -16,11 +27,7 @@ On three images the [bounded list](../claims/Yin_C_G0933_v8.md#lists) also precl
 This does not test cancellation between expensive terms before estimating the actual output.
 A return needs a concrete cancellation mechanism for the [original powered pair](../claims/Yin_C_G0917_v187.md#test).
 
-**Current allocation.** This route remains active in a tightly compressed secondary support role under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision) and the 2026-12-16 [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation), strictly subordinate to primary fronts [S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance) and [S23](Yin_S_G0023.md#colored-returns-and-involution).
-2026-12-16 UTC: with placed-tensor routes [S12](Yin_S_G0012.md#tensor-witt-rigidity), [S17](Yin_S_G0017.md#pause-decision) and [S18](Yin_S_G0018.md#next-step) now `paused`, S6 closes all standalone multi-round translated-minimizer region-volume refinements ([C927v9](../claims/Yin_C_G0927_v9.md#volume)), noncommutative specialization attempts, and \(o(d)\)-per-rank fixed-box permutation-minor variants ([C930v1](../claims/Yin_C_G0930_v1.md#statement), [C930v2](../claims/Yin_C_G0930_v2.md#statement)).
-Invoke S6 on resumption only for a direct, single-step test of linear-degree integral-rounding residual control on natural cyclic grids ([C917v182](../claims/Yin_C_G0917_v182.md#degree), feeding [S8](Yin_S_G0008.md#signed-frobenius) or [S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance)) or a uniform positive exponential rate for sample-dependent simultaneous companion-column common divisors using rank-\(\ge d/2\) input data ([C910v16](../claims/Yin_C_G0910_v16.md#statement), [C924v1](../claims/Yin_C_G0924_v1.md#rate)).
-Reactivated alongside [S1](Yin_S_G0001.md#entropy-gap-route), S6 targets global unnormalized \(\mathbb Z^d\)-lattice growth and companion-minor proliferation mechanisms that inject all-prime integrality and \(\mathbb Q\)-irreducibility without \(1/d\) height normalization or root-discriminant loss.
-The primary discriminating question is whether multi-prime power-support independence ([C147v171](../claims/Yin_C_G0147_v171.md#bounds), [C147v184](../claims/Yin_C_G0147_v184.md#ratio)) forces quantitative proliferation of compatible nonunit companion minors beyond the first regular-matroid witness ([L446v2](../ledger/Yin_L_G0446_v2.md#a-distinct-structural-lead-escape-from-unit-maximal-minors)) and single-step dyadic deletion budget ([L446v3](../ledger/Yin_L_G0446_v3.md#paid-dyadic-gain)), whether placewise adelic tensor decompositions \(X=E_v+Y_v\) and four-corner Fourier intertwiners in [S17](Yin_S_G0017.md#coupled-gluing-and-witt-recovery) and [S18](Yin_S_G0018.md#rectangle-fourier-bridge) glue prime-specific Frobenius probes beyond scalar determinant limits ([Ope26l-U001](../audits/literature/Ope26l/Yin_U001.md#ope26l-u001), [Ope26k-U001](../audits/literature/Ope26k/Yin_U001.md#bridge-inequality)), or whether an explicit nonattaining discrete abelian flow exists for the [DGB16 finite-set attainment formulation](../tasks/Yin_T_G0001_v1.md#algebraic-entropy-contract) ([DGB16-U004](../audits/literature/DGB16/Yin_U004.md#dgb16-u004)).
+**Prior 2026-12-16 compression baseline.** Under the 2026-12-16 [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation), S6 closed all standalone multi-round translated-minimizer region-volume refinements ([C927v9](../claims/Yin_C_G0927_v9.md#volume)), noncommutative specialization attempts, and \(o(d)\)-per-rank fixed-box permutation-minor variants ([C930v1](../claims/Yin_C_G0930_v1.md#statement), [C930v2](../claims/Yin_C_G0930_v2.md#statement)), confining any future reopening to linear-degree integral-rounding residual control on natural cyclic grids ([C917v182](../claims/Yin_C_G0917_v182.md#degree)) or uniform positive exponential rates for sample-dependent simultaneous companion-column common divisors using rank-\(\ge d/2\) input data ([C910v16](../claims/Yin_C_G0910_v16.md#statement), [C924v1](../claims/Yin_C_G0924_v1.md#rate)) or an explicit nonattaining discrete abelian flow for the [DGB16 finite-set attainment formulation](../tasks/Yin_T_G0001_v1.md#algebraic-entropy-contract) ([DGB16-U004](../audits/literature/DGB16/Yin_U004.md#dgb16-u004)).
 The [simultaneous relation for random companion columns](../claims/Yin_C_G0924_v1.md#rate) now gives an exact limiting rate for each fixed input with degree preserved under powers.
 Requiring every coefficient to be a unit modulo the same modulus loses no exponential rate in expectation, even after discounting the overlap with a preassigned integer of at most exponential size.
 The test does not remove arbitrary powers of the primes in that integer.
@@ -200,14 +207,6 @@ Its original supremum return still pays30m and has J>2; the old covariance RHS c
 Existing C140 normalized sparse transfer, C142v2 general weak phi-capacity capture and C145 dense-kernel contact/expense results remain at their accepted scopes; all old physical versions, controls and review limits are preserved.
 Actual arithmetic coverage and a uniformly paid dense auxiliary mechanism remain unresolved.
 The [current two-line continuation](Yin_S_G0001.md#ratio-and-logarithmic-frontier-2026-10-15) separates these adopted results from continuing author work.
-
-## Route
-
-| Field | Value |
-| --- | --- |
-| disposition | active |
-| priority | Compressed secondary support behind S22 and S23. Invoke only for a direct single-step test of linear-cost integral rounding on natural cyclic grids (C917v182) or a uniform positive exponential rate for sample-dependent companion-column divisibility with rank-at-least-d/2 input data (C924v1); keep translated-minimizer, noncommutative-return and fixed-box permutation-minor variants closed. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#route) |
 
 <a id="current-same-input-cost-frontier"></a>
 ## Current same-input cost frontier

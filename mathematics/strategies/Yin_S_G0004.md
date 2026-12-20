@@ -10,9 +10,17 @@ author: Yin
 | --- | --- |
 | [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Supply arithmetic inequalities to the algebraic-entropy and affine-growth routes, or certify a small-positive-Mahler family, under the same unrestricted gap objective. |
 
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Coordinate primary child S22 on thin-annulus resultants and short-multiple cofactor avoidance (C147v225--v228) alongside two-order conductor principal-part rounding (C147v227), focused refutation probe S19 and supporting dyadic-grid height route S8; S10 and S20 are paused, and multi-colored word-involution tests live in S23. |
+
 S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
-As of 2026-12-16 UTC, S4 coordinates its primary child front [S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance) (split from S4 to pursue thin-annulus resultants and short-multiple cofactor avoidance in [C147v225](../claims/Yin_C_G0147_v225.md#statement)--[C147v228](../claims/Yin_C_G0147_v228.md#statement)), the focused refutation probe [S19](Yin_S_G0019.md#window-falsification-and-multiscale), the supporting dyadic-grid height route [S8](Yin_S_G0008.md#signed-frobenius), and the paused children [S10](Yin_S_G0010.md#question) and [S20](Yin_S_G0020.md#pause-and-separation), while the multi-colored return-word and `Ope26u` relative-Jacobian mechanism ([C933v46](../claims/Yin_C_G0933_v46.md#statement)--[C933v91](../claims/Yin_C_G0933_v91.md#statement), [L466v1](../ledger/Yin_L_G0466_v1.md#question)) is separated into [S23](Yin_S_G0023.md#colored-returns-and-involution) under [S1](Yin_S_G0001.md#adaptive-allocation).
+As of 2026-12-16 UTC (updated 2026-12-20 UTC), S4 coordinates its primary child front [S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance) (split from S4 to pursue thin-annulus resultants and short-multiple cofactor avoidance in [C147v225](../claims/Yin_C_G0147_v225.md#statement)--[C147v228](../claims/Yin_C_G0147_v228.md#statement)), the focused refutation probe [S19](Yin_S_G0019.md#window-falsification-and-multiscale), the supporting dyadic-grid height route [S8](Yin_S_G0008.md#signed-frobenius), and the paused children [S10](Yin_S_G0010.md#question) and [S20](Yin_S_G0020.md#pause-and-separation), while the multi-colored return-word and `Ope26u` relative-Jacobian mechanism ([C933v46](../claims/Yin_C_G0933_v46.md#statement)--[C933v91](../claims/Yin_C_G0933_v91.md#statement), [L466v1](../ledger/Yin_L_G0466_v1.md#question)) is separated into [S23](Yin_S_G0023.md#colored-returns-and-involution) under [S1](Yin_S_G0001.md#adaptive-allocation).
 Directly inside S4, retain two-order conductor and principal-part rounding upper comparisons ([C147v227](../claims/Yin_C_G0147_v227.md#conductor)) feeding [S22](Yin_S_G0022.md#next-step) together with admissible fixed-dimension non-toric equidistribution transfers ([DH24b-U001](../audits/literature/DH24b/Yin_U001.md#admissibility)).
+Keep explicit two December 2026 calibration guardrails across periodic-quotient and resultant arguments: distinct irreducible Salem pairs match arbitrary finite families of higher-order periodic jets \(\{(X^{L_i}-1)^{j_i}\}\) without period divisibility restrictions at optimal congruence degree \(N = d + 2\) and preserve small-measure limits for even \(j\ge 4\) ([C904v269](../claims/Yin_C_G0904_v269.md#statement)), while multi-prime squarefree cyclotomics drive both one-sided logarithmic means \(H_m^\pm\) above any fixed threshold across \(1\le m\le L\sqrt{d\log(2d)}\) with exact unit resultants \(|\operatorname{Res}(\Phi_Q,X^m-1)| = 1\) throughout the window ([C147v189](../claims/Yin_C_G0147_v189.md#profile)).
 
 <a id="periodic-lifts"></a>
 ### Short representatives in periodic quotients
@@ -1542,13 +1550,6 @@ Deleting a defect or changing the algebraic value requires a fresh income proof.
 Preserve the unrestricted algebraic line and its inputs outside the totally-real trace class.
 
 This is preparation for a future explicitly authorized resumption.
-
-## Route
-
-| Field | Value |
-| --- | --- |
-| disposition | active |
-| priority | Coordinate primary child S22 on thin-annulus resultants and short-multiple cofactor avoidance (C147v225--v228) alongside two-order conductor principal-part rounding (C147v227), focused refutation probe S19 and supporting dyadic-grid height route S8; S10 and S20 are paused, and multi-colored word-involution tests move to S23. |
 
 The current [adaptive allocation](Yin_S_G0001.md#adaptive-allocation) supplies a revisable balance of construction, proof and computational support under the selected research resumption.
 The [prescribed-residue construction](../ledger/Yin_L_G0454_v1.md#prescribed-residue-adaptation) is an uncompleted construction interface, not evidence of a vanishing-measure family.

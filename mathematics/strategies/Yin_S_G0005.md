@@ -9,6 +9,14 @@ author: Yin
 | --- | --- |
 | [Exact Task contract](../tasks/Yin_T_G0001_v1.md#contract) | Construct a degree-uniform contradiction from actual finite-window Fourier amplitudes and the proved entropy consistency inequality. |
 
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | paused |
+| priority | Paused after L453v1--v2 and L452v2 showed that raw companion-tensor ghost traces pay complete contracted radial tails and C75/C77/C78 fixed boundary, word-length and content-ideal floors. Reopen only on a concrete boundary-tail upper bound on near-zero power-stable endpoints with all five original scalar costs paid. |
+| parent | [Coordinating strategy](Yin_S_G0001.md#route) |
+
 **Current allocation.** This route is paused and available for selection under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
 Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation), finite-window Fourier and signed-correlation mechanisms are supporting proof alternatives whose priority and effort may change with their mathematical promise and complete original-input costs.
 The retained obligations and separately scoped reviews below inform that judgment without requiring another route to advance first.
@@ -77,14 +85,6 @@ Its original supremum return still pays30m and has J>2; the old covariance RHS c
 Existing C140 normalized sparse transfer, C142v2 general weak phi-capacity capture and C145 dense-kernel contact/expense results remain at their accepted scopes; all old physical versions, controls and review limits are preserved.
 Actual arithmetic coverage and a uniformly paid dense auxiliary mechanism remain unresolved.
 The [current two-line continuation](Yin_S_G0001.md#ratio-and-logarithmic-frontier-2026-10-15) separates these adopted results from continuing author work.
-
-## Route
-
-| Field | Value |
-| --- | --- |
-| disposition | paused |
-| priority | Reassess finite-window Fourier and signed-correlation mechanisms as supporting proof alternatives, preserving the original transition amplitudes and all finite-window costs |
-| parent | [Coordinating strategy](Yin_S_G0001.md#route) |
 
 <a id="current-same-input-cost-frontier"></a>
 ## Current same-input cost frontier

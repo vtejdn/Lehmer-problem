@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Use sampling as a supporting diagnostic of integer supply, distinct noncyclotomic cores, distinct measures and complete exterior cost when selected; reassess its scope against other routes from current evidence. |
+| priority | Paused after completing the fixed-degree reciprocal-box pilot calibrations against J146/J147 reference shells and C870v2 duplicate-amplification controls. Reopen only when a specific structural generator in S19, S21 or S22 needs a bounded empirical supply or exterior-cost diagnostic on an explicitly specified support. |
 | parent | [Arithmetic constructions](Yin_S_G0004.md#route) |
 
 S10 is paused and available for selection under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).

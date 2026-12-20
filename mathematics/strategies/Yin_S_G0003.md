@@ -10,8 +10,15 @@ author: Yin
 | --- | --- |
 | [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Operator-algebra and topological mechanisms with an explicit return obligation to the classical scalar gap. |
 
-**Current allocation.** This route is paused and available for selection under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
-Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation), determinant and Gram mechanisms may be reassessed as proof alternatives or as support for actual constructions, without a fixed ordering behind counterexample work.
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | paused |
+| priority | Paused after signed trace-Gram reductions (C107, C113, C117), equivariant radial trace bounds (C214v2) and random-matrix volume-sampling comparisons (L446v1--v2, C867v2) reduced to known polynomial evaluations or C209 determinant boundaries once discriminant and cyclotomic costs are paid. Reopen only on a changed determinant or operator-algebra invariant with a proved scalar return to original Mahler measure surviving cyclotomic calibration. |
+
+**Current allocation (updated 2026-12-20 UTC).** This route is `paused` and available for selection under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision), superseding the historical October--November 2026 active disposition notes preserved in the chronological sections below.
+Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation), determinant and Gram mechanisms may be reopened only when a candidate supplies both positive arithmetic information beyond C209/C107 and a complete scalar return surviving cyclotomic controls.
 
 For the integral trace form, the [radial estimate](../claims/Yin_C_G0214_v2.md#bound) retains the full measure in the limit exactly when all exterior conjugates have the same modulus.
 The [independently reviewed scaling law](../audits/reviews/Yin_R_G0562_v1042.md#finding) gives the precise width cost of detecting a negative direction after power substitution.
@@ -122,13 +129,6 @@ Stop expanding this attempt if it yields only unpriced moving tests or fixed-inp
 The explicit targets and their unproved status are retained centrally.
 
 This is preparation for a future explicitly authorized resumption.
-
-## Route
-
-| Field | Value |
-| --- | --- |
-| disposition | paused |
-| priority | Reassess determinant and Gram mechanisms as proof alternatives or construction support, retaining exact scalar transfers and the complete arithmetic and analytic costs |
 
 <a id="signed-gram-frontier-2026-10-15"></a>
 ## Signed all-place frontier

@@ -1,0 +1,17 @@
+# Ope26w: Absolute spectral height inequalities on the projective line
+
+<a id="edition"></a>
+Public corporate-authored preprint (`preprint`, `public`), OpenAI Math family 385, dated 14 December 2026 (207 printed/PDF pages, printed and PDF page numbers coinciding).
+Fixed upstream source directory at commit `25d68c071b4859f800ddbe07a3d51f37830104d2`: [Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026); [retained PDF](../../../literature/pdf/Ope26w.pdf).
+According to [`lean/docs/385.md`](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/385.md) at that revision, this paper is not formalized in Lean; companion Lean directories in the upstream repository are also outside default source-audit scope.
+
+<a id="overview"></a>
+## Unaudited discovery overview
+
+This discovery overview summarizes the paper's structure and main statements without asserting a full proof audit of the 207-page manuscript.
+Building on [Ope26v](../Ope26v/readme.md) and [Ope26x](../Ope26x/readme.md), the paper bounds multi-place non-archimedean proximity of frequency-varying algebraic points \(P(u)\in\mathbb P^1(\overline{\mathbb Q})\) to rational or algebraic target lines solely in terms of absolute projective heights and explicit Mellin/Hilbert archimedean quadratic forms, with **no** additive error depending on the degree \([E:\mathbb Q]\) or global field discriminant of the mark.
+Part I (Sections 2--3, pp. 7--21) formulates the Fontaine \(A_{\mathrm{inf}}\) multi-slot pivot gains \(G_v = D_v^0 - \frac{1}{2}C_p^0(a)\), proves the two-layer isolated pivot formula (Lemma 2.4, p. 12), states the main absolute spectral height inequality under half-mass stability (Theorem 2.1, p. 9), identifies the infimum over \(\mathrm{SL}_2(\mathbb R)\) metrics with Barthe's rank-one Brascamp--Lieb determinant functional (Theorem 3.1, p. 15), removes half-mass stability for nonrational marks via the sharp target cutoff \(\max\{h_L(\alpha_v), -B(a)/2\}\) (Theorem 3.3, p. 18), and deduces the explicit one-interval bounds \(\sum_v n_v b_2(c_v,d_v) < 2h_2(x) - 0.8588\) (or \(b_3\) and \(-1.3753\) for totally real \(x\), Corollary 3.5 and Theorem 1.1, pp. 1, 19--21).
+Parts II--IV (Sections 4--9, pp. 22--193) convert \(A_{\mathrm{inf}}\) pivot sums into planar tensor measurements, establish a product formula with the archimedean difference and reflection kernels (Theorem 5.1, p. 39), calibrate filtered local jets of arbitrary order on multiplication trees (Theorems 6.8, 7.4, and 8.4), and eliminate the global field discriminant by passing to large symmetric powers (Section 9, pp. 166--193).
+Section 10 (pp. 194--204) extends the inequality to algebraic flag lines \(\alpha_v\in\mathbb P^1(F)\) and embedding-dependent orders (Theorems 10.2, 10.5, and 10.9; Corollaries 10.7 and 10.10), paying only the local different \(\delta_v\) of the flag field \(F\) (zero over \(\mathbb Q\) and supported at ramified primes of \(F\)) and eliminating the reflected kernel \(D_+\) on CM types.
+
+[Ope26w-U001](Yin_U001.md#ope26w-u001) audits the exact definitions, normalizations, checked Part I / Section 10 deductions, and uninspected Parts II--IV dependencies relevant to dyadic and cyclotomic projective ratios in the repository.

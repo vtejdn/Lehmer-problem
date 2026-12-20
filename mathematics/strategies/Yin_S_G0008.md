@@ -9,11 +9,24 @@ author: Yin
 | --- | --- |
 | [Exact Task contract](../tasks/Yin_T_G0001_v1.md#contract) | Seek generator-sensitive cyclic-norm or local arithmetic coverage with uniform exponent costs on a sufficiently near-one irreducible core. |
 
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Supporting arithmetic proof route behind sibling S22. Focus on medium-range cancellation of signed primitive-orbit correlations (C147v214), sampled-shift restricted radicals (C917v187) or angular-ordered growing-prime residue sums (C917v219) on genuine dyadic powers, using Ope26u for simple-prime weights and Ope26w (L467v1) for degree-free squareful bounds while respecting the C147v189 unit-resultant cyclotomic threshold control; keep linear-degree amplified-triple representatives (C917v218) and uncorrected three-channel product noise (C932v2) suspended. |
+| parent | [Coordinating strategy](Yin_S_G0004.md#route) |
+
 This route is active under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
 Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation), cyclic-norm coverage and arithmetic realization may be reassessed as proof alternatives or support for integer constructions, without subordinating their priority to a fixed counterexample-first order.
 
 <a id="signed-frobenius"></a>
 ## Signed Frobenius pair counts and cyclic matchings
+
+2026-12-20 UTC.
+Integrate two complementary calibration and external-height controls into dyadic-grid radical and signed-correlation tests:
+- By [L467v1](../ledger/Yin_L_G0467_v1.md#spectral-unit-tests) and [Ope26w-U001](../audits/literature/Ope26w/Yin_U001.md#ope26w-u001), isolated order-\(1\) projective spectral gains capture at most \((\sqrt T+1)^{-1}c_v < \frac{1}{2}c_v\) per unit height and layer-\(2\) valuations vanish on simple unramified primes (\(v_{\mathfrak p}=1\)), so [Ope26u-U001](../audits/literature/Ope26u/Yin_U001.md#equal-field) remains essential for simple-prime radical weights \(W_1\) ([C917v185](../claims/Yin_C_G0917_v185.md#statement)), whereas on totally real dyadic ratios \(x = A(\zeta)/B(\zeta)\in\mathbb Q(\zeta+\zeta^{-1})\) (ramified only at \(2\)) or CM subfields (Corollary 10.10 of [Ope26w-U001](../audits/literature/Ope26w/Yin_U001.md#algebraic-flags-and-cm)), `Ope26w` bounds squareful/powerful concentrations (\(v_{\mathfrak p}\ge 2\)) with explicit constants, zero \(d^u\) degree multiplier, and zero odd-prime discriminant penalty (paying local ramification \(\delta_2=O(\log d)\) only at \(v\mid 2\) when \(2^k\asymp d\); unformalized, so audit Parts II--IV of `Ope26w` before Claim adoption).
+- By [C147v189](../claims/Yin_C_G0147_v189.md#profile), \(r\)-prime squarefree cyclotomic polynomials \(\Phi_Q\) achieve arbitrarily large two-sided primitive-conductor logarithmic means \(H_m^\pm(\Phi_Q)\to C_r\sim\sqrt{\pi/24}\,2^{r/2}\) across almost all \(1\le m\le L\sqrt{d\log(2d)}\) while keeping every resultant \(|\operatorname{Res}(\Phi_Q,X^m-1)| = 1\) in that window; consequently, raising two-sided \(H_m^\pm\) thresholds alone without prior root-of-unity exclusion or coefficient-length control cannot separate positive Mahler measure from torsion.
 
 2026-12-15T17:24 UTC.
 For a [powered pair on the dyadic grid](../claims/Yin_C_G0917_v218.md#statement), stop seeking the linear height upper estimate by choosing cheaper polynomial representatives of the amplified triple at linear degree.
@@ -562,14 +575,6 @@ Structural matrix alternatives must retain the C152/C154 coefficient-volume cost
 This records coordination and does not activate a new assignment.
 
 This is preparation for a future explicitly authorized resumption.
-
-## Route
-
-| Field | Value |
-| --- | --- |
-| disposition | active |
-| priority | Supporting arithmetic proof route behind sibling S22. Focus on medium-range cancellation of signed primitive-orbit correlations (C147v214), sampled-shift restricted radicals (C917v187) or angular-ordered growing-prime residue sums (C917v219) on genuine dyadic powers; keep linear-degree amplified-triple representatives (C917v218) and uncorrected three-channel product noise (C932v2) suspended. |
-| parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
 <a id="integer-coefficient-coupling-focus"></a>
 <a id="registered-profile-and-integer-cost-frontier"></a>

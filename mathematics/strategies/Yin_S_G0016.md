@@ -25,6 +25,10 @@ This change of address preserves the reviewed mathematical inputs and scope.
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
 
+2026-12-20 UTC.
+In comparing strict-record order translates at moduli two and three ([C926v57](../claims/Yin_C_G0926_v57.md#three)) or multi-digit blocks in a fixed metric ([C926v49](../claims/Yin_C_G0926_v49.md#first-digit)), note the sharp dimension-free flag-packing inequality (Theorem 4.2 of [Ope26z-U001](../audits/literature/Ope26z/Yin_U001.md#sharp-flag-packing), \(d(F_i,F_{i'})\le 2H/\log N\) without requiring a common joint law across endpoints) and the simultaneous mod-\(2/3\) congruence predicate height bound over \(\mathbb Q\) (Theorem 4.41 and Example 4.42 of [Ope26y-U001](../audits/literature/Ope26y/Yin_U001.md#filtration-busemann-and-predicates)).
+By the probability-unit scaling analysis in [L467v1](../ledger/Yin_L_G0467_v1.md#flag-packing-and-scaling), any application of Theorem 4.2 on a rank-\(d\) lattice must hold the archimedean metric and root baseline fixed across all \(N\) translates so that the \(\Theta(1)\) normalized congruence baseline cancels in \(J - R^*\) and leaves \(H\asymp \mu/d\) rather than \(H\asymp 1\) (companion Lean modules in `lean/docs/386.md` are available as a candidate formal audit target if a Claim invokes Theorem 4.2 directly).
+
 2026-12-16T03:54 UTC.
 Use the [signed expectations after adjoining a cyclotomic factor](../claims/Yin_C_G0926_v57.md#operators) to test lower bounds for the same spectral projection as in the concentration theorem.
 For [moduli two and three](../claims/Yin_C_G0926_v57.md#three) the remaining arithmetic comparison is between translates of the original order in the specified metric.

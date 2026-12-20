@@ -10,11 +10,23 @@ author: Yin
 | --- | --- |
 | [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Uniform algebraic-entropy gap and finite-set attainment for arbitrary discrete abelian flows. |
 
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Coordinate primary proof fronts S22 (thin-annulus resultants and short-multiple cofactor avoidance) and S23 (multi-colored return words with reciprocal-involution norms, pre-quotient autocorrelations and Ope26z Gaussian reading-flag pairings), focused integer refutation probes S19 and S21, and bounded supporting routes S8 and S16; S6, S12 (with S13, S17, S18) and S20 are paused. |
+
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
 The [individual Task](../tasks/Yin_T_G0001_v1.md#current-decision) concerns the original polynomial throughout.
 The following priorities apply on authorized resumption.
+
+2026-12-20 UTC.
+Following active ingestion of the 14--19 December 2026 OpenAI preprints ([Ope26v-U001](../audits/literature/Ope26v/Yin_U001.md#ope26v-u001), [Ope26w-U001](../audits/literature/Ope26w/Yin_U001.md#ope26w-u001), [Ope26y-U001](../audits/literature/Ope26y/Yin_U001.md#ope26y-u001), [Ope26z-U001](../audits/literature/Ope26z/Yin_U001.md#ope26z-u001)) in [L467v1](../ledger/Yin_L_G0467_v1.md#search-scope), integration of the December 12 cyclotomic and multi-period jet controls ([C147v189](../claims/Yin_C_G0147_v189.md#profile), [C904v269](../claims/Yin_C_G0904_v269.md#statement)), and structural cleanup of top-level route declarations across `S1`--`S8`:
+- [S6](Yin_S_G0006.md#route) transitions from compressed secondary `active` status to `paused` with explicit single-step invocation triggers (linear-degree cyclic-grid rounding residual feeding [S8](Yin_S_G0008.md#signed-frobenius)/[S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance), or multi-prime power-removing companion-column divisor rates beyond [C924v1](../claims/Yin_C_G0924_v1.md#rate)), sharpening the active portfolio to two coordinating roots (`S1`, [S4](Yin_S_G0004.md#arithmetic-resultant-route)), two primary proof fronts ([S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance), [S23](Yin_S_G0023.md#colored-returns-and-involution)), two focused refutation probes ([S19](Yin_S_G0019.md#prescribed-factor), [S21](Yin_S_G0021.md#construction)), and two bounded supporting proof routes ([S8](Yin_S_G0008.md#signed-frobenius), [S16](Yin_S_G0016.md#threshold)).
+- In [S8](Yin_S_G0008.md#signed-frobenius), [Ope26w-U001](../audits/literature/Ope26w/Yin_U001.md#ope26w-u001) eliminates the \(d^u\) degree multiplier on squareful/powerful factors (\(v_{\mathfrak p}\ge 2\)) over totally real dyadic and CM subfields (paying local ramification only at \(v\mid 2\)) while leaving [Ope26u-U001](../audits/literature/Ope26u/Yin_U001.md#equal-field) indispensable for simple-prime weights ([L467v1](../ledger/Yin_L_G0467_v1.md#spectral-unit-tests)); in [S16](Yin_S_G0016.md#threshold) and [S23](Yin_S_G0023.md#next-step), sharp dimension-free flag packing and Gaussian word-reading flags ([Ope26z-U001](../audits/literature/Ope26z/Yin_U001.md#ope26z-u001), [Ope26y-U001](../audits/literature/Ope26y/Yin_U001.md#filtration-busemann-and-predicates)) supply non-polynomial pairing and translate-packing tools subject to the \(1/d\) baseline-cancellation law ([L467v1](../ledger/Yin_L_G0467_v1.md#flag-packing-and-scaling)); and paused [S11](Yin_S_G0011.md#adelic-pluriform-rigidity) and [S12](Yin_S_G0012.md#tensor-witt-rigidity) ([S13](Yin_S_G0013.md#route), [S17](Yin_S_G0017.md#pause-decision), [S18](Yin_S_G0018.md#next-step)) remain `paused` with upgraded Newton-cut and \(\mathbb R^m\) Gaussian-width reopening tools ([L467v1](../ledger/Yin_L_G0467_v1.md#tensor-gluing-reassessment)).
 
 2026-12-16T07:45 UTC.
 Following the ACME `0.14.3` upgrade and post-round assessment of commits `23bb965e`--`cab2a32c`, the strategy forest is consolidated around two primary proof-and-duality fronts, two focused genuine-integer refutation probes, and three bounded supporting proof routes, while diminishing-return branches are paused:
@@ -4886,13 +4898,6 @@ The unrestricted Task and the general-input coverage outside C155's trace-field 
 This specification records what to test, not a test result or authority to run it.
 No r_h, A_(2d), inverse, E_(2d)(h), circle supremum or sample result was evaluated in this turn.
 All eight routes and the Task remain paused, with no computation or proof-review assignment running or queued.
-
-## Route
-
-| Field | Value |
-| --- | --- |
-| disposition | active |
-| priority | Coordinate primary proof fronts S22 (thin-annulus resultants and short-multiple cofactor avoidance) and S23 (multi-colored return words with reciprocal-involution norms and pre-quotient autocorrelations), focused integer refutation probes S19 and S21, and bounded supporting routes S8, S16 and compressed S6; S12 (with S13, S17, S18) and S20 are paused. |
 
 <a id="parallel-algebraic-haar-2026-10-15"></a>
 ## Parallel algebraic and single-Haar continuation

@@ -10,6 +10,13 @@ author: Yin
 | --- | --- |
 | [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Equivalent growth formulation and its exact transfer to the common classical Mahler-gap target. |
 
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | paused |
+| priority | Paused together with child S7 after C856v1 excluded uniform critical-mean caps across units and L451v1--v2 isolated the dyadic and norm-ratio costs of fixed-dimensional Breuillard lifts. Reopen only on a uniform finite original-law core construction (h_A <= 2m and mu_A <= C d/m on near-one power-stable endpoints) or an input-dependent non-solvable tuple paying all finite-place radii and exceptional infinite places. |
+
 **Current allocation.** This route and [S7](Yin_S_G0007.md#route) are paused and available for selection under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
 Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation), the original-law affine-growth question is an independently selectable proof alternative whose priority and effort may be reassessed without a fixed ordering behind counterexample work.
 The adopted [critical-mean scaling theorem](../claims/Yin_C_G0856_v1.md#decision-whole-independent-review-2026-11-04) excludes a mean cap over all algebraic units, even at one fixed positive rate and Mahler measure.
@@ -77,13 +84,6 @@ Its original supremum return still pays30m and has J>2; the old covariance RHS c
 Existing C140 normalized sparse transfer, C142v2 general weak phi-capacity capture and C145 dense-kernel contact/expense results remain at their accepted scopes; all old physical versions, controls and review limits are preserved.
 Actual arithmetic coverage and a uniformly paid dense auxiliary mechanism remain unresolved.
 The [current two-line continuation](Yin_S_G0001.md#ratio-and-logarithmic-frontier-2026-10-15) separates these adopted results from continuing author work.
-
-## Route
-
-| Field | Value |
-| --- | --- |
-| disposition | paused |
-| priority | Reassess the original-law affine-growth and finite-core mean mechanisms with S7 as proof alternatives, allocating effort by their uniformity prospects and complete original-input return |
 
 ## Current original-law operator frontier through C81
 

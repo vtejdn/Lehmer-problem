@@ -68,4 +68,4 @@ The two arithmetic controls test the entire polynomial.
 
 The [Gaussian coordinate representation](../claims/Yin_C_G0931_v1.md#coordinates) can lose the character-table excess even when its archimedean norm is preserved.
 Reopening therefore requires a specified arithmetic statistic in the actual field and an estimate for the one-copy placement including the dyadic places.
-The calculation leaves open other choices of statistic or placement.
+If such a statistic separates cyclotomic-padded dyadic controls ([C931v1](../claims/Yin_C_G0931_v1.md#controls)), higher-dimensional Euclidean placements on \(\mathbb R^m\) with simplex Gaussian width \(w(S)\asymp\sqrt{\log m}\) at unit wire length (Theorem 3.27 of [Ope26y-U001](../audits/literature/Ope26y/Yin_U001.md#euclidean-product-formula)) and arbitrary-workspace residue-field Fourier exchange lower bounds (Section 2, Theorem 2.7 and Corollary 2.14 of [Ope26ab](../audits/literature/Ope26ab/readme.md#overview)) are available to mitigate leg-displacement loss ([L467v1](../ledger/Yin_L_G0467_v1.md#tensor-gluing-reassessment)).

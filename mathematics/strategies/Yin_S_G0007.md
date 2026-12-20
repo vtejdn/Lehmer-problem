@@ -9,6 +9,14 @@ author: Yin
 | --- | --- |
 | [Exact Task contract](../tasks/Yin_T_G0001_v1.md#linear-growth-contract) | Seek a uniform estimate for the actual affine binary law through original-orbit collisions, with the exact return to Mahler measure. |
 
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | paused |
+| priority | Paused together with parent S2 after C856v1 radical critical-mean growth, C64/C68/C80 frozen-component obstructions, and L447v1--v2 carry-cocycle entropy equivalences. Reopen only on an explicit state-selection and occupation upper-bound construction for the D9 one-core linear return certificate on power-stable near-one endpoints. |
+| parent | [Coordinating strategy](Yin_S_G0002.md#route) |
+
 **Current allocation.** This route and [S2](Yin_S_G0002.md#route) are paused and available for selection under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
 Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation), quantitative original-law occupation and finite-core estimates are independently selectable proof alternatives, with priority and effort reassessed from their prospects for genuine near-one inputs.
 The adopted [C856](../claims/Yin_C_G0856_v1.md#decision-whole-independent-review-2026-11-04) gives the exact radical growth of critical means and excludes the all-unit uniform-mean shortcut.
@@ -76,14 +84,6 @@ Its original supremum return still pays30m and has J>2; the old covariance RHS c
 Existing C140 normalized sparse transfer, C142v2 general weak phi-capacity capture and C145 dense-kernel contact/expense results remain at their accepted scopes; all old physical versions, controls and review limits are preserved.
 Actual arithmetic coverage and a uniformly paid dense auxiliary mechanism remain unresolved.
 The [current two-line continuation](Yin_S_G0001.md#ratio-and-logarithmic-frontier-2026-10-15) separates these adopted results from continuing author work.
-
-## Route
-
-| Field | Value |
-| --- | --- |
-| disposition | paused |
-| priority | Reassess original-orbit occupation and finite-core constructions with S2 as proof alternatives, retaining the exact probability law, mean obligations and complete transfer costs |
-| parent | [Coordinating strategy](Yin_S_G0002.md#route) |
 
 <a id="current-complete-fiber-continuation"></a>
 ## Current original-law operator frontier through C81
