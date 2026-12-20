@@ -41,6 +41,10 @@ Test how many factors can supply that degree outside the preceding half and the 
 The [test modulo two](../claims/Yin_C_G0147_v275.md#tower) now requires large degree in the least common multiple of the reductions even after removing a broad class of rational powers.
 For the original minimum at a much larger allowance, test the [distribution and squarefree product required near the coefficient \(9/4\)](Yin_S_G0022.md#prime-distribution).
 Keep this conditional comparison distinct from a degree-independent bound.
+For the selected families on the tower, track the [resultants after one common powering and a change of sign](../claims/Yin_C_G0147_v278.md#statement) across the same factors.
+For the original minimum, enlarging the [comparison to every positive power](../claims/Yin_C_G0147_v279.md#arithmetic) still leaves the unused arithmetic and angular contributions as the targets.
+The [integer multiplicity optimum in S22](Yin_S_G0022.md#power-optimum) closes the corresponding parameter search for the full Gram estimate with only those divisibility bounds.
+The next angular test is whether [Cauchy sums with freely chosen phases](../claims/Yin_C_G0147_v281.md#scope) can display systematic cancellation on the same powered orbits that meet the [uniform count for angular differences](../claims/Yin_C_G0147_v282.md#statement).
 The [criterion for arbitrary allowed factors](Yin_S_G0022.md#allowed-factors) also excludes a uniformly bounded measure for all individual factors in a family attaining the exact first price.
 The [two-order construction](../claims/Yin_C_G0147_v231.md#section) achieves both conductor conditions, with the size of the projected section still open.
 On [S19](Yin_S_G0019.md#binary-window), the [two-sided obstruction](../claims/Yin_C_G0147_v230.md#limits) tests whether the window requires a record ancestor.

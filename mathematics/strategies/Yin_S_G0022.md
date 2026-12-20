@@ -195,6 +195,12 @@ In particular, arbitrarily many bases whose reductions divide the reduction of t
 The two endpoint valuations enter separately when the bases are nonunits.
 Investigate whether the remaining large least common multiple is compatible with the height and mutual resultants of the same compulsory factors.
 
+The [pairwise resultant estimate](../claims/Yin_C_G0147_v278.md#statement) now selects a substantial family at each of most of the first several dyadic powers.
+The selection may depend on the power.
+Against the whole selected family each row has a bounded weighted logarithmic cost per degree after a sign change.
+The [simultaneous bounds on reductions](../claims/Yin_C_G0147_v278.md#reductions) imply a linear lower bound at two for the degree of the least common multiple of every subfamily, with projective multiplicities retained.
+Test overlaps at odd primes on this same family together with the designated row, whose allowed cost has a different scale.
+
 For [cyclotomic prescriptions alone](../claims/Yin_C_G0147_v265.md#covolume), a degree cost \(o(W)\) cannot reach covolume price \(O(j/x)\) as \(x\to\infty\).
 The [Fourier bound](../claims/Yin_C_G0147_v265.md#fourier) allows the corrections to consume the full degree budget.
 For the opposite direction, [smoothing separately at different orders](../claims/Yin_C_G0147_v267.md#upper) saves at least half the leading excess of the unweighted covolume for each fixed input without circle roots.
@@ -221,6 +227,9 @@ At dispersion tending to \(1/2\) it gives the lower coefficient \(32/\pi^2\).
 For a Salem number the dispersion is \(1/d\).
 Approaching \(9/4\) would require [concentration of radial height](../claims/Yin_C_G0147_v272.md#statement), [orthogonality at distinct fixed powers](../claims/Yin_C_G0147_v273.md#statement) and [convergence of the weighted counts in short arcs](../claims/Yin_C_G0147_v273.md#arcs).
 The latter is an integral over centers and allows exceptional arcs.
+The [mean square estimate](../claims/Yin_C_G0147_v282.md#square) now controls the second moment over those centers.
+For the difference between two independently drawn angles the [relative error tends uniformly to zero](../claims/Yin_C_G0147_v282.md#statement) for all centers and all radii at least \(c\mu^{1/3}L/d\) with any fixed \(c>0\).
+The estimate permits removing any vanishing mass before renormalization.
 
 If the scaled quantity tends to \(9/4\), take the degree allowance \(dx\) per copy with \(x=3(2/3)^{1/3}/(4\mu^{1/3})\).
 The [whole distribution of successive minima](../claims/Yin_C_G0147_v274.md#statement) must have limiting tail \(\min(1,4(2/3-y)_+^2)\) in logarithmic height divided by \(L\).
@@ -228,8 +237,35 @@ The first price is asymptotic to \(L/6\).
 The [integrality of each order](../claims/Yin_C_G0147_v274.md#copies) rules out any near-minimizing witnesses \(P^aJ\) with bounded \(a\mu^{1/3}\).
 At each fixed \(y>1/6\), even the [squarefree product of the factors close to equality](../claims/Yin_C_G0147_v276.md#statement) must agree with the specified prime list up to lower order errors in both degree and total measure.
 The [optimizing measure for the count](../claims/Yin_C_G0147_v276.md#measure) is then approximated in energy by a positive combination of smoothed powered orbits.
+The [pencil estimate and Cauchy sums](../claims/Yin_C_G0147_v281.md#statement) give an angular test even for a Salem unit.
+Use every powered minimum in the indicated prime range and assign phases separately to the simple poles.
+In the Salem case one may omit both real poles at each prime.
+At the benchmark the positive logarithm of the modulus of the sum divided by \(\log d\) must then approach one in mean absolute error against arclength.
+A choice producing cancellation on a set of fixed positive arclength at a fixed power of \(d\) below this scale would exclude that limit.
+For [the shorter prime range](../claims/Yin_C_G0147_v281.md#fixed-price), use the complementary measure, keeping the price parameter fixed.
 Test a candidate obstruction at the same allowance and threshold, including any charges from common factors in the two products.
 A conflict at \(9/4\) alone would still leave the unrestricted uniform gap open.
+
+<a id="power-optimum"></a>
+### Which power comparisons can improve the leading coefficient?
+
+2026-12-20 UTC.
+Enlarging the [optimized prime comparison](../claims/Yin_C_G0147_v277.md#score) to [all positive exponents](../claims/Yin_C_G0147_v279.md#statement) preserves the leading value, even with the \(p\)-adic valuation of the smaller exponent in each prime power ratio.
+Every asymptotically maximizing choice approaches the same weights in squared norm.
+That result allows the radial statistic and the diagonal logarithms.
+
+For the [full block determinant of C232 v2](../claims/Yin_C_G0232_v2.md#multilevel-exact-block-ceiling), write \(\delta=\log d-d^{-1}\log|\operatorname{disc}P|\).
+As \(\delta\to\infty\), the [exact optimum of the specified lower certificates](../claims/Yin_C_G0147_v280.md#statement) is
+\[
+  \left(\frac{9B(B+1)}{(2B+1)^2}+o(1)\right)
+                                \left(\frac{\log\delta}{\delta}\right)^3
+\]
+when each multiplicity away from the original orbit is at most \(B\).
+The estimate is uniform in the cap, with \(9/4\) for no cap.
+The [integer construction](../claims/Yin_C_G0147_v280.md#layers) attains the leading coefficient using only one and the primes.
+This closes the search for an improvement by varying only these exponents and multiplicities with the stated arithmetic lower bounds.
+It gives no upper estimate on the omitted arithmetic surplus for genuine units.
+Require a further input from the actual indices, mixed resultants, angular distribution or another arithmetic constraint before trying a new choice of weights in these comparisons.
 
 <a id="prescribed-values"></a>
 ### Prescribed values at a powered root
