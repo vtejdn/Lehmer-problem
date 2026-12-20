@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Saf10](Saf10/readme.md#overview) | Unaudited discovery overview of logarithmic potential theory and [the monic extremal bound](Saf10/readme.md#monic). |
 | [Kai22](Kai22/readme.md#overview) | Unaudited discovery overview of prime elements in convex regions. The [fixed-modulus estimate](Kai22/Yin_U001.md#estimate) uses the v3 statement. |
 | [BF04](BF04/readme.md#edition) | Ordinary autocorrelations of a complementary pair. |
 | [RS17](RS17/readme.md#edition) | Gaussian masses of lattice translates. |

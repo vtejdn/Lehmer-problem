@@ -112,6 +112,47 @@ Retain the larger bound from repeated geometric roots modulo two when applicable
 If both charges of one multiple are at most \(K\sqrt j\), its exponent must be at least of order \(j/\log j\) for fixed \(K\).
 The [squarefree example](../claims/Yin_C_G0147_v252.md#squarefree) and [quotient comparison](../claims/Yin_C_G0147_v252.md#quotients) limit the gain available from the indicated valuation estimates alone.
 
+<a id="unique-test"></a>
+### The optimal test at the first minimum
+
+2026-12-20 UTC.
+Use the allowance \(W=d(x-1)>0\) as variable, set \(D=d+W\) and denote the same first price by \(b(W)\).
+For the [unique maximizing probability and charge](../claims/Yin_C_G0147_v259.md#statement) we have
+\[
+  b(W)=\int\log|F|\,d\rho_W-W\tau_W,\qquad
+                  -b'(W)=\tau_W=\tfrac12 E(\rho_W)>0.
+\]
+The [strict inequality and endpoint limits](../claims/Yin_C_G0147_v260.md#statement) give \(b(W)-m(F)=\int_W^\infty\tau_v\,dv\).
+On first entries a sufficient target is \(x=o(j)\) and \(x\int_W^\infty E(\rho_v)\,dv=o(j)\) on a subsequence of every shrinking record sequence.
+The equalities are for each fixed input.
+The tests \(\int\log|P|\,d\rho_W+\tau_W\deg P\ge0\) still apply to every nonzero integral \(P\).
+
+The [interpolation derivative](../claims/Yin_C_G0147_v256.md#statement) allows a test without an initial short multiple.
+For fixed \(x\) and positive additive error, [a finite list](../claims/Yin_C_G0147_v256.md#cutoff) of reciprocal factors of degree \(O(d\log d)\) suffices for the covolume infimum.
+The [full squarefree product](../claims/Yin_C_G0147_v259.md#rank) of all the forced factors at that margin satisfies the same order of degree bound.
+At a given \(W\) distinguish the degree remaining at the threshold from the total degree of these distinct factors.
+If the normalized rank tends to zero, that total degree must grow at least logarithmically in the reciprocal rank.
+Its reflected root probability then tends to \(\rho_W\) and its normalized measure to \(\tau_W\).
+
+For [every asymptotically optimal integral multiple](../claims/Yin_C_G0147_v261.md#statement), pass to limiting multiplicities on fixed factors.
+Any remaining degree \(w\) contributes exactly \(w\tau_W\) in normalized measure and \(w\rho_W\) in reflected roots.
+One [realization](../claims/Yin_C_G0147_v261.md#realization) uses a power of a single changing irreducible approaching the dual supremum for all this degree.
+The [least simultaneous multiplicities](../claims/Yin_C_G0147_v261.md#least) maximize \(w\).
+Compare the two cases \(w_*=0\) and \(w_*>0\) in (4) there.
+For the second, a positive remaining degree controls the energy distance between the maximizing tests at different allowances.
+
+All [irreducibles of growing degree approaching the exact score](../claims/Yin_C_G0147_v260.md#resultants) converge to this same reflected probability.
+Both the logarithmic discriminant divided by squared degree and the normalized logarithmic resultant of two distinct optimizing sequences tend to zero.
+Under [the near-circle condition](../claims/Yin_C_G0147_v260.md#escape), a vanishing fraction of roots carries asymptotically all the measure in the monic case.
+The condition holds at sufficiently early levels of every hypothetical shrinking record sequence for each fixed \(x>1\).
+Bounding all the root radii of the monic auxiliary polynomial by a fixed constant in that setting costs a strictly positive amount even in the degree limit.
+Keep this loss distinct from the difference between the two powers in a tower.
+
+For the [earlier-power matrix](../claims/Yin_C_G0147_v258.md#volume), the [bound for a growing dyadic range](../claims/Yin_C_G0147_v258.md#scope) is on the quadratic expression computed from its principal matrix.
+When \(x,b\asymp\sqrt j\), the last \(\tfrac12\log_2 j-O(1)\) levels alone account through that expression for at most half the normalized covolume logarithm.
+This leaves the actual forced-degree integral on those levels, interactions with earlier ones and unbounded odd parts to be tested.
+The [simultaneous multiplicity inequality](../claims/Yin_C_G0147_v258.md#statement) charges different odd parts against one height budget.
+
 <a id="prescribed-values"></a>
 ### Prescribed values at a powered root
 

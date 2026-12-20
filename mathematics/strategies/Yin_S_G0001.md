@@ -33,6 +33,9 @@ The [counterexample with one earlier level](Yin_S_G0019.md#one-level) leaves inc
 The [successive minima in S22](Yin_S_G0022.md#forced-degree) locate the missing upper bound in the difference between the logarithmic covolume and the integrated degree of the forced factors.
 Compare the optimizing tests for this difference with the [local depth bound](../claims/Yin_C_G0147_v252.md#statement) on the same degree budget.
 The [free endpoint condition in S21](Yin_S_G0021.md#construction) now rules out simultaneous bounds on the degree of the cover and the angular count discrepancy in shrinking completions.
+The [unique optimal probability in S22](Yin_S_G0022.md#unique-test) determines the derivative of the first price and the limiting distribution of the part of a cofactor outside every fixed list.
+Test the integrated energy at larger allowances, preserving all the forced contacts.
+The [contact examples](Yin_S_G0019.md#one-level) require exact optimality and the correct degrees along the powers.
 The [two-order construction](../claims/Yin_C_G0147_v231.md#section) achieves both conductor conditions, with the size of the projected section still open.
 On [S19](Yin_S_G0019.md#binary-window), the [two-sided obstruction](../claims/Yin_C_G0147_v230.md#limits) tests whether the window requires a record ancestor.
 The [annular realization](../claims/Yin_C_G0147_v226.md#source) and [two-circle realization](../claims/Yin_C_G0147_v229.md#source) both use Orloski and Sardari's Theorem 1.2 at statement and applicability depth.

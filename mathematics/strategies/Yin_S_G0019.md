@@ -74,6 +74,11 @@ Excluding \(X-1\) alone costs \(\tfrac29\log d+O_x(1)\), the full price at two.
 The [allowed cyclotomic factors](../claims/Yin_C_G0147_v250.md#multiplicities) account for this increase through their mixed resultants.
 Test the coupled equations of [S22](Yin_S_G0022.md#forced-degree) on a long chain before drawing a conclusion for records.
 
+The [dyadic cyclotomic family of C147 v257](../claims/Yin_C_G0147_v257.md#family) has arbitrarily long chains of equalities in the maximizing tests.
+The displayed contact factors are cyclotomic, and their degrees may drop under squaring.
+[Exact equalities near the optimum](../claims/Yin_C_G0147_v257.md#approximation) can even be imposed on any fixed finite list of other irreducibles with circle roots.
+In the long same-degree case retain the [loss near their roots](../claims/Yin_C_G0147_v257.md#statement) and [uniqueness at the exact optimum](Yin_S_G0022.md#unique-test).
+
 <a id="prescribed-factor"></a>
 ### A prescribed factor and two roots outside the disk
 
