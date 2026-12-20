@@ -26,11 +26,14 @@ On [resumption](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-r
 
 2026-12-20 UTC.
 The first priority in [S22](Yin_S_G0022.md#next-step) is to control the cost of [one integral multiple](../claims/Yin_C_G0147_v229.md#records) of the powered minimum, allowing unequal degree and coefficient budgets.
+Two exact alternatives now allow [prescribed values in the power order](Yin_S_G0022.md#prescribed-values) or [a monic Salem test in the trace variable](Yin_S_G0022.md#real-tests).
+Keep the prime of the original power tower distinct from primes chosen after fixing a multiple.
 The [two-order construction](../claims/Yin_C_G0147_v231.md#section) achieves both conductor conditions, with the size of the projected section still open.
 On [S19](Yin_S_G0019.md#binary-window), the [two-sided obstruction](../claims/Yin_C_G0147_v230.md#limits) tests whether the window requires a record ancestor.
 The [annular realization](../claims/Yin_C_G0147_v226.md#source) and [two-circle realization](../claims/Yin_C_G0147_v229.md#source) both use Orloski and Sardari's Theorem 1.2 at statement and applicability depth.
 
 In [S23](Yin_S_G0023.md#next-step), the [relative-norm residual](../claims/Yin_C_G0933_v92.md#statement) and [ordinary lag](../claims/Yin_C_G0933_v93.md#statement) exponents are sharp at the stated scales.
+The [second period on one pair](../claims/Yin_C_G0933_v95.md#statement) still allows the full exponent below the diagonal threshold.
 Seek a joint arithmetic restriction with a saving beyond its own probability cost.
 The [coordinate reading example](../claims/Yin_C_G0933_v94.md#averaging) rules out deducing a uniform separation of the mean flags from separation at many individual places under the specified hypotheses.
 

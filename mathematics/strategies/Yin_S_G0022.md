@@ -82,6 +82,47 @@ Bounded measure before projection alone cannot control this cost in the [large o
 Set aside the [signed shifts](../claims/Yin_C_G0147_v231.md#shifts) of bounded relative width, retaining the pure sections and [unexcluded adjacent representatives](../claims/Yin_C_G0147_v231.md#adjacent).
 The [binary construction without same-degree ancestry](Yin_S_G0019.md#binary-window) has yet to meet the measure window.
 
+<a id="prescribed-values"></a>
+### Prescribed values at a powered root
+
+2026-12-20 UTC.
+For a fixed \(F\), the [two restrictions in C147 v236](../claims/Yin_C_G0147_v236.md#tests) preserve the full value \(B_\lambda(F)\).
+One can require a power of two times a unit in the original order, or one rational prime as the resultant.
+The [fixed ray class proof](../claims/Yin_C_G0147_v238.md#prime) supplies the latter primes independently of the [prime-element estimate and its qualifications](../audits/literature/Kai22/Yin_U001.md#limitations).
+If \(F\) has \(r\) roots inside the disk, the [least shift \(r+1\)](../claims/Yin_C_G0147_v239.md#statement) for a single Salem cofactor still permits the full value and every sufficiently large dyadic exponent.
+For [successive remainders](../claims/Yin_C_G0147_v241.md#transfer) we can secure two levels at a sublinear number of indices.
+The [minimum total precision](../claims/Yin_C_G0147_v241.md#obstruction) is possible arbitrarily close to the supremum, so the first value alone does not force any further precision.
+
+For one repeated factor, [C147 v242](../claims/Yin_C_G0147_v242.md#construction) prescribes a linear number of successive remainders at full precision.
+For fixed \(F\), all sufficiently large primes \(p\) allow \(F^t\mid Z\bmod p^e\) for \(t\) of order \(e\log p/B_1(F)^2\) at half the best score, and the [upper bound](../claims/Yin_C_G0147_v242.md#depth) has the same order.
+The threshold in \(e\) may depend on \(F,p\).
+With [the simultaneous restrictions](../claims/Yin_C_G0147_v242.md#competitors), two has an additional bound from the [preceding minimum](../claims/Yin_C_G0147_v242.md#tower).
+An asymptotic separation on shrinking records by this argument requires \(B_1(F)=o(j)\), which remains open.
+Determine exactly which irreducibles force the extra price for a cofactor invertible at two.
+Test any proposed upper bound first on degree-preserving reciprocal inputs without a record ancestor.
+
+Keep the simultaneous root condition on the expanding polynomial.
+The [price after taking a convex hull](../claims/Yin_C_G0147_v240.md#statement) permits separate optimization at the embeddings, even when each constituent has a prime resultant.
+In the window its reciprocal grows at least as \(\sqrt d/800\), while the genuine score is \(O(\sqrt{\log(2d)})\).
+The [same ideal at all earlier orders](../claims/Yin_C_G0147_v240.md#ancestors) does not remove this loss.
+The [lattice of determinants from all residue rows](../claims/Yin_C_G0147_v234.md#statement) is either zero or a scalar multiple of the entire bounded-degree lattice.
+Using those determinants would require a genuine cost estimate on the rows or on a selected subset.
+
+<a id="real-tests"></a>
+### Real trace polynomials
+
+For the trace minimum \(f\) of degree \(h=d/2\), the score can be tested using [irreducibles with every root in the open interval](../claims/Yin_C_G0147_v232.md#statement) or [monic Salem traces with one root above two](../claims/Yin_C_G0147_v238.md#salem).
+Under failure of the gap, the latter allow [every normalized circle gap to approach one](../claims/Yin_C_G0147_v238.md#records) while the score is at least a constant times \(j^{1/4}\).
+Either a single prime trace resultant or a prescribed prime power \(p^{eh}\) is possible.
+Investigate the unramified contacts in the squarefree reduction and account for the field degrees in every local height.
+The exterior root has growing logarithm at fixed \(F\).
+
+On the [torsion fibers](../claims/Yin_C_G0147_v232.md#sequence) of [coprime replacements](../claims/Yin_C_G0147_v233.md#statement), [primes occurring once](../claims/Yin_C_G0147_v235.md#statement) carry asymptotically all the logarithm of the trace resultant under the stated independence hypotheses.
+The fixed-field estimate supplies no threshold uniform in the input.
+Set aside a uniform estimate on the number of exceptional sites in a Jacobi representation.
+The [positive-root count](../claims/Yin_C_G0147_v237.md#annular) forces at least \(p\log d/(80\pi d)\) such sites for every realization in the selected family of degree \(p\).
+The stronger [quadratic metric estimate](../claims/Yin_C_G0147_v237.md#fixed-cover) requires the prescribed endpoint.
+
 ### Earlier tests that motivate these comparisons
 
 2026-12-16 UTC.

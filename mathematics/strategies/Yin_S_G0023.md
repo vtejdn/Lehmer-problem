@@ -61,6 +61,11 @@ Do not try to improve these exponents for the same observations.
 Test a joint relation between different periods or overlapping sign products only after accounting for the probability of imposing it.
 For example, forcing \(R\) into an allowed list of at most \(\exp((1/2-\delta)a)\) values on an event of conditional probability \(\exp(-o(a))\) would suffice for any fixed \(\delta>0\).
 
+The [determinant at a second period](../claims/Yin_C_G0933_v95.md#statement) has now been tested on the same pair.
+If the two log indices are \(t,v\), the combined charge after returns is \(\min(t+v,a)+o(a)\).
+When the second period divided by the first tends to a number in \((0,1)\), conditioning away \(Y=\pm Z\) leaves the same residual exponent \(a/2+o(a)\), even after revealing the exact determinant and the other nine product sums.
+Test a restriction shared by several overlapping pairs with the probabilities of all the imposed coincidences included.
+
 ### Ordinary autocorrelations
 
 For \(Q\) labels let \(\rho=1-1/(2Q)\) and let \(\delta\) indicate whether deleting some column lowers the rank of the return matrix.
