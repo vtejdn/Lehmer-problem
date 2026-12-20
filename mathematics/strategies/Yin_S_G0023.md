@@ -66,6 +66,14 @@ If the two log indices are \(t,v\), the combined charge after returns is \(\min(
 When the second period divided by the first tends to a number in \((0,1)\), conditioning away \(Y=\pm Z\) leaves the same residual exponent \(a/2+o(a)\), even after revealing the exact determinant and the other nine product sums.
 Test a restriction shared by several overlapping pairs with the probabilities of all the imposed coincidences included.
 
+For [three overlapping products](../claims/Yin_C_G0933_v96.md#statement), write \(b\) for the split weight and \(t\) for the logarithmic index in the fixed order.
+The joint charge of the norm and determinant congruences after returns is \(4t-b+o(a)\).
+Given the specified data and two exact determinant quotients, the sharp list rate for the third, the norm residual or their stated joint observation is \(\exp(o(a))\min(1,L e^{-b})\) for list size \(L\).
+The [typical recovery result](../claims/Yin_C_G0933_v96.md#recovery) needs \(b\) bounded below by a positive multiple of \(a\).
+It charges the information in the third quotient.
+The [auxiliary modulus](../claims/Yin_C_G0933_v96.md#scope) achieves \(b=t+o(a)\) and changes both tests.
+Determine the split weight for the original period, or isolate an arithmetic condition outside the observations of this calculation.
+
 ### Ordinary autocorrelations
 
 For \(Q\) labels let \(\rho=1-1/(2Q)\) and let \(\delta\) indicate whether deleting some column lowers the rank of the return matrix.

@@ -56,6 +56,18 @@ Exclude [pure powers](../claims/Yin_C_G0147_v230.md#pure-powers), including the 
 Test a different perturbation only with a reason for cancellation in the circle mean at that degree scale.
 Even a successful window example would not give positive measures tending to zero.
 
+<a id="one-level"></a>
+### Separating the unrestricted and prime-restricted costs
+
+2026-12-20 UTC.
+The [family of C147 v245](../claims/Yin_C_G0147_v245.md#example) and the [first entry of v247](../claims/Yin_C_G0147_v247.md#statement) both have bounded unrestricted cost and bounded individual normalized resultants.
+Yet requiring an invertible cofactor at two costs \(\log d-2\log\log d+O(1)\) with the maximum of the two charges.
+Both families preserve degree at every positive power.
+The former admits no same-degree dyadic preimage and the latter admits [exactly one level](../claims/Yin_C_G0147_v247.md#limits).
+Their estimates hold for the actual integral polynomials.
+They rule out the proposed uniform bound at two under these weakened hypotheses and leave the unrestricted price question in the binary lift open.
+Require an increasing number of same-degree levels or a mechanism using record minimality before extrapolating from these families to the original input.
+
 <a id="prescribed-factor"></a>
 ### A prescribed factor and two roots outside the disk
 

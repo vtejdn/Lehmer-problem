@@ -101,10 +101,20 @@ An asymptotic separation on shrinking records by this argument requires \(B_1(F)
 Determine exactly which irreducibles force the extra price for a cofactor invertible at two.
 Test any proposed upper bound first on degree-preserving reciprocal inputs without a record ancestor.
 
+The [cost of one exclusion](../claims/Yin_C_G0147_v246.md#statement) now gives an exact reduction at fixed degree allowance.
+For the maximum of the charges a single factor witnesses any strict increase.
+For the sum [at most two suffice](../claims/Yin_C_G0147_v246.md#charges).
+The [finite interpolation formula](../claims/Yin_C_G0147_v245.md#statement) requires keeping the other factors of a chosen multiple when evaluating the allowed degree.
+Test whether the remaining factors can force additional cost through their mutual resultants.
+The [separation examples](Yin_S_G0019.md#one-level) exclude a bound at two based only on the ordinary normalized resultants, even with one same-degree squaring.
+
 Keep the simultaneous root condition on the expanding polynomial.
 The [price after taking a convex hull](../claims/Yin_C_G0147_v240.md#statement) permits separate optimization at the embeddings, even when each constituent has a prime resultant.
 In the window its reciprocal grows at least as \(\sqrt d/800\), while the genuine score is \(O(\sqrt{\log(2d)})\).
 The [same ideal at all earlier orders](../claims/Yin_C_G0147_v240.md#ancestors) does not remove this loss.
+At power-stable inputs the [one-ideal-per-group construction](../claims/Yin_C_G0147_v243.md#statement) now gives this obstruction by narrow ray classes and rotations by units, with at most \(d+1\) generator values altogether.
+It needs no prime-element estimate in boxes.
+The groups can use different primes.
 The [lattice of determinants from all residue rows](../claims/Yin_C_G0147_v234.md#statement) is either zero or a scalar multiple of the entire bounded-degree lattice.
 Using those determinants would require a genuine cost estimate on the rows or on a selected subset.
 
@@ -116,6 +126,13 @@ Under failure of the gap, the latter allow [every normalized circle gap to appro
 Either a single prime trace resultant or a prescribed prime power \(p^{eh}\) is possible.
 Investigate the unramified contacts in the squarefree reduction and account for the field degrees in every local height.
 The exterior root has growing logarithm at fixed \(F\).
+
+The [single contact at each trace root](../claims/Yin_C_G0147_v244.md#statement) permits the full symmetric group over the trace splitting field.
+The [specified spectral comparison](../claims/Yin_C_G0147_v244.md#window) retains positive slack for the indicated short frequency intervals and coefficient fields.
+Set that test aside within its [exact limits](../claims/Yin_C_G0147_v244.md#scope).
+With [many contacts in each residue class](../claims/Yin_C_G0147_v248.md#clusters), the power order index can account for an absolute fraction of the allowed logarithmic discriminant even at half the optimum.
+Keep the [different scales for nearly equal gaps](../claims/Yin_C_G0147_v248.md#window) separate.
+Any further spectral test should first retain the actual multiplicity of these contacts, the degree weights and the order index.
 
 On the [torsion fibers](../claims/Yin_C_G0147_v232.md#sequence) of [coprime replacements](../claims/Yin_C_G0147_v233.md#statement), [primes occurring once](../claims/Yin_C_G0147_v235.md#statement) carry asymptotically all the logarithm of the trace resultant under the stated independence hypotheses.
 The fixed-field estimate supplies no threshold uniform in the input.
