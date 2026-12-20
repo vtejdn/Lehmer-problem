@@ -38,6 +38,9 @@ Test the integrated energy at larger allowances, preserving all the forced conta
 The [contact examples](Yin_S_G0019.md#one-level) require exact optimality and the correct degrees along the powers.
 The [growing-tower estimate in S22](Yin_S_G0022.md#power-degree) requires a positive fraction of compulsory degree when the allowance grows proportionally to depth at bounded height.
 Test how many factors can supply that degree outside the preceding half and the rotations of the later levels.
+The [test modulo two](../claims/Yin_C_G0147_v275.md#tower) now requires large degree in the least common multiple of the reductions even after removing a broad class of rational powers.
+For the original minimum at a much larger allowance, test the [distribution and squarefree product required near the coefficient \(9/4\)](Yin_S_G0022.md#prime-distribution).
+Keep this conditional comparison distinct from a degree-independent bound.
 The [criterion for arbitrary allowed factors](Yin_S_G0022.md#allowed-factors) also excludes a uniformly bounded measure for all individual factors in a family attaining the exact first price.
 The [two-order construction](../claims/Yin_C_G0147_v231.md#section) achieves both conductor conditions, with the size of the projected section still open.
 On [S19](Yin_S_G0019.md#binary-window), the [two-sided obstruction](../claims/Yin_C_G0147_v230.md#limits) tests whether the window requires a record ancestor.

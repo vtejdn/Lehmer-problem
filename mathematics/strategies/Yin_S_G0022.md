@@ -182,6 +182,19 @@ Only \(O(d)\) then comes from the preceding half of the tower and all torsion ro
 Find how the rest could be distributed among much earlier levels, cyclotomics and other low-height factors.
 The [matrix estimate with penalties](../claims/Yin_C_G0147_v266.md#matrix) can test smaller selections by their actual differences.
 
+By the [signed logarithm comparison](../claims/Yin_C_G0147_v269.md#lists), even removing a sublist whose logarithm is invariant under multiplication by every \(M\)-th root of unity for a single integer \(M>8C\) leaves [a positive fraction of the degree](../claims/Yin_C_G0147_v269.md#statement) outside the exceptional levels.
+The bound is uniform in that order.
+The [bounds on prime exponents](../claims/Yin_C_G0147_v271.md#statement) allow any fixed finite set of primes coprime to this \(M\) when the individual factors in \(\mathbb Z[X^M]\) have been removed.
+For each fixed box in (2) there, either the retained noncyclotomic factors or the retained cyclotomic orders in that box must supply substantial degree.
+The estimate decays with the position of the box.
+
+The [depth count at two](../claims/Yin_C_G0147_v270.md#statement) permits arbitrary integral witnesses.
+Allowing separate depths gives a lower bound on the [least common multiple of the homogenized reductions](../claims/Yin_C_G0147_v275.md#tower) for every substantial part of the compulsory degree.
+For fixed dyadic \(M>8C\), remove the [rational powers and torsion twists of unrelated bases](../claims/Yin_C_G0147_v275.md#powers) within the budget in (7) of that result.
+In particular, arbitrarily many bases whose reductions divide the reduction of the original minimum can use the odd data in [v270 (8)](../claims/Yin_C_G0147_v270.md#tower).
+The two endpoint valuations enter separately when the bases are nonunits.
+Investigate whether the remaining large least common multiple is compatible with the height and mutual resultants of the same compulsory factors.
+
 For [cyclotomic prescriptions alone](../claims/Yin_C_G0147_v265.md#covolume), a degree cost \(o(W)\) cannot reach covolume price \(O(j/x)\) as \(x\to\infty\).
 The [Fourier bound](../claims/Yin_C_G0147_v265.md#fourier) allows the corrections to consume the full degree budget.
 For the opposite direction, [smoothing separately at different orders](../claims/Yin_C_G0147_v267.md#upper) saves at least half the leading excess of the unweighted covolume for each fixed input without circle roots.
@@ -193,6 +206,30 @@ Use the [strict-price terms](../claims/Yin_C_G0147_v262.md#finite) even when the
 The [block estimate](../claims/Yin_C_G0147_v262.md#block) constrains the sum of the contributions from sign changes, forced factors and energy distances.
 The [application to shrinking records](../claims/Yin_C_G0147_v262.md#records) uses its condition (9) for forcing the preceding levels.
 The example with torsion permits increasing degrees on passage to earlier levels.
+
+<a id="prime-distribution"></a>
+### The original minimum at the prime scale
+
+2026-12-20 UTC.
+Use the original reciprocal minimum \(P\), of degree \(d\) at all positive powers, and write \(\mu=m(P)\to0\), \(L=\log(1/\mu)\).
+The scaled quantity here is \(\mu(\log d/\log\log d)^3\).
+For a comparison with the historical coefficient \(9/4\), the [weighted orbit estimate](../claims/Yin_C_G0147_v268.md#statement) keeps the discriminant, order indices, mixed resultants and short traces together.
+The [full radial energy](../claims/Yin_C_G0147_v272.md#energy) also tests the dispersion of the logarithmic radii.
+For [the score with that statistic](../claims/Yin_C_G0147_v277.md#score), the optimal prime weights have a sine profile at positive dispersion and a linear profile at zero.
+This computes the optimum after the indicated radial estimate and omission of the arithmetic surplus.
+At dispersion tending to \(1/2\) it gives the lower coefficient \(32/\pi^2\).
+For a Salem number the dispersion is \(1/d\).
+Approaching \(9/4\) would require [concentration of radial height](../claims/Yin_C_G0147_v272.md#statement), [orthogonality at distinct fixed powers](../claims/Yin_C_G0147_v273.md#statement) and [convergence of the weighted counts in short arcs](../claims/Yin_C_G0147_v273.md#arcs).
+The latter is an integral over centers and allows exceptional arcs.
+
+If the scaled quantity tends to \(9/4\), take the degree allowance \(dx\) per copy with \(x=3(2/3)^{1/3}/(4\mu^{1/3})\).
+The [whole distribution of successive minima](../claims/Yin_C_G0147_v274.md#statement) must have limiting tail \(\min(1,4(2/3-y)_+^2)\) in logarithmic height divided by \(L\).
+The first price is asymptotic to \(L/6\).
+The [integrality of each order](../claims/Yin_C_G0147_v274.md#copies) rules out any near-minimizing witnesses \(P^aJ\) with bounded \(a\mu^{1/3}\).
+At each fixed \(y>1/6\), even the [squarefree product of the factors close to equality](../claims/Yin_C_G0147_v276.md#statement) must agree with the specified prime list up to lower order errors in both degree and total measure.
+The [optimizing measure for the count](../claims/Yin_C_G0147_v276.md#measure) is then approximated in energy by a positive combination of smoothed powered orbits.
+Test a candidate obstruction at the same allowance and threshold, including any charges from common factors in the two products.
+A conflict at \(9/4\) alone would still leave the unrestricted uniform gap open.
 
 <a id="prescribed-values"></a>
 ### Prescribed values at a powered root
