@@ -243,6 +243,8 @@ In the Salem case one may omit both real poles at each prime.
 At the benchmark the positive logarithm of the modulus of the sum divided by \(\log d\) must then approach one in mean absolute error against arclength.
 A choice producing cancellation on a set of fixed positive arclength at a fixed power of \(d\) below this scale would exclude that limit.
 For [the shorter prime range](../claims/Yin_C_G0147_v281.md#fixed-price), use the complementary measure, keeping the price parameter fixed.
+The [regular polygon calculation](../ledger/Yin_L_G0468_v1.md#polygon) illustrates why the two angular conditions can coexist after forgetting the prime labels.
+Keep the actual weighted power orbits and their discriminants when testing for cancellation.
 Test a candidate obstruction at the same allowance and threshold, including any charges from common factors in the two products.
 A conflict at \(9/4\) alone would still leave the unrestricted uniform gap open.
 
