@@ -188,7 +188,7 @@ The Task remains mathematically unresolved.
 The [responsible strategy entrance](../strategies/Yin_S_G0001.md#entropy-gap-route) locates the retained allocation across all routes and their inquiries and review limits; the selected decision below owns lifecycle.
 
 ## Current decision
-[Selected decision](#decision-pause-after-annular-and-entropy-round)
+[Selected decision](#decision-resume-annular-and-colored-returns)
 
 ## Lifecycle and completion
 
@@ -755,6 +755,19 @@ The [99.5 percent shared weekly usage threshold](#decision-consecutive-unit-cons
 | --- | --- | --- |
 | contract | [Lehmer's problem](#contract) | The unrestricted positive gap or a sequence of positive total logarithmic Mahler measures tending to zero. |
 
+### Decision resume-annular-and-colored-returns
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-20T17:31 |
+| status | active |
+| authority | Yin explicitly requested that the main research agent resume the Task under the current framework. |
+| reason | Test whether the arithmetic of a record and its powers can control the factor forced into a short multiple. In parallel, determine how the reciprocal involution and the unreduced word coefficients constrain colored returns. Both alternatives of the original question remain open. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Lehmer's problem](#contract) | The unrestricted positive gap or a sequence of positive total logarithmic Mahler measures tending to zero. |
+
 ## Execution boundary
 
-Current local family boundary: `execution/Yin_E_G0001.md`.
+The [execution conditions of this Task](#continuation-and-execution) apply equally to delegated work.

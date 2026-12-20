@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary arithmetic proof front. Determine whether short integral lattice multiples of thin-annulus irreducibles can avoid the fixed first-window dyadic power of a strict record, or whether record minimality bounds the forced multiplicity density and discriminant deficit. |
+| priority | Seek one integral multiple of the first-window power whose degree times log coefficient norm beats the necessary tower bound. Compare the exact resultant maximum and the two-order section with this target. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -28,7 +28,7 @@ author: Yin
 ## Three-way duality on power towers and thin exterior annuli
 
 2026-12-16 UTC.
-Split from [parent S4](Yin_S_G0004.md#arithmetic-resultant-route) under the [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation) because [C147v225](../claims/Yin_C_G0147_v225.md#statement), [C147v226](../claims/Yin_C_G0147_v226.md#statement) and [C147v228](../claims/Yin_C_G0147_v228.md#statement) reduce the unrestricted positive-gap question along degree-preserving strict records to one external-dependency-free problem on full \(\mathbb Z[z]\) polynomials (automatically satisfying the rank-\(\ge d/2\) integrality observation gate of [C910v16](../claims/Yin_C_G0910_v16.md#statement)).
+Split from [parent S4](Yin_S_G0004.md#arithmetic-resultant-route) under the [macro-strategic convergence](Yin_S_G0001.md#adaptive-allocation) because [C147v225](../claims/Yin_C_G0147_v225.md#statement), [C147v226](../claims/Yin_C_G0147_v226.md#statement) and [C147v228](../claims/Yin_C_G0147_v228.md#statement) reduce the unrestricted positive-gap question along degree-preserving strict records to a divisibility problem on full \(\mathbb Z[z]\) polynomials (automatically satisfying the rank-\(\ge d/2\) integrality observation gate of [C910v16](../claims/Yin_C_G0910_v16.md#statement)).
 
 Let \(P\in\mathbb Z[z]\) be a hypothetical sequence of strict Mahler-measure records of even degree \(d\ge 2\) preserving degree at all positive powers with \(0<m(P)\to 0^+\), and let \(F=P_j\in\mathbb Z[z]\) be the first dyadic power (\(p=2\)) entering the fixed positive window \(1\le m(F)<2\) (\(j\to\infty\)).
 1. **Unconditional tower divergence with arbitrary integral cofactors ([C147v225](../claims/Yin_C_G0147_v225.md#cost), [Theorem 1](../claims/Yin_C_G0147_v225.md#tower)):**
@@ -56,7 +56,35 @@ Let \(P\in\mathbb Z[z]\) be a hypothetical sequence of strict Mahler-measure rec
    Conversely, \(R\ge 10+\eta\) (\(\eta>0\)) forces **every** short multiple (\(h\le 4+o_F(1)\)) to carry positive \(F\)-multiplicity density \(s\,\Delta_F\ge\eta\) (already impossible when \(\Delta_F=0\)).
 
 <a id="next-step"></a>
-## Next discriminating investigations and quantifier guardrails
+## Current tests and the order of the limits
+
+2026-12-20 UTC.
+Let \(F\) have degree \(d\) at the first positive dyadic window of a strict record, with \(j\) squarings.
+For \(k\ge1\) and nonzero \(G\in\mathbb Z[X]\) divisible by \(F^k\), price the larger of \(\lambda\deg G/d\) and \(\log\|G\|_1\) per copy.
+By [C147 v229](../claims/Yin_C_G0147_v229.md#statement) its infimum \(B_\lambda(F)\) at \(\lambda=1\) lies between \(T(F)/2\) and \(T(F)\).
+The [finite construction](../claims/Yin_C_G0147_v229.md#proof) has no requirement on the other factors.
+For every \(\lambda>0\) the exact value is the supremum of
+\[
+  \frac{\log|\operatorname{Res}(F,Q)|}{\deg Q+d\,m(Q)/\lambda}
+\]
+over primitive nonreciprocal irreducibles with nonzero constant coefficient, or the limiting supremum over monic expanding irreducibles of growing degree.
+The [realization](../claims/Yin_C_G0147_v229.md#source) uses the [Orloski–Sardari statement](../audits/literature/OS23/readme.md#realization).
+Keep the distinction between the open band with inner radius one there and the tighter two radii and simultaneous tests of [v226](../claims/Yin_C_G0147_v226.md#statement).
+
+The constructive target on a subsequence of every shrinking sequence is [one multiple with \((\deg G)\log\|G\|_1=o(jdk^2)\)](../claims/Yin_C_G0147_v229.md#records).
+The degree and coefficient costs need not be comparable.
+On the other side, test whether the normalized resultant can be controlled using the distribution of all roots of an expanding \(Q\).
+In both tests the record and \(F\) are fixed before allowing auxiliary degrees or multiplicities to grow.
+
+The [simultaneous section in C147 v231](../claims/Yin_C_G0147_v231.md#section) gives the two conductor memberships and exact mixed resultants.
+Test the [joint cost](../claims/Yin_C_G0147_v231.md#limits) after projection, retaining the squared multiplicities in the discriminant.
+Bounded measure before projection alone cannot control this cost in the [large order regime](../claims/Yin_C_G0147_v231.md#reduction).
+Set aside the [signed shifts](../claims/Yin_C_G0147_v231.md#shifts) of bounded relative width, retaining the pure sections and [unexcluded adjacent representatives](../claims/Yin_C_G0147_v231.md#adjacent).
+The [binary construction without same-degree ancestry](Yin_S_G0019.md#binary-window) has yet to meet the measure window.
+
+### Earlier tests that motivate these comparisons
+
+2026-12-16 UTC.
 
 Preserve the exact quantifier order throughout: \(F=P_j\) (with its ancestor strict record \(P\)) is fixed before \(n=\deg Q\to\infty\) in \(\mathcal Q_d(F)\), and do not conflate the annular degree regime of [C147v226](../claims/Yin_C_G0147_v226.md#records) with the bounded-list principal-part rounding regime of [C147v227](../claims/Yin_C_G0147_v227.md#one-cofactor).
 

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Primary algebraic-entropy proof front alongside S22. Execute the fiber-volume and archimedean-denominator feasibility test on the reciprocal-involution relative-norm quotient and the modulo-two endpoint-difference block bound for ordinary pre-quotient autocorrelations in L466v1. |
+| priority | Test joint restrictions on the actual residuals of the relative norms, or prove that returns force restrictions on the unreduced quotient coefficients at the cost required by C933 v93. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#route) |
 
 ## Feedback and lineage
@@ -30,7 +30,7 @@ author: Yin
 2026-12-16 UTC.
 This substrategy consolidates the signed binary word-return, differential-Jacobian and multi-coloring line developed across [C933v46](../claims/Yin_C_G0933_v46.md#statement)--[C933v91](../claims/Yin_C_G0933_v91.md#statement) and [L466v1](../ledger/Yin_L_G0466_v1.md#question), separating it cleanly from [S20](Yin_S_G0020.md#transfer)'s paused dyadic trace-field quadratic-reciprocity route.
 
-On a hypothetical sequence of strict Mahler records \(P\in\mathbb Z[X]\) ([C933v35](../claims/Yin_C_G0933_v35.md#records)) of even degree \(d\to\infty\) with root \(\alpha\), \(K=\mathbb Q(\alpha)\), \(O=\mathbb Z[\alpha]\), reciprocal involution \(\iota(\alpha)=\alpha^{-1}\), totally real fixed subring \(O^+=O\cap K^\iota\), and \(\mu=m(P)\to 0^+\) at word length \(n=d^2\) (\(a=n\mu\)), three structural layers are already proved:
+On a hypothetical sequence of strict Mahler records \(P\in\mathbb Z[X]\) ([C933v35](../claims/Yin_C_G0933_v35.md#records)) of even degree \(d\to\infty\) with root \(\alpha\), \(K=\mathbb Q(\alpha)\), \(O=\mathbb Z[\alpha]\), reciprocal involution \(\iota(\alpha)=\alpha^{-1}\), fixed subring \(O^+=O\cap K^\iota\), and \(\mu=m(P)\to 0^+\) at word length \(n=d^2\) (\(a=n\mu\)), three structural layers are already proved:
 1. **Differential subspace finiteness and fixed-arity congruence levels via `Ope26u` `(J)` ([Ope26u-U001](../audits/literature/Ope26u/Yin_U001.md#jacobian), [C933v51](../claims/Yin_C_G0933_v51.md#joint), [C933v52](../claims/Yin_C_G0933_v52.md#nonzero)):**
    The relative arithmetic Jacobian inequality `(J)` ([Ope26u-U001](../audits/literature/Ope26u/Yin_U001.md#jacobian-evidence)) bounds dual subspace height gaps across all places simultaneously without a degree cap once \(d^u(1+\delta_K)=o(H)\), determining exact logarithmic successive-minima levels for fixed-length unit-power congruences and bounding periodic norm sizes ([C933v81](../claims/Yin_C_G0933_v81.md#periods)).
 2. **Joint multi-coloring moment rates and conditional polynomial independence of free cells ([C933v88](../claims/Yin_C_G0933_v88.md#statement), [Theorem 2](../claims/Yin_C_G0933_v88.md#scale); [C933v89](../claims/Yin_C_G0933_v89.md#statement)):**
@@ -39,15 +39,43 @@ On a hypothetical sequence of strict Mahler records \(P\in\mathbb Z[X]\) ([C933v
    Ordinary rational linear or bounded-degree polynomial elimination among free cells without field automorphisms ([C933v88](../claims/Yin_C_G0933_v88.md#color)), single-packet localized forcing on multi-mode Salem trajectories ([C798v4](../claims/Yin_C_G0798_v4.md#intervals)), uncorrected disjoint-polymer counts ([C933v87](../claims/Yin_C_G0933_v87.md#radial)), reset-position determinant bounds ([C933v86](../claims/Yin_C_G0933_v86.md#records), [#restriction](../claims/Yin_C_G0933_v86.md#restriction)), fixed-arity-to-growing-arity extrapolation without paying field degree costs ([C933v58](../claims/Yin_C_G0933_v58.md#threshold)), and bounded-exterior-multiplicity sparse-digit transitions used as standalone contradictions ([C933v90](../claims/Yin_C_G0933_v90.md#statement), [C933v91](../claims/Yin_C_G0933_v91.md#statement)).
 
 <a id="next-step"></a>
-## Next discriminating steps: non-polynomial symmetry breaking in `L466v1`
+## The remaining tests after the two probability estimates
 
-Because ordinary \(K\)-polynomial evaluations of dimension \(<(1-\eta)d\) on free cells are generically nonsingular under \(\mathcal E\), any contradiction on colored returns must inject either the field automorphism \(\iota\) or pre-quotient polynomial coefficients in \(\mathbb Z[X]\) before reduction modulo \(P\):
+2026-12-20 UTC.
+Both counts proposed in [L466 v1](../ledger/Yin_L_G0466_v1.md#question) now have matching logarithmic estimates.
+They concern a hypothetical shrinking sequence with \(n=d^2,\ a=n\mu\) and leave open the existence of the sequence.
 
-1. **Reciprocal-involution relative-norm fiber and residual gate ([L466v1](../ledger/Yin_L_G0466_v1.md#residual)):**
-   On four binary colorings with \(Y=y_{\{1,2\}}\), \(Z=y_{\{3,4\}}\), relative norm \(Q(x)=x\iota(x)\in O^+\) and period divisor \(s=(\alpha^{n/2}-\alpha^{-n/2})(\alpha-\alpha^{-1})\in O^+\), first test the two prerequisites explicitly flagged in [L466v1](../ledger/Yin_L_G0466_v1.md#residual) before attempting full conditional probability proofs:
-   - check whether individual relative-norm fibers \(\{Y:Q(Y)=q_0\}\) intersect the [C933v88 embedding box](../claims/Yin_C_G0933_v88.md#interpolation) in at most \(\exp(o(a))\) elements (accounting for relative unit multiples and logarithmic ideal bins of [C933v67](../claims/Yin_C_G0933_v67.md#bins)) and whether small archimedean conjugates of \(s\) inflate the box volume of \(R=(Q(Y)-Q(Z))/s\) beyond \(a/2+o(a)\);
-   - identify an explicit arithmetic or trace-positivity constraint restricting \(R\) to a sub-exponential subset of that \(\exp(a/2+o(a))\) residual box, since matching \(\Pr(C\mid\mathcal E)\approx\exp(-a/2)\) against \(\max_r\Pr(R=r\mid C,\mathcal E)\le\exp(-a/2+o(a))\) leaves an \(\exp(a/2)\) residual range and produces no contradiction without a further restriction on \(R\).
-2. **Pre-quotient ordinary high-lag autocorrelation modulo two ([L466v1](../ledger/Yin_L_G0466_v1.md#autocorrelation)):**
-   For \(Z_j(X)=\sum_{\lambda_i=j}W_i X^i\in\mathbb Z[X]\) (\(1\le j\le Q_0\)) and an adaptively chosen nonzero rational matrix \(B\), test whether vanishing of the ordinary (unreduced) Laurent coefficients of \(H_B(X)=\sum_{j,k}B_{jk}Z_j(X)Z_k(X^{-1})\) at high lags \(n-L,\ldots,n-1\) (\(L\asymp n\)) has conditional probability at most \(\exp(-c L/Q_0+2a+o(a)+Q_0^2\log 2)\) via modulo-two endpoint block differences and [C933v69](../claims/Yin_C_G0933_v69.md#colors), and determine how an actual identity modulo \(P(X)\) links back to those unreduced high lags without cyclic wrap-around cancellation.
-3. **Candidate non-classical flag-pairing bridge ([Ope26z-U001](../audits/literature/Ope26z/Yin_U001.md#gaussian-reading-flags), [L467v1](../ledger/Yin_L_G0467_v1.md#flag-packing-and-scaling)):**
-   If direct fiber or block-difference counting confronts non-classical multi-flag pair laws across overlapping bit readings, test pairing an involution-invariant or mod-\(2\) autocorrelation degree filtration against the centered Gaussian finite-word reading flags \(F[t]\) (\(\|F[t]\|^2 = H(t)\) in unnormalized Shannon nats, Lemma 3.22 of [Ope26z-U001](../audits/literature/Ope26z/Yin_U001.md#gaussian-reading-flags)) and the independence-preserving `1`-Lipschitz placewise flag average \(\Phi(C)\) (Theorem 21.3 of [Ope26z-U001](../audits/literature/Ope26z/Yin_U001.md#flag-averaging)), combined with sharp register packing (Theorem 4.2 of [Ope26z-U001](../audits/literature/Ope26z/Yin_U001.md#sharp-flag-packing)) once the root baseline cancels to scale \(O(a/d)\).
+### Relative norms
+
+For the [four colorings in C933 v92](../claims/Yin_C_G0933_v92.md#statement), use \(Y=y_{\{1,2\}}\), \(Z=y_{\{3,4\}}\), \(Q(x)=x\iota(x)\) and \(s=(\alpha^{n/2}-\alpha^{-n/2})(\alpha-\alpha^{-1})\).
+The fixed field may have complex places.
+Each [fiber in the word box](../claims/Yin_C_G0933_v92.md#fibers) has at most \(\exp(o(a))\) elements, including the unit multiples.
+The [index and denominator calculation](../claims/Yin_C_G0933_v92.md#proof) controls small conjugates of \(s\) in aggregate.
+It uses [C933 v81 (15)](../claims/Yin_C_G0933_v81.md#cost) with the [recorded verification limits](../audits/literature/Ope26u/Yin_U001.md#jacobian-evidence).
+
+Conditionally on the returns, \(C=\{Q(Y)-Q(Z)\in sO^+\}\) costs \(a/2+o(a)\) in negative log probability.
+Given \(C\) and the returns, the largest atom of \(R=(Q(Y)-Q(Z))/s\) costs another \(a/2+o(a)\).
+The [rational-space bound](../claims/Yin_C_G0933_v92.md#spaces) is [sharp even for fixed linear tests](../claims/Yin_C_G0933_v92.md#sharpness).
+Even [reduction modulo the same period](../claims/Yin_C_G0933_v92.md#restrictions) leaves \(\exp(a/2+o(a))\) values.
+Do not try to improve these exponents for the same observations.
+Test a joint relation between different periods or overlapping sign products only after accounting for the probability of imposing it.
+For example, forcing \(R\) into an allowed list of at most \(\exp((1/2-\delta)a)\) values on an event of conditional probability \(\exp(-o(a))\) would suffice for any fixed \(\delta>0\).
+
+### Ordinary autocorrelations
+
+For \(Q\) labels let \(\rho=1-1/(2Q)\) and let \(\delta\) indicate whether deleting some column lowers the rank of the return matrix.
+[C933 v93](../claims/Yin_C_G0933_v93.md#statement) gives \(L(\log\rho+\delta\mu)+o(a)\) for the conditional log probability that some adaptively chosen nonzero rational matrix kills the first \(L\) highest ordinary lags.
+The proof determines [marked bits in triangular order](../claims/Yin_C_G0933_v93.md#proof) and uses the independent signs for the returns.
+With a return row the same exponent holds for a [nonzero quotient by the minimum polynomial](../claims/Yin_C_G0933_v93.md#cofactor) with degree loss at least \(L\).
+In particular, mere divisibility supplies no such loss.
+For a list of \(J\) tests of codimension \(m\), compare \(m(-\log\rho-\delta\mu)-\log J\) to the cost of the event on which the tests would be forced, as in [the quantitative criterion](../claims/Yin_C_G0933_v93.md#scope).
+A cyclic identity alone does not give the needed ordinary coefficients.
+
+### Averaging the coordinate readings
+
+[C933 v94](../claims/Yin_C_G0933_v94.md#words) shows that the two product sums typically differ on almost every coordinate in the specified dyadic reduction before imposing \(C\).
+In (8) one may use the [probability of \(C\)](../claims/Yin_C_G0933_v92.md#conditioning) with \(\kappa=1/2\), giving separation on more than \(\theta d\) coordinates for any fixed \(\theta<1/2\) with high conditional probability.
+Yet for every outcome the [normalized mean flags](../claims/Yin_C_G0933_v94.md#averaging) in the stated model have distance at most \(2/d\).
+Set aside the inference from local separation to degree-independent mean separation for these jointly surjective readings with a shared bit.
+A further test needs genuinely dependent readings or an arithmetic lower bound for the mean that survives averaging, together with [the required common-model hypotheses](../claims/Yin_C_G0933_v94.md#sources).
+The conditional flag calculation does not establish a model on the arithmetic order.

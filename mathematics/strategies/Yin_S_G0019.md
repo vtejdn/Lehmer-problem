@@ -44,6 +44,18 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 <a id="unexcluded-corridors"></a>
 ## Candidate constructions and the condition for returning to type IV
 
+<a id="binary-window"></a>
+### A reciprocal lift with one binary residue orbit
+
+2026-12-20 UTC.
+For the [window test in S22](Yin_S_G0022.md#next-step), [C147 v230](../claims/Yin_C_G0147_v230.md#statement) constructs \(F=A^b+2^{b-2}C\) with all positive powers preserving degree and with every dyadic preimage doubling degree at each step.
+The [two-sided determinant](../claims/Yin_C_G0147_v230.md#multiplicities) forces a growing pair cost as the odd multiplicity \(b\) increases.
+To challenge the bound on the enlarged class, one must also keep \(1\le m(F)<2\).
+A candidate then needs \(\log d\ge(3/(8\log2)-o(1))b(\log b)^2\) by [the discriminant estimate](../claims/Yin_C_G0147_v230.md#deficit).
+Exclude [pure powers](../claims/Yin_C_G0147_v230.md#pure-powers), including the central monomial.
+Test a different perturbation only with a reason for cancellation in the circle mean at that degree scale.
+Even a successful window example would not give positive measures tending to zero.
+
 <a id="prescribed-factor"></a>
 ### A prescribed factor and two roots outside the disk
 
