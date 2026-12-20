@@ -36,6 +36,9 @@ The [free endpoint condition in S21](Yin_S_G0021.md#construction) now rules out 
 The [unique optimal probability in S22](Yin_S_G0022.md#unique-test) determines the derivative of the first price and the limiting distribution of the part of a cofactor outside every fixed list.
 Test the integrated energy at larger allowances, preserving all the forced contacts.
 The [contact examples](Yin_S_G0019.md#one-level) require exact optimality and the correct degrees along the powers.
+The [growing-tower estimate in S22](Yin_S_G0022.md#power-degree) requires a positive fraction of compulsory degree when the allowance grows proportionally to depth at bounded height.
+Test how many factors can supply that degree outside the preceding half and the rotations of the later levels.
+The [criterion for arbitrary allowed factors](Yin_S_G0022.md#allowed-factors) also excludes a uniformly bounded measure for all individual factors in a family attaining the exact first price.
 The [two-order construction](../claims/Yin_C_G0147_v231.md#section) achieves both conductor conditions, with the size of the projected section still open.
 On [S19](Yin_S_G0019.md#binary-window), the [two-sided obstruction](../claims/Yin_C_G0147_v230.md#limits) tests whether the window requires a record ancestor.
 The [annular realization](../claims/Yin_C_G0147_v226.md#source) and [two-circle realization](../claims/Yin_C_G0147_v229.md#source) both use Orloski and Sardari's Theorem 1.2 at statement and applicability depth.
@@ -44,6 +47,7 @@ In [S23](Yin_S_G0023.md#next-step), the [relative-norm residual](../claims/Yin_C
 The [second period on one pair](../claims/Yin_C_G0933_v95.md#statement) still allows the full exponent below the diagonal threshold.
 For [three overlapping products](../claims/Yin_C_G0933_v96.md#scope), determine the split weight at the original period before using the recovery estimate.
 The [decomposition by exact order](../claims/Yin_C_G0933_v97.md#statement) separates the necessary split weight from the estimate on total simple weight.
+A [second quadratic form at the same period](../claims/Yin_C_G0933_v98.md#transfer) pays for the prediction gain upon restoring the norm congruences.
 Seek a joint arithmetic restriction with a saving beyond its own probability cost.
 The [coordinate reading example](../claims/Yin_C_G0933_v94.md#averaging) rules out deducing a uniform separation of the mean flags from separation at many individual places under the specified hypotheses.
 

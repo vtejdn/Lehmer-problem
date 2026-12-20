@@ -153,6 +153,47 @@ When \(x,b\asymp\sqrt j\), the last \(\tfrac12\log_2 j-O(1)\) levels alone accou
 This leaves the actual forced-degree integral on those levels, interactions with earlier ones and unbounded odd parts to be tested.
 The [simultaneous multiplicity inequality](../claims/Yin_C_G0147_v258.md#statement) charges different odd parts against one height budget.
 
+<a id="allowed-factors"></a>
+### Restricting the cofactor and the radii of the auxiliary roots
+
+2026-12-20 UTC.
+The [radial remainder of C147 v263](../claims/Yin_C_G0147_v263.md#statement) removes the near-circle hypothesis from the preceding large-root conclusion.
+For every monic irreducible reciprocal input of positive measure, bounding the moduli of all roots of a monic irreducible comparison by \(\exp(L)\) gives an upper bound on the limiting ordinary score of \(b(W+c_L)\).
+The [allowance increment](../claims/Yin_C_G0147_v263.md#loss) is bounded below for fixed \(L>0\) in the positive dyadic window.
+It is an absolute increment in \(W\), and the decrease of \(b\) has no known uniform lower bound here.
+Every fixed expanding comparison, even a product, loses a strictly positive amount in the reflected score as well.
+
+At each fixed \(F,W\), [an arbitrary allowed family](../claims/Yin_C_G0147_v264.md#statement) of irreducibles retains \(b(W)\) exactly when it contains every individually compulsory factor and has polynomials of unbounded degree with charged height tending to zero.
+When there are infinitely many compulsory factors, they already suffice together.
+The [degree bound in every neighborhood](../claims/Yin_C_G0147_v264.md#mass) forces a positive fraction above any fixed degree threshold in nearly optimal multiples, with the fraction depending on that threshold.
+All cyclotomics together with the earlier minima on one fixed tower still miss the exact price.
+A search at specified additive error may still use the finite list.
+A minimizing sequence with monic cofactors requires unbounded root radii, while large leading coefficients can contribute in the nonmonic case.
+No nonreciprocal irreducible has [zero charged height](../claims/Yin_C_G0147_v263.md#exclusion) at the optimum.
+
+<a id="power-degree"></a>
+### The degree common to short multiples on a growing tower
+
+2026-12-20 UTC.
+For a first entry at depth \(j\), let \(s>b(W)\) and \(X_0=W/d\).
+The [lower bound for arbitrary integral cofactors](../claims/Yin_C_G0147_v266.md#statement) requires compulsory degree at least of order \(d\sqrt{\log X_0}\) per copy if \(X_0\to\infty\) and \(X_0s=O(j)\).
+For \(X_0\asymp j\) and bounded \(s\) this increases to order \(dj\).
+Only \(O(d)\) then comes from the preceding half of the tower and all torsion rotations of the designated and later powers together.
+Find how the rest could be distributed among much earlier levels, cyclotomics and other low-height factors.
+The [matrix estimate with penalties](../claims/Yin_C_G0147_v266.md#matrix) can test smaller selections by their actual differences.
+
+For [cyclotomic prescriptions alone](../claims/Yin_C_G0147_v265.md#covolume), a degree cost \(o(W)\) cannot reach covolume price \(O(j/x)\) as \(x\to\infty\).
+The [Fourier bound](../claims/Yin_C_G0147_v265.md#fourier) allows the corrections to consume the full degree budget.
+For the opposite direction, [smoothing separately at different orders](../claims/Yin_C_G0147_v267.md#upper) saves at least half the leading excess of the unweighted covolume for each fixed input without circle roots.
+For varying inputs use the frequency cutoff and error scales in (3) there.
+For [arithmetic tests at small charge](../claims/Yin_C_G0147_v267.md#statement) the corresponding half bound has an additive error on the scale of that charge.
+
+The [dynamical comparison](../claims/Yin_C_G0147_v262.md#dynamics) keeps the change of charge under squaring.
+Use the [strict-price terms](../claims/Yin_C_G0147_v262.md#finite) even when the limiting rank vanishes.
+The [block estimate](../claims/Yin_C_G0147_v262.md#block) constrains the sum of the contributions from sign changes, forced factors and energy distances.
+The [application to shrinking records](../claims/Yin_C_G0147_v262.md#records) uses its condition (9) for forcing the preceding levels.
+The example with torsion permits increasing degrees on passage to earlier levels.
+
 <a id="prescribed-values"></a>
 ### Prescribed values at a powered root
 

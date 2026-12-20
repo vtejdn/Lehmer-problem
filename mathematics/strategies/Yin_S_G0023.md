@@ -81,6 +81,13 @@ When \(\varphi(n)=o(n)\) this control suffices, and otherwise retain the split p
 The [finite example](../claims/Yin_C_G0933_v97.md#example) and [prescribed local behavior](../claims/Yin_C_G0933_v97.md#realization) do not control the split proportion on shrinking records.
 Seek a restriction on the product over all relevant primes before using local realizations to estimate that proportion.
 
+For [centered coordinates at the unchanged period](../claims/Yin_C_G0933_v98.md#statement), one can choose a second quadratic field so that almost the full simple weight splits.
+Its [recovery law](../claims/Yin_C_G0933_v98.md#recovery) uses a changed quadratic form.
+The [cost of restoring the original norm](../claims/Yin_C_G0933_v98.md#transfer) consumes the entire gain.
+The coordinate product has a separate [axis balance criterion](../claims/Yin_C_G0933_v98.md#balance), still unresolved under the actual conditional sampling.
+Set aside direct transfer by imposing any one of these small nonproportional forms in addition to the original test.
+Keep the stated [Jacobian verification limits](../audits/literature/Ope26u/Yin_U001.md#jacobian-evidence).
+
 ### Ordinary autocorrelations
 
 For \(Q\) labels let \(\rho=1-1/(2Q)\) and let \(\delta\) indicate whether deleting some column lowers the rank of the return matrix.
