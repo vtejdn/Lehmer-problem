@@ -267,6 +267,12 @@ This closes the search for an improvement by varying only these exponents and mu
 It gives no upper estimate on the omitted arithmetic surplus for genuine units.
 Require a further input from the actual indices, mixed resultants, angular distribution or another arithmetic constraint before trying a new choice of weights in these comparisons.
 
+The [comparison of the two optimized scores](../claims/Yin_C_G0147_v283.md#statement) now controls even the error from allowing composite exponents.
+For \(L=\log(1/\mu)\) that error is \(o(L^{-b})\) for each fixed \(b>0\), uniformly in the radial parameter.
+At radial parameter zero use the [next term](../claims/Yin_C_G0147_v283.md#expansion) before converting to degree.
+The [degree bound](../claims/Yin_C_G0147_v283.md#degree) is asymptotic and still tends to zero as a lower bound for \(\mu\).
+These estimates do not bound the omitted surplus on the relevant power pairs.
+
 <a id="prescribed-values"></a>
 ### Prescribed values at a powered root
 
