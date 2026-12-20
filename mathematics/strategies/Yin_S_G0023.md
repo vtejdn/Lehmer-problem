@@ -74,6 +74,13 @@ It charges the information in the third quotient.
 The [auxiliary modulus](../claims/Yin_C_G0933_v96.md#scope) achieves \(b=t+o(a)\) and changes both tests.
 Determine the split weight for the original period, or isolate an arithmetic condition outside the observations of this calculation.
 
+The [exact-order decomposition of C933 v97](../claims/Yin_C_G0933_v97.md#statement) gives total simple weight \((1+o(1))\varphi(n)\mu/2\) at exact order \(n\), on the hypothesized shrinking sequence.
+This includes both split and inert primes.
+In the reduction to proper even divisors the error that must be \(o(a)\) is their signed Möbius sum.
+When \(\varphi(n)=o(n)\) this control suffices, and otherwise retain the split part at exact order \(n\).
+The [finite example](../claims/Yin_C_G0933_v97.md#example) and [prescribed local behavior](../claims/Yin_C_G0933_v97.md#realization) do not control the split proportion on shrinking records.
+Seek a restriction on the product over all relevant primes before using local realizations to estimate that proportion.
+
 ### Ordinary autocorrelations
 
 For \(Q\) labels let \(\rho=1-1/(2Q)\) and let \(\delta\) indicate whether deleting some column lowers the rank of the return matrix.

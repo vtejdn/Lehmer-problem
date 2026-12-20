@@ -82,6 +82,36 @@ Bounded measure before projection alone cannot control this cost in the [large o
 Set aside the [signed shifts](../claims/Yin_C_G0147_v231.md#shifts) of bounded relative width, retaining the pure sections and [unexcluded adjacent representatives](../claims/Yin_C_G0147_v231.md#adjacent).
 The [binary construction without same-degree ancestry](Yin_S_G0019.md#binary-window) has yet to meet the measure window.
 
+<a id="forced-degree"></a>
+### The contributions of all forced factors
+
+2026-12-20 UTC.
+Use the [strict degree budget](../claims/Yin_C_G0147_v254.md#statement) \(x>1\) and write \(W=d(x-1)\).
+Let \(b\) be the infimum of \(\log\|F^aH\|_1/a\) for integral nonzero cofactors of degree less than \(aW\).
+The [limiting logarithmic covolume](../claims/Yin_C_G0147_v254.md#energy) now splits as
+\[
+                        V(0)=Wb+\int_b^\infty \Delta(s)\,ds,
+\]
+where \(\Delta(s)\) measures the degree forced into every cofactor below height \(s\), divided by the exponent.
+The [simultaneous inequality for earlier powers](../claims/Yin_C_G0147_v254.md#tower) retains their cross-resultants.
+The missing estimate is an upper bound on the remaining contribution \(Wb\) relative to \(jW/x\).
+Seek a lower bound for the integral close enough to \(V(0)\) to leave \(xb=o(j)\) on a subsequence of every shrinking record sequence.
+Alternatively choose [prescribed real multiplicities](../claims/Yin_C_G0147_v254.md#count) with \(xV(t)/w_t=o(j)\).
+
+For a second formulation use the [unique minimizing test](../claims/Yin_C_G0147_v255.md#statement) for the count, with both [upper and lower bounds](../claims/Yin_C_G0147_v255.md#two-sided) on the polynomial logarithms.
+At the first minimum [the limiting rank determines the maximum difference](../claims/Yin_C_G0147_v255.md#threshold) between the degree charge and half the energy.
+Every maximizing test has equality at each factor forced at some strict height above \(b\).
+Compare that requirement across powers of one irreducible while retaining the angular exclusions on the measures for the count.
+
+The [local depth estimate](../claims/Yin_C_G0147_v252.md#statement) requires
+\[
+                     xb\ge \frac{\log 2}{3}E_2(F)
+                                \ge \frac{\log 2}{3}(j+1).
+\]
+Retain the larger bound from repeated geometric roots modulo two when applicable.
+If both charges of one multiple are at most \(K\sqrt j\), its exponent must be at least of order \(j/\log j\) for fixed \(K\).
+The [squarefree example](../claims/Yin_C_G0147_v252.md#squarefree) and [quotient comparison](../claims/Yin_C_G0147_v252.md#quotients) limit the gain available from the indicated valuation estimates alone.
+
 <a id="prescribed-values"></a>
 ### Prescribed values at a powered root
 
@@ -107,6 +137,15 @@ For the sum [at most two suffice](../claims/Yin_C_G0147_v246.md#charges).
 The [finite interpolation formula](../claims/Yin_C_G0147_v245.md#statement) requires keeping the other factors of a chosen multiple when evaluating the allowed degree.
 Test whether the remaining factors can force additional cost through their mutual resultants.
 The [separation examples](Yin_S_G0019.md#one-level) exclude a bound at two based only on the ordinary normalized resultants, even with one same-degree squaring.
+
+The [coupled interpolation formula](../claims/Yin_C_G0147_v249.md#least) identifies the least multiplicity of each forced cofactor.
+At a strict increase for one exclusion, keep the factors of strictly greater exclusion price, including ones allowed at the prime.
+The [one-level family in S19](Yin_S_G0019.md#one-level) requires them.
+
+For the [prescribed prime and unit values](../claims/Yin_C_G0147_v253.md#statement), choose a target strictly below \(B_\lambda(F)\) before choosing the comparison polynomial.
+The prime supply at a fixed comparison has its own limiting score with [strict loss](../claims/Yin_C_G0147_v253.md#loss) when \(F\) has a circle root.
+For the unit resultants at a prescribed squarefree reciprocal product, account for the roots of the output near that product.
+Do not require all output roots to be exterior in this construction.
 
 Keep the simultaneous root condition on the expanding polynomial.
 The [price after taking a convex hull](../claims/Yin_C_G0147_v240.md#statement) permits separate optimization at the embeddings, even when each constituent has a prime resultant.

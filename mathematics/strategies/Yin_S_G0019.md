@@ -68,6 +68,12 @@ Their estimates hold for the actual integral polynomials.
 They rule out the proposed uniform bound at two under these weakened hypotheses and leave the unrestricted price question in the binary lift open.
 Require an increasing number of same-degree levels or a mechanism using record minimality before extrapolating from these families to the original input.
 
+The [one-level family of C147 v250](../claims/Yin_C_G0147_v250.md#statement) separates even the individual complex interpolation tests from the actual restricted cost.
+At fixed \(x>1\) the unrestricted price and the supremum of the initial interpolation prices over forbidden factors stay bounded.
+Excluding \(X-1\) alone costs \(\tfrac29\log d+O_x(1)\), the full price at two.
+The [allowed cyclotomic factors](../claims/Yin_C_G0147_v250.md#multiplicities) account for this increase through their mixed resultants.
+Test the coupled equations of [S22](Yin_S_G0022.md#forced-degree) on a long chain before drawing a conclusion for records.
+
 <a id="prescribed-factor"></a>
 ### A prescribed factor and two roots outside the disk
 

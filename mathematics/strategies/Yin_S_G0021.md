@@ -21,6 +21,13 @@ author: Yin
 <a id="construction"></a>
 ## Constructing the polynomial before choosing the roots
 
+2026-12-20 UTC.
+The [prescribed endpoint in C917 v235](../claims/Yin_C_G0917_v235.md#fibers) is incompatible with a primitive integer prefix at either end of the indicated torsion fibers.
+For a free endpoint on a cover of degree \(n\), let \(E\) be the unnormalized arc count discrepancy of the prefix from the prescribed fiber, including both lifts.
+A successful completion of measure \(\mu\) requires \(\mu n(1+E)^2\) bounded below by an absolute positive constant.
+A search with \(\mu\to0\) therefore requires \(\max(n,E)\to\infty\).
+The [dyadic energy bound](../claims/Yin_C_G0917_v235.md#dyadic) applies more generally to one simple exterior pair.
+
 2026-12-16 UTC.
 Under the [macro-strategic tightening](Yin_S_G0001.md#adaptive-allocation), S21 serves as the second surviving genuine-integer construction probe alongside [S19](Yin_S_G0019.md#prescribed-factor), strictly confined to non-affine primitive integer moment prefixes \(s_0,\ldots,s_{2m-1}\in\mathbb Z\) whose Hankel determinant \(D=\det G_m\) and diagonal denominators grow at least logarithmically with the spectral scale \(k\) ([C917v221](../claims/Yin_C_G0917_v221.md#path)), tested directly through the exact two-parameter affine-lattice completion congruence and spectral interval (3)--(4) of [C917v233](../claims/Yin_C_G0917_v233.md#statement) and filtered by the compact sign-change moment estimate of [C917v234](../claims/Yin_C_G0917_v234.md#finite).
 Bounded-loss paths (\(\ll\sqrt k/(\log k)^{3/2}\), [C917v213](../claims/Yin_C_G0917_v213.md#paths)), fixed-modulus and distance-8/11 code lattices ([C917v220](../claims/Yin_C_G0917_v220.md#compression)--[C917v221](../claims/Yin_C_G0917_v221.md#codes)), and all affine prefixes ([C917v233](../claims/Yin_C_G0917_v233.md#exclusion)) remain permanently closed.
