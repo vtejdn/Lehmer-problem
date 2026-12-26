@@ -15,10 +15,20 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test global compatibility of the values at all conjugates before descending an integral recurrence. |
+| priority | Seek an upper bound on the remaining centered cost or a sufficiently biased law of actual periodic points. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-26T22:08 UTC.
+I compared the eight main routes, their descendants and the conditions for resuming the deferred work.
+None of the other routes has a new input meeting those conditions.
+The [interpolation tests in S28](Yin_S_G0028.md#descent) now control dense products, radicals and two classes of more general algebraic data.
+The [interval estimate](../claims/Yin_C_G0933_v146.md#statement) also identifies an actual generator that can be small for nearly a full period.
+The width left at unit budget is already optimal up to the stated error for a single real recurrence.
+Further restrictions on individual conjugates alone would leave the cost of the same uncovered interval.
+Concentrate on several real intervals with a common return and on canceling the remaining oscillations.
+Test an alternative based on a joint law against the entropy cost for the actual group.
 
 2026-12-26T20:58 UTC.
 After the [rank-three result](Yin_S_G0027.md#height) I compared the eight main routes and their descendants again.

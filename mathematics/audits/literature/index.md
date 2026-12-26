@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [CMS10](CMS10/readme.md#overview) | Unaudited discovery overview and [the scalar mean-square bound of Cassels](CMS10/readme.md#cassels). |
+| [Sut18](Sut18/readme.md#overview) | Unaudited discovery overview and [the signature in Minkowski's discriminant bound](Sut18/readme.md#discriminant). |
 | [ILR12](ILR12/readme.md#overview) | Unaudited discovery overview and [Euclidean length in terms of tensor rank](ILR12/readme.md#tensors). |
 | [For23](For23/readme.md#overview) | Unaudited discovery overview of the sieve lectures and [prime estimates](For23/readme.md#primes). |
 | [Dus10](Dus10/readme.md#overview) | Unaudited discovery overview and [the weighted prime sum](Dus10/readme.md#weighted). |
@@ -188,7 +190,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [CDT24](CDT24/readme.md) | [Yin_U001](CDT24/Yin_U001.md) |
 | [CDT25b](CDT25b/readme.md#edition) | [Quantitative arithmetic holonomy bounds and dihedral two-branch uniformization](CDT25b/Yin_U001.md#cdt25b-u001) |
 | [CFMZ26](CFMZ26/readme.md) | [Yin_U001](CFMZ26/Yin_U001.md), [Yin_U002](CFMZ26/Yin_U002.md), [Yin_U003](CFMZ26/Yin_U003.md) |
-| [CFMZ26b](CFMZ26b/readme.md) | [Yin_U001](CFMZ26b/Yin_U001.md) |
+| [CFMZ26b](CFMZ26b/readme.md) | [Yin_U001](CFMZ26b/Yin_U001.md) on v1 and [unaudited v2 overview](CFMZ26b/readme.md#v2) |
 | [CGL26](CGL26/readme.md) | [Yin_U001](CGL26/Yin_U001.md#cgl26-u001): construction and existing fixed-support coverage |
 | [CK14](CK14/readme.md) | [Yin_U001](CK14/Yin_U001.md) |
 | [CL97](CL97/readme.md) | [Corner coefficients and edge roots](CL97/Yin_U001.md#cl97-u001) |

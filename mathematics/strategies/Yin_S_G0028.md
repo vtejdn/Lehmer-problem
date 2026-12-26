@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a single integral interpolation of small units permits distinct choices on different Galois orbits of the supported permutations. |
+| priority | Test the centered cost remaining after weighted descent, including attempts to cancel several neutral directions together. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mechanism"></a>
@@ -53,3 +53,23 @@ One also needs to determine whether torsion multipliers can vary independently i
 If these arguments force a single common shift up to scalars and torsion, any further use must address the choices which remain after an integral trace, or find a way to control values outside the tested multiplicative group.
 If they leave genuinely different choices, test their energy after descent.
 The original question retains all signatures, degrees and multiplicities.
+
+<a id="descent"></a>
+## What remains after descent
+
+2026-12-26T22:08 UTC.
+For [signs](../claims/Yin_C_G0904_v296.md#statement) there is a complete criterion in the order of one root.
+The [two differences](../claims/Yin_C_G0904_v297.md#lifts) and [discriminant comparison](../claims/Yin_C_G0904_v297.md#partition) force one rational exponent on each set of conjugates in the stated small range, even for ratios given by radicals of products of arbitrarily many roots.
+The [inverse comparison](../claims/Yin_C_G0904_v300.md#statement) gives a single integer exponent in either of its two cases and exact agreement of the torsion multipliers on inverse partners.
+The [local calculation](../ledger/Yin_L_G0491_v1.md#local) cautions against extending this by comparing arbitrary inertia orbits.
+For [cyclotomic coefficients](../claims/Yin_C_G0904_v298.md#statement) there is also a classification without a restriction on the multiplicative group of the output, at a much smaller height.
+The [reflection test](../claims/Yin_C_G0904_v299.md#statement) applies at a larger height under an extra identity.
+
+Set aside further classification until a construction uses the residual freedom.
+The [weighted trace](../claims/Yin_C_G0933_v146.md#descent) can reach a whole subgroup even by changing one shift, without the small-height restriction.
+At the primes in [the length estimate](../claims/Yin_C_G0933_v146.md#primes), a single interval of real recurrence with energy at most one leaves about \((s/2)\log n\) in the length of the complement multiplied by \(\mu\), up to \(O(d\log(2d))\), where \(s\) counts all roots of modulus one.
+Centering on the complement matters because [its cost](../claims/Yin_C_G0933_v146.md#centered) must diverge after multiplication by \(\mu\) if the records shrink.
+The length estimate by itself says nothing about this lower bound.
+Test whether one can use several separated intervals with the same integral data, or compensate neutral components before the final reduction modulo one.
+The [local cost of an isolated error block](../claims/Yin_C_G0933_v142.md#statement) is a constraint on any such construction for Salem inputs.
+For an alternative based on a law, charge the [joint entropy and coordinate bias](../claims/Yin_C_G0933_v138.md#pressure) on the actual group and check the [restriction on corrections](../claims/Yin_C_G0933_v144.md#lifts).
