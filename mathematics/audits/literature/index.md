@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [ILR12](ILR12/readme.md#overview) | Unaudited discovery overview and [Euclidean length in terms of tensor rank](ILR12/readme.md#tensors). |
+| [For23](For23/readme.md#overview) | Unaudited discovery overview of the sieve lectures and [prime estimates](For23/readme.md#primes). |
+| [Dus10](Dus10/readme.md#overview) | Unaudited discovery overview and [the weighted prime sum](Dus10/readme.md#weighted). |
 | [IL13](IL13/readme.md#overview) | [Boyd–Lawton specialization and the maximum of logarithms](IL13/readme.md#specialization), attribution and unaudited overview. |
 | [BZ97](BZ97/readme.md#overview) | Unaudited discovery overview of projective height bounds and [the reciprocal sum test](BZ97/readme.md#sum). |
 | [JT26b](JT26b/readme.md#overview) | Unaudited discovery overview of heights, truncated differents and the external assumptions on the spectral height bound. |

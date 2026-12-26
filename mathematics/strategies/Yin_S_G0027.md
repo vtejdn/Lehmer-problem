@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the coefficient rank of an actual two-generator relation and the height cost of a complete substitution. |
+| disposition | paused |
+| priority | Resume with an actual relation and a full height estimate reaching the mixed-factor test, or a mechanism producing such an estimate. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mechanism"></a>
@@ -66,3 +66,34 @@ Use the [first coefficient estimate](../claims/Yin_C_G0917_v5.md#coefficient) on
 For a positive gap on the original sequence one would still need a small upper bound for a relation with a nonbinomial factor involving both sets of variables.
 In particular products of univariate factors can have large joint cost between generators without a lower bound for the product from this test.
 A comparison of all fibers of one substitution should keep the actual coefficient field and the degree cost of that substitution.
+
+<a id="determinant"></a>
+## The determinant and the full substitution
+
+2026-12-26T20:42 UTC.
+The [translation estimate](../claims/Yin_C_G0904_v289.md#determinant) forces the measure of the four-rotation determinant to diverge even if an arbitrary integral translation is allowed before testing the joint height.
+The [complete substitution estimate](../claims/Yin_C_G0904_v290.md#statement) gives at least linear growth with the degree of the input outside scalar monomial maps, even if the substitution uses the whole splitting field and has no degree limit.
+This leaves the question of an individual selected preimage open.
+
+There is a positive lower bound for the absolute Mahler height of a polynomial of coefficient rank two having a nonbinomial geometric factor involving both groups.
+Indeed remove pure factors, which preserves the rank and can only decrease the height.
+If the original height is at most one, the [separate presentation](../claims/Yin_C_G0904_v289.md#statement) gives an absolute term bound after two separate multiplications.
+Apply the [mixed-factor theorem](../claims/Yin_C_G0904_v292.md#statement) to the polynomial after removal.
+The two multipliers need no height estimate.
+This proof uses both height comparisons in the same specialization, since taking out only one of the multipliers can leave an arbitrarily large cost from the other.
+
+The rank test has not produced the required small upper estimate on a strict record.
+For a family of ranks the new difficulty is the interaction of the first independent rows and columns when the corresponding initial submatrix is singular.
+Examine whether one can control the whole quotient of the polynomial by the product of two extreme coefficient polynomials, without charging the ratio of successive orders.
+Use this only to address the obstruction to an integral construction.
+
+<a id="height"></a>
+## The rank-three estimate and the missing construction
+
+2026-12-26T20:58 UTC.
+The [rank-three estimate](../claims/Yin_C_G0904_v293.md#statement) bounds the joint height by a constant times one plus the absolute Mahler height.
+It handles a singular initial submatrix by [eliminating the last direction](../claims/Yin_C_G0904_v293.md#elimination) at separated orders and [linearizing the logarithm](../claims/Yin_C_G0904_v293.md#cluster) at nearby orders.
+The [absolute lower bound](../claims/Yin_C_G0904_v293.md#gap) now covers arbitrary coefficient fields and both ranks two and three.
+The construction on a shrinking sequence is the missing step even for those ranks.
+Neither increasing the rank in the estimate nor comparing the available lower constants supplies a small upper bound.
+Pause this approach pending a mechanism for the construction or a relation already meeting the height requirement.

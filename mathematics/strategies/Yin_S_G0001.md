@@ -15,10 +15,35 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test a relation of small absolute Mahler height on the actual sequence with a nonbinomial geometric factor. |
+| priority | Test global compatibility of the values at all conjugates before descending an integral recurrence. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-26T20:58 UTC.
+After the [rank-three result](Yin_S_G0027.md#height) I compared the eight main routes and their descendants again.
+The coefficient rank approach has no source of a small mixed relation.
+Pause S27 and keep its condition for resumption.
+In the opposite direction [rational poles](../claims/Yin_C_G0904_v294.md#missing) require an extensive set of denominator primes when all poles and weights are rational, and the [subset calculation](../claims/Yin_C_G0904_v294.md#scope) still allows a large integral complement.
+Set this test aside pending an integral construction meeting both the denominator and endpoint restrictions.
+
+Open [S28](Yin_S_G0028.md#test) for the restriction from integral interpolation over the field of the data.
+A strategy delegate found the [norm bound for individual shifts](../claims/Yin_C_G0904_v295.md#shifts).
+The next test concerns dense products and compatibility across blocks.
+It is important here that [unweighted descent](../claims/Yin_C_G0904_v295.md#periodic) can erase the very distinction the integral test detects.
+No periodic upper bound follows from enforcing this particular condition.
+The other deferred routes have no new input meeting their restart conditions.
+
+2026-12-26T20:42 UTC.
+I compared all eight main routes and the dispositions of their descendants after the rank-two and complete pullback tests.
+The [two-generator example and the complete pullback](Yin_S_G0027.md#determinant) both have large measure.
+Keep S27 for the rank question with both groups dense, testing a full family of ranks only if the proof changes how one controls the same integral relation.
+Require an actual source of a small height before optimizing any absolute constant or the dependence on rank.
+The [torsion endpoint estimate](../claims/Yin_C_G0904_v291.md#statement) requires a growing ratio of the additive order to the complementary leading coefficient.
+For the opposite conclusion test how many rational poles may remain when the list of denominator primes grows.
+An independent strategy search also suggested testing simultaneous choices of time shifts by integral interpolation over the splitting field.
+The previous restrictions on assigning conjugates remain in place.
+A separated time shift would still have to supply the centered integral lift at the required energy before the corresponding pressure route could resume.
 
 2026-12-26T20:10 UTC.
 I compared all eight main routes and their children again after the sparse projection theorem.
