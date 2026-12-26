@@ -15,10 +15,43 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test strict minimality, nonuniform probability laws on actual periodic groups and arithmetic recovery on the original sequence from a translated recurrence. |
+| priority | Compare the two-height obstruction on paired orbits with the cost of constructing a scalar unit. Keep the pressure criterion available for a direct arithmetic selection. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-26T16:30 UTC.
+I compared all eight main routes and their children before adding [S26](Yin_S_G0026.md#mechanism).
+The [original polynomial discriminant](../claims/Yin_C_G0219_v10.md#bound) already rules out the favorable volume regime.
+The [replacement lattice test](../ledger/Yin_L_G0489_v1.md#lattice) identifies a shift index that still needs to be paid for.
+The [first large octave](../claims/Yin_C_G0917_v239.md#statement) now has a bound in terms of the actual weighted degree.
+This precludes direct vanishing by the short denominator in the uncorrected case.
+The [two perturbations](../claims/Yin_C_G0917_v239.md#cancellation) agree on the first recurrence but differ in their quadratic term, and [neither exact model](../claims/Yin_C_G0917_v239.md#norm) occurs on a shrinking sequence.
+Set this direction aside pending a constraint on the full orbit beyond that recurrence.
+
+The [same-integer comparison](../claims/Yin_C_G0345_v965.md#application) selects one field uniformly in the truncation.
+Its [height consequence](../claims/Yin_C_G0345_v965.md#height) requires the additional hypothesis (H).
+There is still no construction of the necessary small cost in a useful family of fields.
+The [structure of the label action](../claims/Yin_C_G0345_v966.md#statement) extends up to a subexponential loss below the square-root scale.
+The [paired example and reduction](../claims/Yin_C_G0345_v967.md#statement) locate a test at that boundary, covering shrinking records in either sign action.
+Give the next comparison to [recovery from intersecting spans](Yin_S_G0026.md#incidence) and the associated arithmetic cost.
+Keep the other dispositions.
+
+2026-12-26T15:52 UTC.
+I compared all eight main routes and their children after testing the [relative rank of small elements](../claims/Yin_C_G0904_v271.md#statement) and [prediction in the actual periodic group](../claims/Yin_C_G0933_v144.md#statement).
+The rank test detects exact dependence over a varying field, but the [affine trace construction](../claims/Yin_C_G0904_v272.md#affine) pays a fixed height.
+On a Salem record the [inversion test](../claims/Yin_C_G0904_v273.md#statement) would require summands outside the divisible group of its conjugates at bounded total height.
+The [overlapping intervals](../claims/Yin_C_G0933_v145.md#statement) reach the entropy and prediction bound.
+Any improvement for the periodic criterion must supply a law with different dependence or pay for a larger observation.
+The [sparse example](../claims/Yin_C_G0909_v13.md#statement) retains nearly quadratic Fourier mass below a shrinking threshold, at growing total measure.
+Keep the other dispositions.
+
+The next field test is whether the label action on the shrinking records can occur over a compositum of normal closures with small [truncated differents](../audits/literature/JT26b/readme.md#overview).
+Distinguish a comparison of the two embedding sets from a construction of a field with the required small different.
+Retain the external height hypothesis explicitly.
+Do not pursue a better error in a comparison by itself.
+Also test the original integral order near the largest possible polynomial root discriminant, and the recovery of an integral presentation from the [invariant denominator](../claims/Yin_C_G0917_v138.md#statement).
+For the latter test distinguish information forced by all conjugates from the [assumed polygon](../claims/Yin_C_G0917_v139.md#statement).
 
 2026-12-26T14:31 UTC.
 I compared all eight main routes and their children after testing [weighted Taylor equations](Yin_S_G0025.md#weighted).

@@ -2,7 +2,7 @@
 author: Yin
 ---
 
-# Outer automorphisms and projective isometries of classical simple groups
+# Outer automorphisms of simple groups and projective isometries in the classical families
 
 <a id="byo15-u001"></a>
 <a id="classical-outer"></a>
@@ -71,3 +71,18 @@ In even dimension and type \(\pm\) it is \(2\gcd(4,q^r\mp1)/s\), at most four si
 Thus all these indices are at most \(\max(n,4)\) throughout the indicated simple families.
 The index calculation concerns linear isometries and, in the linear family, the projective general linear group.
 Field automorphisms, similitudes and triality in the full automorphism group enter the separate outer bound above.
+
+<a id="schreier"></a>
+## Solvability for arbitrary finite simple groups
+
+For every finite nonabelian simple group \(T\), the subgroup \(\operatorname{Inn}(T)\) of inner automorphisms is isomorphic to \(T\) since its center is trivial.
+The quotient
+\[
+  \operatorname{Out}(T)=\operatorname{Aut}(T)/\operatorname{Inn}(T)
+\]
+is solvable, meaning that repeatedly taking the commutator subgroup eventually gives the trivial group.
+Byott states this consequence of the classification of finite simple groups, the Schreier conjecture, [just after (3) on printed p. 891, PDF p. 9](../../../literature/pdf/Byo15.pdf#page=9).
+This is a direct reading of the definition and the reported theorem in the [published edition](readme.md#yin), including the nonabelian hypothesis.
+The passage supplies no proof of the classification or of the deduction from the classification.
+I checked the statement only, independently of the size estimates on the later pages.
+No erratum affecting this statement is recorded in the source notes.

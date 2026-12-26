@@ -5,6 +5,10 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [BZ97](BZ97/readme.md#overview) | Unaudited discovery overview of projective height bounds and [the reciprocal sum test](BZ97/readme.md#sum). |
+| [JT26b](JT26b/readme.md#overview) | Unaudited discovery overview of heights, truncated differents and the external assumptions on the spectral height bound. |
+| [JH26](JH26/readme.md#overview) | Unaudited discovery overview of the proposed decidability proof for zeros of integer recurrences. |
+| [Ngu26](Ngu26/readme.md#overview) | Unaudited discovery overview of simultaneous height bounds for ideal generators in number fields. |
 | [Mus22](Mus22/readme.md#overview) | Unaudited discovery overview of commutative algebra and [the graded proof of the Artin–Rees lemma](Mus22/readme.md#graded). |
 | [Hug26](Hug26/readme.md#overview) | Unaudited discovery overview of the continuous relaxation for small Mahler measure and the arithmetic conditions on an actual orbit. |
 | [Che26](Che26/readme.md#overview) | Unaudited discovery overview of the group Lehmer construction and its normalization for finite cyclic factors. |
@@ -126,7 +130,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [AS18](AS18/readme.md) | [Schinzel's rational specialization conjecture and the function-field theorem](AS18/Yin_U001.md#as18-u001) |
 | [ASZ17](ASZ17/readme.md) | [Effective intersections with torsion curves and simultaneous proper subsums](ASZ17/Yin_U001.md#asz17-u001) and [the auxiliary two-torus, degree and height bounds](ASZ17/Yin_U002.md#asz17-u002) |
 | [AV09](AV09/readme.md) | [Yin_U001](AV09/Yin_U001.md) |
-| [AV12](AV12/readme.md) | [Height outside torsion cosets and a rational hyperplane example](AV12/Yin_U001.md#av12-u001) |
+| [AV12](AV12/readme.md) | [Height outside torsion cosets and a rational hyperplane example](AV12/Yin_U001.md#av12-u001) · [Products of independent heights](AV12/Yin_U002.md#product) |
 | [AV19](AV19/readme.md#edition) | [Coefficient bounds indexed by position in the ordered support](AV19/Yin_U001.md#av19-u001) |
 | [AZ10](AZ10/readme.md) | [Yin_U001](AZ10/Yin_U001.md) |
 | [AZ90](AZ90/readme.md) | [Yin_U001](AZ90/Yin_U001.md) |
@@ -175,7 +179,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Boy81](Boy81/readme.md) | Source and edition notes |
 | [Boy87](Boy87/readme.md) | [Degree of the Mahler measure from the exterior subset orbit](Boy87/Yin_U001.md#boy87-u001) |
 | [Boy96](Boy96/readme.md) | [Pisot defining polynomials and their cyclotomic cofactors](Boy96/Yin_U001.md#regular-cofactor) |
-| [Byo15](Byo15/readme.md) | [Outer automorphisms and projective isometry indices of classical groups](Byo15/Yin_U001.md#classical-outer) |
+| [Byo15](Byo15/readme.md) | [Outer automorphisms and projective isometry indices of classical groups](Byo15/Yin_U001.md#classical-outer) · [Schreier conjecture](Byo15/Yin_U001.md#schreier) |
 | [CDPT26](CDPT26/readme.md) | [Yin_U001](CDPT26/Yin_U001.md) |
 | [CDT24](CDT24/readme.md) | [Yin_U001](CDT24/Yin_U001.md) |
 | [CDT25b](CDT25b/readme.md#edition) | [Quantitative arithmetic holonomy bounds and dihedral two-branch uniformization](CDT25b/Yin_U001.md#cdt25b-u001) |

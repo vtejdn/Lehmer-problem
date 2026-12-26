@@ -1,0 +1,57 @@
+---
+author: Yin
+---
+
+# Invariant pairs on the conjugate labels and the product of two heights
+
+## Task associations
+
+| Task | Scope |
+| --- | --- |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Seek a uniform positive lower bound for the degree times the product of two conjugate heights on the weighted family that encodes every shrinking strict record. |
+
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Test whether intersections of the rational spans over pairs recover smaller fields with an absolute bound on the number of factors, and whether the same fields supply an additional arithmetic restriction. |
+| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="mechanism"></a>
+## The square-root scale
+
+2026-12-26 UTC.
+The [weighted construction](../claims/Yin_C_G0345_v967.md#weighted) starts from two different inverse pairs in a common block of a compressed reciprocal unit \(x\) of bounded positive logarithmic Mahler measure.
+It uses \(y=x_i^t x_j,\ z=x_i x_j^t\) with \(t=1+\lceil\sqrt u\rceil\) when the action has \(u\) blocks, respecting the indicated orientations.
+These are multiplicatively independent conjugates generating the same field of degree \(D\).
+The [normalization](../claims/Yin_C_G0345_v967.md#normalization) gives
+\[
+             D h(y)h(z)=m(y)^2/D\asymp m(x)^2 .
+\]
+An absolute positive lower bound on this family would imply the [unrestricted positive gap](../claims/Yin_C_G0345_v967.md#records).
+Conversely, an actual family of such weighted outputs with positive normalized measures tending to zero would give scalar inputs with measures tending to zero.
+For an arbitrary pairing, the same converse has not been established.
+
+The [alternating action at growing measure](../claims/Yin_C_G0345_v966.md#statement) excludes a commuting partner on the multiplicative labels when \(m(y)\le\sqrt D\exp(-C_0(\log(3D))^{3/4}(\log(2\log(3D)))^{1/4})\).
+A single three-cycle on the labels has odd support and cannot respect a pairing.
+The direct [two-height inequality](../claims/Yin_C_G0345_v967.md#heights) is stronger for the specific question of pairs, but still loses a power of the logarithm.
+The [Salem example](../claims/Yin_C_G0345_v967.md#orbit) has a pairing and measure comparable to \(\sqrt D\).
+Thus the general structure theorem alone cannot resolve the limit in this test.
+
+<a id="incidence"></a>
+## Recovering a scalar without knowing the two input roots
+
+Seek a criterion on the action and the multiplicative relations of the output itself.
+An available model assigns conjugates to unordered pairs of vertices in disjoint complete graphs.
+When two such pairs meet, counting their possible joint images can enforce intersection of the rational spans of the multiplicative classes by the [height product bound](../audits/literature/AV12/Yin_U002.md#product).
+Test whether the intersections give a monomial of bounded length and sufficiently small **actual** degree.
+Equality modulo torsion does not bound the number of torsion twists.
+The number of graph components also enters the comparison of the degree and the square root of the total orbit size.
+
+The criterion must cover both [sign actions](../claims/Yin_C_G0345_v274.md#statement) in the forward direction.
+A reverse argument using a smaller rank than supplied by that direction needs an independent reason for the stronger hypothesis.
+The first further test is whether the pairing itself with a rank bound forces an incidence structure permitting degree descent.
+To prove a gap one still needs a lower estimate for the actual scalar or the pair that survives this descent.
+For the opposite direction require an arithmetic family and its total normalization.
+Set aside refinements affecting only the logarithmic exponent of the two-height bound.

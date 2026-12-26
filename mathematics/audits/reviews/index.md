@@ -1,5 +1,19 @@
 # Reviews Index
 
+- [R2190 v1](Yin_R_G2190_v1.md#finding) Checks the two cubic completions, partner exchange and weighted reduction to the unrestricted gap in C345 v967.
+- [R2189 v1](Yin_R_G2189_v1.md#finding) Checks the first large octave and the two conditional polygon tests in C917 v239.
+- [R2188 v1](Yin_R_G2188_v1.md#finding) Independently challenges the full C345 v966 argument and verifies the constant choice and projected fibers.
+- [R2187 v1](Yin_R_G2187_v1.md#finding) Checks the alternating action and orbit bounds at growing measure in C345 v966, with the order of the constants.
+- [R2186 v1](Yin_R_G2186_v1.md#finding) Checks the field comparison at a common integer and the conditional consequence of the height bound in C345 v965.
+- [R2185 v1](Yin_R_G2185_v1.md#finding) Checks the simultaneous comparison of two transitive actions and the common threshold in C345 v964.
+- [R2184 v1](Yin_R_G2184_v1.md#finding) Checks the inversion test for sums of radicals of Salem conjugates in C904 v273.
+- [R2183 v1](Yin_R_G2183_v1.md#finding) Checks the mixed frequencies and near-quadratic mass below the shrinking threshold in C909 v13.
+- [R2182 v1](Yin_R_G2182_v1.md#finding) Checks the relative degrees and strict affine height bound in C904 v272.
+- [R2181 v1](Yin_R_G2181_v1.md#finding) Checks the overlapping trajectories, entropy and prediction distances in C933 v145.
+- [R2180 v1](Yin_R_G2180_v1.md#finding) Checks C933 v144 on conditional prediction, independent components and arbitrary joint lifts.
+- [R2179 v1](Yin_R_G2179_v1.md#finding) Checks C933 v143 on independent components, entropy, the first residues and the comparison with arbitrary laws.
+- [R2178 v1](Yin_R_G2178_v1.md#finding) Checks the proper trace field classification, explicit threshold and power windows in C904 v270.
+- [R2177 v1](Yin_R_G2177_v1.md#finding) Checks the relative rank bound in C904 v271, including varying coefficient fields and the denominator costs.
 - [R2176 v1](Yin_R_G2176_v1.md#finding) Checks C917 v238 on rational corrections, averaging over reduced pairs and the degree cost of removing Euler factors.
 - [R2175 v1](Yin_R_G2175_v1.md#finding) Checks C917 v237 independently and identifies the attribution to the symmetric-polynomial theorem supplied in the decision.
 - [R2174 v1](Yin_R_G2174_v1.md#finding) Checks the full first coefficient estimate, its two lemmas and consequences in C917 v237.
