@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether intersections of the rational spans over pairs recover smaller fields with an absolute bound on the number of factors, and whether the same fields supply an additional arithmetic restriction. |
+| priority | Test the effect of complex conjugation on the actual degrees of projected products, and the arithmetic obstruction to extracting radicals on one axis. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mechanism"></a>
@@ -31,7 +31,7 @@ The [normalization](../claims/Yin_C_G0345_v967.md#normalization) gives
 \]
 An absolute positive lower bound on this family would imply the [unrestricted positive gap](../claims/Yin_C_G0345_v967.md#records).
 Conversely, an actual family of such weighted outputs with positive normalized measures tending to zero would give scalar inputs with measures tending to zero.
-For an arbitrary pairing, the same converse has not been established.
+For a pairing alone the converse remains open.
 
 The [alternating action at growing measure](../claims/Yin_C_G0345_v966.md#statement) excludes a commuting partner on the multiplicative labels when \(m(y)\le\sqrt D\exp(-C_0(\log(3D))^{3/4}(\log(2\log(3D)))^{1/4})\).
 A single three-cycle on the labels has odd support and cannot respect a pairing.
@@ -51,7 +51,25 @@ The number of graph components also enters the comparison of the degree and the 
 
 The criterion must cover both [sign actions](../claims/Yin_C_G0345_v274.md#statement) in the forward direction.
 A reverse argument using a smaller rank than supplied by that direction needs an independent reason for the stronger hypothesis.
-The first further test is whether the pairing itself with a rank bound forces an incidence structure permitting degree descent.
+The [local rank test](../claims/Yin_C_G0345_v974.md#statement) now implies the incidence structure and needs just one independent partner of low relative degree.
 To prove a gap one still needs a lower estimate for the actual scalar or the pair that survives this descent.
 For the opposite direction require an arithmetic family and its total normalization.
 Set aside refinements affecting only the logarithmic exponent of the two-height bound.
+
+<a id="arithmetic"></a>
+## Arithmetic tests of actual degree
+
+2026-12-26 UTC.
+The [primitive classification](../claims/Yin_C_G0345_v969.md#statement) separates natural, edge and square actions.
+On edges [three signed factors](../claims/Yin_C_G0345_v968.md#statement) suffice, and the local rank of the corresponding block grows like the square root of twice its size.
+On the square, [integral monomials](../claims/Yin_C_G0345_v972.md#orbits) can face a divisor depending on the weights.
+A projection to the line of an index could still use a radical outside that integral group.
+Test whether a unit with the required conjugate ratios has a representative in a field of bounded degree over the field of the line, with no compensating loss in height.
+
+For a natural action on a block of planes compare the [rectangles with a common action on columns](../claims/Yin_C_G0345_v971.md#statement) and the [directed graph obtained from a faithful action on the rows](../claims/Yin_C_G0345_v973.md#statement).
+The two projections can retain many different roots of unity on the same line.
+The [first formal example](../claims/Yin_C_G0345_v971.md#model) and the [second one](../claims/Yin_C_G0345_v973.md#example) meet the indicated numerical and group conditions with a positive lower bound for all integral monomials.
+They leave open the effect of actual complex conjugation.
+Test whether an abundance of roots on the unit circle forces the components to be fixed, and whether the real product of one nonneutral root with its conjugate then has only boundedly many images on a line.
+The number of components and the degree of the product must both be accounted for.
+For a conclusion on the full Task any sufficient condition still needs a proof of the required lower bound or an arithmetic construction attaining small positive measures.

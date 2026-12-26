@@ -15,10 +15,22 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare the two-height obstruction on paired orbits with the cost of constructing a scalar unit. Keep the pressure criterion available for a direct arithmetic selection. |
+| priority | Test whether complex conjugation forces small actual degree in the remaining actions on planes. Compare this with the finite valuation cost of constructing a scalar witness. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-26T17:26 UTC.
+I compared all eight main routes and their children following the [primitive classification](../claims/Yin_C_G0345_v969.md#statement).
+[Local multiplicative rank](../claims/Yin_C_G0345_v974.md#statement) now recognizes the edge action without a prescribed pairing.
+This gives a two-way test for the full question, while leaving its required lower bound open.
+In the [square](../claims/Yin_C_G0345_v972.md#divisor) and the [two types](../claims/Yin_C_G0345_v971.md#statement) of [row action](../claims/Yin_C_G0345_v973.md#statement), even the integral and torsion costs require additional arithmetic.
+Keep [S26](Yin_S_G0026.md#arithmetic) active to test the number of fixed planes of complex conjugation and to examine the field of a radical on one axis.
+The [exchanged quotient](../claims/Yin_C_G0904_v274.md#statement) has a definite positive cost after cancellation.
+Test whether its finite valuations impose conditions on the scalar at the same valuation depths.
+The [discriminant concentration test](../claims/Yin_C_G0345_v970.md#statement) restricts the missing field construction in the previous comparison.
+It gives no general supply of fields, or of points in the periodic criterion.
+Retain the other dispositions.
 
 2026-12-26T16:30 UTC.
 I compared all eight main routes and their children before adding [S26](Yin_S_G0026.md#mechanism).

@@ -485,7 +485,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Tao26](Tao26/readme.md) | [Yin_U001](Tao26/Yin_U001.md), [Yin_U002](Tao26/Yin_U002.md), [Yin_U003](Tao26/Yin_U003.md) |
 | [Tay92](Tay92/readme.md) | [Witt's extension theorem](Tay92/Yin_U001.md#witt-extension) and [finite-field Witt indices](Tay92/Yin_U001.md#finite-indices) |
 | [The26](The26/readme.md) | [Yin_U001](The26/Yin_U001.md) |
-| [The26b](The26b/readme.md) | [Yin_U001](The26b/Yin_U001.md), [Yin_U002](The26b/Yin_U002.md), [Yin_U003](The26b/Yin_U003.md), [Yin_U004](The26b/Yin_U004.md), [Yin_U005](The26b/Yin_U005.md), [Yin_U006](The26b/Yin_U006.md#the26b-u006) |
+| [The26b](The26b/readme.md) | [Yin_U001](The26b/Yin_U001.md), [Yin_U002](The26b/Yin_U002.md), [Yin_U003](The26b/Yin_U003.md), [Yin_U004](The26b/Yin_U004.md), [Yin_U005](The26b/Yin_U005.md), [Yin_U006](The26b/Yin_U006.md#the26b-u006) · [Integral model normalization](The26b/Yin_U006.md#integer-normalization) |
 | [Var25](Var25/readme.md) | [Yin_U001](Var25/Yin_U001.md) |
 | [Vau77](Vau77/readme.md) | [Yin_U001](Vau77/Yin_U001.md#prime-exponential-sum) on a prime exponential sum |
 | [Vav18](Vav18/readme.md) | Source and edition notes |

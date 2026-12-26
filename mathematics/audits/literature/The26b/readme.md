@@ -36,3 +36,5 @@ The finite-integral-closure input instead uses the already retained [Commutative
 
 The [retained original HTML](../../../literature/pdf/The26b/03QD--20261117.html) of [Section 59.32, Henselian rings, Tag 03QD](https://stacks.math.columbia.edu/tag/03QD) preserves the factorization statement in item (f) immediately before Definition 59.32.2.
 The [prime-block application](../../../claims/Yin_C_G0345_v216.md#lifts) cites that item for existence and gives the coefficient corrections, uniqueness and reciprocity directly.
+
+The [normalization of integral models](Yin_U006.md#integer-normalization) uses the same chapter revision, [pp. 440, 445 and 451](../../../literature/pdf/The26b--algebra-20261002.pdf#page=440), in particular Proposition 162.16, Tag 0335.
