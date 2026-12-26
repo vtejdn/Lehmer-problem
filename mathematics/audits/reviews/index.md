@@ -1,5 +1,18 @@
 # Reviews Index
 
+- [R2131 v1](Yin_R_G2131_v1.md#finding) checks the lift-dependent multiple, its minimal recurrence and the large prime divergence in C933 v116.
+- [R2130 v1](Yin_R_G2130_v1.md#finding) checks the substitution, permutation and counting of short error intervals in C933 v115.
+- [R2129 v1](Yin_R_G2129_v1.md#finding) checks both uses of the subgroup order, the Hankel and Gram determinants and the lift estimates in C933 v114.
+- [R2128 v1](Yin_R_G2128_v1.md#finding) checks the finite subgroup estimate, extra observations and exceptional primes in C933 v113.
+- [R2127 v1](Yin_R_G2127_v1.md#finding) checks the signed collisions, disjoint trajectories, quantitative cosine estimate and order of limits in C933 v111.
+- [R2126 v1](Yin_R_G2126_v1.md#finding) checks the cost of the same last interval for two exterior selections and the intermediate depths in C933 v112.
+- [R2125 v1](Yin_R_G2125_v1.md#finding) checks the change from the full orbit to depth weights, all lags, sparse matrices and quotient energies in C933 v110.
+- [R2124 v1](Yin_R_G2124_v1.md#finding) checks the counting argument and the powered recurrence when cell images can coincide in C933 v109.
+- [R2123 v1](Yin_R_G2123_v1.md#finding) checks the two theorems in C933 v108. The [uniform kernel attribution](../literature/GMPW14/readme.md#bounds) was subsequently identified.
+- [R2122 v1](Yin_R_G2122_v1.md#finding) checks the common field, the single-frequency transition and its explicit test and finite comparison in C933 v107.
+- [R2121 v1](Yin_R_G2121_v1.md#finding) checks the simultaneous comparison, the rational projection, the skew condition and all integral numerators in C933 v106.
+- [R2120 v1](Yin_R_G2120_v1.md#finding) checks the one-word elimination bound and valuations in C933 v105, distinguishing the common forced count from actual multiplicity.
+- [R2119 v1](Yin_R_G2119_v1.md#finding) checks the simultaneous independence across words and the separate length bound for rational expressions in C933 v104.
 - [R2118 v1](Yin_R_G2118_v1.md#finding) checks the cost of a single observation in C933 v103 for arbitrary outgoing Gaussian mixtures and fixed incoming histories.
 - [R2117 v1](Yin_R_G2117_v1.md#finding) checks the three scaled zero measures in C933 v102, including point selection on varying inputs. The Claim now identifies the three classical formulas.
 - [R2116 v1](Yin_R_G2116_v1.md#finding) checks the finite annuli, plane zero law and comparison family in C933 v101, with an attribution supplied in the Claim decision.

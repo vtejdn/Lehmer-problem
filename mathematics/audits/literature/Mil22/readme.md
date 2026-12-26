@@ -14,3 +14,5 @@ For example, the monic resultant and discriminant formulas in Propositions 4.35(
 Proposition 1.14 gives the monic factor assertion used there.
 For transitivity of integrality consult [The26b, Lemma 36.6, Tag 00GN](../../../literature/pdf/The26b--algebra-20261002.pdf#page=77).
 These notes distinguish the inspected passages and editions, without a whole-book comparison.
+
+[The cyclotomic degree](Yin_U001.md#cyclotomic-degree) uses Lemma 5.9 and Theorem 5.10 in the book.

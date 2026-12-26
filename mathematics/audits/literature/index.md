@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [GMPW14](GMPW14/readme.md#overview) | Unaudited discovery overview of thin sequences and [the uniform kernel comparison](GMPW14/readme.md#bounds). |
+| [GV14](GV14/readme.md#overview) | Unaudited discovery overview of spin correlations and [the complex rotation in the finite box](GV14/readme.md#rotation). |
 | [GFL26](GFL26/readme.md#overview) | Unaudited discovery overview of vector balancing and [Yin's check of the Komlós bound](GFL26/Yin_U001.md#signing). |
 | [Saf10](Saf10/readme.md#overview) | Unaudited discovery overview of logarithmic potential theory and [the monic extremal bound](Saf10/readme.md#monic). |
 | [Kai22](Kai22/readme.md#overview) | Unaudited discovery overview of prime elements in convex regions. The [fixed-modulus estimate](Kai22/Yin_U001.md#estimate) uses the v3 statement. |
@@ -66,7 +68,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [LLBS13](LLBS13/readme.md#edition) | Zero-shift lattice Gaussian identity. |
 | [MMNP23](MMNP23/readme.md#edition) | Characteristic polynomial under a rank perturbation. |
 | [Tao11](Tao11/readme.md#edition) | [Two orders of integration and the repeated display](Tao11/Yin_U001.md#fubini) and [bounded convergence](Tao11/Yin_U001.md#bounded-convergence) in the preliminary edition. |
-| [Mil22](Mil22/readme.md#editions) | [Book contents](../../literature/contents/Mil22.md) and page correspondence with the course notes. |
+| [Mil22](Mil22/readme.md#editions) | [Book contents](../../literature/contents/Mil22.md), page correspondence with the course notes and [the degree of a primitive root of unity](Mil22/Yin_U001.md#cyclotomic-degree). |
 | [Ked26](Ked26/readme.md#edition) | [The equal-index transform and phase count](Ked26/Yin_U001.md#ked26-u001) and [a unit occurring only once under (3.1)](Ked26/Yin_U002.md#example). |
 | [Ked24](Ked24/readme.md#editions) | [The angles in Lemma 4.1](Ked24/Yin_U001.md#ked24-u001) and [the missing condition on common zeros in Lemma 5.1](Ked24/Yin_U002.md#ked24-u002). |
 | [Mon10](Mon10/readme.md#normalization) | Unaveraged gap moments with the normalization from [MV86](../../literature/contents/MV86.md). |

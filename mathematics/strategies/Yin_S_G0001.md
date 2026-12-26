@@ -8,19 +8,19 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. Test the full tilted law and actual translation of integral relations. Earlier rounding tests require an arithmetic selection. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. Test one joint obstruction using the pressure and the energy of integral quotients. Set aside further extraction by separate returns without an estimate for the cost of the same integral comparison. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use the full tilted law and integral translation to test the remaining pressure deficit. Require a degree-independent gain or a mechanism paying for one complete integral lift. |
+| priority | Test whether a short integral quotient can coexist with the required pressure and the distribution of expansion across conjugates. A pressure transition needs a further arithmetic contradiction. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-2026-12-26T04:22 UTC.
+2026-12-26T06:27 UTC.
 The unrestricted question remains open under the original individual selection and joint contract.
 I compared all eight roots and their children after testing the latest candidates.
 The [bounded volume and information tests on the torus](../claims/Yin_C_G0475_v2.md#information) allow a large interior defect even with an entire low-entropy observation and two accurate endpoint buffers.
@@ -43,10 +43,47 @@ A [single periodic observation](../claims/Yin_C_G0933_v103.md#statement) rules o
 The [test for a common covariance](../ledger/Yin_L_G0471_v1.md#law) explains the role of integral phases.
 Set aside further estimates for the same individual branches.
 
-Next test the [combined tilted measure](../drafts/Yin_D_G0042.md#criterion) and the [actual translated columns](../drafts/Yin_D_G0042.md#translation).
-The aim is an upper bound strictly below the full exponential growth of the tilt at an absolute parameter or a transfer to an integral lift at bounded cost.
-Check the rank of the characteristic-zero condition and the cost of retaining all the other factors before using any count of individual returns.
-A moment estimate allowing the same shrinking pressure, or isolation of a factor without control of the cost of extracting it, will require a change of approach.
+The [two-word test](../claims/Yin_C_G0933_v104.md#statement) isolates the prescribed factor up to zero measure, on the selected shrinking records.
+The [one-word test](../claims/Yin_C_G0933_v105.md#statement) shows that the other roots required by elimination are costly even after removing every factor of zero measure.
+The [simultaneous comparison](../claims/Yin_C_G0933_v106.md#statement) imposes a large squared norm on every integral choice outside the ideal.
+The boundary logarithm of a rational choice can still be small while every integral numerator has large measure.
+Suspend these extraction attempts until an operation pays for the actual integral numerator or controls the logarithm after removing the [radial expense](../ledger/Yin_L_G0473_v1.md#radial).
+
+The [separate covariance comparison](../ledger/Yin_L_G0472_v1.md#weights) and [restricted paths](../ledger/Yin_L_G0473_v1.md#paths) miss the full response.
+The [same law on the whole past](../claims/Yin_C_G0933_v107.md#gram) gives a determinant whose cost depends on the increases of the cosine means.
+[Adjusting all the fields](../claims/Yin_C_G0933_v108.md#fields) removes the need to control those increases with a separate common measure.
+The [angular obstruction](../claims/Yin_C_G0933_v109.md#statement) survives degree-preserving powers on the specified lists.
+For the [complete orbit](../claims/Yin_C_G0933_v110.md#statement), changing to depth weights gives both the critical pressure estimate and divergence of the scaled quotient energy under the stated condition.
+This calculation needs no separation of the angles.
+
+The [weight of a terminal interval](../claims/Yin_C_G0933_v112.md#law) gives a separate charge for a bounded number of large exterior roots in the determinant calculation.
+Thus only the [intermediate fraction of the depth](../claims/Yin_C_G0933_v112.md#statement) remains in the upper bound for the pressure divided by the measure at critical intensity.
+This is a change from the earlier objective of a contradiction at a fixed positive parameter.
+The new [lower bound from signed translates](../claims/Yin_C_G0933_v111.md#statement) converts a small critical pressure into divergence of the scaled quotient energy for hyperbolic unit minima.
+
+A bounded scaled energy along such a shrinking sequence would force a positive fraction of the depth at intermediate scales, uniformly for each fixed cutoff in the displayed order of limits.
+The [concentration test under powers](../claims/Yin_C_G0933_v109.md#statement) explains why passing to powers alone need not remove a large angular count.
+Set aside further single-field comparisons that do not restrict these intermediate modes or produce an upper bound on the same integral cost.
+
+For inputs with neutral roots, including Salem inputs, replace the decaying trajectory by a [periodic point and its generated subgroup](../claims/Yin_C_G0933_v113.md#statement).
+This tests an actual integral lift after arbitrary integer rounding.
+The [prime interval construction](../claims/Yin_C_G0933_v113.md#prime) gives enough group elements, but only a lower bound for their cost.
+The [initial Hankel determinant](../claims/Yin_C_G0933_v114.md#initial) and the pressure comparison involve the same subgroup.
+At bounded scaled cost this prevents [confinement of the errors](../claims/Yin_C_G0933_v114.md#cost) to a short interval, even for small subgroups.
+For strict records at prime periods, [stretching the indices](../claims/Yin_C_G0933_v115.md#permutation) also excludes a cover by too few short intervals.
+The counting argument there pays for the actual coefficient length.
+The [multiple chosen after centering](../claims/Yin_C_G0933_v116.md#statement) removes the coefficient restriction at much larger primes.
+The [exclusion of a lost factor](../claims/Yin_C_G0933_v116.md#factor) treats the minimal real recurrence even when the chosen multiple is reducible.
+This leaves the opposite inequality missing, including for hypothetical shrinking Salem records where the pressure estimate is known.
+Set aside further lower bounds at special periods until there is an upper construction on the same points.
+
+First test whether one can use the integrality of all the conjugate traces to build an actual lift of bounded scaled cost.
+For a hyperbolic input the relevant test is the [rounded energy of a nonzero class](../claims/Yin_C_G0345_v633.md#statement).
+For an input with circle roots the construction must survive the subgroup loss in the [finite inequality](../claims/Yin_C_G0933_v113.md#statement) or use the [large prime range](../claims/Yin_C_G0933_v116.md#statement).
+A bound only for a real interpolation with uncontrolled denominators, or just for the largest root, leaves this obstruction in place.
+On any remaining intermediate depths test whether simultaneous angular concentration can survive the integral constraints on the same class.
+These two inputs together would suffice if they gave bounded scaled cost and vanishing normalized pressure on a subsequence of every shrinking sequence of strict records.
+The [strict record reduction](../claims/Yin_C_G0933_v35.md#records) keeps the original unbounded degree and coefficient ranges.
 
 The [conditional return tests](Yin_S_G0023.md#next-step) remain deferred until a restriction survives its own probability cost.
 The scalar, affine, auxiliary surface, determinant and tensor mechanisms still need their recorded inputs.
