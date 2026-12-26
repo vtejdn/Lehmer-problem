@@ -15,10 +15,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether complex conjugation forces small actual degree in the remaining actions on planes. Compare this with the finite valuation cost of constructing a scalar witness. |
+| priority | Test the arithmetic restrictions on a scalar supplied by the two projections or by an isolated translated pair. Compare any proposed integral rank argument with the cost in the required metric. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-26T18:08 UTC.
+I compared all eight main routes and their children again after [the fixed-plane test](../claims/Yin_C_G0345_v978.md#statement) and [the new spectral range](../claims/Yin_C_G0345_v979.md#statement).
+On a strict record the latter gives a growing interval in which the only new positive measures in the solvable closure are multiples of the original measure, allowing also the contribution from the block field.
+The [full calculation on one square](../claims/Yin_C_G0345_v980.md#statement) still leaves the valuation denominators and the class of an ideal in the CM case.
+The [same-depth bound](../claims/Yin_C_G0904_v275.md#orders) allows a test at the scalar field entirely outside the construction of a product on a line.
+Keep [S26](Yin_S_G0026.md#valuation) active for the localization of the translated pairs.
+Require a constraint that applies to the actual ideals and survives the change of degree.
+
+An independent strategy comparison suggested the symmetric Taylor matrix at the first squaring.
+Check the rank calculation and the example against a transfer to spectral expansion before reallocating effort.
+The [common metric problem](../claims/Yin_C_G0926_v53.md#minimax) persists, so this test does not restart [S16](Yin_S_G0016.md#threshold).
+Keep the other current dispositions.
 
 2026-12-26T17:26 UTC.
 I compared all eight main routes and their children following the [primitive classification](../claims/Yin_C_G0345_v969.md#statement).

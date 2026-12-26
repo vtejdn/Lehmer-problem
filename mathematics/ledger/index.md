@@ -5,6 +5,7 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0490_v1](Yin_L_G0490_v1.md#question) | Rotations of the reflected quotient on a square | Unreviewed formal obstruction for bounded initial ranges and a test using the two separate lists of power sums. |
 | [Yin_L_G0489_v1](Yin_L_G0489_v1.md#question) | Changing the lattice in a volume argument | The original discriminant loss on strict records and the cost of the first shift in a replacement lattice. |
 | [Yin_L_G0488_v1](Yin_L_G0488_v1.md#question) | A quadratic test on the odd part of the dyadic logarithm | The required cubic identity and a simultaneous change of all tested dyadic scales by cyclotomic factors. |
 | [Yin_L_G0487_v1](Yin_L_G0487_v1.md#question) | Simultaneous congruences and the failure to lift a sparse Taylor equation | Adding cyclotomic factors preserves the measure and allows an independent residue after dividing by the modulus. |

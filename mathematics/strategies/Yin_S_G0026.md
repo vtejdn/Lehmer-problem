@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the effect of complex conjugation on the actual degrees of projected products, and the arithmetic obstruction to extracting radicals on one axis. |
+| priority | Test the local action on surviving denominator layers and whether it forces scalar divisibility at a cost below the actual norm budget. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mechanism"></a>
@@ -63,13 +63,26 @@ Set aside refinements affecting only the logarithmic exponent of the two-height 
 The [primitive classification](../claims/Yin_C_G0345_v969.md#statement) separates natural, edge and square actions.
 On edges [three signed factors](../claims/Yin_C_G0345_v968.md#statement) suffice, and the local rank of the corresponding block grows like the square root of twice its size.
 On the square, [integral monomials](../claims/Yin_C_G0345_v972.md#orbits) can face a divisor depending on the weights.
-A projection to the line of an index could still use a radical outside that integral group.
-Test whether a unit with the required conjugate ratios has a representative in a field of bounded degree over the field of the line, with no compensating loss in height.
+The [common scalar over the signed field](../claims/Yin_C_G0345_v976.md#ratios) determines the first extraction.
+After [all rational powers](../claims/Yin_C_G0345_v980.md#statement), even the solvable closure of the splitting field outside the rationally solvable numbers has the indicated minimum.
+Set this direction aside pending a bound on the actual product of the local denominators and the order of the ideal class in (5), or an arithmetic construction of a square meeting that criterion.
+The [formal rotation test](../ledger/Yin_L_G0490_v1.md#rotation) is also a warning about arguments using only the ordinary reflected quotient.
 
 For a natural action on a block of planes compare the [rectangles with a common action on columns](../claims/Yin_C_G0345_v971.md#statement) and the [directed graph obtained from a faithful action on the rows](../claims/Yin_C_G0345_v973.md#statement).
 The two projections can retain many different roots of unity on the same line.
 The [first formal example](../claims/Yin_C_G0345_v971.md#model) and the [second one](../claims/Yin_C_G0345_v973.md#example) meet the indicated numerical and group conditions with a positive lower bound for all integral monomials.
-They leave open the effect of actual complex conjugation.
-Test whether an abundance of roots on the unit circle forces the components to be fixed, and whether the real product of one nonneutral root with its conjugate then has only boundedly many images on a line.
-The number of components and the degree of the product must both be accounted for.
-For a conclusion on the full Task any sufficient condition still needs a proof of the required lower bound or an arithmetic construction attaining small positive measures.
+The [complete natural case](../claims/Yin_C_G0345_v977.md#statement) gives both projections and their common field.
+With a sufficiently high proportion of neutral roots a [fixed plane containing a nonneutral root](../claims/Yin_C_G0345_v978.md#statement) now gives scalar descent in either type of grid without any hypothesis on the local rank.
+Set aside further classification absent a bound for the projected measures when all such planes move, or a mechanism bearing directly on the value of the rank times height.
+
+<a id="valuation"></a>
+## Valuations on the same pair
+
+2026-12-26 UTC.
+The [two relative orders and the joint order](../claims/Yin_C_G0345_v975.md#statement) can have no index loss at all in the bounded-measure Salem test.
+The [translated denominator](../claims/Yin_C_G0904_v274.md#statement) instead has a fixed positive mean cost on all shrinking records.
+The [extended windows and depth calculation](../claims/Yin_C_G0904_v275.md#statement) show that almost all of the cost is on edges whose two endpoints have no other neighbors at that depth.
+At the original window the scalar order through that depth must exceed the degree times the square root of the number of partners per root on almost all those edges.
+The [quartic example](../claims/Yin_C_G0904_v275.md#quartic-depths) prevents inferring a short order just from the first layer.
+Test whether the uniqueness of both neighbors forces a useful relation in the two scalar completions at the given depth, and how much of the cost can actually be charged to scalar norms.
+An observation that holds only in the residue field or discards almost all of the original weighted mass does not meet this test.
