@@ -15,12 +15,12 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a short integral quotient can coexist with the required pressure and the distribution of expansion across conjugates. A pressure transition needs a further arithmetic contradiction. |
+| priority | Seek an integral comparison with bounded scaled energy and small pressure on the same inputs. For Salem numbers test an integral multiplier in the mixed bound on neutral pairs. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-2026-12-26T06:27 UTC.
+2026-12-26T06:39 UTC.
 The unrestricted question remains open under the original individual selection and joint contract.
 I compared all eight roots and their children after testing the latest candidates.
 The [bounded volume and information tests on the torus](../claims/Yin_C_G0475_v2.md#information) allow a large interior defect even with an entire low-entropy observation and two accurate endpoint buffers.
@@ -77,7 +77,20 @@ The [exclusion of a lost factor](../claims/Yin_C_G0933_v116.md#factor) treats th
 This leaves the opposite inequality missing, including for hypothetical shrinking Salem records where the pressure estimate is known.
 Set aside further lower bounds at special periods until there is an upper construction on the same points.
 
-First test whether one can use the integrality of all the conjugate traces to build an actual lift of bounded scaled cost.
+For a Salem number the [neutral coefficients in one trace](../claims/Yin_C_G0933_v117.md#statement) have a lower bound allowing a different choice between a logarithm and a square at each conjugate pair.
+The [trace dual generator](../claims/Yin_C_G0933_v117.md#dual) already tests exact integrality, without looking for a nonzero periodic point.
+For this case the next arithmetic question is whether an integral multiplier can make the sum small while keeping the product at the two real embeddings under control.
+Specifically take \(\gamma=Y(\alpha)/P'(\alpha)\ne0\) with \(Y\) an integral Laurent polynomial.
+The [trace dual formula](../claims/Yin_C_G0345_v626.md#conductor) gives integrality in every degree.
+An upper bound below (2) along some subsequence of every shrinking Salem sequence, with the real product in (1), would exclude that case.
+Pay for the multiplier at both real embeddings and retain every neutral pair.
+One first test is \(Y(X)=X^k-1\) for \(1\le k\le 2\log(1/\mu)/\mu\).
+Here the extra factor in the real product is \(4\sinh^2(k\mu/2)\le\mu^{-2}\), against \((s-2)/(s+2)=O(\mu^2)\) in the trace dual calculation.
+The missing step is simultaneous control of the weights at the neutral roots, including the cost away from \(z^k=1\).
+The [complex deletion test](../claims/Yin_C_G0917_v219.md#sum) by itself gives no such integral multiplier.
+Set aside further estimates for periodic Salem points obtained by prescribing a small neutral contribution without controlling the real product.
+
+For general records seek one integral comparison with bounded scaled energy and small pressure on the same input.
 For a hyperbolic input the relevant test is the [rounded energy of a nonzero class](../claims/Yin_C_G0345_v633.md#statement).
 For an input with circle roots the construction must survive the subgroup loss in the [finite inequality](../claims/Yin_C_G0933_v113.md#statement) or use the [large prime range](../claims/Yin_C_G0933_v116.md#statement).
 A bound only for a real interpolation with uncontrolled denominators, or just for the largest root, leaves this obstruction in place.

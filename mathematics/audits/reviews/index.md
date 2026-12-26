@@ -1,5 +1,6 @@
 # Reviews Index
 
+- [R2132 v1](Yin_R_G2132_v1.md#finding) checks the real window, the two costs on neutral pairs and the trace dual example in C933 v117.
 - [R2131 v1](Yin_R_G2131_v1.md#finding) checks the lift-dependent multiple, its minimal recurrence and the large prime divergence in C933 v116.
 - [R2130 v1](Yin_R_G2130_v1.md#finding) checks the substitution, permutation and counting of short error intervals in C933 v115.
 - [R2129 v1](Yin_R_G2129_v1.md#finding) checks both uses of the subgroup order, the Hankel and Gram determinants and the lift estimates in C933 v114.
