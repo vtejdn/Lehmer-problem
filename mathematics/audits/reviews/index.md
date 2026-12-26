@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R2176 v1](Yin_R_G2176_v1.md#finding) Checks C917 v238 on rational corrections, averaging over reduced pairs and the degree cost of removing Euler factors.
+- [R2175 v1](Yin_R_G2175_v1.md#finding) Checks C917 v237 independently and identifies the attribution to the symmetric-polynomial theorem supplied in the decision.
+- [R2174 v1](Yin_R_G2174_v1.md#finding) Checks the full first coefficient estimate, its two lemmas and consequences in C917 v237.
+- [R2173 v1](Yin_R_G2173_v1.md#finding) Checks the full sparse equation bound at arbitrary root order and its dyadic application in C917 v236.
+- [R2172 v1](Yin_R_G2172_v1.md#finding) Checks C917 v236, with the disclosed early sight of part of the decision on an older input.
+- [R2171 v1](Yin_R_G2171_v1.md#finding) Checks the rational two-block construction and the precise uniform obstruction in C345 v963.
 - [R2170 v1](Yin_R_G2170_v1.md#finding) Checks the mean over arbitrary rotation groups, the gcd of occupied indices and the degree cost of removing Euler factors in C345 v962.
 - [R2169 v1](Yin_R_G2169_v1.md#finding) Checks the localized cofactor obstruction, rational exceptions and Salem applications in C345 v960.
 - [R2168 v1](Yin_R_G2168_v1.md#finding) Challenges the two-denominator argument in C345 v961 with clustered roots, moving poles and highly correlated polynomials.

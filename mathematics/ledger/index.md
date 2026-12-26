@@ -5,6 +5,13 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0488_v1](Yin_L_G0488_v1.md#question) | A quadratic test on the odd part of the dyadic logarithm | The required cubic identity and a simultaneous change of all tested dyadic scales by cyclotomic factors. |
+| [Yin_L_G0487_v1](Yin_L_G0487_v1.md#question) | Simultaneous congruences and the failure to lift a sparse Taylor equation | Adding cyclotomic factors preserves the measure and allows an independent residue after dividing by the modulus. |
+| [Yin_L_G0486_v1](Yin_L_G0486_v1.md#question) | The loss from clustered Taylor orders in a Wronskian estimate | Clustering of the orders costs a logarithmic factor in the estimate of a single determinant. |
+| [Yin_L_G0485_v1](Yin_L_G0485_v1.md#question) | Earlier Taylor comparisons and the information in finite characters | Previous linear results, a common denominator and the failure of finite samples to determine an initial segment. |
+| [Yin_L_G0484_v1](Yin_L_G0484_v1.md#question) | Total singular expansion for an integral border with a delayed return | Delay and rank constrain the first return, with a cost for the full matrix. |
+| [Yin_L_G0483_v1](Yin_L_G0483_v1.md#question) | Prediction at a central gap and a test with consecutive cyclotomic orders | A test of the initial block against evaluations on several grids. |
+| [Yin_L_G0482_v1](Yin_L_G0482_v1.md#question) | Full polynomial norms and Taylor agreement at a Salem record | Multiplicity, unit dependence and the degree lost when taking the full norm. |
 | [Yin_L_G0481_v1](Yin_L_G0481_v1.md#question) | Cycle products and a delayed change of one companion coefficient | Signed multiplicity near a real Salem root and a lower bound for the cost of a monomial perturbation. |
 | [Yin_L_G0480_v1](Yin_L_G0480_v1.md#question) | The cost of delaying a Salem trace derivative and the location of a required zero | Exact agreement through a prescribed fraction, the full derivative cost and the necessary precision at the isolated root. |
 | [Yin_L_G0479_v1](Yin_L_G0479_v1.md#question) | Clearing denominators in a comparison from two exterior roots | An exponentially accurate approximation near zero and an exponential denominator in the projected product. |

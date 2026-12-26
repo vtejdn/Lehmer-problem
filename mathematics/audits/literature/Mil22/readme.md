@@ -16,3 +16,31 @@ For transitivity of integrality consult [The26b, Lemma 36.6, Tag 00GN](../../../
 These notes distinguish the inspected passages and editions, without a whole-book comparison.
 
 [The cyclotomic degree](Yin_U001.md#cyclotomic-degree) uses Lemma 5.9 and Theorem 5.10 in the book.
+
+<a id="finite-splitting-field"></a>
+### Finite splitting fields in characteristic zero
+
+Let \(F\) be any field of characteristic zero and \(0\ne f\in F[X]\).
+In [Mil22](#editions), Chapter 2, [Proposition 2.7 (p. 31)](../../../literature/pdf/Mil22.pdf#page=41) gives a splitting field \(E\) of \(f\) with \([E:F]\leq(\deg f)!\).
+As noted before Example 2.5 on that page, removing repeated factors leaves the splitting field unchanged.
+Since \(F\) is perfect, every irreducible polynomial over \(F\) is separable, as is the product of the distinct monic irreducible factors of \(f\) ([Definitions 2.22–2.23 and Proposition 2.24, p. 37](../../../literature/pdf/Mil22.pdf#page=47)).
+
+Applying [Proposition 3.2 (Chapter 3, p. 42)](../../../literature/pdf/Mil22.pdf#page=52) to this separable product gives \(|G|=[E:F]\) for \(G=\operatorname{Aut}_F(E)\).
+By [Definition 3.9 and Theorem 3.10(a), (b), (d), pp. 44–45](../../../literature/pdf/Mil22.pdf#page=54), \(E/F\) is Galois (finite, normal and separable) with fixed field \(E^G=F\).
+[Remark 3.14 (p. 46)](../../../literature/pdf/Mil22.pdf#page=56) identifies the orbit \(G\theta\) of \(\theta\in E\) with its \(F\)-conjugates, the distinct roots of its minimal polynomial over \(F\).
+Consequently \([F(\theta):F]=|G\theta|\), so \(\theta\) is a primitive element of \(E/F\) precisely when the images \(\sigma(\theta)\) for \(\sigma\in G\) are pairwise distinct.
+[Aside 2.26 (p. 38)](../../../literature/pdf/Mil22.pdf#page=48) anticipates the existence of a primitive element for every finite extension of a perfect field.
+
+I checked these statements in the text and on the rendered pages solely for attribution in a self-contained argument.
+I did not review the proofs or invoke any result on extending valuations.
+
+<a id="symmetric"></a>
+### Symmetric polynomials over the integers
+
+In Chapter 5 the section [Symmetric polynomials, p. 99](../../../literature/pdf/Mil22.pdf#page=109) takes a commutative ring \(R\) with identity.
+[Theorem 5.36, p. 100](../../../literature/pdf/Mil22.pdf#page=110) states that every symmetric polynomial in \(R[X_1,\ldots,X_n]\) is a polynomial over \(R\) in the elementary symmetric polynomials.
+In particular one can take \(R=\mathbb Z\) or a polynomial ring over \(\mathbb Z\) in the variables of the other lists.
+The proof on pp. 100–101 orders by total degree and then lexicographically.
+The [leading monomial and subtraction in (11)–(12), p. 101](../../../literature/pdf/Mil22.pdf#page=111) use the differences of successive exponents.
+I checked the statement, ring convention and this proof step in the text and the rendered book pages for attribution.
+I did not audit the source proof.

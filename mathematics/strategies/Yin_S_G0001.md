@@ -15,10 +15,21 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test rational approximation of a fixed fraction of the coefficients in S25. Retain the independent test of an integral correction acting on the entire lift, with its index and cost on the same point. |
+| priority | Test strict minimality, nonuniform probability laws on actual periodic groups and arithmetic recovery on the original sequence from a translated recurrence. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-26T14:31 UTC.
+I compared all eight main routes and their children after testing [weighted Taylor equations](Yin_S_G0025.md#weighted).
+A [nonlinear estimate](../claims/Yin_C_G0917_v236.md#powers) and [rational correction](../claims/Yin_C_G0917_v238.md#statement) reduce the length required for a useful match when the logarithmic norm grows.
+The [integral linear comparison](../ledger/Yin_L_G0485_v1.md#earlier) already follows from the earlier estimate in C917 v94 with a common denominator.
+The [single missing prime](../claims/Yin_C_G0345_v963.md#statement) and [simultaneous congruences](../ledger/Yin_L_G0487_v1.md#question) distinguish arithmetic requirements on the original record.
+Pause S25 at the choice of a sufficiently inexpensive correction.
+Keep the other dispositions.
+Give the next tests to strict minimality before padding, nonuniform lifts on the [actual periodic group](../claims/Yin_C_G0933_v138.md#pressure) and the use of an integral translated recurrence to recover information lost in the [projection at one prime](../claims/Yin_C_G0917_v138.md#limits).
+Test whether the latter can force a contradiction for the full input or lead to a small integral presentation.
+Another improvement confined to a local recurrence will not justify sustained allocation.
 
 2026-12-26T12:48 UTC.
 I compared the eight main routes and all their children before adding [S25](Yin_S_G0025.md#mechanism).

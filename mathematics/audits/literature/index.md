@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Mus22](Mus22/readme.md#overview) | Unaudited discovery overview of commutative algebra and [the graded proof of the Artin–Rees lemma](Mus22/readme.md#graded). |
 | [Hug26](Hug26/readme.md#overview) | Unaudited discovery overview of the continuous relaxation for small Mahler measure and the arithmetic conditions on an actual orbit. |
 | [Che26](Che26/readme.md#overview) | Unaudited discovery overview of the group Lehmer construction and its normalization for finite cyclic factors. |
 | [CFMZ26c](CFMZ26c/readme.md#overview) | Unaudited discovery overview of the entropy thresholds, recurrence errors and the exclusion of Salem numbers in the algebraic Bernoulli convolution problem. |
@@ -81,7 +82,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [LLBS13](LLBS13/readme.md#edition) | Zero-shift lattice Gaussian identity. |
 | [MMNP23](MMNP23/readme.md#edition) | Characteristic polynomial under a rank perturbation. |
 | [Tao11](Tao11/readme.md#edition) | [Two orders of integration and the repeated display](Tao11/Yin_U001.md#fubini) and [bounded convergence](Tao11/Yin_U001.md#bounded-convergence) in the preliminary edition. |
-| [Mil22](Mil22/readme.md#editions) | [Book contents](../../literature/contents/Mil22.md), page correspondence with the course notes and [the degree of a primitive root of unity](Mil22/Yin_U001.md#cyclotomic-degree). |
+| [Mil22](Mil22/readme.md#editions) | [Book contents](../../literature/contents/Mil22.md), page correspondence with the course notes, [finite splitting fields](Mil22/readme.md#finite-splitting-field), [symmetric polynomials](Mil22/readme.md#symmetric) and [the degree of a primitive root of unity](Mil22/Yin_U001.md#cyclotomic-degree). |
 | [Ked26](Ked26/readme.md#edition) | [The equal-index transform and phase count](Ked26/Yin_U001.md#ked26-u001) and [a unit occurring only once under (3.1)](Ked26/Yin_U002.md#example). |
 | [Ked24](Ked24/readme.md#editions) | [The angles in Lemma 4.1](Ked24/Yin_U001.md#ked24-u001) and [the missing condition on common zeros in Lemma 5.1](Ked24/Yin_U002.md#ked24-u002). |
 | [Mon10](Mon10/readme.md#normalization) | Unaveraged gap moments with the normalization from [MV86](../../literature/contents/MV86.md). |

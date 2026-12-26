@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Seek an integral comparison with inexpensive initial coefficients after cancellation. Test the order of agreement and the measure cost on the same pair. |
+| disposition | paused |
+| priority | Resume for a construction on the actual records meeting the joint cost of height and order of agreement, or an arithmetic constraint on those records that removes a known obstruction. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mechanism"></a>
@@ -56,8 +56,33 @@ A delayed derivative retains its logarithmic normalization cost.
 The algebraic group of the original conjugates restricts the near real zero in the cycle test.
 Defer both constructions.
 
-Test the low block itself as a competitor when two blocks are separated by a fixed fraction of the degree.
+One possible choice is the low block itself as a competitor when two blocks are separated by a fixed fraction of the degree.
 The [relative band comparison](../claims/Yin_C_G0345_v332.md#statement) covers sufficiently narrow blocks.
 The outstanding issue is whether the logarithmic measure of a block can grow without bound at the remaining ratios while the full integral polynomial has small positive measure.
 On finding a necessary condition, test the opposite construction on the actual records before investing in refinements.
-Set aside this mechanism if the only available agreement uses a denominator cost or a degree larger than every constant times the order of agreement and there is no way to remove that loss.
+
+<a id="weighted"></a>
+## Weighted equations and the choice of a correction
+
+2026-12-26 UTC.
+The [earlier linear estimates](../ledger/Yin_L_G0485_v1.md#earlier), in particular [C917 v94](../claims/Yin_C_G0917_v94.md#statement) with a common denominator, already give the integral comparison above.
+The [sparse equation estimate](../claims/Yin_C_G0917_v236.md#statement) also allows a growing root order, arbitrary complex coefficients in a bounded number of terms and several bounded powers of the unknown, with no Taylor integrality requirement.
+The [separate bound on the first nonzero coefficient](../claims/Yin_C_G0917_v237.md#statement) uses a different argument.
+It applies before integrality is used for elimination.
+A bound on one [Wronskian minor](../ledger/Yin_L_G0486_v1.md#question) can lose the logarithm of the interval length.
+
+Use the [unrotated powers](../claims/Yin_C_G0917_v236.md#powers) of a shrinking irreducible unit minimum \(P\) of degree \(d\) and logarithmic measure \(\mu\).
+For \(0<u<(\log2)/48\) take the least dyadic \(b\) with \(b\mu\ge u\), \(G=(F_{2b}/F_b)^{1/b}\) and \(T=b^{-1}\int|\log|F_{2b}/F_b||\).
+Here \(T\to\infty\).
+By the [corrected comparison](../claims/Yin_C_G0917_v238.md#statement) it suffices to find on a subsequence a rational multiplier of joint height \(k\) and an equation of the above type for the resulting germ through order \(N-1\) such that
+\[
+           (1+k)(1+d/(bN))=o(T).
+\]
+The case of the equation \(w-1\) already allows arbitrary complex rational approximation.
+For the original rotation test the [quantitative cost](../claims/Yin_C_G0917_v238.md#cost) applies at every order of agreement.
+
+[Full polynomial norms](../ledger/Yin_L_G0482_v1.md#question), [prediction on consecutive grids](../ledger/Yin_L_G0483_v1.md#question) and [delayed returns in a larger matrix](../ledger/Yin_L_G0484_v1.md#question) have not furnished an integral comparison.
+The [central gap test](../claims/Yin_C_G0345_v963.md#statement) allows the first block to have unbounded measure even at vanishing relative width once one prime is permitted in the denominators.
+The [simultaneous residue calculation](../ledger/Yin_L_G0487_v1.md#question) and [odd part of the logarithm](../ledger/Yin_L_G0488_v1.md#question) show how adding cyclotomic factors defeats two ways of forcing an equation.
+They are exploratory tests on reducible inputs.
+Defer these choices until an argument uses arithmetic restrictions on the original irreducible records or produces a correction with the displayed cost.
