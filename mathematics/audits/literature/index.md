@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Hug26](Hug26/readme.md#overview) | Unaudited discovery overview of the continuous relaxation for small Mahler measure and the arithmetic conditions on an actual orbit. |
+| [Che26](Che26/readme.md#overview) | Unaudited discovery overview of the group Lehmer construction and its normalization for finite cyclic factors. |
 | [CFMZ26c](CFMZ26c/readme.md#overview) | Unaudited discovery overview of the entropy thresholds, recurrence errors and the exclusion of Salem numbers in the algebraic Bernoulli convolution problem. |
 | [Vou26](Vou26/readme.md#overview) | Unaudited discovery overview of the irreducible non-reciprocal spectrum and the remaining hypothesis on reciprocal factors. |
 | [FLV22](FLV22/readme.md#overview) | Unaudited discovery overview of Wilson loops and [the general correlation inequality](FLV22/readme.md#ginibre). |

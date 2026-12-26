@@ -5,6 +5,10 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0481_v1](Yin_L_G0481_v1.md#question) | Cycle products and a delayed change of one companion coefficient | Signed multiplicity near a real Salem root and a lower bound for the cost of a monomial perturbation. |
+| [Yin_L_G0480_v1](Yin_L_G0480_v1.md#question) | The cost of delaying a Salem trace derivative and the location of a required zero | Exact agreement through a prescribed fraction, the full derivative cost and the necessary precision at the isolated root. |
+| [Yin_L_G0479_v1](Yin_L_G0479_v1.md#question) | Clearing denominators in a comparison from two exterior roots | An exponentially accurate approximation near zero and an exponential denominator in the projected product. |
+| [Yin_L_G0478_v1](Yin_L_G0478_v1.md#question) | Real intersections on an ellipse and the cost of clearing denominators | Real comparisons with bounded joint height and the arithmetic cost of an integral scalar on degree records. |
 | [Yin_L_G0477_v1](Yin_L_G0477_v1.md#question) | Alternating signs on cyclotomic grids and the total measure of one irreducible polynomial | A shrinking annulus with growing total logarithmic measure in a separated limit. |
 | [Yin_L_G0476_v1](Yin_L_G0476_v1.md#question) | Prime divisors of the numerator of a periodic trace in a power order | Distinct prime support of a powered trace numerator after accounting for the periodic denominator. |
 | [Yin_L_G0475_v1](Yin_L_G0475_v1.md#question) | Partial prediction and sparse sums on periodic solution groups | Entropy of partially predicted outputs, two observations at sufficiently large prime periods and simultaneous requirements on independent sparse summands. |

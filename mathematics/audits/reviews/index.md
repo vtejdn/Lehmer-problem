@@ -1,5 +1,16 @@
 # Reviews Index
 
+- [R2170 v1](Yin_R_G2170_v1.md#finding) Checks the mean over arbitrary rotation groups, the gcd of occupied indices and the degree cost of removing Euler factors in C345 v962.
+- [R2169 v1](Yin_R_G2169_v1.md#finding) Checks the localized cofactor obstruction, rational exceptions and Salem applications in C345 v960.
+- [R2168 v1](Yin_R_G2168_v1.md#finding) Challenges the two-denominator argument in C345 v961 with clustered roots, moving poles and highly correlated polynomials.
+- [R2167 v1](Yin_R_G2167_v1.md#finding) Checks the quotient height and cancellation theorem for initial agreement in C345 v961.
+- [R2166 v1](Yin_R_G2166_v1.md#finding) Checks every prefix length in the rational sequence with one nonintegral coefficient and the two separate interpolation bounds in C345 v959.
+- [R2165 v1](Yin_R_G2165_v1.md#finding) Checks the first occupied coefficient and scalar normalization of exact integral changes of radius in C345 v958.
+- [R2164 v1](Yin_R_G2164_v1.md#finding) Challenges the concentration estimates, continuation and arithmetic comparison for C345 v956.
+- [R2163 v1](Yin_R_G2163_v1.md#finding) Checks the rational approximation theorem for initial coefficients and its integer consequence in C345 v956.
+- [R2162 v1](Yin_R_G2162_v1.md#finding) Checks real and integral padding at a fixed neutral conjugate in C345 v957.
+- [R2161 v1](Yin_R_G2161_v1.md#finding) Checks the square-root threshold for arbitrary monic real traces and the integer applications in C345 v955, including the pair estimate used in torsion removal.
+- [R2160 v1](Yin_R_G2160_v1.md#finding) Checks the level estimates for trace polynomials, arithmetic gap and powered Salem consequences in C345 v954.
 - [R2159 v1](Yin_R_G2159_v1.md#finding) Checks interpolation for close neutral roots, the local resultant estimate and separated-block consequences in C933 v142.
 - [R2158 v1](Yin_R_G2158_v1.md#finding) Checks sparse signed pairs, the determinant choice, entropy on the periodic subgroup and extraction from a fourth moment in C933 v141.
 - [R2157 v1](Yin_R_G2157_v1.md#finding) Checks the finite phase and alphabet bounds, logarithmic costs, large-prime order and hyperbolic comparison in C933 v140.

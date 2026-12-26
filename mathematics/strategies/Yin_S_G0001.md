@@ -15,10 +15,21 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an integral correction acting on the entire lift, with its index and cost on the same point. Use the larger logarithmic threshold where available. Also test constructions that control the total measure of a full factor. |
+| priority | Test rational approximation of a fixed fraction of the coefficients in S25. Retain the independent test of an integral correction acting on the entire lift, with its index and cost on the same point. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-26T12:48 UTC.
+I compared the eight main routes and all their children before adding [S25](Yin_S_G0025.md#mechanism).
+The [horizontal level bound](../claims/Yin_C_G0345_v955.md#statement) works for arbitrary real trace roots and complex pairs with multiplicity.
+It needs a bound on the number of nonreal intersections at one level.
+The [padding comparison](../claims/Yin_C_G0345_v957.md#statement) distinguishes real and integral multipliers at a fixed neutral conjugate, with no uniformity for the changing records.
+Defer this choice until there is an integral construction at varying degree.
+The [initial coefficient comparison](../claims/Yin_C_G0345_v956.md#statement) is independent of the number of expanding conjugates and the degree of the approximant.
+I give the next construction test to this approach.
+It does not select a rounded integral representative in [S24](Yin_S_G0024.md#next), pay for discarded factors in [S19](Yin_S_G0019.md#window-falsification-and-multiscale) or change the need for cancellation on the original grids in [S8](Yin_S_G0008.md#route).
+Keep the other dispositions and the separate periodic criterion below.
 
 2026-12-26T11:28 UTC.
 The unrestricted question remains open under the original individual selection and joint contract.
