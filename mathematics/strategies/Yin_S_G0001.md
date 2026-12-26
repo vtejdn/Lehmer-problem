@@ -20,7 +20,7 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-2026-12-26T06:39 UTC.
+2026-12-26T06:42 UTC.
 The unrestricted question remains open under the original individual selection and joint contract.
 I compared all eight roots and their children after testing the latest candidates.
 The [bounded volume and information tests on the torus](../claims/Yin_C_G0475_v2.md#information) allow a large interior defect even with an entire low-entropy observation and two accurate endpoint buffers.
@@ -84,9 +84,9 @@ Specifically take \(\gamma=Y(\alpha)/P'(\alpha)\ne0\) with \(Y\) an integral Lau
 The [trace dual formula](../claims/Yin_C_G0345_v626.md#conductor) gives integrality in every degree.
 An upper bound below (2) along some subsequence of every shrinking Salem sequence, with the real product in (1), would exclude that case.
 Pay for the multiplier at both real embeddings and retain every neutral pair.
-One first test is \(Y(X)=X^k-1\) for \(1\le k\le 2\log(1/\mu)/\mu\).
-Here the extra factor in the real product is \(4\sinh^2(k\mu/2)\le\mu^{-2}\), against \((s-2)/(s+2)=O(\mu^2)\) in the trace dual calculation.
-The missing step is simultaneous control of the weights at the neutral roots, including the cost away from \(z^k=1\).
+The [working estimate at the two real roots](../drafts/Yin_D_G0043.md#range) suggests that multipliers of almost the full degree may be tested.
+The [ordinary determinant comparison](../drafts/Yin_D_G0043.md#test) leaves an arithmetic selection missing even before imposing the length constraint.
+For a binomial the same exponent must control the weights away from the roots it suppresses.
 The [complex deletion test](../claims/Yin_C_G0917_v219.md#sum) by itself gives no such integral multiplier.
 Set aside further estimates for periodic Salem points obtained by prescribing a small neutral contribution without controlling the real product.
 
