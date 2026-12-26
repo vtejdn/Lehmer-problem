@@ -22,6 +22,10 @@ When an executed computation is retained or cited as evidence, changes a route d
 Its context may be an authorized question, Task, route, exploration entry, Claim or source unit.
 A script supplied for future execution must remain marked not run until actually executed.
 
+Before extending a finite verification range, widening a parameter grid or expanding a J scan, identify which route decision would change under a positive outcome and under a negative one.
+Stop expanding a confirmatory scan unless the expansion closes a proved finite reduction or enters a qualitatively new regime where a previously inactive obstruction can appear.
+Use further computation to extract structure from small exact instances, such as extremal witnesses, active dual multipliers, tight slack, scaling exponents or symbolic invariants, or direct the effort toward analytic study of the obstruction.
+
 A compact comment block or existing exploration section can supply a small computation's execution information.
 Each retained authored computation, including a single program or dataset, has one numbered J directory with a concise README; link existing fixed evidence instead of copying it into another report.
 Preserve decisive parameters, outcomes and limitations when they matter; do not invent a theorem, analytic reduction or review merely to fill the template.
@@ -235,6 +239,7 @@ For symbolic calculations, record domain assumptions and the verification needed
 Exact arithmetic certifies only the finite identity, inequality, or bounded parameter region actually checked, subject to the recorded mathematical reduction.
 It does not establish all-order positivity, untested parameters, convergence, or an exchange of limits and integrals.
 Floating-point scans, truncated expansions, and random trials are observations unless a separate rigorous argument supplies the required error control and coverage.
+Apply the [scan expansion rule](#when-to-retain-a-computation-record) before increasing that coverage.
 
 Use checks relevant to the mathematical property: known identities, small exact cases, an independent calculation, or justified error bounds.
 Preserve counterexamples and discrepancies with their parameter settings.

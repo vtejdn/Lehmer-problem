@@ -30,10 +30,10 @@ author: Author
 State the advance sought and the mechanism that could achieve it.
 
 ## Central Obstruction and Key Open Points
-State the decisive barrier and main unresolved premises.
+Keep only the decisive barrier and unresolved premises whose resolution could move, bypass or test it, pruning settled or downstream-absorbed points and keeping useful routine follow-ups in C or L.
 
 ## Next Discriminating Step and Decision Conditions
-State the next test and how its outcomes would change the route.
+Name a focused test that can move or test the central barrier, explain why its gain survives known downstream barriers and state how its outcomes change the route decision.
 
 ## Evidence Pointers
 Link the exact L, C, J or R evidence that supports the current strategy.

@@ -44,7 +44,7 @@ Use the obligations that the current action actually triggers.
 | Action | Required scope |
 | --- | --- |
 | Explore | Identify the question, tested scope, tentative assumptions and what the next action can distinguish. Before a substantial argument, including a nontrivial intermediate step, apply [reuse before proof](knowledge-reuse.md#reuse-before-proof). |
-| Recognize a known result | Check its source and actual applicability and state any outstanding obligation. [Known result trigger](knowledge-reuse.md#recognized-known-results) |
+| Recognize a known result | Apply the [known-result rule](knowledge-reuse.md#recognized-known-results) to check applicability and handle pending attribution. |
 | Retain a useful finding or failure | Keep reproducible evidence, consequences and limits at the [responsible mathematical home](ledger.md#exploration-and-history). |
 | Register a candidate or reusable statement | State the exact proposition and actual inputs and gaps. Register real decisions under the [Claim rules](claims.md#claim-registration). |
 | Adopt a proof or refutation | Verify supporting argument, actual dependencies and applicable review before adopting the assessment. [Claim review](claims.md#separate-assessment-fields) |
@@ -187,12 +187,14 @@ Reuse confirmed [work-start results](#shared-repository-work-starts) in the same
 First inspect the actual human assignment, applicable worktree, Task decision and necessary inputs.
 For research advancement, confirm prior authorization and apply the [continuous execution and stop rules](#continuous-execution-and-stop-boundaries).
 Before relying on a version, check applicable objections and source evidence for that use.
-Preserve concurrent work and use ordinary reading and search to locate the relevant C/T/S and actual input versions.
+Preserve concurrent work and locate the relevant materials and actual input versions through [progressive local reading](knowledge-reuse.md#reuse-before-proof).
+At a sustained start or restart, apply [Task-level rebalancing](strategies.md#rebalance-routes-for-each-task) to the current route and its alternatives.
 
-During active exploration, carry derivations, calculations and falsification probes forward in a continuing D or existing responsible material.
-Keep minor steps together and give a separate C, L or S only to material that needs its own mathematical or coordination home.
-Retain substantive mathematics, decisive obstructions or failures, and required review or handoff evidence in the responsible C, L, R or J under the [content rule](records.md#substantive-material-retention).
-Update derived navigation when its underlying facts or locators change.
+Use a continuing D or existing J as appropriate for active derivations, calculations and probes.
+Apply the [pre-work ordering, downstream-barrier check and boundary tests for strengthened reductions](strategies.md#choosing-and-revising-a-route) before investing in sustained local work.
+When a milestone stabilizes, batch the surviving mathematics into coherent fixed [Claims](claims.md#claim-registration) and group suitable review findings in a [shared R](proof-audits.md#review-scope-and-records).
+Use [L](ledger.md#substantive-mathematical-operations) for distinct exploration evidence or synthesis and apply the [content rule](records.md#substantive-material-retention) to necessary mathematics and handoff evidence.
+Apply [settled-batch navigation and checks](#exploration-round-closeout) when those inputs settle.
 
 1. State the next useful question, assumptions and discriminating investigation. [Exploration obligations](#work-obligations)
 2. Reuse applicable prior results and choose a justified proof, counterexample, computation or search route. [Strategy selection](strategies.md#choosing-and-revising-a-route)
@@ -248,16 +250,24 @@ Preserve the exact conditions of a failed argument and distinguish them from a r
 The responsible main agent steers the overall route to a complete answer to the original Task, checking how the full chain fits together, combining results from branches and addressing decisive bottlenecks.
 Check the actual Task and [effective shared limits](#continuous-execution-and-stop-boundaries) when choosing direct work or delegation.
 Give each delegate an exact discriminating question, the necessary inputs and scoped writes, and explain how each possible outcome would change the route to the Task objective.
+For mathematical and computational delegates, supply a minimal self-contained brief with exact definitions and normalizations, hypotheses, the target statement or falsification goal and known small-case obstructions.
+Include the applicable Task-level central obstruction or downstream barrier and the exact writable D or J destination for any authorized writes.
+Set a stop-and-return boundary tied to the assigned target.
+If the target stalls, the delegate stops and returns the exact failing step, counterexample or evidence of the obstruction to the main agent.
+Any pivot after a stall, including weakened local variants, adjacent finite cases or expanded confirmatory scans, requires a revised assignment from the main agent.
 Use [agent-S](agent-S.md#when-to-delegate-and-assignment-boundaries) proactively for delegated exploration of substantively new mechanisms for the whole Task and ordinary delegates for concrete investigations.
 Coordinate shared resources, dependencies, overlapping edits, retention and review.
 A delegate can continue a Draft within its actual assignment and request additional parallel work through the main agent.
 
 Keep a globally coupled construction, simultaneous witnesses or interdependent parameters with one researcher who can work through the whole mechanism.
-Delegate auxiliary work where the interface is known.
+Apply the [bottleneck ordering and its conditions on parallel work](strategies.md#choosing-and-revising-a-route) before assigning an auxiliary prerequisite or complementary lemma, even when its interface is known.
 Independent mechanisms may proceed in parallel under their shared limits.
+When an uncertain load-bearing conjecture warrants parallel work, consider pairing a proof attempt with a lightweight boundary or extremal counterexample probe.
 Choose an available model and reasoning effort suited to the decisive mathematical judgments.
 
 Reallocate work as its premises, results or use change under the [route selection, investment and curtailment rules](strategies.md#choosing-and-revising-a-route).
+Assess the central obstruction separately for each Task, including on shared routes.
+If the obstruction stays unmoved, apply [Task-level rebalancing](strategies.md#rebalance-routes-for-each-task) to select a test of an eligible untested root or escalate when none remains.
 Coordinate the end or redirection of affected assignments, keep S current and retain necessary results, failures, checks and restart conditions at their responsible homes.
 
 When integrating decisive results or assessing a chain with repeated gaps, trace the complete argument from the original hypotheses to the objective.
@@ -265,11 +275,12 @@ Verify that witnesses coexist, choices are compatible, cases cover the inputs an
 State the first unsupported implication and its scope.
 Use the result to assign independent obligations and necessary proof work.
 Apply actual [independence conditions](proof-audits.md#review-arrangements) to everyone who contributed reasoning.
+Arrange the [early isolated independent R](proof-audits.md#independent-review-obligations) for a newly established load-bearing bottleneck Claim before building a chain of dependent Claims, using the same rule's conditional continuation when qualified isolation is unavailable.
 
 <a id="candidate-research-follow-up"></a>
 
 For a returned candidate, decide whether to test, clarify, defer or await a specific prerequisite.
-For a selected live route, perform or assign the next discriminating investigation with its actual inputs, limits, reporting point and possible consequences.
+For a selected live route, perform the next discriminating investigation or assign it with its actual inputs, limits, reporting point and possible consequences under the [delegate brief rule](#research-coordination).
 Use the returned evidence to continue, narrow or redirect and maintain the actual decision and findings at the S and mathematical homes.
 Apply proof/refutation direction changes to the actual assignments and dependencies within current execution authority. [Direction rule](strategies.md#proof-and-refutation-direction)
 
@@ -294,6 +305,10 @@ Preserve needed content and repair consumers before retiring redundant drafts.
 The main agent completes or specifically delegates any fixed retention needed for a bounded D/J handoff.
 Apply the same pre-delivery preservation rule to worthwhile derivations or counterexamples from bounded discussion when actual writing authority covers them.
 Check the changed materials and their affected consumers at the proportionate scope.
+By default, maintain affected navigation and run a proportionate `check.py` once per settled research batch.
+For body-only batches, pass the changed paths under [Check selected files](../../scripts/readme.md#check-selected-files).
+When retiring D or S or renaming or removing anchors, include affected consumer files or run an unscoped check that covers them.
+Inspect affected links and prose dependencies directly wherever the checker has no coverage.
 Clear settled worklist entries under the [worklist disposition rule](records.md#sole-rolling-worklist-and-current-edits) and remove the round's disposable operational files under the [creator cleanup rule](organization.md#temporary-storage).
 
 Consolidate applicable conversation and writing guidance under the [active summarization rule](preferences.md#active-summarization-and-rolling-maintenance) before scoped Git delivery.
@@ -308,11 +323,13 @@ An effective stop takes precedence over further proof, review or organization be
 
 ### Closing an Exploration Round
 
-Compare the round with the original Task and state the actual advance, exclusion or remaining gap.
+For each affected Task, state the advance, exclusion or remaining gap under its original contract and assess whether the round moved its central obstruction, including when it established useful local Claims.
 Explain how branch results fit the original inputs and which links remain conditional.
 Apply the [route assessment and curtailment rule](strategies.md#choosing-and-revising-a-route) to decide the disposition and next investigation.
+When the obstruction stays unmoved, state that in the assessment, identify any eligible untested roots and use [Task-level rebalancing](strategies.md#rebalance-routes-for-each-task) to prioritize a bounded test or agent-S comparison of those roots or escalate when none remains.
 For a stopped or completed Task, give the actual result or effective stop condition.
-Maintain the current S decision and continuation point under the [strategy rule](strategies.md#choosing-and-revising-a-route).
+Maintain the current S decision and next step and [prune settled or downstream-absorbed open points](strategies.md#rolling-document-regime).
+Retain distinct [Ledger evidence](ledger.md#substantive-mathematical-operations) and apply the [settled-batch checks](#exploration-round-closeout).
 For continuing autonomous research, return to the [common work start](#shared-repository-work-starts) before the next round for the applicable Git and board refresh and coordination checks.
 
 ## Workspace Boundaries

@@ -22,6 +22,9 @@ Before investing substantial work in a nontrivial intermediate claim, definition
    Read the actual candidate materials and necessary context before judging applicability; an index summary or repository description supplies no accepted mathematical input.
 4. When those layers remain insufficient, search other external literature and primary sources for results, alternative formulations, proof techniques and counterexamples under the [search policy](literature-search.md#autonomous-literature-search).
 
+In a mature repository, use indexes, Claim statements and current assessments, Ledger outcomes and Strategy obstruction summaries to select relevant local C, L and S materials.
+Open full historical proofs, long exploration accounts or superseded versions when verifying the actual interface, investigating a concrete doubt or adapting a mechanism.
+
 Stop advancing through these layers once there is sufficient usable evidence.
 This priority requires neither visiting every repository nor delaying an already identified adequate primary source, and grants public ACME work no higher mathematical authority.
 When an existing result covers the needed step, check its assumptions and invoke it directly, citing the project Claim and supporting proof version or the external source as appropriate.
@@ -51,11 +54,14 @@ New deductions and changed dependencies follow the [mathematical-operation rules
 <a id="recognized-known-results"></a>
 ### When a Known Result Is Recognized
 
-Recognizing a substantive step as a named or established theorem triggers a source check during exploration, even when its proof is short, the agent can reproduce it, or an existing local proof has passed review.
-A plausible identification is a search lead until checked.
+Check the source of a recognized substantive result during exploration, subject to the attribution exception below.
+When the exact statement, hypotheses, constants or nonstandard conditions could affect the current argument, check the primary source immediately under the [external-input rules](literature-audits.md#accepted-external-inputs).
 Reuse an adequate recorded source check first, then search local literature and external sources as needed.
-A local proof alone can settle the mathematics without settling the source attribution; it is not sufficient evidence to stop the latter check.
-Complete the source check or handle its unresolved facts and follow-up under the [pending-literature rule](records.md#pending-literature-work) before handing off the research step; do not defer it silently to manuscript preparation.
+
+During a tentative conditional probe in D, pure bibliographic attribution may wait if the step is already mathematically secure, for example by a short verified local proof or a standard elementary fact.
+Mark the attribution as pending in D and defer citation verification, `references.bib` registration, nonessential PDF retrieval and the discovery overview while the lead remains unverified and the derivation is still tentative.
+Before fixed retention in C or L or handoff, verify the attribution or record the unresolved attribution and next action in `mathematics/maintenance.md` under the [pending-literature rule](records.md#pending-literature-work).
+If a work is confirmed and actively ingested for continuing research, apply [common source preparation](literature.md#source-preparation) at that point.
 
 Check a precise source statement and locator, match the hypotheses and conclusion, and record whether the source is an actual proof input, attribution for a known result proved locally, or a related result that does not cover the step.
 Follow the [dependency distinctions](claims.md#dependencies-and-corrections).

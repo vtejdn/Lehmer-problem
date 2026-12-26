@@ -27,11 +27,11 @@ Search when the following situations arise and the available evidence does not a
 | Trigger | Search purpose |
 | --- | --- |
 | A nontrivial intermediate step or definition-related assertion is about to receive substantial proof work, and existing inputs do not settle it | Apply [reuse before proof](knowledge-reuse.md#reuse-before-proof) to find established results, direct applications or useful mechanisms before developing a project proof. |
-| A substantive step is recognized as a named or established result, but its exact source has not been checked | Apply the [known-result source check](knowledge-reuse.md#recognized-known-results), even if a short or reviewed local proof is available. Verify the identification and distinguish source attribution from actual proof reliance. |
+| A substantive step is recognized as a named or established result, but its exact source has not been checked | Under the [known-result rule](knowledge-reuse.md#recognized-known-results), check the primary source immediately if it could affect the argument and defer pure attribution only for eligible tentative D probes. |
 | A new problem lacks an adequate local account of existing work | Identify standard terminology, central results, known restrictions, and the relevant literature. |
 | A critical input is known only through a secondary citation, or its exact hypotheses or version are unclear | Locate the primary source and verify the statement, assumptions, and version actually needed. |
 | A suspected error, conflicting conclusion, or version discrepancy could affect an argument | Check corrections, other versions, subsequent citations, and alternative proofs. |
-| A route has a specific recorded obstruction and current methods are not making progress | Search for tools, equivalent formulations, counterexamples, or methods addressing that obstruction. |
+| A route has a specific recorded obstruction and current methods are not making progress | Translate recurring structural losses or coupling barriers into standard terms across relevant fields and search for known impossibility theorems, sharp counterexample families, canonical normal forms and tools that could address the obstruction. |
 | A concrete new lead suggests a useful proof mechanism or connection to another area | Explore the lead and explain how it could supply a needed structure or advance the authorized question. |
 | A proposed conclusion asserts novelty, priority, an unresolved problem, or absence of a known method | Search synonymous and equivalent formulations and relevant earlier and later citations before making the assertion; state the limits of that search. |
 

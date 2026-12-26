@@ -10,14 +10,14 @@ An actually performed new review of fixed mathematics can add necessary evidence
 A [duplicate comparison](records.md#same-author-transfer-and-duplicate-comparison) establishes confirmed overlap and its actual limits.
 Keep an actual R finding's exact inputs, relationship, scope, useful negative findings and adoption facts distinct from a C proof or repeated L narration; changed inputs or arguments acquire no old review through a merge.
 Apply the [work-obligation rules](workflow.md#work-obligations): the review requirements here govern evidence registered for a Claim assessment, acceptance of a result, selection of reviewed support or Task completion.
-Local checks can occur at any point during exploration and may be recorded with the attempt under its Task, route or question.
-They need not wait for Claim registration or completion of a whole proof review.
+Keep informal checks of fluid steps inline with the attempt in its working D.
 Describe what was actually checked and retain gaps; a local check alone does not certify an unchecked argument or change its canonical assessment.
 When a review is registered or relied on for acceptance, provide the exact statement, support and review bindings below.
 
 Use an actual numbered fixed R material, such as `mathematics/audits/reviews/Author_R_F0001_v1.md`, with the short author header and exact input locators.
 Every formal project-review finding belongs to fixed R, including self-review, independent review and genuinely unestablished historical/source relationships, with partial, negative, unresolved and unadopted findings retained at their actual scope.
 Several findings may share one appropriate R; a standalone local review needs no invented C.
+For a coherent batch of intermediate Claims fixed at a stable milestone, prefer a shared R for their actual self-reviews, giving each finding its own anchor, relationship row and bindings for its actual inputs.
 U inspections, manuscript-local reviews and J checker programs/outputs retain their own responsibilities, with formal project R findings linking their actual inputs and limits.
 Ordinary checks within an argument or discussion stay with that argument unless they constitute a separately relied-upon formal review; create no empty R for an open Claim.
 Review identity is separate from the inspected Claim or Task's number and physical version.
@@ -245,14 +245,19 @@ A template is neither authorization nor a completed record.
 
 Arrange independent inspection at key proof points and after repair of an independently identified gap.
 Judge key points by mathematical interfaces and the actual Task scope.
+When first establishing a nonroutine bottleneck Claim on which a chain of downstream Claims will depend, obtain a targeted [isolated independent review](workflow.md#isolated-independent-review) and record its R finding before building the chain.
+Check the critical interface, including delicate quantifier order, uniform estimates, limit and integral interchanges or cancellations when they carry the proof.
+The early finding can supply or supplement the intermediate Claim's review evidence.
+A complete proof with resolved dependencies and adequate recorded `self-reviewed` R may still support an intermediate `proved` Claim.
+If a qualified isolated reviewer is unavailable at this stage, downstream work may proceed explicitly conditional on the bottleneck proof surviving independent review, with a preference for boundary or falsification checks alongside it.
+Record in the responsible S or handoff and report to the human that the bottleneck Claim has only self-reviewed coverage and still needs independent R.
+
 Completion of a mathematical proposition Task by proof or verified counterexample or refutation requires independent coverage of the complete logical chain, including the exact contract, support and dependencies.
 Retain the independently reviewed fixed R finding or complementary findings, and adopt them in the completion decision.
+Reuse earlier independent findings, including the targeted review of a bottleneck Claim, only for the precise unchanged inputs and scope they cover.
 When a qualified independent reviewer is unavailable, keep the Task `active`, record the candidate proof or refutation and report the unmet review requirement to the human.
 For other Tasks, arrange independent verification proportionate to their actual completion criteria.
 Honor any explicit human review requirement.
-
-A complete proof with adequate self-review may support an intermediate `proved` Claim.
-Reuse earlier independent findings only for the precise unchanged inputs and scope they cover.
 
 ### Finding-level review relationships
 

@@ -18,7 +18,9 @@ Work within the [current Task authorization and effective limits](workflow.md#co
 Use the [strategy criteria](strategies.md#choosing-and-revising-a-route) to decide whether a bounded search by agent-S can inform the next choice.
 
 - A recurring global barrier persists across active routes.
-- Local work has diminishing returns and there is no obvious unexcluded mechanism to test.
+- A Task's central obstruction stays unchanged despite local work, even when it yields valid Claims.
+  Use that evidence without waiting for local work to stall or for a Claim count or research duration.
+- Work on an active or shared route has diminishing returns for one Task, and a bounded comparison of its untested, unexcluded root mechanisms or a search for a way past its barrier could inform [reallocation for that Task](strategies.md#rebalance-routes-for-each-task).
 - The human requests alternative approaches.
 
 The main agent supplies the original objective and completion conditions, the exact exploration question, necessary inputs, scope, resources and a return point. [Research coordination](workflow.md#research-coordination)

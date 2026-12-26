@@ -40,7 +40,7 @@ Ordinary labels, mathematical status, finding relationships and operation outcom
 First apply the [common content decision](records.md#substantive-material-retention) to the actual statement, argument and existing homes, including direct C creation.
 Required candidate registration is not waived because related mathematics is already recorded; a process-only draft must not become an empty C.
 Then apply the [exploration, registration and acceptance distinctions](workflow.md#work-obligations).
-An exploratory question, temporary hypothesis or trial calculation does not require a Claim ID merely to proceed.
+Keep fluid calculations, shifting hypotheses and unbridged exploratory lemmas with their inline self-checks in a continuing [rolling D](ledger.md#working-drafts-and-fixed-findings) until the downstream bridge or a standalone reusable interface stabilizes.
 Register a precise conjecture or obligation when it needs a responsible material, and a substantive project statement when it is organized for reuse.
 A completed proof, review or initial decision is not a registration prerequisite: preserve a real statement and author, with a truthful open decision when one is actually made, or no selected assessment.
 Once registered, the ordinary material, dependency and version rules apply; exploratory use does not permit silent changes to fixed mathematical decisions or support.
@@ -121,6 +121,7 @@ Intake preserves this distinction instead of fabricating support.
 Select the exact R evidence applicable to the Claim's statement and argument under the [finding-level review rule](proof-audits.md#finding-level-review-relationships).
 
 Use `proved` only with a completed self-review or independent review and no unresolved mathematical dependency.
+For a newly established load-bearing bottleneck Claim, apply the [early independent-review rule](proof-audits.md#independent-review-obligations) before building a chain of dependent Claims.
 A review can correctly find an unresolved premise, incomplete argument or refutation; its relationship label supplies no mathematical promotion.
 A refutation also requires checked evidence.
 External review, formal verification, and publication are additional facts linked from the relevant Claim, audit or manuscript records; they are not implied by these labels.
@@ -200,6 +201,8 @@ Routine index maintenance that changes no mathematics needs no separate operatio
 Within an assigned Task, extraction, decomposition, Claim registration and proof/dependency reorganization are ordinary autonomous research work.
 No separate extraction approval or explicit lemma label is required.
 Use ordinary mathematical titles and choose Claim families and versions under the [core-topic family and necessary-version rule](records.md#mathematical-topic-families-and-necessary-versions).
+At a stable milestone, consolidate tightly coupled helper steps into a cohesive fixed Claim by default, extracting a separate Claim when its mathematical interface is useful on its own.
+Keep routine equivalent rewrites under the [strategy rule for reformulations](strategies.md#strategy-hierarchy).
 When splitting an obligation, preserve the original goal and necessary relationships.
 Do not weaken the Task target or erase useful original arguments.
 

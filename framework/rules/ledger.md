@@ -30,6 +30,8 @@ Use the following cases to determine the responsible record, not as a requiremen
 
 Ordinary use of an existing lemma in a new proof is recorded in that proof's dependency list; it needs no additional operation log unless the mathematical structure or an existing dependency interface is substantively changed.
 A review finding or an attempt already recorded adequately in its responsible claim, audit or exploration section does not need a duplicate narrative.
+When the outcome is already captured by a fixed C or a concise discriminating update to S, keep it there.
+Use a separate L for independently useful material, such as a failed mechanism, an obstruction, a counterexample analysis, a cross-route comparison or a synthesis not already captured in C or S.
 Link those records when a shared reorganization needs to account for their consequences.
 
 Routine reading without a substantive finding, tool calls, scratch calculations, typo/format changes that preserve meaning, file sorting, simple link repair, and ordinary repeated builds or checks do not require separate mathematical-operation records.
@@ -148,7 +150,9 @@ Already fixed material never becomes freely editable by moving it into drafts.
 For delegated [Preparation](workflow.md#research-preparation), place concise ordinary prose after the Draft's identity header and before its research body, explaining useful results or methods, decisive conditions and limits, and actual remaining gaps.
 Put direct original-material locators beside the relevant judgments, using actual fixed material versions and anchors or source editions with theorem, section or page references as appropriate.
 Link adequate detailed materials and retain necessary new analysis in the Draft body or another responsible home, with the existing source and content-retention duties intact.
-Concrete unresolved literature work needing later handling in D or Preparation uses the [common maintenance entrance](records.md#pending-literature-work); keep necessary mathematical context, source facts and use limits in the Draft without leaving it as the only follow-up home.
+Use `mathematics/maintenance.md` for concrete unresolved literature work in D or Preparation that needs cross-round or fixed-handoff follow-up under the [common maintenance rule](records.md#pending-literature-work).
+Keep the mathematical context, source facts and use limits in the Draft.
+For a tentative D probe, use the [known-result rule](knowledge-reuse.md#recognized-known-results) to mark pure attribution as pending in D and to verify or log it when the derivation survives for fixed retention or handoff.
 Reuse still-applicable Preparation and update only what relevant changes or concrete doubts require; no rerun is mandatory each round.
 The same subagent may continue research in that Draft within its initial or extended assignment, without copying the Draft or creating a handoff report merely for the assignment change.
 

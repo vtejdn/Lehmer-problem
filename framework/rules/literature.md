@@ -15,6 +15,7 @@ Within the actual write and disclosure scope, add or update its [canonical entry
 Reuse an adequate existing entry and keep the established citation key across editions of the same work.
 Keep an unverified search hit as a lead only when useful.
 Bibliographic registration alone creates no duty to obtain the original, inspect its proof or create a U.
+For unverified pure-attribution leads in tentative D probes, follow the [known-result rule](knowledge-reuse.md#recognized-known-results) for deferring registration and nonessential PDF acquisition.
 
 Reuse sufficient existing mathematical and source evidence, including shared U and adequate C/L, before obtaining or inspecting an original.
 Use the shared bibliography, edition-specific contents and concise source notes at their actual scope.
@@ -110,6 +111,7 @@ Keep necessary real dates at their known precision, without mandatory acquisitio
 
 Within actual writing and disclosure authority, create or update a concise shared top-level overview section in `mathematics/audits/literature/<SourceKey>/readme.md` on active ingestion, even for work that needs no U audit.
 This applies when obtaining an original for research, ingesting a supplied source at the human's instruction or registering and inspecting a primary formalization source.
+An unverified attribution lead marked in a tentative D probe awaits [the retention or ingestion decision](knowledge-reuse.md#recognized-known-results) before overview preparation.
 Mark the overview as unaudited discovery material and add a brief link with that label to `mathematics/audits/literature/index.md` if the overview is not already listed.
 
 State the inspected edition or commit and reading scope.

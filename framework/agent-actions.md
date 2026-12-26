@@ -33,12 +33,15 @@ Route an inquiry or proposal through the [preliminary lookup and approval rule](
 Use the actual Task and applicable joint arrangement. [Task decisions](rules/tasks.md#task-records) · [Joint Tasks](rules/tasks.md#joint-tasks-and-participation)
 For an authorized start or continuation, apply the [continuous execution and stop rules](rules/workflow.md#continuous-execution-and-stop-boundaries).
 To resume, read the current decision, necessary inputs and continued authority. [Starting and continuing work](rules/workflow.md#starting-and-continuing-work)
-Direct work toward the Task's decisive bottlenecks and curtail branches with diminishing returns. [Research coordination](rules/workflow.md#research-coordination) · [Route selection](rules/strategies.md#choosing-and-revising-a-route)
+Use the working D for probes and apply the bottleneck ordering and downstream-barrier check before sustained local work. [Research coordination](rules/workflow.md#research-coordination) · [Route selection](rules/strategies.md#choosing-and-revising-a-route)
+Prune absorbed follow-ups from S and curtail branches whose work leaves the Task's central obstruction unmoved despite local Claims. [Rolling strategy](rules/strategies.md#rolling-document-regime)
+Use [Task-level rebalancing](rules/strategies.md#rebalance-routes-for-each-task) to check eligible untested roots and escalate when none remains.
 
 #### Develop, register or reorganize mathematics
 
 Apply the [content decision](rules/records.md#substantive-material-retention) before choosing a home, and the [naming, version and repair rules](rules/records.md#identity-and-versions) before writing.
 Use the owning kind's rules when deciding what to register or carry forward. [Claims](rules/claims.md#claim-registration) · [Strategies](rules/strategies.md#autonomous-strategy-management) · [Agent and tools](rules/workflow.md#agent-and-tool-responsibilities)
+Keep fluid unbridged steps in D, batch fixed C and suitable shared R at stable milestones and use L only for distinct evidence or synthesis. [Claim organization](rules/claims.md#lemma-extraction-and-approval) · [Review records](rules/proof-audits.md#review-scope-and-records) · [Ledger operations](rules/ledger.md#substantive-mathematical-operations)
 Inspect affected inputs and consumers before changing their actual selections.
 
 #### Develop or reproduce a computation
