@@ -5,6 +5,15 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [FLV22](FLV22/readme.md#overview) | Unaudited discovery overview of Wilson loops and [the general correlation inequality](FLV22/readme.md#ginibre). |
+| [RW06](RW06/readme.md#overview) | Unaudited discovery overview of Appendix A and [conditional Gaussian and entropy formulas](RW06/readme.md#conditional). |
+| [Axl24](Axl24/readme.md#overview) | Unaudited discovery overview of linear algebra and [complex Schur triangularization](Axl24/readme.md#schur). |
+| [Day22](Day22/readme.md#overview) | Unaudited discovery overview of systems of model spaces and [the Bessel and separation conditions](Day22/readme.md#systems). |
+| [GR13b](GR13b/readme.md#overview) | Unaudited discovery overview of truncated Toeplitz operators and [conjugation on a model space](GR13b/readme.md#conjugation). |
+| [Tes12](Tes12/readme.md#overview) | Unaudited discovery overview of differential equations and dynamics and [decay along the stable and unstable subspaces](Tes12/readme.md#dichotomy). |
+| [GMN12](GMN12/readme.md#overview) | Unaudited discovery overview of higher Newton polygons and [the degree-one criterion](GMN12/readme.md#criterion). |
+| [Mit20](Mit20/readme.md#overview) | Unaudited discovery overview of real analytic zero sets and [the several-variable null-set assertion](Mit20/readme.md#zero). |
+| [Web16](Web16/readme.md#overview) | Unaudited discovery overview of finite group representation theory and [the Cauchy–Frobenius counting identity](Web16/readme.md#orbit-count). |
 | [GMPW14](GMPW14/readme.md#overview) | Unaudited discovery overview of thin sequences and [the uniform kernel comparison](GMPW14/readme.md#bounds). |
 | [GV14](GV14/readme.md#overview) | Unaudited discovery overview of spin correlations and [the complex rotation in the finite box](GV14/readme.md#rotation). |
 | [GFL26](GFL26/readme.md#overview) | Unaudited discovery overview of vector balancing and [Yin's check of the Komlós bound](GFL26/Yin_U001.md#signing). |
@@ -286,7 +295,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Hoe63](Hoe63/readme.md) | [Yin_U001](Hoe63/Yin_U001.md#independent-sum) |
 | [Hou15](Hou15/readme.md) | [Minimum modulus of a distinct cover](Hou15/Yin_U001.md#hou15-u001) |
 | [Hou16](Hou16/readme.md) | [Yin_U001](Hou16/Yin_U001.md) |
-| [Hun74](Hun74/readme.md) | [Yin_U001](Hun74/Yin_U001.md), [Yin_U002](Hun74/Yin_U002.md), [Yin_U003](Hun74/Yin_U003.md), [Yin_U004](Hun74/Yin_U004.md), [Yin_U005](Hun74/Yin_U005.md), [Yin_U006](Hun74/Yin_U006.md), [Yin_U007](Hun74/Yin_U007.md) |
+| [Hun74](Hun74/readme.md) | [Unaudited discovery overview of algebra](Hun74/readme.md#overview), [Gauss’s lemma](Hun74/readme.md#primitive-products), [Yin_U001](Hun74/Yin_U001.md), [Yin_U002](Hun74/Yin_U002.md), [Yin_U003](Hun74/Yin_U003.md), [Yin_U004](Hun74/Yin_U004.md), [Yin_U005](Hun74/Yin_U005.md), [Yin_U006](Hun74/Yin_U006.md), [Yin_U007](Hun74/Yin_U007.md) |
 | [JKS24](JKS24/readme.md) | [Yin_U001](JKS24/Yin_U001.md) |
 | [JKZ08](JKZ08/readme.md) | [Yin_U001](JKZ08/Yin_U001.md#simple-generators-and-gram): finite E8 simple generators and the actual positive Gram convention |
 | [JP18](JP18/readme.md) | [Capelli's binomial and composition criteria](JP18/Yin_U001.md#jp18-u001) |
@@ -514,7 +523,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Tao10b](Tao10b/readme.md) | [Proper coset progressions in abelian groups](Tao10b/Yin_U001.md#proper-progression) |
 | [Mat15](Mat15/readme.md) | [Inverse intersection of equal-sized finite-field subspaces](Mat15/Yin_U001.md#intersection) |
 | [Ber86](Ber86/readme.md) | [Limit points of fixed classes and the four separation cases at index two](Ber86/Yin_U001.md#fixed-classes) |
-| [Tao08](Tao08/readme.md) | [Extracting a large set with small doubling from multiplicative energy](Tao08/Yin_U001.md#energy) |
+| [Tao08](Tao08/readme.md) | [Extracting a large set with small doubling from multiplicative energy](Tao08/Yin_U001.md#energy) and [the triangle inequality](Tao08/readme.md#triangle). |
 | [Zai12](Zai12/readme.md) | [Strong Pisot inputs with a positive real conjugate](Zai12/Yin_U001.md#zai12-u001) |
 | [BE96](BE96/readme.md) | [The supremum-norm estimate for Müntz polynomials](BE96/Yin_U001.md#be96-u001) |
 | [Vin72](Vin72/readme.md) | [Reflection chambers and their stabilizers](Vin72/Yin_U001.md#vin72-u001) |

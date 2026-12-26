@@ -101,3 +101,36 @@ The source-reading and source-attribution scopes retained here remain separate.
 Documentation validation: `python scripts/check-research-records.py` passed for 252 Markdown files and 3,431 local links/anchors; `git diff --check` passed.
 Comparison with the pre-integration snapshot verified that the complete preceding fraction/tensor ledger text is preserved.
 These checks validate record integrity, not the mathematical proofs.
+
+<a id="overview"></a>
+## Unaudited discovery overview of Hungerford’s Algebra
+
+The [Springer volume](../../../literature/pdf/Hun74.pdf#page=3) is Thomas W. Hungerford’s *Algebra*, Graduate Texts in Mathematics 73.
+The [copyright page](../../../literature/pdf/Hun74.pdf#page=6) gives 1974 and the number line 15 14 13.
+The [Springer preface](../../../literature/pdf/Hun74.pdf#page=9) (p. vii) includes a note on corrections in the twelfth printing.
+This overview uses the prefaces, the [searchable contents](../../../literature/contents/Hun74.md), the opening of the [Introduction](../../../literature/pdf/Hun74.pdf#page=27) and selected passages in Chapters II and III.
+
+Chapters I–IV develop groups, rings and modules, including group actions, polynomial factorization, exact sequences and tensor products.
+Chapters V–VII cover field extensions, Galois theory and linear algebra.
+Chapters VIII–X treat commutative algebra, the structure of rings and categories.
+The [preface](../../../literature/pdf/Hun74.pdf#page=12) (p. x) explains the use of universal mapping properties and the treatment of rings without identity.
+
+For the orbit–stabilizer theorem, [Theorem II.4.3](../../../literature/pdf/Hun74.pdf#page=115) (p. 89, PDF p. 115) identifies the orbit of \(x\) under a group \(G\) with the left cosets of its stabilizer \(G_x\) by \(gG_x\mapsto gx\).
+The [rotation count](../Web16/readme.md#orbit-count) uses the finite case.
+For content and Gauss’s lemma over a unique factorization domain, see the [primitive product comparison](#primitive-products).
+
+<a id="primitive-products"></a>
+## Yin’s attribution for products of primitive polynomials in C937 v1
+
+At 2026-12-26T08:35 UTC a Codex agent for Sheng Yin read the statements and proofs of Theorem II.4.3 and [Lemma III.6.11 (Gauss)](../../../literature/pdf/Hun74.pdf#page=188) (pp. 162–163, PDF pp. 188–189) on the rendered pages.
+For nonzero \(f,g\in D[x]\) over a unique factorization domain \(D\), the content \(C(f)\) is a greatest common divisor of the coefficients, defined up to associates.
+The lemma states that \(C(fg)\) and \(C(f)C(g)\) are associates.
+In particular, when both contents are units, the product is primitive.
+The [proof](../../../literature/pdf/Hun74.pdf#page=189) removes the contents and, for each irreducible \(p\), takes the least index in each primitive factor whose coefficient is not divisible by \(p\).
+At the sum of those indices the product coefficient is nonzero modulo \(p\).
+
+In [C937 v1](../../../claims/Yin_C_G0937_v1.md#irreducibility), clearing denominators and removing contents gives \(F_b=cGH\) with \(c\in\mathbb Q^\times\) and primitive \(G,H\in\mathbb Z[z]\) of positive leading coefficient.
+Taking \(D=\mathbb Z\) gives precisely the assertion that \(GH\) is primitive.
+C937 proves it directly by reducing modulo each prime, since the two nonzero reductions have nonzero product in \(\mathbb F_p[z]\).
+The normalization of \(c\) and the subsequent irreducibility argument belong to C937.
+This attribution check leaves the earlier audit scopes unchanged and supplies no independent review of C937.

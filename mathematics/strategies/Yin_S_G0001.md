@@ -8,19 +8,19 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. Test one joint obstruction using the pressure and the energy of integral quotients. Set aside further extraction by separate returns without an estimate for the cost of the same integral comparison. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. Test joint recovery from real translations at intermediate depths and the missing integral comparison. Defer neutral coefficient selection by sparse counting. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an integral comparison with bounded scaled energy and small pressure on the same inputs. For Salem numbers test an integral multiplier in the mixed bound on neutral pairs. |
+| priority | Test recovery of many correlated expanding directions from a single observation. An arithmetic upper bound must pay for the actual lift and its subgroup. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-2026-12-26T06:42 UTC.
+2026-12-26T09:46 UTC.
 The unrestricted question remains open under the original individual selection and joint contract.
 I compared all eight roots and their children after testing the latest candidates.
 The [bounded volume and information tests on the torus](../claims/Yin_C_G0475_v2.md#information) allow a large interior defect even with an entire low-entropy observation and two accurate endpoint buffers.
@@ -30,6 +30,8 @@ The [three relaxations](../ledger/Yin_L_G0470_v1.md#question) supply no such sel
 
 The [rational trace restriction](../claims/Yin_C_G0345_v953.md#trace) extends the obstruction for polynomial compositions.
 The [four rotations](../claims/Yin_C_G0345_v953.md#rotations) recover the initial difficulty when the order of the pole becomes negligible and the heights diverge.
+The [cyclic average of signed words](../claims/Yin_C_G0937_v1.md#statement) is integral and irreducible, but its measure grows uniformly with word length in the indicated family.
+The estimate leaves bounded lengths open.
 Pause [S4](Yin_S_G0004.md#route) and [S19](Yin_S_G0019.md#unexcluded-corridors) pending a mechanism that controls the remaining range or produces a genuine small factor with the other factors accounted for.
 The [multiplicity criterion](../claims/Yin_C_G0147_v284.md#statement) and [projection cost](../ledger/Yin_L_G0470_v1.md#projection) leave the restart conditions in [S22](Yin_S_G0022.md#next-step) unmet.
 
@@ -79,16 +81,39 @@ Set aside further lower bounds at special periods until there is an upper constr
 
 For a Salem number the [neutral coefficients in one trace](../claims/Yin_C_G0933_v117.md#statement) have a lower bound allowing a different choice between a logarithm and a square at each conjugate pair.
 The [trace dual generator](../claims/Yin_C_G0933_v117.md#dual) already tests exact integrality, without looking for a nonzero periodic point.
-For this case the next arithmetic question is whether an integral multiplier can make the sum small while keeping the product at the two real embeddings under control.
-Specifically take \(\gamma=Y(\alpha)/P'(\alpha)\ne0\) with \(Y\) an integral Laurent polynomial.
-The [trace dual formula](../claims/Yin_C_G0345_v626.md#conductor) gives integrality in every degree.
-An upper bound below (2) along some subsequence of every shrinking Salem sequence, with the real product in (1), would exclude that case.
-Pay for the multiplier at both real embeddings and retain every neutral pair.
-The [working estimate at the two real roots](../drafts/Yin_D_G0043.md#range) suggests that multipliers of almost the full degree may be tested.
-The [ordinary determinant comparison](../drafts/Yin_D_G0043.md#test) leaves an arithmetic selection missing even before imposing the length constraint.
-For a binomial the same exponent must control the weights away from the roots it suppresses.
-The [complex deletion test](../claims/Yin_C_G0917_v219.md#sum) by itself gives no such integral multiplier.
-Set aside further estimates for periodic Salem points obtained by prescribing a small neutral contribution without controlling the real product.
+The [two real embeddings](../claims/Yin_C_G0933_v118.md#range) do permit integral multipliers of almost the full degree with the stated length control.
+The expected improvement from suppressing only exceptional pairs fails.
+The [original discriminant](../claims/Yin_C_G0219_v3.md#gap) and the [ideal index of the actual point](../claims/Yin_C_G0933_v118.md#index) force the mixed sum above every fixed power of the inverse measure for integral traces at that real product.
+Even the [numerical bound from the cells](../claims/Yin_C_G0933_v118.md#selection) incurs this cost.
+Defer this counting argument.
+Reconsider a trace construction for a genuinely nonzero point only if it can exploit the [necessary subgroup size](../claims/Yin_C_G0933_v118.md#statement) and still control the same rounded trajectory.
+
+A [reciprocal pair of doubling orbits](../claims/Yin_C_G0933_v123.md#example) by itself has bounded rounded energy and exponentially many shifts and sums of shifts.
+But [any fixed auxiliary recurrence without a unit-circle root](../claims/Yin_C_G0933_v123.md#statement) forces large scaled energy and small logarithmic order once the original irreducible recurrence with a neutral root is also imposed in the long-period range.
+Set aside this construction, including permutations by coprime steps.
+At an odd prime the [reflection reduction](../claims/Yin_C_G0933_v127.md#statement) permits the search inside a maximal isotropic subgroup.
+The [exact sine formula](../claims/Yin_C_G0933_v127.md#sine) charges a single integral correction at all frequencies.
+Uniform selection on a [coset](../claims/Yin_C_G0933_v127.md#coset) rarely gives low energy.
+The question is whether one can choose an exceptional element in the actual trace ring with both costs in [condition (18)](../claims/Yin_C_G0933_v127.md#pressure) controlled.
+
+On intermediate depths the [perturbed polygon](../claims/Yin_C_G0933_v119.md#statement) and [angular progressions of bounded rank](../claims/Yin_C_G0933_v120.md#statement) now yield the full pressure cost of the selected roots.
+An obstruction to the fourth moment comparison can itself supply a [large progression selection](../claims/Yin_C_G0933_v120.md#inverse).
+After discarding an arbitrarily small fixed fraction we may [partition the selection](../claims/Yin_C_G0933_v121.md#decomposition) into finitely many progressions and a dispersed remainder.
+[Integer differences](../claims/Yin_C_G0933_v121.md#statement) preserve a positive cosine mean while isolating most of one group from all the others.
+[Gaussian compensation](../claims/Yin_C_G0933_v122.md#compensation) permits tests of the group variables without first observing the remainder.
+[Conditioning on the variables of a perturbed polygon](../claims/Yin_C_G0933_v122.md#addition) recovers the depth of the remainder as well.
+The [combined proof](../claims/Yin_C_G0933_v124.md#statement) gives the full contribution of every selection of separated angles at comparable depths, without any condition on its additive relations.
+For [coalescing angles near one](../claims/Yin_C_G0933_v126.md#statement) the conditional law of the innovation measures approximation in the norm of the whole next interval, including repeated roots.
+The [weight of the omitted rows](../claims/Yin_C_G0933_v125.md#weights) permits piecewise recovery.
+For arcs of bounded total depth relative to their separation scale, the [comparison of past norms](../claims/Yin_C_G0933_v128.md#statement) is uniform even at unbounded multiplicity.
+A [failure of the fourth moment bound](../claims/Yin_C_G0933_v129.md#statement) at arbitrary depths forces a symmetric selection of positive relative depth near common level sets of integer characters.
+The shifts now form a proper progression of times, even though no separation or multiplicity condition was imposed.
+These are exactly the angular and local depth hypotheses of [recovery on one Bohr neighborhood](../claims/Yin_C_G0933_v130.md#statement).
+Thus a nonvanishing fourth moment forces a positive fraction of the depth that can be charged by itself after extraction.
+The hard step is to add the recovered depth and that of the unstructured remainder at their actual scales.
+Test a common ordering of observation times in which every signal is estimated using its past.
+For the remainder a single innovation only needs an estimate in one direction.
+For the groups test extrapolation of a compact analytic family from past samples and suppression of the other components by backward integer differences.
 
 For general records seek one integral comparison with bounded scaled energy and small pressure on the same input.
 For a hyperbolic input the relevant test is the [rounded energy of a nonzero class](../claims/Yin_C_G0345_v633.md#statement).
