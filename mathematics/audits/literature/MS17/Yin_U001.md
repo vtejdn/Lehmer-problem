@@ -77,3 +77,12 @@ On 2026-09-12 the user asked for the determinant formula with a deterministic co
 The local MS17 Chapter 9 interfaces were checked at Definition 10 and Theorem 11(1), (2), (4), printed p. 239 / PDF p. 248, especially equation (9.20); Proposition 13, printed pp. 241-242 / PDF pp. 250-251; and equation (9.5), printed p. 231 / PDF p. 240, with the continuation discussion on printed p. 232 / PDF p. 241.
 PDF p. 248 was also rendered and visually inspected.
 These passages supply operator-valued semicircular cumulants, matrix/scalar cumulant compatibility and the Cauchy/R-transform relation, with no extra matrix-size factor in the covariance.
+
+<a id="logarithmic-laplacian"></a>
+## Laplacian of the planar logarithm
+
+On 2026-12-26 UTC the coordinating researcher for Yin checked [Mingo and Speicher, §11.2, printed p. 265, PDF p. 273](../../../literature/pdf/MS17.pdf#page=273) on the rendered page of the [retained edition](readme.md#yin-source-edition).
+Equation (11.2) uses the sum of the two second derivatives and assigns mass \(2\pi\) at zero to the distributional Laplacian of \(\log|z|\).
+Translation gives the same mass at \(a\) for \(\log|z-a|\).
+I accept this normalization as attribution for the [direct polar-coordinate proof in C933 v102](../../../claims/Yin_C_G0933_v102.md#zeros).
+This reading checked the statement, sign and local setup, without auditing the rest of the source proof or using a Brown measure theorem.

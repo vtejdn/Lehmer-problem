@@ -87,3 +87,13 @@ The prior weak-duality and Schur inspections above remain unchanged; this does n
 
 The actual local finite inequalities and matrix identities are proved in their responsible C/L homes.
 No standard-theorem Claim, new proof contribution, new independent project review, solver guarantee or source-acquisition event is created by retaining these actual earlier readings.
+
+<a id="jensen-probability"></a>
+## Expectation inequality for a convex function
+
+On 2026-12-26 UTC the coordinating researcher for Yin read the general statement in the [retained seventh printing](readme.md), §3.1.8, [printed p. 77, PDF p. 91](../../../literature/pdf/BV04.pdf#page=91), equation (3.5), and the continuation on printed p. 78.
+I checked the displayed formula and its hypotheses on the rendered page.
+I accept the inequality for a convex function of a random variable in its domain almost surely, when the expectations exist.
+In [C933 v102](../../../claims/Yin_C_G0933_v102.md#digits) use the convex function \(-\log\) on the positive half-line.
+For the fixed real argument in the estimate, each of the finitely many factors eventually lies in \([1/2,1]\), so the product and its logarithm are integrable before taking a limit.
+This check concerns the statement and its application, without a new proof audit of convexity theory.

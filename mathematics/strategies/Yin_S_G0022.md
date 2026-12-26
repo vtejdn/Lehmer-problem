@@ -67,6 +67,8 @@ In that case [two powers suffice](../claims/Yin_C_G0147_v284.md#lower).
 With bounded abelian intersection the [original minimum](../claims/Yin_C_G0147_v284.md#example) must already have this concentration.
 The Salem family there rules out forcing it by bounded measure, power stability and primitivity alone.
 The [field comparison](../ledger/Yin_L_G0469_v1.md#overlap) tests the proposal to create such collisions by an extension.
+The [projected lattice calculation](../ledger/Yin_L_G0470_v1.md#projection) tests simultaneous rounding after orthogonal projection.
+Matching the two components still requires an upper estimate for the integral sublattice or a special residue class.
 
 The [weaker estimate](../claims/Yin_C_G0147_v284.md#unscaled) with the multiplicity factor outside the minimum and the [entropy calculation](../claims/Yin_C_G0147_v284.md#rational) exclude a gain from merely adding denominator indices.
 The restart conditions in the Task association apply throughout the earlier tests below, including refinements at the asymptotic coefficient \(9/4\).

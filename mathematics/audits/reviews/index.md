@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R2118 v1](Yin_R_G2118_v1.md#finding) checks the cost of a single observation in C933 v103 for arbitrary outgoing Gaussian mixtures and fixed incoming histories.
+- [R2117 v1](Yin_R_G2117_v1.md#finding) checks the three scaled zero measures in C933 v102, including point selection on varying inputs. The Claim now identifies the three classical formulas.
+- [R2116 v1](Yin_R_G2116_v1.md#finding) checks the finite annuli, plane zero law and comparison family in C933 v101, with an attribution supplied in the Claim decision.
+- [R2115 v1](Yin_R_G2115_v1.md#finding) checks the finite masks and the many-digit rate in C933 v100, including a direct check of two earlier inputs and a more precise reference for replication.
+- [R2114 v1](Yin_R_G2114_v1.md#finding) checks the signed cumulant bounds in C933 v99, including the tree count and repeated positions in the logarithm.
+- [R2113 v1](Yin_R_G2113_v1.md#finding) checks the continuous volume and segment bounds in C936 v1 and the precise limits of the sign criterion.
+- [R2112 v1](Yin_R_G2112_v1.md#finding) checks both theorems for the two generators and the disjoint families in C345 v953, the applications and the current interfaces of four earlier inputs with different candidate digests.
+- [R2111 v1](Yin_R_G2111_v1.md#finding) checks the signing, reversal, Haar probability and entropy arguments for a normalized Blaschke product in C475 v2.
 - [R2110 v1 on integral frames](Yin_R_G2110_v1.md#gram) checks C209 v2 on prescribed prime avoidance and fixed-input Gram convergence.
   The [separate walk finding](Yin_R_G2110_v1.md#walk) checks uniformity over all height biases and the equal-degree cyclotomic comparison in C935 v1.
 - [R2109 v1](Yin_R_G2109_v1.md#finding) checks the monic trace composition theorem and the strict record corollary over the complex numbers in C345 v952, including fresh checks of two earlier input interfaces.

@@ -65,7 +65,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [GR09](GR09/readme.md#editions) | The normal and unitary perturbation results in two editions. |
 | [LLBS13](LLBS13/readme.md#edition) | Zero-shift lattice Gaussian identity. |
 | [MMNP23](MMNP23/readme.md#edition) | Characteristic polynomial under a rank perturbation. |
-| [Tao11](Tao11/readme.md#edition) | [Two orders of integration and the repeated display](Tao11/Yin_U001.md#fubini) in the preliminary edition. |
+| [Tao11](Tao11/readme.md#edition) | [Two orders of integration and the repeated display](Tao11/Yin_U001.md#fubini) and [bounded convergence](Tao11/Yin_U001.md#bounded-convergence) in the preliminary edition. |
 | [Mil22](Mil22/readme.md#editions) | [Book contents](../../literature/contents/Mil22.md) and page correspondence with the course notes. |
 | [Ked26](Ked26/readme.md#edition) | [The equal-index transform and phase count](Ked26/Yin_U001.md#ked26-u001) and [a unit occurring only once under (3.1)](Ked26/Yin_U002.md#example). |
 | [Ked24](Ked24/readme.md#editions) | [The angles in Lemma 4.1](Ked24/Yin_U001.md#ked24-u001) and [the missing condition on common zeros in Lemma 5.1](Ked24/Yin_U002.md#ked24-u002). |
@@ -140,7 +140,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [BS26](BS26/readme.md) | [Global heights of generic small points for adelic real divisors](BS26/Yin_U001.md#bs26-u001) |
 | [BS96](BS96/readme.md) | [Yin_U001](BS96/Yin_U001.md) |
 | [BSS17](BSS17/readme.md) | [Yin_U001](BSS17/Yin_U001.md) |
-| [BV04](BV04/readme.md) | [Yin_U001](BV04/Yin_U001.md), [Yin_U002](BV04/Yin_U002.md), [Yin_U003](BV04/Yin_U003.md) |
+| [BV04](BV04/readme.md) | [Yin_U001](BV04/Yin_U001.md), [Yin_U002](BV04/Yin_U002.md), [Yin_U003](BV04/Yin_U003.md), [Jensen's inequality for expectations](BV04/Yin_U002.md#jensen-probability) |
 | [BV09](BV09/readme.md) | [Dimension and minimum distance of a tensor product code](BV09/Yin_U001.md#bv09-u001) |
 | [BV19b](BV19b/readme.md) | [Yin_U001](BV19b/Yin_U001.md), [Yin_U002](BV19b/Yin_U002.md), [Yin_U003](BV19b/Yin_U003.md) |
 | [BV19c](BV19c/readme.md) | Selected published-source scope; [C870](../../claims/Yin_C_G0870_v1.md#source-interfaces): Proposition 38's positive-divisor estimate and distinction from whole-polynomial measure |
@@ -335,7 +335,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [MRW08](MRW08/readme.md) | [Degree threshold below Lehmer's measure](MRW08/Yin_U001.md#degree) and the two completeness ranges of the original searches. |
 | [MS12](MS12/readme.md) | [Yin_U001](MS12/Yin_U001.md), [Minimal principal submatrices](MS12/Yin_U002.md#ms12-u002) |
 | [MS12b](MS12b/readme.md) | [Yin_U001](MS12b/Yin_U001.md), [Yin_U002](MS12b/Yin_U002.md) |
-| [MS17](MS17/readme.md) | [Yin_U001](MS17/Yin_U001.md) |
+| [MS17](MS17/readme.md) | [Yin_U001](MS17/Yin_U001.md), including [the Laplacian of the planar logarithm](MS17/Yin_U001.md#logarithmic-laplacian) |
 | [MS24](MS24/readme.md) | [Yin_U001](MS24/Yin_U001.md), [Yin_U002](MS24/Yin_U002.md), [Yin_U003](MS24/Yin_U003.md), [Yin_U004](MS24/Yin_U004.md), [Yin_U005](MS24/Yin_U005.md), [Yin_U006](MS24/Yin_U006.md) |
 | [MS25](MS25/readme.md) | Source and edition notes |
 | [MS26](MS26/readme.md) | [Yin_U001](MS26/Yin_U001.md) |

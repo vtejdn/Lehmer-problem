@@ -20,3 +20,5 @@ This additional source home performs no new PDF reading or acquisition and does 
 
 [U003](Yin_U003.md#bv04-u003) retains the distinct original R251 review-time inspection of SectionC.4.3 at printed677--679, its complete matrix-inversion-lemma argument and the preceding unsuccessful adjacent-passage match.
 The original real-matrix source scope, Q(t) local-extension boundary and actual reading method remain separate from the earlier units; no new PDF reading occurs.
+
+The [expectation inequality](Yin_U002.md#jensen-probability) uses equation (3.5) from the same corrected printing.

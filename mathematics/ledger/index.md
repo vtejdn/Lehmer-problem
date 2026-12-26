@@ -5,6 +5,8 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0471_v1](Yin_L_G0471_v1.md#question) | A test on integer phases for Gaussian mixtures with common covariance | Four-point test, anisotropic covariance and the role of the center. |
+| [Yin_L_G0470_v1](Yin_L_G0470_v1.md#question) | Three relaxations of the requirement of one integral polynomial | Index of the projected lattice, continuous representatives and full-degree integral residues. |
 | [Yin_L_G0469_v1](Yin_L_G0469_v1.md#question) | Can a field extension supply the missing residue concentration? | Projection to the original embeddings and the effect of removing a power substitution. |
 | [Yin_L_G0468_v1](Yin_L_G0468_v1.md#question) | Comparing the two angular tests on a regular polygon | Joint angular calibration without the arithmetic labels of a common power orbit. |
 | [Yin_L_G0467_v1](Yin_L_G0467_v1.md#search-scope) | Spectral projective-line heights, Newton-cut Witt jets, and dimension-free flag packing on Lehmer controls | Upstream `openai/math` search scope (`Ope26v`--`Ope26ac`), exact cyclotomic, unit and simple-prime ceiling calculations on `Ope26w`, placed-tensor reassessment, and probability-unit flag-packing scaling. |

@@ -8,19 +8,19 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Test integral constructions with a varying denominator through S19. Defer S8 and S22 under their recorded conditions, leaving S10 and S20 paused. |
+| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Reconsider S19 on a construction outside the rational trace restriction. Keep the prime and lattice tests subject to their own restart conditions. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Coordinate S19 on the distinction between full pullbacks and individual factors. New arithmetic estimates must survive the cost of the cofactor on the same input. |
+| disposition | paused |
+| priority | A new construction must control the complete output or pay for the discarded part of the same input. A new power estimate must meet the criterion in S22. |
 
-2026-12-26T02:57 UTC.
+2026-12-26T03:43 UTC.
 The [strict record trace](../claims/Yin_C_G0345_v952.md#records) is eventually indecomposable under the shrinking hypothesis.
-I am testing whether varying the denominator permits a genuinely different construction in [S19](Yin_S_G0019.md#unexcluded-corridors).
-A choice yielding only a power substitution or a fixed positive total measure cannot resolve the negative alternative.
+The [rational trace theorem](../claims/Yin_C_G0345_v953.md#trace) now also covers poles at infinity with order comparable to the degree and arbitrary nondegenerate integral changes of basis at bounded joint height.
+The [test in S19](Yin_S_G0019.md#unexcluded-corridors) leaves no independent candidate in the uncontrolled range.
 
 The [power comparison](../claims/Yin_C_G0147_v284.md#comparison) on all torsion twists and rational exponents needs the stated logarithmic concentration to yield a uniform bound.
 The [field test](../ledger/Yin_L_G0469_v1.md#outcome) gives no mechanism forcing that concentration.

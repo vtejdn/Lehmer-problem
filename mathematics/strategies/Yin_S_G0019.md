@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Compare a complete reciprocal lift of a rational function with the two specializations supplied by conjugate rotations. Direct polynomial composition is excluded as a new source of shrinking records. |
+| disposition | paused |
+| priority | Resume for a genuine construction with a negligible relative pole order and diverging minimum joint height, or a separate estimate paying for the omitted factors in an individual branch. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -44,19 +44,20 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 <a id="unexcluded-corridors"></a>
 ## Candidate constructions and the condition for returning to type IV
 
-2026-12-26T02:57 UTC.
-The [monic composition theorem](../claims/Yin_C_G0345_v952.md#statement) applies even when both degrees grow and the source roots are nonreal.
-A small positive complete lift with two distinct source values reduces to a lower-degree one with exactly the same total measure.
-A single repeated source value also gives no new record.
-The [complex indecomposability conclusion](../claims/Yin_C_G0345_v952.md#records) applies only to strict records below the stated threshold.
+2026-12-26T03:43 UTC.
+The [monic composition theorem](../claims/Yin_C_G0345_v952.md#statement) forces a power substitution on all sufficiently small positive complete lifts with at least two distinct source values.
+The [rational extension](../claims/Yin_C_G0345_v953.md#trace) gives the same conclusion for \(A/B\) when the order of the pole at infinity is at least a fixed positive fraction of the degree.
+It also suffices to bound the joint height after some integral change with nonzero determinant.
+The [disjoint factor version](../claims/Yin_C_G0345_v953.md#disjoint) covers a bounded number of Galois-permuted factors with a long common initial expansion, even without a pencil.
 
-Next test an integral pencil \(A-yB\) with \(A\) monic and \(\deg B<\deg A\).
-Allow different inverse branches and account for every contribution of the denominator.
-First compare the two levels obtained by rotating a reciprocal input by conjugate eighth roots of unity and multiplying opposite-angle rotations.
-If this already recovers every hypothetical shrinking input, the essential new step must bound the denominator or construct the pencil independently.
-A result on one level that discards the contribution of the other is insufficient.
-Use the earlier [interlacing case](../claims/Yin_C_G0345_v122.md#statement) only under its pole and sign restrictions.
-Keep the older construction tests below subject to the same requirement of controlling the selected factor.
+Conversely, [four rotations](../claims/Yin_C_G0345_v953.md#rotations) encode any hypothetical shrinking record into two source values.
+Both controls necessarily fail there.
+The test supplies no construction of the record itself.
+The [sharp real segment bound](../claims/Yin_C_G0936_v1.md#segment) and [alternating sign test](../claims/Yin_C_G0936_v1.md#signs) also exclude the proposed small-column certificate for rounding a trace polynomial with one exterior root.
+They leave discrete choices open.
+I am deferring this direction until an independent construction satisfies the stated remaining requirements.
+Keep the [interlacing case](../claims/Yin_C_G0345_v122.md#statement) within its pole and sign restrictions.
+Earlier generation tests below remain subject to the same requirement of paying for the chosen factor.
 
 <a id="binary-window"></a>
 ### A reciprocal lift with one binary residue orbit

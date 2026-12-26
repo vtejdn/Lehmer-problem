@@ -24,3 +24,12 @@ The displayed duplication therefore causes no loss there.
 
 This finding is confined to the indicated preliminary text.
 The underlying measure theory was accepted at statement scope, with no independent audit of the full chapter or comparison with the published printing.
+
+<a id="bounded-convergence"></a>
+## Bounded convergence on a probability space
+
+On 2026-12-26 UTC the coordinating researcher for Yin checked the rendered [Theorem 1.4.49, printed p. 111, PDF p. 127](../../../literature/pdf/Tao11--author-preliminary.pdf#page=127) and [Remark 1.4.50 on the next page](../../../literature/pdf/Tao11--author-preliminary.pdf#page=128) of the same preliminary edition.
+I accept the statement that a common integrable majorant and almost everywhere convergence of measurable functions give convergence of the integrals.
+In [C933 v102](../../../claims/Yin_C_G0933_v102.md#digits) the majorant is the constant one under probability measure, and \(\cos^{2k}(\pi t)\to0\) except at integral \(t\).
+The remark explicitly treats a uniformly bounded family supported on a set of finite measure.
+This is a statement and applicability check, without independent review of the original proof.

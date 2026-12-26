@@ -8,43 +8,50 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the full entropy and Mahler gap. Allocate the main proof effort to S24 and the independent construction test to S4 and S19. The earlier conditional word and lattice tests require the new inputs below. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. Test the full tilted law and actual translation of integral relations. Earlier rounding tests require an arithmetic selection. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test simultaneous integer rounding on actual shifts in S24. Compare the full trace construction with its individual factors in S19. Keep the original contract and both alternatives. |
+| priority | Use the full tilted law and integral translation to test the remaining pressure deficit. Require a degree-independent gain or a mechanism paying for one complete integral lift. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-2026-12-26T02:57 UTC.
-The unrestricted question remains open.
-The original [individual selection](../tasks/Yin_T_G0001_v1.md#current-decision) and its [joint contract](../tasks/Yin_T_G0002_v1.md#contract) remain in force.
+2026-12-26T04:22 UTC.
+The unrestricted question remains open under the original individual selection and joint contract.
+I compared all eight roots and their children after testing the latest candidates.
+The [bounded volume and information tests on the torus](../claims/Yin_C_G0475_v2.md#information) allow a large interior defect even with an entire low-entropy observation and two accurate endpoint buffers.
+[First crossings](../claims/Yin_C_G0475_v2.md#crossing) persist for all the proposed shifts and both orientations.
+Pause [S24](Yin_S_G0024.md#next) until an arithmetic selection controls one actual pair.
+The [three relaxations](../ledger/Yin_L_G0470_v1.md#question) supply no such selection.
 
-At resumption I compared the seven existing roots and their unexcluded children in the [strategy index](index.md#task-yin_t_g0001).
-Each root already had a test of its mechanism.
-The [affine](Yin_S_G0002.md#route), [determinant](Yin_S_G0003.md#route), [square-root](Yin_S_G0009.md#route), [surface](Yin_S_G0011.md#route) and [tensor](Yin_S_G0012.md#route) obstructions still apply.
-The [two new determinant tests](../audits/reviews/Yin_R_G2110_v1.md#walk) leave the scalar return and the unbounded integral scales unresolved.
-The entropy and [arithmetic](Yin_S_G0004.md#route) investigations yield restrictions on any putative shrinking sequence.
-Neither supplies a low-cost integral multiple or a uniform independent lower bound.
+The [rational trace restriction](../claims/Yin_C_G0345_v953.md#trace) extends the obstruction for polynomial compositions.
+The [four rotations](../claims/Yin_C_G0345_v953.md#rotations) recover the initial difficulty when the order of the pole becomes negligible and the heights diverge.
+Pause [S4](Yin_S_G0004.md#route) and [S19](Yin_S_G0019.md#unexcluded-corridors) pending a mechanism that controls the remaining range or produces a genuine small factor with the other factors accounted for.
+The [multiplicity criterion](../claims/Yin_C_G0147_v284.md#statement) and [projection cost](../ledger/Yin_L_G0470_v1.md#projection) leave the restart conditions in [S22](Yin_S_G0022.md#next-step) unmet.
 
-I selected a new root, [S24](Yin_S_G0024.md#mechanism), to confront the integer coefficient condition directly.
-The candidate uses one normalized finite Blaschke product and its shifts.
-A success at the strict rounding threshold would contradict the first nonzero coefficient without a loss depending on degree.
-The [real input obstruction](../drafts/Yin_D_G0039.md#counter) requires an argument on the actual arithmetic orbit.
-Test that distinction before pursuing estimates on the individual coefficients.
+The [signed cumulant bounds](../claims/Yin_C_G0933_v99.md#scope) account for cancellation and repeated sites.
+The exponential base still grows with the reciprocal logarithmic house, and the sum of positive contributions already needs an unbounded base on any hypothetical shrinking sequence.
+The [zero distribution test](../claims/Yin_C_G0933_v101.md#statement) is equivalent to shrinking on the indicated sequences, but the [integer column example](../claims/Yin_C_G0933_v101.md#columns) meets the probability and congruence tests without closure under translation.
+The [critical zero counts](../claims/Yin_C_G0933_v102.md#statement) specify the density that any conflicting estimate must exclude.
 
-On [S4](Yin_S_G0004.md#route) the [new trace restriction](../claims/Yin_C_G0345_v952.md#records) rules out polynomial composition on sufficiently small strict records.
-Test the role of the denominator in a varying pencil in [S19](Yin_S_G0019.md#unexcluded-corridors), retaining the cost of all discarded factors.
-The [multiplicity criterion](../claims/Yin_C_G0147_v284.md#statement) closes the search for uniform gains from rational exponents and torsion twists alone.
-Reconsider [S22](Yin_S_G0022.md#next-step) on evidence for the stated concentration or a new estimate on a single integral multiple.
+The [determinant average](../claims/Yin_C_G0933_v100.md#statement) removes the restriction on the number of exterior roots for the stated experiment with many digits.
+A [single periodic observation](../claims/Yin_C_G0933_v103.md#statement) rules out extending that proof to one frequency by optimizing the outgoing mixtures separately for every incoming Gaussian.
+The [test for a common covariance](../ledger/Yin_L_G0471_v1.md#law) explains the role of integral phases.
+Set aside further estimates for the same individual branches.
 
-The [conditional return tests](Yin_S_G0023.md#next-step) are deferred until an arithmetic restriction survives its own probability cost.
+Next test the [combined tilted measure](../drafts/Yin_D_G0042.md#criterion) and the [actual translated columns](../drafts/Yin_D_G0042.md#translation).
+The aim is an upper bound strictly below the full exponential growth of the tilt at an absolute parameter or a transfer to an integral lift at bounded cost.
+Check the rank of the characteristic-zero condition and the cost of retaining all the other factors before using any count of individual returns.
+A moment estimate allowing the same shrinking pressure, or isolation of a factor without control of the cost of extracting it, will require a change of approach.
+
+The [conditional return tests](Yin_S_G0023.md#next-step) remain deferred until a restriction survives its own probability cost.
+The scalar, affine, auxiliary surface, determinant and tensor mechanisms still need their recorded inputs.
 Keep [S16](Yin_S_G0016.md#threshold) and [S21](Yin_S_G0021.md#construction) deferred under their own conditions.
-The [cyclic grid](Yin_S_G0008.md#signed-frobenius) and [integral rounding on a grid](Yin_S_G0006.md#route) require their own estimates even if a coefficient argument in S24 succeeds.
+The [cyclic grid](Yin_S_G0008.md#signed-frobenius) and [integral rounding on a grid](Yin_S_G0006.md#route) still require estimates for an actual integral correction.
 The [cross-source comparison](../ledger/Yin_L_G0467_v1.md#flag-packing-and-scaling) retains the source scope for the separate Gaussian, valuation and height tests.
 
 Earlier investigations below record the settings of the estimates.
