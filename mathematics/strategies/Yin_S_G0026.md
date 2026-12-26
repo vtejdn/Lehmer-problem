@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Compare the threshold for low output height with the cost of obtaining a rational expression in the same roots. |
+| disposition | paused |
+| priority | Resume on a forced interpolation in the effective range, scalar orders at the required depths or a lower bound surviving both projections. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mechanism"></a>
@@ -102,3 +102,14 @@ With a large independent box the [volume of polynomial multiples](../claims/Yin_
 Test whether a power, or a scalar comparing two of the roots, must admit some nontrivial expression with small output height in the excluded range.
 The obstruction is simultaneous control of the degrees and the cost of the same expression.
 Check both the dimension at which one first gets any relation and the possibility of replacing degree by a bound for the joint torus integral.
+
+2026-12-26T19:33 UTC.
+The [bounded joint height test](../claims/Yin_C_G0904_v280.md#statement) allows dense supports on the original degree scale.
+The [three-cycle comparison](../claims/Yin_C_G0904_v281.md#statement) restricts products of conjugates without requiring rational coefficients.
+In its [one-variable step](../claims/Yin_C_G0904_v281.md#threshold) the [arbitrary-field estimate](../claims/Yin_C_G0904_v282.md#evaluation) now applies directly to \(W_i\) over \(J_i\).
+It gives the lower threshold with \(c_*/4\) in place of \((\log\theta)/4\) even for a nonrational intersection, since \(W_i\) can be a scalar monomial only if it equals the required power.
+The [dual determinant](../claims/Yin_C_G0904_v283.md#statement) accounts for the actual discriminant and permits some larger lists.
+The [half-degree test](../claims/Yin_C_G0904_v283.md#cost) excludes closing the argument at those degrees by the previous estimate even if the space of multiples is recovered.
+No forced input in the effective range emerged.
+Pause this comparison pending an actual expression in that range, a bound on the scalar orders at the measured depths, or an arithmetic lower bound surviving the two projections.
+The use of a free variable in a polynomial over the conjugate field continues in [S27](Yin_S_G0027.md#mechanism).

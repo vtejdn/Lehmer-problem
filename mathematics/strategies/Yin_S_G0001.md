@@ -15,10 +15,29 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the heights of rational expressions force a contradiction for the actual scalar or ordered pair on a shrinking sequence. |
+| priority | Test a relation of small absolute Mahler height on the actual sequence with a nonbinomial geometric factor. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-26T20:10 UTC.
+I compared all eight main routes and their children again after the sparse projection theorem.
+The [small-height test on a free variable](Yin_S_G0027.md#rank) has a uniform threshold over arbitrary number fields, but a phase mixing a fixed-rank subspace of the actual conjugates must pay at finite places.
+Keep S27 active for the distinct rank test on the two-generator determinant and for the cost of a complete substitution.
+The primary issue is still an upper estimate for the actual relation, including the other components.
+The earlier selection and root-assignment routes remain deferred.
+Also test the construction in the opposite direction based on a positive trace perturbation when the denominator of its integral residues is allowed to grow.
+Require the whole characteristic polynomial to be integral.
+
+2026-12-26T19:33 UTC.
+I compared all eight main routes and their children following the joint height and interpolation results.
+The [cost at half degree](../claims/Yin_C_G0904_v283.md#cost) and the [restrictions on products](../claims/Yin_C_G0904_v281.md#statement) leave no mechanism forcing a sufficient interpolation at controlled cost.
+Pause S26 at its arithmetic conditions.
+Open [S27](Yin_S_G0027.md#test) to test whether an absolute height estimate with a free variable can use the small heights of all the roots before any power is selected.
+The [two-row bound](../claims/Yin_C_G0904_v282.md#statement) is uniform even over the whole splitting field.
+The unresolved step is a construction with a geometric factor other than a binomial and with the full height controlled.
+Continue to require the original normalization for a proposed family in the opposite direction.
+The other deferred routes have no new qualifying input.
 
 2026-12-26T18:59 UTC.
 I compared all eight main routes and their children following the [rank test](../claims/Yin_C_G0926_v58.md#statement) and the [removal of ramified scalar places](../claims/Yin_C_G0904_v278.md#statement).
