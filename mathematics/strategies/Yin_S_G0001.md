@@ -15,10 +15,22 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the arithmetic restrictions on a scalar supplied by the two projections or by an isolated translated pair. Compare any proposed integral rank argument with the cost in the required metric. |
+| priority | Test whether the heights of rational expressions force a contradiction for the actual scalar or ordered pair on a shrinking sequence. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-26T18:59 UTC.
+I compared all eight main routes and their children following the [rank test](../claims/Yin_C_G0926_v58.md#statement) and the [removal of ramified scalar places](../claims/Yin_C_G0904_v278.md#statement).
+Expansion in every unimodular basis can coexist with a cyclotomic spectrum, and S16 still needs a transfer to the archimedean metric in the proposed argument.
+The restrictions on concentration in S26 now apply even at the original degree.
+A condition on the initial residue field still leaves the order at the depth being charged open.
+Keep S26 active to test the arithmetic cost of an actual rational expression in one or several roots.
+The [conjugate equations](../claims/Yin_C_G0904_v279.md#statement) allow degrees and supports to grow.
+Compare the degree paid for such an expression with the degree where it first becomes available by interpolation.
+Also test the height of the pair itself when the degree is too high.
+The screening question is whether any low output of the required cost follows on the shrinking records.
+Retain the other dispositions.
 
 2026-12-26T18:08 UTC.
 I compared all eight main routes and their children again after [the fixed-plane test](../claims/Yin_C_G0345_v978.md#statement) and [the new spectral range](../claims/Yin_C_G0345_v979.md#statement).

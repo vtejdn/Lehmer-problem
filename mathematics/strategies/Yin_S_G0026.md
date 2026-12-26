@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the local action on surviving denominator layers and whether it forces scalar divisibility at a cost below the actual norm budget. |
+| priority | Compare the threshold for low output height with the cost of obtaining a rational expression in the same roots. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mechanism"></a>
@@ -86,3 +86,19 @@ At the original window the scalar order through that depth must exceed the degre
 The [quartic example](../claims/Yin_C_G0904_v275.md#quartic-depths) prevents inferring a short order just from the first layer.
 Test whether the uniqueness of both neighbors forces a useful relation in the two scalar completions at the given depth, and how much of the cost can actually be charged to scalar norms.
 An observation that holds only in the residue field or discards almost all of the original weighted mass does not meet this test.
+
+<a id="evaluation"></a>
+## Rational functions on the actual inputs
+
+2026-12-26 UTC.
+The [same-prime calculation](../claims/Yin_C_G0904_v277.md#statement) illustrates the difference between the residue order and the full scalar order even over an unramified field.
+The [elimination of a common endpoint](../claims/Yin_C_G0904_v278.md#elimination) and the [count of prime ratios](../claims/Yin_C_G0904_v278.md#density) exclude concentration on any sets of \(O(L)\) scalar primes when both endpoints must lie in the set.
+In particular the ramified scalar completions carry vanishing mass.
+Further local comparisons need either many more primes or a transfer to a single scalar order at the actual depth.
+Set aside first-layer restrictions alone.
+
+The [sparse height limit](../claims/Yin_C_G0904_v276.md#statement) used for that elimination extends beyond the translated pairs.
+With a large independent box the [volume of polynomial multiples](../claims/Yin_C_G0904_v279.md#volume) gives another proof and a finite inequality on dense supports.
+Test whether a power, or a scalar comparing two of the roots, must admit some nontrivial expression with small output height in the excluded range.
+The obstruction is simultaneous control of the degrees and the cost of the same expression.
+Check both the dimension at which one first gets any relation and the possibility of replacing degree by a bound for the joint torus integral.

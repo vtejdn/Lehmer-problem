@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [IL13](IL13/readme.md#overview) | [Boyd–Lawton specialization and the maximum of logarithms](IL13/readme.md#specialization), attribution and unaudited overview. |
 | [BZ97](BZ97/readme.md#overview) | Unaudited discovery overview of projective height bounds and [the reciprocal sum test](BZ97/readme.md#sum). |
 | [JT26b](JT26b/readme.md#overview) | Unaudited discovery overview of heights, truncated differents and the external assumptions on the spectral height bound. |
 | [JH26](JH26/readme.md#overview) | Unaudited discovery overview of the proposed decidability proof for zeros of integer recurrences. |

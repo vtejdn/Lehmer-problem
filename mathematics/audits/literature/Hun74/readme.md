@@ -133,4 +133,17 @@ In [C937 v1](../../../claims/Yin_C_G0937_v1.md#irreducibility), clearing denomin
 Taking \(D=\mathbb Z\) gives precisely the assertion that \(GH\) is primitive.
 C937 proves it directly by reducing modulo each prime, since the two nonzero reductions have nonzero product in \(\mathbb F_p[z]\).
 The normalization of \(c\) and the subsequent irreducibility argument belong to C937.
+
+<a id="eisenstein"></a>
+### Eisenstein's criterion in two variables
+
+On 26 December 2026 UTC I read [Theorem III.6.15 and its proof](../../../literature/pdf/Hun74.pdf#page=190), printed pp. 164–165, PDF pp. 190–191, in the rendered copy for Sheng Yin.
+This is a targeted attribution check prompted by [R2212](../../reviews/Yin_R_G2212_v1.md#finding).
+Hungerford states the criterion for a polynomial of positive degree over a unique factorization domain and an irreducible element dividing every coefficient below the leading one, missing the leading one, and whose square misses the constant term.
+It gives irreducibility over the fraction field and, for a primitive polynomial, over the domain.
+The proof removes content and rules out a factorization by the first coefficient of one factor not divisible by the chosen element.
+The second example on [printed p. 165](../../../literature/pdf/Hun74.pdf#page=191) uses a polynomial ring as the coefficient domain.
+In [C904 v278](../../../claims/Yin_C_G0904_v278.md#pairs) the domain is \(\mathbb C[X]\) and the element is the linear factor of a simple zero of \(1+X^a\).
+That argument includes the needed monic case and does not require the general theorem.
+This note adds no assessment of the rest of the chapter.
 This attribution check leaves the earlier audit scopes unchanged and supplies no independent review of C937.
