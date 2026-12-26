@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R2159 v1](Yin_R_G2159_v1.md#finding) Checks interpolation for close neutral roots, the local resultant estimate and separated-block consequences in C933 v142.
+- [R2158 v1](Yin_R_G2158_v1.md#finding) Checks sparse signed pairs, the determinant choice, entropy on the periodic subgroup and extraction from a fourth moment in C933 v141.
+- [R2157 v1](Yin_R_G2157_v1.md#finding) Checks the finite phase and alphabet bounds, logarithmic costs, large-prime order and hyperbolic comparison in C933 v140.
+- [R2156 v1](Yin_R_G2156_v1.md#finding) Checks the prime-grid reduction, inverse and both rounding bounds in C933 v139, including the implicit cutoff at a perturbed exponent.
 - [R2155 v1](Yin_R_G2155_v1.md#finding) checks the finite variational bound, cosets, entropy of the mixed laws and reflection estimate in C933 v138.
 - [R2154 v1](Yin_R_G2154_v1.md#finding) checks the index and uncorrected energy of the differentiated trace congruence with moving sine quotients in C933 v137.
 - [R2153 v1](Yin_R_G2153_v1.md#finding) independently tests the dependency chain and the uniformity of C933 v136 through its arithmetic applications.

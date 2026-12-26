@@ -15,12 +15,12 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Find an arithmetic construction of a short nonzero class with its actual index, or a family of distinct outputs with enough entropy and cosine bias to exceed the pressure bound. |
+| priority | Seek an integral correction acting on the entire lift, with its index and cost on the same point. Use the larger logarithmic threshold where available. Also test constructions that control the total measure of a full factor. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-2026-12-26T10:36 UTC.
+2026-12-26T11:28 UTC.
 The unrestricted question remains open under the original individual selection and joint contract.
 I compared all eight roots and their children after testing the latest candidates.
 The [bounded volume and information tests on the torus](../claims/Yin_C_G0475_v2.md#information) allow a large interior defect even with an entire low-entropy observation and two accurate endpoint buffers.
@@ -129,9 +129,26 @@ The [missing integral correction](../claims/Yin_C_G0933_v137.md#correction) woul
 An alternative is to produce a positive excess for the [entropy and cosine average of a law on the actual group](../claims/Yin_C_G0933_v138.md#pressure).
 [Adaptive sampling on uniform cosets](../claims/Yin_C_G0933_v138.md#limit) cannot give this with the stated reflection marginals unless the other branch retains substantial conditional entropy after mixing.
 The [exploratory test on powers of relators](../ledger/Yin_L_G0474_v1.md#statement) also loses the required exponential weight when the surviving exponent classes are restricted as there.
-Prioritize an actual integral selection using the same numerator at all embeddings, or a nonuniform law that can pay for its own entropy.
-Check a proposed estimate first on the Salem signature and then with arbitrary additional expanding directions.
-A real approximation alone or the existence of many representatives before rounding leaves this obligation open.
+A digit with a choice of positions now gives the [logarithmic cost](../claims/Yin_C_G0933_v140.md#statement) when one root carries positive relative depth.
+This is available at arbitrary periods under (1), with only a positive lower bound on the relative logarithmic order.
+Even there it charges variation on short windows.
+A [sparse multiple chosen for the lift](../claims/Yin_C_G0933_v140.md#short) keeps the large-prime range for the stronger threshold on all nonzero points.
+Its order argument does not require the assumption on one root.
+The [signed pairs](../claims/Yin_C_G0933_v141.md#statement) give a constant times the logarithmic threshold on a subsequence when the normalized fourth moment has positive upper limit.
+This leaves the case of vanishing fourth moment without that particular improvement.
+Do not spend the next comparison on stronger pressure estimates alone.
+
+For Salem polynomials the [single-block obstruction](../claims/Yin_C_G0933_v142.md#centered) charges more than the logarithmic threshold when the actual centered errors have the stated gaps and lengths.
+In particular, choosing many distant pulses with a good subgroup index needs a correction that destroys every relevant isolation.
+The [two roundings of circular units](../claims/Yin_C_G0933_v139.md#statement) are too costly on the specified large prime grids even though the continuous minimum is small.
+The first issue for a proposed construction is how it can coordinate the integral changes over all embeddings or all positions.
+The [exploratory partial prediction test](../ledger/Yin_L_G0475_v1.md#question) also asks for the entropy and bias on the same outputs.
+Local choices, counts before addition and estimates on a different lift leave this issue open.
+Prioritize a simultaneous integral selection or a nonuniform law with a quantitative estimate of its actual information after addition.
+The exploratory [power-order calculation](../ledger/Yin_L_G0476_v1.md#radical) tests a proposed change of trace dual against the distinct prime divisors forced by periodicity.
+Do not drop that price when estimating the same numerator at infinity.
+On the construction side the [alternating-grid calculation](../ledger/Yin_L_G0477_v1.md#measure) separates a shrinking annulus from the total measure of one irreducible factor.
+Require control of the extreme coefficients before using such a limit, or an estimate paying for the interaction of the two scales.
 
 The [conditional return tests](Yin_S_G0023.md#next-step) remain deferred until a restriction survives its own probability cost.
 The scalar, affine, auxiliary surface, determinant and tensor mechanisms still need their recorded inputs.
