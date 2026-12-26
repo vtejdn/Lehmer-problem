@@ -71,3 +71,34 @@ This argument gives no lower bound for the shortest vector itself.
 Test an arithmetic selection with the logarithmic cost retained on the exceptional pairs.
 For a binomial the choice of a common \(j\) must pay for all pairs with \(z^j\) away from one.
 Neither the derivative product nor the determinant gives that selection.
+
+<a id="selection"></a>
+## Trading the number of powers for angular precision
+
+The following provisional selection tests the last step with a common multiplier.
+Use \(M=\lfloor d/2\rfloor\) and choose a uniform \(q\)-element subset of \(0,\ldots,M-1\), where \(1\le q<M\).
+Write \(U\) for the sum of its monomials, \(w_z=1/|P'(z)|\), and choose exceptional representatives \(J\subseteq Z^+\).
+For the remaining representatives set \(W=\sum_{z\notin J} w_z^2\), with sums restricted to \(Z^+\).
+The centered word \(U-\mathbb E U\) has expected squared modulus at each circle point at most \(q\).
+Indeed the covariance of two different indicators is \(-q(M-q)/(M^2(M-1))\).
+Summing the diagonal and off-diagonal terms gives \(q(M-q)/(M-1)\) times one minus the squared modulus of the mean of the \(M\) monomials.
+At least half the words have total squared cost with weights \(w_z^2\) outside \(J\) at most \(2qW\).
+
+Choose integers \(H_z\ge1\) on \(J\).
+If
+\[
+           \prod_{z\in J}H_z^2<\tfrac12\binom Mq ,
+\]
+partition each real and imaginary coordinate of \(U(z)\) in \([-q,q]\) into \(H_z\) equal intervals, assigning endpoints consistently.
+Two distinct good words share all cells.
+Their difference \(Y\) has \(\ell(Y)\le2q\), width below \(M\), and \(|Y(z)|\le 3q/H_z\) on \(J\).
+The weighted square sum outside \(J\) is at most \(8qW\) by the triangle inequality after centering.
+Thus the expression in the [simultaneous test](#test) is at most
+\[
+       \sum_{z\in J}\log(1+96 q w_z/H_z)+8\cdot10^5 d\mu q W .
+\]
+The real product estimate applies uniformly since \(\log d=o(d\mu)\).
+For \(q=1\) division by the smaller monomial recovers a binomial.
+Increasing \(q\) up to half of \(M\) allows more cells but amplifies the unselected part.
+The unresolved issue is whether the actual derivative weights admit choices making this upper bound less than \(D/4\).
+The discriminant calculation controls a product and has not given such a distribution estimate.
