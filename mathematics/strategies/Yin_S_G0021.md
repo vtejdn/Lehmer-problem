@@ -8,18 +8,23 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Seek monic integer polynomials with positive total logarithmic Mahler measure tending to zero by choosing rational squared edge weights. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer the weighted path construction at the simultaneous integral completion condition for a non-affine prefix. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Focused root-free refutation probe alongside S19. Test only non-affine primitive integer moment prefixes with growing diagonal denominators (log D >> log k) against the two-parameter affine-lattice completion equations (C917v233) and compact sign-change moment bounds (C917v234); keep bounded-attenuation paths, bounded-denominator Hankel lattices, fixed-modulus binary codes and all affine prefixes closed. |
+| disposition | paused |
+| priority | Resume on a candidate satisfying the moment constraints with growing diagonal denominators and a degree or discrepancy escaping the free-endpoint obstruction. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#route) |
 
 <a id="construction"></a>
 ## Constructing the polynomial before choosing the roots
+
+2026-12-26T02:57 UTC.
+The endpoint and denominator obstructions below leave the whole characteristic polynomial to be constructed.
+The [trace composition result](../claims/Yin_C_G0345_v952.md#statement) also excludes seeking a new strict record by a full nontrivial polynomial pullback of fixed or growing degree.
+Set aside incremental changes to the distance or the number of prescribed moments until a candidate addresses the integral completion.
 
 2026-12-20 UTC.
 The [prescribed endpoint in C917 v235](../claims/Yin_C_G0917_v235.md#fibers) is incompatible with a primitive integer prefix at either end of the indicated torsion fibers.

@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Derive a degree-uniform contradiction on shrinking strict Mahler records by injecting the reciprocal field involution or pre-quotient high-lag polynomial autocorrelation into multi-colored signed binary return words, beyond the proved conditional linear and polynomial independence of free cells. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Pause the colored-return tests until one new arithmetic restriction survives its own conditioning cost on shrinking records. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test joint restrictions on the actual residuals of the relative norms, or prove that returns force restrictions on the unreduced quotient coefficients at the cost required by C933 v93. |
+| disposition | paused |
+| priority | The stated residual and lag exponents are sharp. Reconsider a joint statistic only with a mechanism forcing a smaller list at lower cost or a noncyclic restriction on the unreduced lags. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#route) |
 
 ## Feedback and lineage
@@ -41,6 +41,12 @@ On a hypothetical sequence of strict Mahler records \(P\in\mathbb Z[X]\) ([C933v
 <a id="next-step"></a>
 ## The remaining tests after the two probability estimates
 
+2026-12-26T02:57 UTC.
+The conditional estimates below already include the losses of the tested observations.
+The [binary walk comparison](../claims/Yin_C_G0935_v1.md#scope) averages over height paths and cannot replace a bound on the actual returns.
+The new [coefficient test](Yin_S_G0024.md#next) would need the complete arithmetic orbit.
+A new joint observation for the present route would have to force a net reduction in the conditional list or control ordinary high lags before reduction.
+
 2026-12-20 UTC.
 Both counts proposed in [L466 v1](../ledger/Yin_L_G0466_v1.md#question) now have matching logarithmic estimates.
 They concern a hypothetical shrinking sequence with \(n=d^2,\ a=n\mu\) and leave open the existence of the sequence.
@@ -58,13 +64,11 @@ Given \(C\) and the returns, the largest atom of \(R=(Q(Y)-Q(Z))/s\) costs anoth
 The [rational-space bound](../claims/Yin_C_G0933_v92.md#spaces) is [sharp even for fixed linear tests](../claims/Yin_C_G0933_v92.md#sharpness).
 Even [reduction modulo the same period](../claims/Yin_C_G0933_v92.md#restrictions) leaves \(\exp(a/2+o(a))\) values.
 Do not try to improve these exponents for the same observations.
-Test a joint relation between different periods or overlapping sign products only after accounting for the probability of imposing it.
 For example, forcing \(R\) into an allowed list of at most \(\exp((1/2-\delta)a)\) values on an event of conditional probability \(\exp(-o(a))\) would suffice for any fixed \(\delta>0\).
 
 The [determinant at a second period](../claims/Yin_C_G0933_v95.md#statement) has now been tested on the same pair.
 If the two log indices are \(t,v\), the combined charge after returns is \(\min(t+v,a)+o(a)\).
 When the second period divided by the first tends to a number in \((0,1)\), conditioning away \(Y=\pm Z\) leaves the same residual exponent \(a/2+o(a)\), even after revealing the exact determinant and the other nine product sums.
-Test a restriction shared by several overlapping pairs with the probabilities of all the imposed coincidences included.
 
 For [three overlapping products](../claims/Yin_C_G0933_v96.md#statement), write \(b\) for the split weight and \(t\) for the logarithmic index in the fixed order.
 The joint charge of the norm and determinant congruences after returns is \(4t-b+o(a)\).
@@ -72,14 +76,12 @@ Given the specified data and two exact determinant quotients, the sharp list rat
 The [typical recovery result](../claims/Yin_C_G0933_v96.md#recovery) needs \(b\) bounded below by a positive multiple of \(a\).
 It charges the information in the third quotient.
 The [auxiliary modulus](../claims/Yin_C_G0933_v96.md#scope) achieves \(b=t+o(a)\) and changes both tests.
-Determine the split weight for the original period, or isolate an arithmetic condition outside the observations of this calculation.
 
 The [exact-order decomposition of C933 v97](../claims/Yin_C_G0933_v97.md#statement) gives total simple weight \((1+o(1))\varphi(n)\mu/2\) at exact order \(n\), on the hypothesized shrinking sequence.
 This includes both split and inert primes.
 In the reduction to proper even divisors the error that must be \(o(a)\) is their signed Möbius sum.
 When \(\varphi(n)=o(n)\) this control suffices, and otherwise retain the split part at exact order \(n\).
 The [finite example](../claims/Yin_C_G0933_v97.md#example) and [prescribed local behavior](../claims/Yin_C_G0933_v97.md#realization) do not control the split proportion on shrinking records.
-Seek a restriction on the product over all relevant primes before using local realizations to estimate that proportion.
 
 For [centered coordinates at the unchanged period](../claims/Yin_C_G0933_v98.md#statement), one can choose a second quadratic field so that almost the full simple weight splits.
 Its [recovery law](../claims/Yin_C_G0933_v98.md#recovery) uses a changed quadratic form.

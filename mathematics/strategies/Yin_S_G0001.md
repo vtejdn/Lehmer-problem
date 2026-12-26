@@ -8,97 +8,52 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Uniform algebraic-entropy gap and finite-set attainment for arbitrary discrete abelian flows. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the full entropy and Mahler gap. Allocate the main proof effort to S24 and the independent construction test to S4 and S19. The earlier conditional word and lattice tests require the new inputs below. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate primary proof fronts S22 (thin-annulus resultants and short-multiple cofactor avoidance) and S23 (multi-colored return words with reciprocal-involution norms, pre-quotient autocorrelations and Ope26z Gaussian reading-flag pairings), focused integer refutation probes S19 and S21, and bounded supporting routes S8 and S16; S6, S12 (with S13, S17, S18) and S20 are paused. |
+| priority | Test simultaneous integer rounding on actual shifts in S24. Compare the full trace construction with its individual factors in S19. Keep the original contract and both alternatives. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-The [individual Task](../tasks/Yin_T_G0001_v1.md#current-decision) concerns the original polynomial throughout.
+2026-12-26T02:57 UTC.
+The unrestricted question remains open.
+The original [individual selection](../tasks/Yin_T_G0001_v1.md#current-decision) and its [joint contract](../tasks/Yin_T_G0002_v1.md#contract) remain in force.
 
-On [resumption](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) we retain both alternatives of the contract.
+At resumption I compared the seven existing roots and their unexcluded children in the [strategy index](index.md#task-yin_t_g0001).
+Each root already had a test of its mechanism.
+The [affine](Yin_S_G0002.md#route), [determinant](Yin_S_G0003.md#route), [square-root](Yin_S_G0009.md#route), [surface](Yin_S_G0011.md#route) and [tensor](Yin_S_G0012.md#route) obstructions still apply.
+The [two new determinant tests](../audits/reviews/Yin_R_G2110_v1.md#walk) leave the scalar return and the unbounded integral scales unresolved.
+The entropy and [arithmetic](Yin_S_G0004.md#route) investigations yield restrictions on any putative shrinking sequence.
+Neither supplies a low-cost integral multiple or a uniform independent lower bound.
 
-2026-12-20 UTC.
-The first priority in [S22](Yin_S_G0022.md#next-step) is to control the cost of [one integral multiple](../claims/Yin_C_G0147_v229.md#records) of the powered minimum, allowing unequal degree and coefficient budgets.
-Two exact alternatives now allow [prescribed values in the power order](Yin_S_G0022.md#prescribed-values) or [a monic Salem test in the trace variable](Yin_S_G0022.md#real-tests).
-Keep the prime of the original power tower distinct from primes chosen after fixing a multiple.
-Use the [one- and two-factor reductions](../claims/Yin_C_G0147_v246.md#charges) to test whether [cofactor interpolation](../claims/Yin_C_G0147_v245.md#statement) can control the prime of the tower.
-The [counterexample with one earlier level](Yin_S_G0019.md#one-level) leaves increasing depth and strict records as distinct hypotheses.
-The [successive minima in S22](Yin_S_G0022.md#forced-degree) locate the missing upper bound in the difference between the logarithmic covolume and the integrated degree of the forced factors.
-Compare the optimizing tests for this difference with the [local depth bound](../claims/Yin_C_G0147_v252.md#statement) on the same degree budget.
-The [free endpoint condition in S21](Yin_S_G0021.md#construction) now rules out simultaneous bounds on the degree of the cover and the angular count discrepancy in shrinking completions.
-The [unique optimal probability in S22](Yin_S_G0022.md#unique-test) determines the derivative of the first price and the limiting distribution of the part of a cofactor outside every fixed list.
-Test the integrated energy at larger allowances, preserving all the forced contacts.
-The [contact examples](Yin_S_G0019.md#one-level) require exact optimality and the correct degrees along the powers.
-The [growing-tower estimate in S22](Yin_S_G0022.md#power-degree) requires a positive fraction of compulsory degree when the allowance grows proportionally to depth at bounded height.
-Test how many factors can supply that degree outside the preceding half and the rotations of the later levels.
-The [test modulo two](../claims/Yin_C_G0147_v275.md#tower) now requires large degree in the least common multiple of the reductions even after removing a broad class of rational powers.
-For the original minimum at a much larger allowance, test the [distribution and squarefree product required near the coefficient \(9/4\)](Yin_S_G0022.md#prime-distribution).
-Keep this conditional comparison distinct from a degree-independent bound.
-For the selected families on the tower, track the [resultants after one common powering and a change of sign](../claims/Yin_C_G0147_v278.md#statement) across the same factors.
-For the original minimum, enlarging the [comparison to every positive power](../claims/Yin_C_G0147_v279.md#arithmetic) still leaves the unused arithmetic and angular contributions as the targets.
-The [integer multiplicity optimum in S22](Yin_S_G0022.md#power-optimum) closes the corresponding parameter search for the full Gram estimate with only those divisibility bounds.
-The next angular test is whether [Cauchy sums with freely chosen phases](../claims/Yin_C_G0147_v281.md#scope) can display systematic cancellation on the same powered orbits that meet the [uniform count for angular differences](../claims/Yin_C_G0147_v282.md#statement).
-The [criterion for arbitrary allowed factors](Yin_S_G0022.md#allowed-factors) also excludes a uniformly bounded measure for all individual factors in a family attaining the exact first price.
-The [two-order construction](../claims/Yin_C_G0147_v231.md#section) achieves both conductor conditions, with the size of the projected section still open.
-On [S19](Yin_S_G0019.md#binary-window), the [two-sided obstruction](../claims/Yin_C_G0147_v230.md#limits) tests whether the window requires a record ancestor.
-The [annular realization](../claims/Yin_C_G0147_v226.md#source) and [two-circle realization](../claims/Yin_C_G0147_v229.md#source) both use Orloski and Sardari's Theorem 1.2 at statement and applicability depth.
+I selected a new root, [S24](Yin_S_G0024.md#mechanism), to confront the integer coefficient condition directly.
+The candidate uses one normalized finite Blaschke product and its shifts.
+A success at the strict rounding threshold would contradict the first nonzero coefficient without a loss depending on degree.
+The [real input obstruction](../drafts/Yin_D_G0039.md#counter) requires an argument on the actual arithmetic orbit.
+Test that distinction before pursuing estimates on the individual coefficients.
 
-In [S23](Yin_S_G0023.md#next-step), the [relative-norm residual](../claims/Yin_C_G0933_v92.md#statement) and [ordinary lag](../claims/Yin_C_G0933_v93.md#statement) exponents are sharp at the stated scales.
-The [second period on one pair](../claims/Yin_C_G0933_v95.md#statement) still allows the full exponent below the diagonal threshold.
-For [three overlapping products](../claims/Yin_C_G0933_v96.md#scope), determine the split weight at the original period before using the recovery estimate.
-The [decomposition by exact order](../claims/Yin_C_G0933_v97.md#statement) separates the necessary split weight from the estimate on total simple weight.
-A [second quadratic form at the same period](../claims/Yin_C_G0933_v98.md#transfer) pays for the prediction gain upon restoring the norm congruences.
-Seek a joint arithmetic restriction with a saving beyond its own probability cost.
-The [coordinate reading example](../claims/Yin_C_G0933_v94.md#averaging) rules out deducing a uniform separation of the mean flags from separation at many individual places under the specified hypotheses.
+On [S4](Yin_S_G0004.md#route) the [new trace restriction](../claims/Yin_C_G0345_v952.md#records) rules out polynomial composition on sufficiently small strict records.
+Test the role of the denominator in a varying pencil in [S19](Yin_S_G0019.md#unexcluded-corridors), retaining the cost of all discarded factors.
+The [multiplicity criterion](../claims/Yin_C_G0147_v284.md#statement) closes the search for uniform gains from rational exponents and torsion twists alone.
+Reconsider [S22](Yin_S_G0022.md#next-step) on evidence for the stated concentration or a new estimate on a single integral multiple.
 
-2026-12-20 UTC.
-Following active ingestion of the 14--19 December 2026 OpenAI preprints ([Ope26v-U001](../audits/literature/Ope26v/Yin_U001.md#ope26v-u001), [Ope26w-U001](../audits/literature/Ope26w/Yin_U001.md#ope26w-u001), [Ope26y-U001](../audits/literature/Ope26y/Yin_U001.md#ope26y-u001), [Ope26z-U001](../audits/literature/Ope26z/Yin_U001.md#ope26z-u001)) in [L467v1](../ledger/Yin_L_G0467_v1.md#search-scope), integration of the December 12 cyclotomic and multi-period jet controls ([C147v189](../claims/Yin_C_G0147_v189.md#profile), [C904v269](../claims/Yin_C_G0904_v269.md#statement)), and structural cleanup of top-level route declarations across `S1`--`S8`:
-- [S6](Yin_S_G0006.md#route) transitions from compressed secondary `active` status to `paused` with explicit single-step invocation triggers (linear-degree cyclic-grid rounding residual feeding [S8](Yin_S_G0008.md#signed-frobenius)/[S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance), or multi-prime power-removing companion-column divisor rates beyond [C924v1](../claims/Yin_C_G0924_v1.md#rate)), sharpening the active portfolio to two coordinating roots (`S1`, [S4](Yin_S_G0004.md#arithmetic-resultant-route)), two primary proof fronts ([S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance), [S23](Yin_S_G0023.md#colored-returns-and-involution)), two focused refutation probes ([S19](Yin_S_G0019.md#prescribed-factor), [S21](Yin_S_G0021.md#construction)), and two bounded supporting proof routes ([S8](Yin_S_G0008.md#signed-frobenius), [S16](Yin_S_G0016.md#threshold)).
-- In [S8](Yin_S_G0008.md#signed-frobenius), [Ope26w-U001](../audits/literature/Ope26w/Yin_U001.md#ope26w-u001) eliminates the \(d^u\) degree multiplier on squareful/powerful factors (\(v_{\mathfrak p}\ge 2\)) over totally real dyadic and CM subfields (paying local ramification only at \(v\mid 2\)) while leaving [Ope26u-U001](../audits/literature/Ope26u/Yin_U001.md#equal-field) indispensable for simple-prime weights ([L467v1](../ledger/Yin_L_G0467_v1.md#spectral-unit-tests)); in [S16](Yin_S_G0016.md#threshold) and [S23](Yin_S_G0023.md#next-step), sharp dimension-free flag packing and Gaussian word-reading flags ([Ope26z-U001](../audits/literature/Ope26z/Yin_U001.md#ope26z-u001), [Ope26y-U001](../audits/literature/Ope26y/Yin_U001.md#filtration-busemann-and-predicates)) supply non-polynomial pairing and translate-packing tools subject to the \(1/d\) baseline-cancellation law ([L467v1](../ledger/Yin_L_G0467_v1.md#flag-packing-and-scaling)); and paused [S11](Yin_S_G0011.md#adelic-pluriform-rigidity) and [S12](Yin_S_G0012.md#tensor-witt-rigidity) ([S13](Yin_S_G0013.md#route), [S17](Yin_S_G0017.md#pause-decision), [S18](Yin_S_G0018.md#next-step)) remain `paused` with upgraded Newton-cut and \(\mathbb R^m\) Gaussian-width reopening tools ([L467v1](../ledger/Yin_L_G0467_v1.md#tensor-gluing-reassessment)).
+The [conditional return tests](Yin_S_G0023.md#next-step) are deferred until an arithmetic restriction survives its own probability cost.
+Keep [S16](Yin_S_G0016.md#threshold) and [S21](Yin_S_G0021.md#construction) deferred under their own conditions.
+The [cyclic grid](Yin_S_G0008.md#signed-frobenius) and [integral rounding on a grid](Yin_S_G0006.md#route) require their own estimates even if a coefficient argument in S24 succeeds.
+The [cross-source comparison](../ledger/Yin_L_G0467_v1.md#flag-packing-and-scaling) retains the source scope for the separate Gaussian, valuation and height tests.
 
-2026-12-16T07:45 UTC.
-Following the ACME `0.14.3` upgrade and post-round assessment of commits `23bb965e`--`cab2a32c`, the strategy forest is consolidated around two primary proof-and-duality fronts, two focused genuine-integer refutation probes, and three bounded supporting proof routes, while diminishing-return branches are paused:
-1. **Primary proof fronts ([S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance) and [S23](Yin_S_G0023.md#colored-returns-and-involution)):**
-   - **[S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance) (split from [S4](Yin_S_G0004.md#arithmetic-resultant-route)):**
-     Elevates the three comparisons of [C147v225](../claims/Yin_C_G0147_v225.md#statement), [C147v226](../claims/Yin_C_G0147_v226.md#statement) and [C147v228](../claims/Yin_C_G0147_v228.md#statement) to first priority: test whether short integral lattice multiples \(Q C\) (\(\deg C<n\), \(\log\|Q C\|_1\le 4n/d+o_F(n/d)\)) of thin-annulus irreducibles \(Q\in\mathcal Q_d(F)\) can avoid the fixed first-window dyadic power \(F=P_j\) of a strict record (or whether strict-record minimality and two-order conductor rounding in [C147v227](../claims/Yin_C_G0147_v227.md#conductor) prevent forced linear multiplicity \(s\,\Delta_F\ge\eta\)).
-   - **[S23](Yin_S_G0023.md#colored-returns-and-involution) (split under S1 and separated from [S20](Yin_S_G0020.md#pause-and-separation)):**
-     Consolidates the `Ope26u` relative-Jacobian ([Ope26u-U001](../audits/literature/Ope26u/Yin_U001.md#jacobian)) and multi-colored signed binary return-word line ([C933v51](../claims/Yin_C_G0933_v51.md#joint)--[C933v91](../claims/Yin_C_G0933_v91.md#statement)).
-     Because [C933v88](../claims/Yin_C_G0933_v88.md#elimination) bounds the probability of a relation among free cells in a label-chosen rational vector space of polynomials over \(K\) of dimension \(\le(1-\eta)d\) in the stated degree range, work concentrates strictly on the two non-polynomial tests in [L466v1](../ledger/Yin_L_G0466_v1.md#question): fiber/residual bounds for the reciprocal-involution relative-norm quotient \(R=(Q(Y)-Q(Z))/s\) and modulo-two endpoint-difference bounds for unreduced high-lag polynomial autocorrelations.
-2. **Focused genuine-integer refutation probes ([S19](Yin_S_G0019.md#prescribed-factor) and [S21](Yin_S_G0021.md#construction)):**
-   - **[S19](Yin_S_G0019.md#prescribed-factor):**
-     Confined to isolated irreducible reciprocal factors with growing-nontorsion-measure cofactors (coupling the polar-derivative Hermitian criterion of [C934v22](../claims/Yin_C_G0934_v22.md#statement) with large-\(\Delta_F\) annular probes in [S22](Yin_S_G0022.md#next-step)) and varying-input two-crossing integer unit quotients ([C345v938](../claims/Yin_C_G0345_v938.md#scope), [C345v950](../claims/Yin_C_G0345_v950.md#factors)--[C345v951](../claims/Yin_C_G0345_v951.md#signed)), keeping Type IV rays ([C901v616](../claims/Yin_C_G0901_v616.md#statement)) and aligned theta truncations ([C345v926](../claims/Yin_C_G0345_v926.md#theta)--[C345v927](../claims/Yin_C_G0345_v927.md#theta)) closed.
-   - **[S21](Yin_S_G0021.md#construction):**
-     Confined to non-affine primitive integer moment prefixes with growing diagonal denominators tested against the exact two-parameter affine-lattice completion equations of [C917v233](../claims/Yin_C_G0917_v233.md#statement) and compact sign-change moment bounds of [C917v234](../claims/Yin_C_G0917_v234.md#finite), keeping bounded-attenuation paths, bounded-denominator Hankel lattices and all affine prefixes closed.
-3. **Supporting proof routes and newly paused branches:**
-   - **[S8](Yin_S_G0008.md#signed-frobenius), [S16](Yin_S_G0016.md#threshold) and compressed [S6](Yin_S_G0006.md#route)** remain active only on their unexcluded strict-record targets (medium-range dyadic-grid signed correlations and sampled-shift radicals in S8; mod-\(2/3\) translate mass imbalance on cyclotomic-extended strict-record orders in S16 via [C926v57](../claims/Yin_C_G0926_v57.md#three); single-step linear-cost cyclic-grid integral rounding or sample-dependent companion-column divisor rates in S6).
-   - **[S20](Yin_S_G0020.md#pause-and-separation), [S17](Yin_S_G0017.md#pause-decision) and root [S12](Yin_S_G0012.md#tensor-witt-rigidity)** transition to `paused` alongside previously paused [S2](Yin_S_G0002.md#affine-growth-route) ([S7](Yin_S_G0007.md#route)), [S3](Yin_S_G0003.md#determinant-lehmer-route), [S5](Yin_S_G0005.md#raw-ghost-contracted-tail-frontier), [S9](Yin_S_G0009.md#route), [S10](Yin_S_G0010.md#route), [S11](Yin_S_G0011.md#adelic-pluriform-rigidity), [S13](Yin_S_G0013.md#route) and [S18](Yin_S_G0018.md#next-step) (with [S14](Yin_S_G0014.md#route)--[S15](Yin_S_G0015.md#route) `superseded`).
-
-2026-12-16T04:05 UTC.
-The [unrestricted question](../tasks/Yin_T_G0002_v1.md#contract) is open.
-The first issue to reassess on resumption is whether the [required cofactor](../claims/Yin_C_G0147_v226.md#records) can avoid the exceptional factor at the same time as it meets the coefficient bound.
-The [arithmetic comparison](Yin_S_G0004.md#periodic-lifts) specifies the order of the limits and the alternative test using the two integral orders.
-The [forced multiplicity estimate](../claims/Yin_C_G0147_v228.md#multiplicity) identifies a quantitative obstruction to stripping the factor from a short vector.
-It does not establish that the obstruction occurs along strict records.
-
-The [logarithmic test with one omitted factor](../claims/Yin_C_G0147_v225.md#finite) leaves a question about a single irreducible polynomial in a fixed positive interval.
-The denominator in the [degree charge](../claims/Yin_C_G0147_v225.md#cost) is the degree of that polynomial times its required multiplicity.
-The [tower bound](../claims/Yin_C_G0147_v225.md#tower) allows the two rows to contain arbitrary integral cofactors.
-Consequently any shrinking sequence of strict records needs an unbounded score on its first dyadic powers of total logarithmic measure at least one.
-A uniform bound on the [larger test class](../claims/Yin_C_G0147_v225.md#criterion) would suffice for the unrestricted question.
-Its failure on a family without the required ancestors would leave the original question open.
+Earlier investigations below record the settings of the estimates.
+Their suggested tests are subject to the current allocation and the individual restart conditions.
 
 For [several valid colorings](../claims/Yin_C_G0933_v89.md#products) use the rank of the chosen equations, even when the number of cells is too large for [individual cell estimates](../claims/Yin_C_G0933_v88.md#statement).
 On the smaller range of cells, the [conditional law of the word](../claims/Yin_C_G0933_v88.md#color) is essential.
 The [interpolation bound](../claims/Yin_C_G0933_v88.md#elimination) permits all rational linear combinations in a prescribed space.
 A contradictory equation must therefore use more information, for instance the [involution after modular reduction](../ledger/Yin_L_G0466_v1.md#residual).
-The two tests there are provisional.
 For minimal subsums the [multiplicity on one support](../claims/Yin_C_G0933_v87.md#radial) already has matching order when one radial exponent supplies a fixed proportion of the measure and the interval is long enough.
 Set aside uncorrected [counts of disjoint families](../claims/Yin_C_G0933_v87.md#polymer) and [independence on small sets alone](../claims/Yin_C_G0933_v87.md#cyclotomic).
 

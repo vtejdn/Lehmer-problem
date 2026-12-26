@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [GFL26](GFL26/readme.md#overview) | Unaudited discovery overview of vector balancing and [Yin's check of the Komlós bound](GFL26/Yin_U001.md#signing). |
 | [Saf10](Saf10/readme.md#overview) | Unaudited discovery overview of logarithmic potential theory and [the monic extremal bound](Saf10/readme.md#monic). |
 | [Kai22](Kai22/readme.md#overview) | Unaudited discovery overview of prime elements in convex regions. The [fixed-modulus estimate](Kai22/Yin_U001.md#estimate) uses the v3 statement. |
 | [BF04](BF04/readme.md#edition) | Ordinary autocorrelations of a complementary pair. |

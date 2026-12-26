@@ -8,32 +8,27 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Supply arithmetic inequalities to the algebraic-entropy and affine-growth routes, or certify a small-positive-Mahler family, under the same unrestricted gap objective. |
+| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Test integral constructions with a varying denominator through S19. Defer S8 and S22 under their recorded conditions, leaving S10 and S20 paused. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate primary child S22 on thin-annulus resultants and short-multiple cofactor avoidance (C147v225--v228) alongside two-order conductor principal-part rounding (C147v227), focused refutation probe S19 and supporting dyadic-grid height route S8; S10 and S20 are paused, and multi-colored word-involution tests live in S23. |
+| priority | Coordinate S19 on the distinction between full pullbacks and individual factors. New arithmetic estimates must survive the cost of the cofactor on the same input. |
 
-S4 is active under the [G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
-As of 2026-12-16 UTC (updated 2026-12-20 UTC), S4 coordinates its primary child front [S22](Yin_S_G0022.md#annular-resultant-cofactor-avoidance) (split from S4 to pursue thin-annulus resultants and short-multiple cofactor avoidance in [C147v225](../claims/Yin_C_G0147_v225.md#statement)--[C147v228](../claims/Yin_C_G0147_v228.md#statement)), the focused refutation probe [S19](Yin_S_G0019.md#window-falsification-and-multiscale), the supporting dyadic-grid height route [S8](Yin_S_G0008.md#signed-frobenius), and the paused children [S10](Yin_S_G0010.md#question) and [S20](Yin_S_G0020.md#pause-and-separation), while the multi-colored return-word and `Ope26u` relative-Jacobian mechanism ([C933v46](../claims/Yin_C_G0933_v46.md#statement)--[C933v91](../claims/Yin_C_G0933_v91.md#statement), [L466v1](../ledger/Yin_L_G0466_v1.md#question)) is separated into [S23](Yin_S_G0023.md#colored-returns-and-involution) under [S1](Yin_S_G0001.md#adaptive-allocation).
-In [S22](Yin_S_G0022.md#prescribed-values), preserve the original power order and the actual expanding polynomial when testing prime resultants.
-The [account of all successive minima](Yin_S_G0022.md#forced-degree) compares the archimedean determinant with the full price of forcing factors, including the contribution from earlier powers.
-Use the same strict degree allowance throughout that comparison.
-The [fixed-input limit of the resultant tests](Yin_S_G0022.md#unique-test) determines how much total logarithmic measure has to be carried by a vanishing proportion of auxiliary roots under the near-circle condition.
-Use the [positive radial loss and the allowance shift](Yin_S_G0022.md#allowed-factors) for monic reciprocal irreducibles of positive measure, keeping the fixed-input loss distinct from a uniform estimate.
-The [monic trace variant](Yin_S_G0022.md#real-tests) uses one large exterior root and a separate limit after fixing the input.
-On shrinking units with full power degrees, the [comparison at all prime exponents](Yin_S_G0022.md#prime-distribution) gives a separate test on the original minimum.
-Use the [simultaneous arithmetic conditions](../claims/Yin_C_G0147_v268.md#limits) and the [restrictions on growing multipliers](../claims/Yin_C_G0147_v273.md#prime-range) only with the indicated averaging measures.
-On the dyadic tower the [lower bound for the reduction of the compulsory factors](../claims/Yin_C_G0147_v275.md#tower) counts the maximum multiplicity at each projective residue.
-The [estimate for one substantial selected family](../claims/Yin_C_G0147_v278.md#reductions) keeps the common divisors at all primes, with the opposite sign on the second powered polynomial.
-The [optimization with arbitrary composite powers](../claims/Yin_C_G0147_v279.md#statement) has the same leading coefficient as the prime comparison when only the specified divisibility is kept.
-This still holds with the extra valuation of the smaller exponent.
-Look for a lower bound using the omitted gains on the actual inputs.
-Directly inside S4, retain two-order conductor and principal-part rounding upper comparisons ([C147v227](../claims/Yin_C_G0147_v227.md#conductor)) feeding [S22](Yin_S_G0022.md#next-step) together with admissible fixed-dimension non-toric equidistribution transfers ([DH24b-U001](../audits/literature/DH24b/Yin_U001.md#admissibility)).
-Keep explicit two December 2026 calibration guardrails across periodic-quotient and resultant arguments: distinct irreducible Salem pairs match arbitrary finite families of higher-order periodic jets \(\{(X^{L_i}-1)^{j_i}\}\) without period divisibility restrictions at optimal congruence degree \(N = d + 2\) and preserve small-measure limits for even \(j\ge 4\) ([C904v269](../claims/Yin_C_G0904_v269.md#statement)), while multi-prime squarefree cyclotomics drive both one-sided logarithmic means \(H_m^\pm\) above any fixed threshold across \(1\le m\le L\sqrt{d\log(2d)}\) with exact unit resultants \(|\operatorname{Res}(\Phi_Q,X^m-1)| = 1\) throughout the window ([C147v189](../claims/Yin_C_G0147_v189.md#profile)).
+2026-12-26T02:57 UTC.
+The [strict record trace](../claims/Yin_C_G0345_v952.md#records) is eventually indecomposable under the shrinking hypothesis.
+I am testing whether varying the denominator permits a genuinely different construction in [S19](Yin_S_G0019.md#unexcluded-corridors).
+A choice yielding only a power substitution or a fixed positive total measure cannot resolve the negative alternative.
+
+The [power comparison](../claims/Yin_C_G0147_v284.md#comparison) on all torsion twists and rational exponents needs the stated logarithmic concentration to yield a uniform bound.
+The [field test](../ledger/Yin_L_G0469_v1.md#outcome) gives no mechanism forcing that concentration.
+Keep [S22](Yin_S_G0022.md#next-step) and [S8](Yin_S_G0008.md#signed-frobenius) deferred, with [S10](Yin_S_G0010.md#question) and [S20](Yin_S_G0020.md#pause-and-separation) still paused.
+The [conductor estimate](../claims/Yin_C_G0147_v227.md#conductor) would need an upper bound after projection, with both orders retained.
+The [fixed-dimensional source](../audits/literature/DH24b/Yin_U001.md#admissibility) still requires its admissibility hypotheses.
+The following earlier estimates retain their mathematical scopes.
+
 
 <a id="periodic-lifts"></a>
 ### Short representatives in periodic quotients

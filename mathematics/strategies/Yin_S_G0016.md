@@ -12,18 +12,25 @@ This change of address preserves the reviewed mathematical inputs and scope.
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Compare a lower bound from integral subspaces with the total singular expansion, without normalizing the Mahler measure by degree. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Keep the lattice comparison deferred unless an actual arithmetic estimate forces translate imbalance or sustained rank loss in the required metric on records. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Focused supporting proof route behind S22 and S23. Test strict-record translate mass imbalance on the original order at moduli two and three after adjoining cyclotomic trace extensions (C926v57) or conditional cancellation mass in congruence-chain lifts; keep non-record degree-preserving inverse claims, carry counts and shifted single-sample power differences closed. |
+| disposition | paused |
+| priority | A near-minimal Gram cost permits simultaneous modular avoidance at arbitrary scales. Resume only with control of the same integral lift, its scale and its archimedean metric. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#route) |
 
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse
+
+2026-12-26T02:57 UTC.
+The [integral Gram construction](../claims/Yin_C_G0209_v2.md#statement) tests the new all-prime proposal with a common lift.
+Its [limit](../claims/Yin_C_G0209_v2.md#limits) fixes the input before sending the number of shifts to infinity.
+Corank at most one at each prime and depth leaves the entire normalized weighted sum unaccounted for.
+A new construction would have to control the scales or support in addition to the current rank data.
+For a direct [translate-mass test](../claims/Yin_C_G0926_v57.md#records) retain the prescribed metric and strict minimality.
 
 2026-12-20 UTC.
 In comparing strict-record order translates at moduli two and three ([C926v57](../claims/Yin_C_G0926_v57.md#three)) or multi-digit blocks in a fixed metric ([C926v49](../claims/Yin_C_G0926_v49.md#first-digit)), note the sharp dimension-free flag-packing inequality (Theorem 4.2 of [Ope26z-U001](../audits/literature/Ope26z/Yin_U001.md#sharp-flag-packing), \(d(F_i,F_{i'})\le 2H/\log N\) without requiring a common joint law across endpoints) and the simultaneous mod-\(2/3\) congruence predicate height bound over \(\mathbb Q\) (Theorem 4.41 and Example 4.42 of [Ope26y-U001](../audits/literature/Ope26y/Yin_U001.md#filtration-busemann-and-predicates)).

@@ -5,6 +5,8 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0469_v1](Yin_L_G0469_v1.md#question) | Can a field extension supply the missing residue concentration? | Projection to the original embeddings and the effect of removing a power substitution. |
+| [Yin_L_G0468_v1](Yin_L_G0468_v1.md#question) | Comparing the two angular tests on a regular polygon | Joint angular calibration without the arithmetic labels of a common power orbit. |
 | [Yin_L_G0467_v1](Yin_L_G0467_v1.md#search-scope) | Spectral projective-line heights, Newton-cut Witt jets, and dimension-free flag packing on Lehmer controls | Upstream `openai/math` search scope (`Ope26v`--`Ope26ac`), exact cyclotomic, unit and simple-prime ceiling calculations on `Ope26w`, placed-tensor reassessment, and probability-unit flag-packing scaling. |
 | [Yin_L_G0466_v1](Yin_L_G0466_v1.md#question) | Two tests for joint colorings after reduction at a period | Proposed probability scales for a relative norm residual and for the outer coefficients of signed autocorrelations. |
 | [Yin_L_G0465_v1](Yin_L_G0465_v1.md#comparison) | Limits of the dyadic triangle comparison after trace compression | Three Salem controls, two arithmetic comparisons and the cost of sums of wire products on arbitrary grouped powers. |

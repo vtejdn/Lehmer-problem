@@ -7,18 +7,22 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Exact Task contract](../tasks/Yin_T_G0001_v1.md#contract) | Seek generator-sensitive cyclic-norm or local arithmetic coverage with uniform exponent costs on a sufficiently near-one irreducible core. |
+| [Exact Task contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer cyclic-norm work for G0001 until the sampled correlations or residue sums can control a complete common height on strict records. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Supporting arithmetic proof route behind sibling S22. Focus on medium-range cancellation of signed primitive-orbit correlations (C147v214), sampled-shift restricted radicals (C917v187) or angular-ordered growing-prime residue sums (C917v219) on genuine dyadic powers, using Ope26u for simple-prime weights and Ope26w (L467v1) for degree-free squareful bounds while respecting the C147v189 unit-resultant cyclotomic threshold control; keep linear-degree amplified-triple representatives (C917v218) and uncorrected three-channel product noise (C932v2) suspended. |
+| disposition | paused |
+| priority | Paused at the missing cancellation on the original grids. Resume with a new arithmetic estimate that saves the full remaining height cost at the same degree. |
 | parent | [Coordinating strategy](Yin_S_G0004.md#route) |
 
-This route is active under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
-Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation), cyclic-norm coverage and arithmetic realization may be reassessed as proof alternatives or support for integer constructions, without subordinating their priority to a fixed counterexample-first order.
+2026-12-26T02:57 UTC.
+The [linear-degree obstruction](../claims/Yin_C_G0917_v218.md#shrinking) still blocks the direct modular construction.
+A new input for the [growing-prime test](../claims/Yin_C_G0917_v219.md#criterion) must control the corrected sums on the same multiplier.
+Retain the [two types of prime contributions](../ledger/Yin_L_G0467_v1.md#spectral-unit-tests) and the [cyclotomic control](../claims/Yin_C_G0147_v189.md#profile).
+Neither the [periodic jet examples](../claims/Yin_C_G0904_v269.md#statement) nor the unrestricted rounding test in [S24](Yin_S_G0024.md#mechanism) provides this cancellation.
+The earlier investigations below identify possible inputs to that single bound.
 
 <a id="signed-frobenius"></a>
 ## Signed Frobenius pair counts and cyclic matchings

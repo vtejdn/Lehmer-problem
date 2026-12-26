@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test whether genuine irreducible reciprocal integer inputs have unbounded absolute logarithmic means in a specified fixed measure window, or yield a sequence with positive total measure tending to zero. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test the negative alternative on genuine integer lifts with a varying denominator, including the cost of extracting an individual factor. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Focused refutation probe alongside S21. Concentrate strictly on isolated irreducible reciprocal factors with growing-nontorsion-measure cofactors (coupling C934v22 polar-derivative Hermitian criteria and S22 large-discriminant-deficit annular probes) and varying-input two-crossing integer unit quotients (C345v938--v951); keep Type IV rays, aligned theta truncations, sublinear-nontorsion quotients and fixed-shift nonreciprocal searches closed. |
+| priority | Compare a complete reciprocal lift of a rational function with the two specializations supplied by conjugate rotations. Direct polynomial composition is excluded as a new source of shrinking records. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -43,6 +43,20 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 
 <a id="unexcluded-corridors"></a>
 ## Candidate constructions and the condition for returning to type IV
+
+2026-12-26T02:57 UTC.
+The [monic composition theorem](../claims/Yin_C_G0345_v952.md#statement) applies even when both degrees grow and the source roots are nonreal.
+A small positive complete lift with two distinct source values reduces to a lower-degree one with exactly the same total measure.
+A single repeated source value also gives no new record.
+The [complex indecomposability conclusion](../claims/Yin_C_G0345_v952.md#records) applies only to strict records below the stated threshold.
+
+Next test an integral pencil \(A-yB\) with \(A\) monic and \(\deg B<\deg A\).
+Allow different inverse branches and account for every contribution of the denominator.
+First compare the two levels obtained by rotating a reciprocal input by conjugate eighth roots of unity and multiplying opposite-angle rotations.
+If this already recovers every hypothetical shrinking input, the essential new step must bound the denominator or construct the pencil independently.
+A result on one level that discards the contribution of the other is insufficient.
+Use the earlier [interlacing case](../claims/Yin_C_G0345_v122.md#statement) only under its pole and sign restrictions.
+Keep the older construction tests below subject to the same requirement of controlling the selected factor.
 
 <a id="binary-window"></a>
 ### A reciprocal lift with one binary residue orbit

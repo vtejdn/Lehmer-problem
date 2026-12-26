@@ -7,6 +7,9 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept group | Contents |
 | --- | --- |
+| [Signing discrepancy](../audits/literature/GFL26/Yin_U001.md#signing) | Euclidean column normalization and the maximum absolute coordinate of a signed sum. |
+| [Comparisons on rational powers and torsion twists](../claims/Yin_C_G0147_v284.md#comparison) | Exponents, fibers, local depths and the weighted inequality using residues at a prime power ratio. |
+| [Trace lifts and Chebyshev polynomials](../claims/Yin_C_G0345_v952.md#statement) | Reciprocal lift, total log measure and the monic normalization on the interval from \(-2\) to \(2\). |
 | [Gaussian word-reading flags and sharp flag packing](../audits/literature/Ope26z/Yin_U001.md#ope26z-u001) | [Balanced-reading Gaussian flags](../audits/literature/Ope26z/Yin_U001.md#gaussian-reading-flags), [register exponential-moment packing](../audits/literature/Ope26z/Yin_U001.md#sharp-flag-packing) and [independence-preserving flag means](../audits/literature/Ope26z/Yin_U001.md#flag-averaging). |
 | [Euclidean Gaussian-width tensors and lattice predicates](../audits/literature/Ope26y/Yin_U001.md#ope26y-u001) | [Gaussian width in arbitrary dimension](../audits/literature/Ope26y/Yin_U001.md#euclidean-product-formula), [Busemann specialization charges and simultaneous congruence predicates](../audits/literature/Ope26y/Yin_U001.md#filtration-busemann-and-predicates). |
 | [Spectral projective-line layer pivots and flags](../audits/literature/Ope26w/Yin_U001.md#ope26w-u001) | [Fontaine multi-slot layer pivots](../audits/literature/Ope26w/Yin_U001.md#layers-and-theorem-2-1), [unrestricted nonrational-mark target cutoffs](../audits/literature/Ope26w/Yin_U001.md#unrestricted-weights-and-opening) and [algebraic flag fields with CM reflection cancellation](../audits/literature/Ope26w/Yin_U001.md#algebraic-flags-and-cm). |

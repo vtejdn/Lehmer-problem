@@ -8,17 +8,22 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Operator-algebra and topological mechanisms with an explicit return obligation to the classical scalar gap. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Retain the scalar return tests. The new walk and Gram comparisons fail to separate equal-degree controls or force rank losses, so the determinant route stays paused. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused after signed trace-Gram reductions (C107, C113, C117), equivariant radial trace bounds (C214v2) and random-matrix volume-sampling comparisons (L446v1--v2, C867v2) reduced to known polynomial evaluations or C209 determinant boundaries once discriminant and cyclotomic costs are paid. Reopen only on a changed determinant or operator-algebra invariant with a proved scalar return to original Mahler measure surviving cyclotomic calibration. |
+| priority | Resume only on a changed invariant with a proved return to scalar Mahler measure surviving cyclotomic calibration and all normalization costs. |
 
-**Current allocation (updated 2026-12-20 UTC).** This route is `paused` and available for selection under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision), superseding the historical October--November 2026 active disposition notes preserved in the chronological sections below.
-Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation), determinant and Gram mechanisms may be reopened only when a candidate supplies both positive arithmetic information beyond C209/C107 and a complete scalar return surviving cyclotomic controls.
+2026-12-26T02:57 UTC.
+The [biased binary walk](../claims/Yin_C_G0935_v1.md#statement) has the same limiting logarithmic determinant at equal degrees, uniformly over every real bias.
+The [paired example](../claims/Yin_C_G0935_v1.md#calibration) allows arbitrary dyadic powers.
+A test of a vanishing difference would have to recover scalar information after paying the amplification cost.
+With unbounded scales and supports, the [integral Gram construction](../claims/Yin_C_G0209_v2.md#statement) keeps corank at most one everywhere and avoids any finite list of primes.
+These tests do not supply the [earlier required scalar comparison](../claims/Yin_C_G0209_v1.md#gram-lower-certificate).
+The prior pause remains in effect.
 
 For the integral trace form, the [radial estimate](../claims/Yin_C_G0214_v2.md#bound) retains the full measure in the limit exactly when all exterior conjugates have the same modulus.
 The [independently reviewed scaling law](../audits/reviews/Yin_R_G0562_v1042.md#finding) gives the precise width cost of detecting a negative direction after power substitution.

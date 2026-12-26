@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Prove a uniform upper bound on the cofactor-tolerant Sylvester tower score or thin-annulus resultant supremum along first window powers of strict Mahler records by exhibiting short integral multiples avoiding the prescribed irreducible factor, or isolate a forced-multiplicity and discriminant-deficit countermodel. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer the search for short multiples and power certificates. Resume for an upper bound on one actual integral multiple at the required scale, evidence for the multiplicity criterion on shrinking records or a new estimate on costs omitted from that comparison. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Seek one integral multiple of the first-window power whose degree times log coefficient norm beats the necessary tower bound. Compare the exact resultant maximum and the two-order section with this target. |
+| disposition | paused |
+| priority | The tower obstruction remains. Weight optimization and independent choices of residue lifts do not justify resumption. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -57,6 +57,20 @@ Let \(P\in\mathbb Z[z]\) be a hypothetical sequence of strict Mahler-measure rec
 
 <a id="next-step"></a>
 ## Current tests and the order of the limits
+
+2026-12-26T02:57 UTC.
+I am pausing this branch at the [single multiple obstruction](../claims/Yin_C_G0147_v252.md#statement).
+On a subsequence of every shrinking record sequence it would suffice to find an integral multiple \(F^a\mid G\ne0\) with \((\deg G)\log\|G\|_1=o(a^2dj)\), using the notation below.
+The [power criterion](../claims/Yin_C_G0147_v284.md#statement) now applies even to different irreducible orbits of rational powers with torsion twists.
+Its stated comparison can yield a fixed positive bound only with a positive fraction at logarithmic residue multiplicity for a bounded prime and bounded numerator and degree multiplier.
+In that case [two powers suffice](../claims/Yin_C_G0147_v284.md#lower).
+With bounded abelian intersection the [original minimum](../claims/Yin_C_G0147_v284.md#example) must already have this concentration.
+The Salem family there rules out forcing it by bounded measure, power stability and primitivity alone.
+The [field comparison](../ledger/Yin_L_G0469_v1.md#overlap) tests the proposal to create such collisions by an extension.
+
+The [weaker estimate](../claims/Yin_C_G0147_v284.md#unscaled) with the multiplicity factor outside the minimum and the [entropy calculation](../claims/Yin_C_G0147_v284.md#rational) exclude a gain from merely adding denominator indices.
+The restart conditions in the Task association apply throughout the earlier tests below, including refinements at the asymptotic coefficient \(9/4\).
+The leading arithmetic question remains a uniform one.
 
 2026-12-20 UTC.
 Let \(F\) have degree \(d\) at the first positive dyadic window of a strict record, with \(j\) squarings.
@@ -244,8 +258,6 @@ At the benchmark the positive logarithm of the modulus of the sum divided by \(\
 A choice producing cancellation on a set of fixed positive arclength at a fixed power of \(d\) below this scale would exclude that limit.
 For [the shorter prime range](../claims/Yin_C_G0147_v281.md#fixed-price), use the complementary measure, keeping the price parameter fixed.
 The [regular polygon calculation](../ledger/Yin_L_G0468_v1.md#polygon) illustrates why the two angular conditions can coexist after forgetting the prime labels.
-Keep the actual weighted power orbits and their discriminants when testing for cancellation.
-Test a candidate obstruction at the same allowance and threshold, including any charges from common factors in the two products.
 A conflict at \(9/4\) alone would still leave the unrestricted uniform gap open.
 
 <a id="power-optimum"></a>
@@ -291,14 +303,11 @@ For fixed \(F\), all sufficiently large primes \(p\) allow \(F^t\mid Z\bmod p^e\
 The threshold in \(e\) may depend on \(F,p\).
 With [the simultaneous restrictions](../claims/Yin_C_G0147_v242.md#competitors), two has an additional bound from the [preceding minimum](../claims/Yin_C_G0147_v242.md#tower).
 An asymptotic separation on shrinking records by this argument requires \(B_1(F)=o(j)\), which remains open.
-Determine exactly which irreducibles force the extra price for a cofactor invertible at two.
-Test any proposed upper bound first on degree-preserving reciprocal inputs without a record ancestor.
 
 The [cost of one exclusion](../claims/Yin_C_G0147_v246.md#statement) now gives an exact reduction at fixed degree allowance.
 For the maximum of the charges a single factor witnesses any strict increase.
 For the sum [at most two suffice](../claims/Yin_C_G0147_v246.md#charges).
 The [finite interpolation formula](../claims/Yin_C_G0147_v245.md#statement) requires keeping the other factors of a chosen multiple when evaluating the allowed degree.
-Test whether the remaining factors can force additional cost through their mutual resultants.
 The [separation examples](Yin_S_G0019.md#one-level) exclude a bound at two based only on the ordinary normalized resultants, even with one same-degree squaring.
 
 The [coupled interpolation formula](../claims/Yin_C_G0147_v249.md#least) identifies the least multiplicity of each forced cofactor.
@@ -326,7 +335,6 @@ Using those determinants would require a genuine cost estimate on the rows or on
 For the trace minimum \(f\) of degree \(h=d/2\), the score can be tested using [irreducibles with every root in the open interval](../claims/Yin_C_G0147_v232.md#statement) or [monic Salem traces with one root above two](../claims/Yin_C_G0147_v238.md#salem).
 Under failure of the gap, the latter allow [every normalized circle gap to approach one](../claims/Yin_C_G0147_v238.md#records) while the score is at least a constant times \(j^{1/4}\).
 Either a single prime trace resultant or a prescribed prime power \(p^{eh}\) is possible.
-Investigate the unramified contacts in the squarefree reduction and account for the field degrees in every local height.
 The exterior root has growing logarithm at fixed \(F\).
 
 The [single contact at each trace root](../claims/Yin_C_G0147_v244.md#statement) permits the full symmetric group over the trace splitting field.

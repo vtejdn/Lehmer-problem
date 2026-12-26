@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R2110 v1 on integral frames](Yin_R_G2110_v1.md#gram) checks C209 v2 on prescribed prime avoidance and fixed-input Gram convergence.
+  The [separate walk finding](Yin_R_G2110_v1.md#walk) checks uniformity over all height biases and the equal-degree cyclotomic comparison in C935 v1.
+- [R2109 v1](Yin_R_G2109_v1.md#finding) checks the monic trace composition theorem and the strict record corollary over the complex numbers in C345 v952, including fresh checks of two earlier input interfaces.
+- [R2108 v1](Yin_R_G2108_v1.md#finding) checks the multiplicity criterion, entropy bound and Salem examples in C147 v284 and records a local wording correction.
+- [R2107 v1](Yin_R_G2107_v1.md#finding) checks the second term for the earlier integer power comparison in C147 v283.
+
 - [R2043 v1](Yin_R_G2043_v1.md#finding) checks the joint block construction, trace inequality and finite-order and Shannon limits of C933 v91.
 - [R2042 v1](Yin_R_G2042_v1.md#finding) checks the covolume, forced order and removal of sublinear multiplicity under the exact hypotheses in C147 v228.
 - [R2041 v1](Yin_R_G2041_v1.md#finding) checks simultaneous pole corrections, the scope of optimality and the conductor criterion in C147 v227.
