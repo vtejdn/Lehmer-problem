@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [CFMZ26c](CFMZ26c/readme.md#overview) | Unaudited discovery overview of the entropy thresholds, recurrence errors and the exclusion of Salem numbers in the algebraic Bernoulli convolution problem. |
+| [Vou26](Vou26/readme.md#overview) | Unaudited discovery overview of the irreducible non-reciprocal spectrum and the remaining hypothesis on reciprocal factors. |
 | [FLV22](FLV22/readme.md#overview) | Unaudited discovery overview of Wilson loops and [the general correlation inequality](FLV22/readme.md#ginibre). |
 | [RW06](RW06/readme.md#overview) | Unaudited discovery overview of Appendix A and [conditional Gaussian and entropy formulas](RW06/readme.md#conditional). |
 | [Axl24](Axl24/readme.md#overview) | Unaudited discovery overview of linear algebra and [complex Schur triangularization](Axl24/readme.md#schur). |

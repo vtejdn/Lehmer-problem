@@ -5,6 +5,7 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0474_v1](Yin_L_G0474_v1.md#statement) | Can shifted Frobenius powers supply enough returns modulo \(P^k\)? | A restriction on the surviving exponent classes and the cost of the full multiplicity in a decimation. |
 | [Yin_L_G0473_v1](Yin_L_G0473_v1.md#question) | Costs of extracting information from the entire collection of returns | Prescribed residue paths, radial energy of the cofactors and a mixed sine response. |
 | [Yin_L_G0472_v1](Yin_L_G0472_v1.md#question) | Which properties of a tilted recurrence require the same weights? | A matrix comparison, the actual first order of the phase Hessian and translation of dyadic blocks. |
 | [Yin_L_G0471_v1](Yin_L_G0471_v1.md#question) | A test on integer phases for Gaussian mixtures with common covariance | Four-point test, anisotropic covariance and the role of the center. |

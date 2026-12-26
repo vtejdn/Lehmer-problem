@@ -8,19 +8,19 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. Test joint recovery from real translations at intermediate depths and the missing integral comparison. Defer neutral coefficient selection by sparse counting. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. Use the sharp pressure estimate for all signatures and seek the missing integral comparison. Defer neutral coefficient selection by sparse counting. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test recovery of many correlated expanding directions from a single observation. An arithmetic upper bound must pay for the actual lift and its subgroup. |
+| priority | Find an arithmetic construction of a short nonzero class with its actual index, or a family of distinct outputs with enough entropy and cosine bias to exceed the pressure bound. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-2026-12-26T09:46 UTC.
+2026-12-26T10:36 UTC.
 The unrestricted question remains open under the original individual selection and joint contract.
 I compared all eight roots and their children after testing the latest candidates.
 The [bounded volume and information tests on the torus](../claims/Yin_C_G0475_v2.md#information) allow a large interior defect even with an entire low-entropy observation and two accurate endpoint buffers.
@@ -110,18 +110,28 @@ A [failure of the fourth moment bound](../claims/Yin_C_G0933_v129.md#statement) 
 The shifts now form a proper progression of times, even though no separation or multiplicity condition was imposed.
 These are exactly the angular and local depth hypotheses of [recovery on one Bohr neighborhood](../claims/Yin_C_G0933_v130.md#statement).
 Thus a nonvanishing fourth moment forces a positive fraction of the depth that can be charged by itself after extraction.
-The hard step is to add the recovered depth and that of the unstructured remainder at their actual scales.
-Test a common ordering of observation times in which every signal is estimated using its past.
-For the remainder a single innovation only needs an estimate in one direction.
-For the groups test extrapolation of a compact analytic family from past samples and suppression of the other components by backward integer differences.
+The [decomposition on the time side](../claims/Yin_C_G0933_v134.md#statement) merges compatible progressions and removes the translation of each neighborhood.
+The [backward differences](../claims/Yin_C_G0933_v135.md#operators) then suppress earlier groups on the scale of the whole past while retaining a uniform inverse on the target.
+[Correlated phase noise](../claims/Yin_C_G0933_v131.md#past) leaves a detectable average in modulus, and [samples strictly in the past](../claims/Yin_C_G0933_v132.md#gain) suffice to test the future signal.
+The [one-step regression](../claims/Yin_C_G0933_v133.md#innovation) controls a dispersed remainder even when its depth spans many scales.
+[One ordering of the block starts](../claims/Yin_C_G0933_v136.md#order) allows all contributions to be charged in the same comparison.
+I accept the [sharp transition without restrictions on the exterior roots](../claims/Yin_C_G0933_v136.md#statement) after [R2152](../audits/reviews/Yin_R_G2152_v1.md#finding) and [the separate challenge to the dependency chain](../audits/reviews/Yin_R_G2153_v1.md#finding).
+In particular the extra pressure premise in the periodic comparisons now follows on all shrinking monic inputs.
+There is no remaining intermediate depth assumption for this purpose.
+Set aside further estimates on the pressure alone.
 
-For general records seek one integral comparison with bounded scaled energy and small pressure on the same input.
-For a hyperbolic input the relevant test is the [rounded energy of a nonzero class](../claims/Yin_C_G0345_v633.md#statement).
-For an input with circle roots the construction must survive the subgroup loss in the [finite inequality](../claims/Yin_C_G0933_v113.md#statement) or use the [large prime range](../claims/Yin_C_G0933_v116.md#statement).
-A bound only for a real interpolation with uncontrolled denominators, or just for the largest root, leaves this obstruction in place.
-On any remaining intermediate depths test whether simultaneous angular concentration can survive the integral constraints on the same class.
-These two inputs together would suffice if they gave bounded scaled cost and vanishing normalized pressure on a subsequence of every shrinking sequence of strict records.
 The [strict record reduction](../claims/Yin_C_G0933_v35.md#records) keeps the original unbounded degree and coefficient ranges.
+A matching upper construction on a subsequence of every shrinking sequence of those records would now suffice.
+For hyperbolic inputs the relevant test is the [rounded energy of a nonzero class](../claims/Yin_C_G0345_v633.md#statement).
+For an input with circle roots the construction must survive the subgroup loss in the [finite inequality](../claims/Yin_C_G0933_v113.md#statement) or use the [large prime range](../claims/Yin_C_G0933_v116.md#statement).
+The [differentiated trace congruence](../claims/Yin_C_G0933_v137.md#statement) has acceptable index but its uncorrected cost is large at those primes even with two freely chosen sine frequencies.
+The [missing integral correction](../claims/Yin_C_G0933_v137.md#correction) would itself have to be large.
+An alternative is to produce a positive excess for the [entropy and cosine average of a law on the actual group](../claims/Yin_C_G0933_v138.md#pressure).
+[Adaptive sampling on uniform cosets](../claims/Yin_C_G0933_v138.md#limit) cannot give this with the stated reflection marginals unless the other branch retains substantial conditional entropy after mixing.
+The [exploratory test on powers of relators](../ledger/Yin_L_G0474_v1.md#statement) also loses the required exponential weight when the surviving exponent classes are restricted as there.
+Prioritize an actual integral selection using the same numerator at all embeddings, or a nonuniform law that can pay for its own entropy.
+Check a proposed estimate first on the Salem signature and then with arbitrary additional expanding directions.
+A real approximation alone or the existence of many representatives before rounding leaves this obligation open.
 
 The [conditional return tests](Yin_S_G0023.md#next-step) remain deferred until a restriction survives its own probability cost.
 The scalar, affine, auxiliary surface, determinant and tensor mechanisms still need their recorded inputs.
