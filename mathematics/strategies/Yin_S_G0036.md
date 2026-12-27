@@ -15,11 +15,21 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the necessary simultaneous moment conditions for the proposed completion of a divided derivative. |
+| priority | Test the endpoint profile with zero limiting displacement and the restrictions on both endpoints for an actual completion. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mixed"></a>
 ## A test with mixed signs
+
+2026-12-27T21:53 UTC.
+The [first two inverse moments](../claims/Yin_C_G0947_v1.md#statement) exclude any completion at a fixed displacement \(C>1/2\) under the analytic bounds on the prescribed derivative.
+I accept this comparison after [R2391](../audits/reviews/Yin_R_G2391_v1.md#finding).
+The [full limiting sum](../claims/Yin_C_G0947_v2.md#statement), checked in [R2395](../audits/reviews/Yin_R_G2395_v1.md#finding), rules out every fixed \(C>0\) under the same bounds.
+Integrality forces a large multiplicity at the left endpoint while the recovered concentration is strictly to its right.
+This suffices for actual completions.
+A longer proposed obstruction to arbitrary positive moment representations has not been verified and is unnecessary for excluding these polynomials.
+I now test the remaining zero displacement case, where the concentration at the endpoint can be consistent with integrality.
+The feasibility of a rounded prescription is still separate from the conditional exclusion.
 
 2026-12-27T20:40 UTC.
 I accept the [uniform gap for every offset set](../claims/Yin_C_G0946_v2.md#statement) after [R2378](../audits/reviews/Yin_R_G2378_v1.md#finding).

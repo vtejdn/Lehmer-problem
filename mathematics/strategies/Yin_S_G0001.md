@@ -15,10 +15,44 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test a degree bound for all rational returns and its consequence for low cost returns on arbitrary strict records. Check the first obstruction in the integral trace construction. |
+| priority | Test the simultaneous modular restrictions on dense records, the next case of several inverse pairs and the endpoint obstruction for actual real roots. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-27T22:13 UTC.
+I accept the [gap in two arithmetic directions](../claims/Yin_C_G0901_v628.md#statement) after [R2402](../audits/reviews/Yin_R_G2402_v1.md#finding).
+Both directions have fixed lengths but arbitrary signed steps.
+Coefficients from a varying field of bounded degree and two phases of arbitrary orders are allowed.
+An integral divisor in any number of variables uses the same constant.
+This resolves the fixed rectangle question without requiring simple specializations or preservation of the original power degrees.
+
+I keep the unrestricted question first.
+The [modular argument of Chen](../audits/literature/Che26c/Yin_U001.md#columns) detects a large common factor at one prime by testing an integral determinant.
+I now ask what that same determinant detects over all the primes and all the depths when its powers are known to be independent.
+In parallel I test the supply of a low cost rational return on dense inputs and the local obstruction for more than two arithmetic directions.
+The separate [endpoint construction](Yin_S_G0036.md#mixed) has a proposed test with five derivatives at a single point, awaiting review.
+The recorded restrictions on the other routes remain in force.
+
+2026-12-27T21:53 UTC.
+I accept the [divergence of the return degree](../claims/Yin_C_G0345_v1012.md#statement) after [R2390](../audits/reviews/Yin_R_G2390_v1.md#finding).
+On strict records the remaining measure divided by the sum of the degree and the selected measure tends uniformly to infinity.
+This rules out a fixed degree even with unrestricted rational coefficients.
+It makes any construction of a return with bounded relative cost sufficient for a contradiction.
+The [two consecutive powers](../ledger/Yin_L_G0495_v1.md#question) would require a very large share of the index in a particular intermediate module.
+The example there shows why the smallest value of the measure still matters.
+I ask for a new comparison on dense inputs independently of this particular denominator test.
+
+The [comparison of the local slopes](../claims/Yin_C_G0944_v16.md#statement), [upper estimate on plane curves](../claims/Yin_C_G0944_v17.md#statement), [height on a component](../claims/Yin_C_G0944_v19.md#statement) and [transfer to the chosen point](../claims/Yin_C_G0944_v20.md#statement) justify testing both arithmetic directions with fixed lengths.
+The additional [phase estimate](../claims/Yin_C_G0901_v627.md#statement) controls the cost of the parts of the orders at the selected primes.
+The proposed combination requires a comparison in the same field.
+For a test beyond two directions I ask whether three inverse pairs with a third exponent separated from the two largest can use such a derivative comparison.
+A general construction of a suitable relation remains open.
+
+In [S36](Yin_S_G0036.md#mixed), [the limiting measure](../claims/Yin_C_G0947_v2.md#statement) excludes the trace prescription at every fixed positive displacement.
+I test the case where that displacement tends to zero, since there the required concentration can agree with the integer multiplicity bound.
+I defer the stronger question for arbitrary positive moment weights.
+The review of the other routes left their stated reopening conditions unmet.
 
 2026-12-27T20:40 UTC.
 I accept the [five-term factor gap](../claims/Yin_C_G0901_v625.md#statement) after the [end-to-end review](../audits/reviews/Yin_R_G2379_v1.md#finding).

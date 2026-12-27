@@ -15,7 +15,22 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare the different and derivative content at arbitrary local centers for rational maps of bounded degree. |
+| priority | Test how much of a modular relation can occur over all primes on one set of independent powers, and investigate the derivative comparison with more than two directions. |
+
+2026-12-27T22:13 UTC.
+I accept the [upper](../claims/Yin_C_G0944_v21.md#statement) and [lower](../claims/Yin_C_G0944_v22.md#statement) bounds on the same normalized slope and the [reduction with arbitrary phases](../claims/Yin_C_G0944_v23.md#statement).
+Together they give the [factor estimate](../claims/Yin_C_G0901_v628.md#statement) at the [reviewed scope](../audits/reviews/Yin_R_G2402_v1.md#finding).
+For more inverse pairs the small height of all but one coordinate need not follow from the first short gap.
+I compare the case where all the exponents cluster near the largest against the case with a separate intermediate exponent.
+The [single prime comparison](../audits/literature/Che26c/Yin_U001.md#columns) suggests a separate test retaining the distribution over all embeddings before summing over primes.
+
+2026-12-27T21:53 UTC.
+The [multiple center comparison](../claims/Yin_C_G0901_v626.md#statement) and the [twisted power extension](../claims/Yin_C_G0901_v627.md#statement) charge each different once in the specified field.
+Integrating the intersections above the two differents uses their maximum and the estimate on the compositum.
+The [rational graph comparison](../claims/Yin_C_G0345_v1012.md#comparison) now excludes returns of fixed degree.
+For [general plane equations](../claims/Yin_C_G0944_v18.md#statement) I use the minimal equation of the normalized slope since the plane derivatives can vanish together at a singularity.
+The [orders on the local branches](../claims/Yin_C_G0944_v17.md#orders) give a strict comparison for a character at a critical value, and the [choice at a finite prime](../claims/Yin_C_G0944_v16.md#weights) gives one test for every generic root.
+Check that the two comparisons use the same primes and field when phases are allowed.
 
 2026-12-27T20:40 UTC.
 The [two prime sets](../claims/Yin_C_G0901_v623.md#statement) and the [upper estimate away from prescribed primes](../claims/Yin_C_G0901_v624.md#statement) give the required comparison after [recovering the scaled height](../claims/Yin_C_G0944_v8.md#statement).

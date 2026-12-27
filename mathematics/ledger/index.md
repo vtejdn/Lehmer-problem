@@ -5,6 +5,7 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0495_v1](Yin_L_G0495_v1.md#question) | Two consecutive interpolations | A determinant criterion, a comparison family and an unverified restriction on signed fibres. |
 | [Yin_L_G0494_v1](Yin_L_G0494_v1.md#question) | Trace orders and the asymmetric inequality | Unreviewed radical test on a common power window and the remaining error in the field of a root. |
 | [Yin_L_G0493_v2](Yin_L_G0493_v2.md#question) | Reversal of the pair | Unreviewed scalar identity before cancellation and two boundary cases. |
 | [Yin_L_G0493_v1](Yin_L_G0493_v1.md#question) | Rational approximation at half degree | Automatic coefficient agreement and an unreviewed cyclotomic test of the two measures. |

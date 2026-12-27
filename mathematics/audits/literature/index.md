@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Che26c](Che26c/readme.md#overview) | Unaudited discovery overview of quantitative sparsity and [the modular determinant argument](Che26c/Yin_U001.md#che26c-u001). |
+| [Enc26](Enc26/readme.md#overview) | Unaudited discovery overview of Bernstein polynomials and the [uniform approximation statement](Enc26/readme.md#uniform). |
 | [Sut19](Sut19/readme.md#overview) | Unaudited discovery overview and [the different of an integral power basis](Sut19/readme.md#power-basis). |
 | [Cap01](Cap01/readme.md#overview) | Unaudited discovery overview of the binomial criterion and [numbered tests](Cap01/readme.md#edition). |
 | [Ber21b](Ber21b/readme.md#overview) | Unaudited discovery overview of preparation and resultants with the [open disc convention](Ber21b/readme.md#edition). |
