@@ -44,6 +44,14 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 <a id="pullbacks"></a>
 ## Complete outputs of a varying rational substitution
 
+2026-12-27T23:38 UTC.
+The [bounded cofactor calculation](../ledger/Yin_L_G0497_v1.md#evaluation) uses a truncation of the integral power sums in a logarithmic derivative.
+When the second occupied term appears early, its binomial with the constant term can cancel a root of the cofactor.
+Reciprocity permits using the opposite root unless both are torsion.
+The resulting [comparison with the return height](../ledger/Yin_L_G0497_v1.md#return) would force \(q\log\log\lambda_*\ll_R\log(2d)\) for any cofactor of bounded degree \(R\) in the near equality test.
+I retain this as a proposed estimate pending independent review, including the passage from the degree defect to one pair.
+The original question still requires a source of small defects or another upper construction.
+
 2026-12-27T23:32 UTC.
 I accept the [weighted and ordinary degree sums](../claims/Yin_C_G0345_v1017.md#statement) after [R2422](../audits/reviews/Yin_R_G2422_v1.md#finding).
 The extremal integer representative gives two sums of the same size in the limiting odd case.
