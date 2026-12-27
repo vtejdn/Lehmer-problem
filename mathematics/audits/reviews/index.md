@@ -1,5 +1,7 @@
 # Reviews Index
 
+- [R2278 v1](Yin_R_G2278_v1.md#finding) Checks the rational approximation theorem of C345 v984, including normalization, both measure estimates and both coefficient ends.
+- [R2277 v1](Yin_R_G2277_v1.md#finding) Checks the integral kernel, projected volume and extra factor in the interval rank theorem of C345 v983.
 - [R2276 v1](Yin_R_G2276_v1.md#finding) Checks the equivalence with the scalar integral, including the prescribed power and substitution in C345 v982.
 - [R2275 v1](Yin_R_G2275_v1.md#finding) Checks the mean square Fourier argument, three geometric conditions and integrality test of C345 v981.
 - [R2274 v1](Yin_R_G2274_v1.md#finding) Checks the full cyclic determinant, cut blocks, local eigenvalues and paired signs in C889 v3.

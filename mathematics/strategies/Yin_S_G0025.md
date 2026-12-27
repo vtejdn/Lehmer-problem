@@ -15,8 +15,31 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Resume for a construction on the actual records meeting the joint cost of height and order of agreement, or an arithmetic constraint on those records that removes a known obstruction. |
+| priority | Resume on an arithmetic construction of a sufficiently low degree or low height approximant on actual records, or on joint control of an interior interval and the volume of multiples. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="rank"></a>
+## Agreement at the ends and in the interior
+
+2026-12-27T07:37 UTC.
+The [interval comparison](../claims/Yin_C_G0345_v983.md#statement) bounds the two rows after multiplication by a minimal recurrence on a long interval.
+It requires a bound on the logarithm of the volume of the first \(d\) shifts of the original polynomial divided by its degree \(d\).
+The [determinant identity](../claims/Yin_C_G0345_v983.md#roots) explains why an integral discriminant alone leaves a logarithmic loss.
+For a central gap the first block can therefore be used under this volume bound even when the relative width is outside the earlier narrow range.
+
+At either end the [degree test](../claims/Yin_C_G0345_v984.md#statement) dispenses with the volume hypothesis.
+This gives a different unconditional restriction on hypothetical shrinking records.
+The [initial height estimate](../claims/Yin_C_G0345_v984.md#joint) is linear in the unknown measures.
+The [interior circle and the product formula](../claims/Yin_C_G0345_v984.md#cost) close the bound at order \(\sqrt{d/\log(2d)}\) in the two degrees, for any fixed multiplier.
+The [denominator cost](../claims/Yin_C_G0345_v984.md#short) tends to zero after a common cyclotomic multiplication.
+This last step is needed to contradict shrinking for the original polynomial.
+
+A [dimension count](../ledger/Yin_L_G0493_v1.md#question) supplies a pair of degrees at most half the agreement length, which can still be linear in \(d\).
+The [exploratory cyclotomic test](../ledger/Yin_L_G0493_v1.md#test) obstructs a uniform measure bound at that scale on all zero measure controls.
+It has no positive measure input.
+For actual records we still lack a construction meeting the smaller degree scale, or a bound on the joint height of a suitable approximant of larger degree.
+For the interior we lack simultaneous control of the volume and a suitable interval.
+Defer both constructions pending such arithmetic input.
 
 <a id="mechanism"></a>
 ## Passing from initial coefficients to the whole boundary

@@ -5,6 +5,7 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0493_v1](Yin_L_G0493_v1.md#question) | Rational approximation at half degree | Automatic coefficient agreement and an unreviewed cyclotomic test of the two measures. |
 | [Yin_L_G0492_v1](Yin_L_G0492_v1.md#question) | Two prime orders | Relative inversion forces integrality of a phase trace even after root extraction. |
 | [Yin_L_G0491_v1](Yin_L_G0491_v1.md#question) | Torsion in two orders | A local cube root with a nontrivial inertia rectangle and the limitations of reducing global separation to prime order. |
 | [Yin_L_G0490_v1](Yin_L_G0490_v1.md#question) | Rotations of the reflected quotient on a square | Unreviewed formal obstruction for bounded initial ranges and a test using the two separate lists of power sums. |

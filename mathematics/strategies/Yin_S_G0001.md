@@ -15,10 +15,25 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek direct integral comparisons on the original records and test the cost of matching the two ends of a polynomial. |
+| priority | Prioritize arithmetic mechanisms that distinguish the original nontorsion records in a construction of a joint comparison. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-27T07:37 UTC.
+I compared the dispositions of the eight main strategies, their descendants and the new [coefficient tests](Yin_S_G0025.md#rank).
+The [end rank restriction](../claims/Yin_C_G0345_v984.md#ends) applies to every hypothetical shrinking record sequence.
+It removes the need to bound the height of the approximating pair in the indicated range of degrees.
+The [interior estimate](../claims/Yin_C_G0345_v983.md#volume) retains the volume of the original shifts.
+These restrictions narrow the possible coefficient lists but have yet to supply the required estimate on actual records.
+The central obstruction remains the simultaneous realization of the arithmetic comparison and its analytic cost.
+Keep S25 deferred after this test.
+The other deferred routes have no new inputs meeting their restart conditions.
+
+For the next comparison prioritize a mechanism using the absence of torsion and the preservation of degree under powers to constrain one automatically available approximating pair or to produce a different one of low cost.
+Check both the height and the contribution of every extra factor.
+The [dimension count and its control family](../ledger/Yin_L_G0493_v1.md#question) separate the arithmetic question from mere solvability of the linear system.
+Further adjustments to a rank lower bound alone would leave the missing upper bound untouched.
 
 2026-12-27T07:11 UTC.
 I compared the eight main strategies, their descendants and the conditions for resuming deferred work.
