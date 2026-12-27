@@ -20,6 +20,17 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
+2026-12-27T15:23 UTC.
+A [recent preprint on Schinzel's factorization conjecture](../audits/literature/ND26/readme.md#overview) could resolve the specialization input used conditionally in the [bounded length reduction](../ledger/Yin_L_G0462_v193.md#length).
+Examine the asymmetric height inequality and its exact Witt hypothesis, ramification in one factor, cyclic covers, the geometric construction and the final descent separately.
+Keep this use conditional pending adequate inspection of the critical steps.
+The original question allows unbounded coefficient length.
+
+The [power return estimates](Yin_S_G0019.md#pullbacks) already give a restriction on the other factors independently of that preprint.
+Investigate an integral congruence that would give a forbidden return on the original input and compare individual factors on monomial sections.
+In [S34](Yin_S_G0034.md#arithmetic) separate shallow exterior conjugates from the remaining fractional parts before seeking an upper bound.
+Compare any new estimate for one factor with the determinant of the same original record.
+
 2026-12-27T14:27 UTC.
 I compared all thirty-four strategies again after two fresh strategy searches.
 The [two-order comparison](../claims/Yin_C_G0933_v193.md#powers) gives a way to test an arithmetic upper construction in [S34](Yin_S_G0034.md#arithmetic).

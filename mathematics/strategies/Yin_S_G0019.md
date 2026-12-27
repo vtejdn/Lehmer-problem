@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether bounded total cost per source root forces bounded coefficient length and restricts the allowed powers. |
+| priority | Seek an integral congruence giving a forbidden return, and test the measure of each factor on a varying monomial section. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -43,6 +43,27 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 
 <a id="pullbacks"></a>
 ## Complete outputs of a varying rational substitution
+
+2026-12-27T15:23 UTC.
+For a [full primitive output of bounded measure per root](../claims/Yin_C_G0345_v993.md#statement), bounded total source measure suffices to obtain an integer presentation of bounded coefficient length.
+A second conclusion allows a translation of the labels in the more general normalized problem.
+The [quantitative comparison](../claims/Yin_C_G0345_v995.md#statement) for primitive outputs allows arbitrary decay of the absolute source height.
+It compares the normalized output measure with the joint height of the reduced pair up to a growing threshold.
+
+On a shrinking strict record take \(q\to\infty\) with \(q\mu=o(d)\) and write \(P_i\) for the minimum of the \(i\)-th power of a root.
+The [count of short expressions](../claims/Yin_C_G0345_v994.md#statement) and the [identification of the image](../claims/Yin_C_G0345_v996.md#orientation) give a [bound in terms of the other factors](../claims/Yin_C_G0345_v996.md#statement).
+For \(1\le j<q\), select one copy of \(P_q\) in the primitive pullback of \(P_j\).
+If all remaining factors together cost at most \(Hd\) for fixed \(H\), the possible \(j\) number at most
+\[
+             O_H\left((1+\log q)^{\lfloor H/\log\vartheta\rfloor}\right),
+                 \qquad \vartheta^3-\vartheta-1=0,\quad\vartheta>1 .
+\]
+There are none for \(H<\log\vartheta\).
+For a growing common divisor the cost divided by \(d\) tends to infinity.
+This applies to [the adjacent levels](../claims/Yin_C_G0345_v996.md#adjacent) even when the map has arbitrary degree.
+Test the required upper construction at \(q=3j\) through one integral polynomial in a specified congruence class.
+For coprime exponents, test what forces a particular nontorsion factor to receive a fixed fraction of the full measure.
+The proposed [factorization theorem](../audits/literature/ND26/readme.md#overview) would restrict this problem further if verified.
 
 2026-12-27T14:27 UTC.
 Reopen for a question about an individual factor on every hypothetical shrinking record.

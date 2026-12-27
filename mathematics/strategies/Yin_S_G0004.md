@@ -17,6 +17,11 @@ author: Yin
 | disposition | active |
 | priority | Test the cost of the other factors on the original power sequence in S19. |
 
+2026-12-27T15:23 UTC.
+The [new bounds on the full complement](Yin_S_G0019.md#pullbacks) give an unconditional cost test on hypothetical records.
+Continue for the proposed congruence construction and the individual factor problem.
+The newly identified [specialization input](../audits/literature/ND26/readme.md#edition) requires its own inspection, independently of those bounds.
+
 2026-12-27T14:27 UTC.
 Resume for the [selected factor test](Yin_S_G0019.md#pullbacks) alone.
 A bound for the full primitive output at linear cost in the source degree would control the omitted factors on returns between powers.

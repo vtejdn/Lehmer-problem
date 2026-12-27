@@ -47,6 +47,19 @@ It gives no independent resumption of [the integral cofactor problem](Yin_S_G002
 <a id="arithmetic"></a>
 ## The arithmetic comparison at a shorter cutoff
 
+2026-12-27T15:23 UTC.
+For the [folded comparison after deleting many progressions](../claims/Yin_C_G0933_v194.md#statement) the signed weights can be combined before charging the degree.
+The [finite construction](../claims/Yin_C_G0933_v194.md#transform) already meets the degree budget for two choices but gives no sufficiently small error.
+The [trace comparison at large primes](../claims/Yin_C_G0933_v194.md#large) uses separate house bounds.
+The [selection of many primes](../claims/Yin_C_G0933_v194.md#selection) depends on the record.
+For the later reflected Euler coefficients, test how the fractional parts change when contributions of the shallow exterior points are restored.
+Retain the full contribution from earlier divisors in that test.
+
+The [support obstruction by continuation](../claims/Yin_C_G0917_v244.md#statement) rules out a common unrestricted denominator with two very sparse numerators at the indicated lengths and depths.
+On the [Salem example](../claims/Yin_C_G0917_v244.md#family) a correction fitting the original polynomial is available.
+The [near integrality of weights](../claims/Yin_C_G0917_v244.md#weights) uses ordinary sums on a full interval and the charge for distinct depths.
+Defer this sparse construction under those hypotheses.
+
 2026-12-27T14:27 UTC.
 On the [two-order family](../claims/Yin_C_G0933_v193.md#statement) all signed weights at orders up to \(d^{1-\delta}\), for each fixed \(\delta>0\), fail the proposed upper estimate even without a degree charge.
 The [error after averaging within each primitive orbit](../claims/Yin_C_G0933_v193.md#farey) can be large despite a good preliminary interpolation.
