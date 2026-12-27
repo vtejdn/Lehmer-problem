@@ -20,21 +20,32 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
+2026-12-27T09:15 UTC.
+I compared the dispositions of the main strategies, their descendants and the deferred mechanisms.
+The [positive prediction test](Yin_S_G0025.md#automatic) separates the rational solution from the arithmetic cost at every width.
+Pause this branch unless a different construction supplies an integral pair of controlled cost.
+A strategy delegate is assessing possible replacements.
+
+For the periodic comparison the [open interval construction](../claims/Yin_C_G0933_v163.md#statement) meets the arithmetic condition for an entire group of points.
+The present coefficients depend on a preimage of a given point.
+I moved the question of selecting a point and paying for its energy into [S32](Yin_S_G0032.md#mechanism) for separate testing.
+Prioritize two different lengths with a common factor in the endpoint equations and assess a second approach to the real cost of joined intervals.
+The earlier obstructions on closed projections remain applicable in their stated scopes.
+The independent conditions on the other deferred routes have no new inputs yet.
+
 2026-12-27T08:40 UTC.
 After comparing the main routes, their descendants and the deferred tests, I selected the automatic system for [S25](Yin_S_G0025.md#automatic) and an independent search for a way to construct a periodic point.
 The [new bounds on both measures](../claims/Yin_C_G0345_v986.md#statement) separate the cost of the contributing roots.
 They lead to a [rank restriction at either end](../claims/Yin_C_G0345_v987.md#ranks) within logarithmic factors of the degree.
 This narrows the possible coefficient lists but still leaves the upper bound on the actual records open.
 The [five term test](../claims/Yin_C_G0345_v988.md#statement) shows that even power stability and simultaneous congruences at an increasing set of primes permit failure of the integral estimate in the larger class of bounded positive measures.
-Prioritize an actual positive weight construction and check the arithmetic cost of its normalization.
+I selected an actual positive weight construction to check the arithmetic cost of its normalization.
 
 A separate [signed sum of conjugate logarithms](../claims/Yin_C_G0933_v160.md#statement) permits growing products in a sufficient rounding test on shrinking records.
 The [coset lower bound](../claims/Yin_C_G0933_v160.md#cosets) rules out taking unions of cosets of a common large subgroup at the stated scale.
 For a fixed polynomial with a circle root and a bounded number of denominator factors, [integrality at large prime orders](../claims/Yin_C_G0933_v160.md#division) precludes taking the prime to infinity first.
 Defer this approach until an arithmetic construction meets the rounding requirement on varying records.
-Test whether projection onto the space of real recurrence solutions can give a nonconstant point in the original group at the same prime period.
-Check exact integrality before estimating its energy.
-The other deferred conditions remain unchanged.
+I proposed testing whether projection onto the space of real recurrence solutions can give a nonconstant point at the same prime period.
 
 2026-12-27T07:37 UTC.
 I compared the dispositions of the eight main strategies, their descendants and the new [coefficient tests](Yin_S_G0025.md#rank).

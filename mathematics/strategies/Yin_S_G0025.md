@@ -14,12 +14,20 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the positive Toeplitz system for the square of a record and measure the entire cost of passing to an integral pair. |
+| disposition | paused |
+| priority | Resume with a different arithmetic construction controlling an integral pair or with an independent upper bound on the normalization for records. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="automatic"></a>
 ## Separate costs on an actual pair
+
+2026-12-27T09:15 UTC.
+The [positive Toeplitz system](../claims/Yin_C_G0345_v989.md#statement) for the square gives an automatic rational approximant at every width.
+The [two joint heights](../claims/Yin_C_G0345_v989.md#heights) behave differently.
+The product and its initial block can have joint height tending to zero at large widths, while that of the approximating pair must diverge on a shrinking sequence.
+The [clearing cost](../claims/Yin_C_G0345_v989.md#integral) forces the sum of the two integral measures to diverge uniformly in the choice of width.
+Even a uniform bound for the prediction minimum at equal degrees would leave the denominator to control.
+Defer this approach until an arithmetic upper bound reaches the same integral quantities or a new selection supplies a different pair.
 
 2026-12-27T08:40 UTC.
 The [automatic system](../claims/Yin_C_G0345_v985.md#automatic) always has an integral solution before cancellation of a possible common initial monomial.
@@ -34,11 +42,8 @@ The normalized rational solution can have bounded joint height after dropping a 
 The family has a long initial gap and its total measure is bounded away from zero.
 For records we do not yet have a selection with small root costs, bounded integral measures or bounded normalized joint height.
 
-Use the square of a reciprocal record to obtain an automatic linear system with positive definite [Toeplitz matrix](../claims/Yin_C_G0147_v77.md#determinant).
-The predicted product has a small mean square at large degrees.
-Test the two measures under normalization at zero and the exact scalar needed to clear denominators.
+I selected the square of a reciprocal record for its positive definite [Toeplitz matrix](../claims/Yin_C_G0147_v77.md#determinant).
 The [individual factor estimate](../claims/Yin_C_G0345_v985.md#statement) needs the entire integral cost and a comparable degree.
-Check both before extending the method.
 
 <a id="rank"></a>
 ## Agreement at the ends and in the interior
