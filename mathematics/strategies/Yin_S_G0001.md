@@ -15,10 +15,24 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the arithmetic of a cyclotomic ideal or of the conjugate fields forces a low-cost object at the original degree. |
+| priority | Test actual constructions across periods and compare the prime cycle and exterior multiset obstructions. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-27T04:34 UTC.
+I compared the eight main routes, their descendants and the deferred tests again.
+The [prime comparison](../claims/Yin_C_G0933_v154.md#difference) includes the exceptional constant component.
+For a common generator the [cost of combining conjugates](../claims/Yin_C_G0933_v154.md#consequences) is exponential in the product of the period and the measure for scalar weights times units, on the stated ranges of primes.
+The [exponent needed in a product of conjugates](../claims/Yin_C_G0901_v617.md#statement) can improve by at most a factor of two over a single ratio in the same block for the specified invariant ideals.
+Set these two constructions aside pending genuinely different arithmetic inputs.
+Neither finding meets the conditions for resuming a deferred strategy.
+
+Test whether a relation between different periods can supply a small representative on a prime cycle, retaining all numerator costs.
+Also compare the obstruction on that cycle with what the additive structure of a prime cycle alone forces.
+If the latter already suffices without the original polynomial, a construction must violate it through special arithmetic of that polynomial.
+Check the earlier [exterior multiset criterion](../claims/Yin_C_G0909_v9.md#criterion) for an independent source of a uniform bound.
+In the opposite direction test a construction with several residual conjugates against the cost of each individual scalar factor.
 
 2026-12-27T04:08 UTC.
 After comparing the eight root strategies and their descendants, I keep the deferred tests at their stated resumption conditions.

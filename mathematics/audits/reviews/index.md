@@ -1,5 +1,7 @@
 # Reviews Index
 
+- [R2256 v1](Yin_R_G2256_v1.md#finding) Checks the two prime-period minima, the common-input relations and the fixed and varying modulus bounds of C933 v154.
+- [R2255 v1](Yin_R_G2255_v1.md#finding) Checks both sign cases of C901 v617 at arbitrary invariant ideals, the norm comparison and the Salem calibrations.
 - [R2254 v1](Yin_R_G2254_v1.md#finding) Checks the full scalar congruence and the individual factor bounds in C938 v1, including the graph and multiplicity arguments.
 - [R2253 v1](Yin_R_G2253_v1.md#finding) Checks the separate period for the difference between two real continuations, the approximation and the costs of several jumps in C933 v153.
 - [R2252 v1](Yin_R_G2252_v1.md#finding) Checks the rank and order comparisons in C933 v152, including the general finite image argument and the cyclic corollaries.
