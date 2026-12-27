@@ -347,10 +347,7 @@ The result supplies no such hypotheses for an arbitrary equation.
 | --- | --- |
 | date | 2026-12-27T18:54 |
 | status | proved |
-| reason | I accept (2) and (3) under (1) after R2358 and the separate verification of C944 v1 by R2355.
-The denominator charge is taken at each place of the embedded coefficient field and counted once per group in the remaining finite sum.
-The relative basis calculation pays for the ground field in the auxiliary heights, while the good contacts contribute directly to the relative different.
-The estimate retains the verification scope of ND26 (2.1) and C940 v1. |
+| reason | I accept (2) and (3) under (1) after R2358 and the separate verification of C944 v1 by R2355. The denominator charge is taken at each place of the embedded coefficient field and counted once per group in the remaining finite sum. The relative basis calculation pays for the ground field in the auxiliary heights, while the good contacts contribute directly to the relative different. The estimate retains the verification scope of ND26 (2.1) and C940 v1. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

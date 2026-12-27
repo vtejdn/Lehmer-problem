@@ -15,11 +15,34 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test a construction with growing support and mixed signs against the actual cancellation and the whole measure. |
+| priority | Test the necessary simultaneous moment conditions for the proposed completion of a divided derivative. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mixed"></a>
 ## A test with mixed signs
+
+2026-12-27T20:40 UTC.
+I accept the [uniform gap for every offset set](../claims/Yin_C_G0946_v2.md#statement) after [R2378](../audits/reviews/Yin_R_G2378_v1.md#finding).
+The highest carry gives a truncated binomial product with distinct end gaps.
+Its nonreciprocal factor supplies the absolute lower bound after the one-sided specialization estimate.
+This ends the test of those whole polynomials.
+I defer the stronger integral question in (16) of v1, since it is no longer needed for the exclusion.
+
+A strategy delegate suggests prescribing the coefficients of a monic integer trace polynomial \(S\) of degree \(n\) above order \(k=\lceil\sqrt n\log n\rceil\).
+The proposed divided derivative \(S^{(k)}/k!\) would have one exterior root close to \(2\cosh(1/\log^2 n)\) and the other roots in the trace interval.
+The desired conclusion concerns the roots of \(S\) itself.
+The frozen coefficients already determine the power sums of its reciprocal lift through order \(n-k\).
+After subtraction of the exterior pair for one common value of the exterior root, the remaining moments must give a positive semidefinite Toeplitz matrix.
+This is the first test, before fixing any lower coefficients.
+The feasibility of the prescription and of the integer completion is unproved.
+
+2026-12-27T20:01 UTC.
+I accept the [permuted product calculation](../claims/Yin_C_G0946_v1.md#statement) after [R2369](../audits/reviews/Yin_R_G2369_v1.md#finding).
+Preserving all the values as a multiset on the full grid still allows the new order to force a positive whole measure.
+A shrinking sequence would require correlated offsets escaping every short progression, with [many simultaneous additive relations](../claims/Yin_C_G0946_v1.md#offsets).
+The integral in (16) gives only a necessary condition.
+Check whether the common ordering of the signed coefficient groups gives a stronger restriction without having to classify the offset sets individually.
+Positive measures tending to zero here would meet the original contract.
 
 2026-12-27T18:57 UTC.
 The [single exchange](../claims/Yin_C_G0941_v2.md#statement) lowers the measure strictly for sufficiently large odd parameters, but its limit is positive.

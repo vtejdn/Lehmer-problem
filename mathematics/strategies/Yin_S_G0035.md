@@ -14,12 +14,21 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Seek an estimate for the maximum over many independent draws, using the small measure of the entire polynomial. |
+| disposition | paused |
+| priority | Resume with an arithmetic construction of a common law and envelope in the two-power test or an independent way to use the whole measure. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="sampling"></a>
 ## One distribution for the circle
+
+2026-12-27T20:05 UTC.
+I accept the [two-power estimate](../claims/Yin_C_G0943_v4.md#statement) after [R2372](../audits/reviews/Yin_R_G2372_v1.md#finding).
+Testing each row at the powered roots gives width control after a separate shift, without a common bound for the full polynomial.
+This gives a finite comparison in the stated growing range.
+The [torsion example](../claims/Yin_C_G0943_v4.md#limits) separates the exact binomial and cyclotomic minima, which are \(4^t\) and \(4\) there.
+The example fails the required length hypothesis on the base.
+The two zero means at the roots give no simultaneous bound for the [first two costs in (11)](../claims/Yin_C_G0943_v4.md#application).
+I pause this strategy at the need for a common law and a common envelope on the actual records.
 
 2026-12-27T19:18 UTC.
 The [comparison of minima](../claims/Yin_C_G0943_v3.md#statement) replaces a probability on independent samples by a common envelope and a finite optimization on coefficient weights.

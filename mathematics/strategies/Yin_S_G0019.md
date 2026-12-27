@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Investigate the factors omitted in a return from one power of a strict record to another. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Compare degree, height and omitted factors in rational returns and test the different at a specified factor of a relation among powers. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test returns of large exponent and the different at primes of the derivative content. Defer the signed auxiliary construction. |
+| priority | Test the degree needed to recover an earlier power and whether a fixed degree is possible at all. Seek an arithmetic supply of two simultaneous returns. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -43,6 +43,64 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 
 <a id="pullbacks"></a>
 ## Complete outputs of a varying rational substitution
+
+2026-12-27T20:45 UTC.
+I accept the [local comparison](../claims/Yin_C_G0944_v9.md#statement) after [R2380](../audits/reviews/Yin_R_G2380_v1.md#finding).
+Rescaling the dependent coordinate in the height equality tests each subset of the chosen primes.
+The conclusion compares the averages of the clipped valuations, including maxima over bounded lists, without identifying individual roots.
+It also bounds the contents of both endpoint polynomials.
+Test the remaining loss of the derivative resultant at the same local parameters.
+
+On the simultaneous return question, a strategy delegate proposes that the full denominator condition at two adjacent powers would require a large signed fibre at a bounded prime and compression of the complementary factor at that prime.
+This comparison is unverified.
+The mere presence of triple collisions supplies neither the determinant bound nor the required degree reduction.
+I retain the simultaneous low cost condition as an open problem.
+
+2026-12-27T20:40 UTC.
+I accept the [centered reduction](../claims/Yin_C_G0901_v622.md#statement), [content comparison](../claims/Yin_C_G0901_v623.md#statement), [upper estimate](../claims/Yin_C_G0901_v624.md#statement) and [scaled lower bound](../claims/Yin_C_G0944_v8.md#statement) after their separate reviews.
+The [assembled proof](../claims/Yin_C_G0901_v625.md#comparison) excludes every shrinking sequence selected from the factors of parents on at most five rational terms.
+
+A fixed number of terms does not bound the degree of a rational map after arbitrary substitution.
+I test the graph \(F(X,Y)=U(Y)-XV(Y)\) with \(U,V\) coprime of bounded degree, at \(X=\beta^j,\ Y=\beta^q\) and \(0<j<q\).
+Remove any monomial at zero and use the orientation with positive remaining exponent.
+The span and house estimates should make the first coordinate small in height compared with the logarithmic height of the coefficients.
+The resultant of \(F,YF_Y\) records the critical values and the endpoint values.
+Its primitive height must retain a positive fraction of the original coefficient height.
+The derivative along the power curve uses \(qYF_Y+jXF_X\) instead.
+I test whether the extra finite content of this new resultant can be charged to the different at precisely its primes, leaving the full complementary estimate available for the other contacts.
+The main issue is to transfer truncated valuations from the roots over an independent residue to the actual conjugates.
+The two-strip estimate for the reverse height comparison must keep the coefficient field and the order of the limits.
+Even the elementary height estimate can fail if the base coordinate has a bounded-degree equation.
+I assign the independent problems of height recovery for the critical values, the local comparison for conjugate pairs and the estimate away from the prescribed primes.
+
+In parallel test the degree required to recover a power from another when the prescribed power has height of order one.
+A low cost for two successive recoveries would force their degrees to be small enough that the maps compose to the identity after the two monomial adjustments.
+A construction still needs a simultaneous upper estimate at the actual powers.
+The degree and local index tests address different sides of this question.
+
+2026-12-27T20:05 UTC.
+I accept the [bound for the remaining factors](../claims/Yin_C_G0345_v1009.md#statement) at the scope of [R2373](../audits/reviews/Yin_R_G2373_v1.md#finding).
+Passing to a power of least relative degree while preserving the original measure allows a [binary collision](../claims/Yin_C_G0345_v1009.md#length) of length at most a constant times \(D(\log D)^5\).
+This replaces the unsupported inference in v1008.
+After removing one copy of the prescribed power, the complementary measure grows after division by the source degree and dominates a fixed positive proportion of the measure removed.
+The map may be arbitrary over the rationals, and arbitrary losses of degree on taking powers are allowed.
+
+2026-12-27T20:01 UTC.
+I accept the [upper span bound](../claims/Yin_C_G0944_v7.md#statement) after [R2365](../audits/reviews/Yin_R_G2365_v1.md#finding) and the [rational four-term result](../claims/Yin_C_G0901_v620.md#statement) after [R2366](../audits/reviews/Yin_R_G2366_v1.md#finding).
+The [reduction for dominant powers](../claims/Yin_C_G0345_v1007.md#statement) holds at the scope of [R2367](../audits/reviews/Yin_R_G2367_v1.md#finding).
+The finite matrix estimate forces a missing proportion of rotations to tend to zero.
+This yields a Möbius equation between powers on the original root, where the rational result applies with no condition on the common dilation.
+The [length calculation in v1008](../claims/Yin_C_G0345_v1008.md#length) does not justify the double logarithm.
+Use the [open decision](../claims/Yin_C_G0345_v1008.md#decision-unjustified-length-bound).
+The [binary sum estimate](../claims/Yin_C_G0281_v1.md#norm-grid-support-bound) on a compressed root suggests a polynomial bound for the least relation length.
+
+The remaining step for unrestricted inputs is to force an inexpensive return, with all further copies of the prescribed power included in the cost.
+I assign a new strategic search for such a mechanism.
+Separately, a five-term relation after compression may give a quadratic in a long power with a coefficient depending on a short power.
+Test the height of a scaled reciprocal derivative using [complementary minors](../claims/Yin_C_G0345_v997.md#minors), and compare with contact and content estimates on the same field.
+The intended gain is a height argument that survives coefficients much larger than the degree.
+The test requires both an independent short coordinate and control of the different at primes where the derivative equation has content.
+It cannot guarantee any five-term equation on an arbitrary record.
 
 2026-12-27T19:18 UTC.
 I accept the [conclusion with unrestricted phase order](../claims/Yin_C_G0345_v1006.md#statement) after [R2363](../audits/reviews/Yin_R_G2363_v1.md#finding).

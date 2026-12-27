@@ -765,11 +765,7 @@ This bound can grow with the phase field and gives no factorization over the alg
 | --- | --- |
 | date | 2026-12-27T18:56 |
 | status | proved |
-| reason | I accept (B) and (A) at the indicated length, rank and strictness hypotheses.
-R2357 checks their deduction with inputs R and C.
-I checked the interfaces against the separately reviewed C944 v1 and v2, including compression, averaging over places and the fresh field bound at the intermediate lattice.
-For a sum admitting proper vanishing sublists the degree in (A) is that of the selected minimal sublist.
-The formal input retains its recorded verification limits. |
+| reason | I accept (B) and (A) at the indicated length, rank and strictness hypotheses. R2357 checks their deduction with inputs R and C. I checked the interfaces against the separately reviewed C944 v1 and v2, including compression, averaging over places and the fresh field bound at the intermediate lattice. For a sum admitting proper vanishing sublists the degree in (A) is that of the selected minimal sublist. The formal input retains its recorded verification limits. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

@@ -393,10 +393,7 @@ The unrestricted alternative remains open in this argument.
 | --- | --- |
 | date | 2026-12-27T18:41 |
 | status | proved |
-| reason | I accept (1) through (4) and the two gap statements after R2350.
-The two metric improvements in the rank bound survive projection and saturation and the separate period calculation covers a singular sum.
-At equality the signed matching construction preserves the original whole measure.
-Thus the strict bound with bounded norm yields a gap and its equality case still contains all reciprocal targets. |
+| reason | I accept (1) through (4) and the two gap statements after R2350. The two metric improvements in the rank bound survive projection and saturation and the separate period calculation covers a singular sum. At equality the signed matching construction preserves the original whole measure. Thus the strict bound with bounded norm yields a gap and its equality case still contains all reciprocal targets. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

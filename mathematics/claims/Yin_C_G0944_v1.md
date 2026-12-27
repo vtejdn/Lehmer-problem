@@ -895,11 +895,7 @@ The argument gives the discriminant estimate for one specified orbit and leaves 
 | --- | --- |
 | date | 2026-12-27T18:53 |
 | status | proved |
-| reason | I accept (1), (2), (5) and the transfer through (7) at the stated hypotheses after R2355.
-I checked the labelled field degree, the two eliminations and bounded monomial basis, the two radii and the fact that the good contacts are over unramified places of the base.
-The latter permits charging only the relative different.
-The proof uses the recorded source evidence for (2.1), including the external checks and transcription of the Witt input.
-The local zero sum uses C940 v1. |
+| reason | I accept (1), (2), (5) and the transfer through (7) at the stated hypotheses after R2355. I checked the labelled field degree, the two eliminations and bounded monomial basis, the two radii and the fact that the good contacts are over unramified places of the base. The latter permits charging only the relative different. The proof uses the recorded source evidence for (2.1), including the external checks and transcription of the Witt input. The local zero sum uses C940 v1. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

@@ -8,14 +8,29 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the new test of a selected power factor in S19. Keep the prime and lattice tests subject to their own restart conditions. |
+| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the cost of a return in S19 and the derivative comparison after taking powers. Keep the prime and lattice tests subject to their own restart conditions. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate the large exponent and cofactor tests in S19 after the abelian coefficient bound. |
+| priority | Compare the different and derivative content at arbitrary local centers for rational maps of bounded degree. |
+
+2026-12-27T20:40 UTC.
+The [two prime sets](../claims/Yin_C_G0901_v623.md#statement) and the [upper estimate away from prescribed primes](../claims/Yin_C_G0901_v624.md#statement) give the required comparison after [recovering the scaled height](../claims/Yin_C_G0944_v8.md#statement).
+For a general graph of a rational function, a power may approach any one of a bounded list of centers at a prime.
+Comparing two conjugates eliminates the center, but charging the sum of the two differents can lose a factor of two.
+I test an estimate using their maximum, with a separate argument for pairs of small ramification index.
+The objective in [S19](Yin_S_G0019.md#pullbacks) requires the full coefficient of the field different.
+
+2026-12-27T20:01 UTC.
+I accept the [bound with separate phases](../claims/Yin_C_G0901_v621.md#statement) at the scope of [R2370](../audits/reviews/Yin_R_G2370_v1.md#finding).
+The order of the phases is controlled after passage to a minimal vanishing sublist, and the recovered contribution to the different uses valuations at individual embeddings.
+With three distinct absolute coefficient sizes this recovery needs a new input.
+I coordinate the comparison for a quadratic in one long power in [S19](Yin_S_G0019.md#pullbacks).
+A bound for the height of the reciprocal derivative must allow discarding a prescribed set of primes with their prescribed depths.
+Check the loss from the removed content against the different at those same primes.
 
 2026-12-27T18:57 UTC.
 The [relative different argument](../claims/Yin_C_G0944_v5.md#statement) pays for a ramified ground field in the critical estimates while counting only the relative contribution at good contacts.

@@ -299,11 +299,7 @@ The estimate leaves open changes with sufficiently many occupied positions or su
 | --- | --- |
 | date | 2026-12-27T18:16 |
 | status | proved |
-| reason | I accept (1) through (4) after R2349.
-The adaptive choice of the cut controls the total loss with multiplicities, and the same combination of derivatives works on every root after averaging the phase parameters.
-I checked the constants, the leading coefficient charge and the norm argument for all substitutions.
-The comparison with C345 v900 retains its threshold on the number of circle roots.
-I use the current boundary calculation checked directly in R2349 without inferring byte identity from R1490. |
+| reason | I accept (1) through (4) after R2349. The adaptive choice of the cut controls the total loss with multiplicities, and the same combination of derivatives works on every root after averaging the phase parameters. I checked the constants, the leading coefficient charge and the norm argument for all substitutions. The comparison with C345 v900 retains its threshold on the number of circle roots. I use the current boundary calculation checked directly in R2349 without inferring byte identity from R1490. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

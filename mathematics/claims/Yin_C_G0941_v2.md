@@ -279,9 +279,7 @@ They supply no sequence with the full measure tending to zero and no upper bound
 | --- | --- |
 | date | 2026-12-27T18:41 |
 | status | proved |
-| reason | I accept (1) through (5) after R2352.
-The limit of the smaller outputs stays positive, the nonnegative family has a uniform positive gap, and the mixed estimates retain the actual grid and integer signs.
-The latter force cancellation on hypothetical records without producing such records. |
+| reason | I accept (1) through (5) after R2352. The limit of the smaller outputs stays positive, the nonnegative family has a uniform positive gap, and the mixed estimates retain the actual grid and integer signs. The latter force cancellation on hypothetical records without producing such records. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

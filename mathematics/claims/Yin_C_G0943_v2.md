@@ -460,11 +460,7 @@ The example gives no estimate for the best law on shrinking records and no seque
 | --- | --- |
 | date | 2026-12-27T18:56 |
 | status | proved |
-| reason | I accept (1) through (5) after R2360.
-AAS25 suffices for the minimum length and ND26 supplies only the indicated additional irreducibility claim.
-I clarify the background comparison raised in R2360 by identifying the separate theorem C943 v1, (5) for arbitrary admissible laws.
-The direct estimates here concern the specified cyclic law and the separate full-block distribution.
-The whole measures diverge. |
+| reason | I accept (1) through (5) after R2360. AAS25 suffices for the minimum length and ND26 supplies only the indicated additional irreducibility claim. I clarify the background comparison raised in R2360 by identifying the separate theorem C943 v1, (5) for arbitrary admissible laws. The direct estimates here concern the specified cyclic law and the separate full-block distribution. The whole measures diverge. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

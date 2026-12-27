@@ -1,5 +1,21 @@
 # Reviews Index
 
+- [R2380 v1](Yin_R_G2380_v1.md#finding) Checks the two-sided height estimate and the comparison of clipped local contacts over the two fibres.
+- [R2379 v1](Yin_R_G2379_v1.md#finding) Checks the full argument for the five-term factor gap and its dimension-independent extension to integral Laurent divisors.
+- [R2378 v1](Yin_R_G2378_v1.md#finding) Checks the comparison with the leading carry coefficient and the uniform gap over all allowed offsets.
+- [R2377 v1](Yin_R_G2377_v1.md#finding) Checks the upper bound for a scaled reciprocal derivative with prescribed primes and singular critical points.
+- [R2376 v1](Yin_R_G2376_v1.md#finding) Checks the reciprocal quartic, the scaled content and the two disjoint contributions to the different.
+- [R2375 v1](Yin_R_G2375_v1.md#finding) Checks the polygon, slope and discriminant constraints on a rational relation among five powers.
+- [R2374 v1](Yin_R_G2374_v1.md#finding) Checks the finite height inequality in a box of monomials and the scaled reciprocal derivative.
+- [R2373 v1](Yin_R_G2373_v1.md#finding) Checks the uniform cost outside one power using a binary collision at the compressed root.
+- [R2372 v1](Yin_R_G2372_v1.md#finding) Checks the two-power sampling comparison, localization and the two exact minima at measure zero.
+- [R2371 v1](Yin_R_G2371_v1.md#finding) Finds an extra logarithm in the length estimate for the complementary measure, with the relative lower bound intact.
+- [R2370 v1](Yin_R_G2370_v1.md#finding) Checks the four-term factor bound with an arbitrary root of unity on each rational coefficient.
+- [R2369 v1](Yin_R_G2369_v1.md#finding) Checks positivity and offset restrictions for permuted cyclotomic products.
+- [R2368 v1](Yin_R_G2368_v1.md#finding) Checks angular energy, finite translation orders and costs for deleting multiples.
+- [R2367 v1](Yin_R_G2367_v1.md#finding) Checks the reduction from a dominant power in a primitive pullback to a four-term equation and its converse.
+- [R2366 v1](Yin_R_G2366_v1.md#finding) Checks the four-term factor bound with arbitrary rational coefficient height and dilation.
+- [R2365 v1](Yin_R_G2365_v1.md#finding) Checks both span bounds for conjugate determinants over the abelian closure.
 - [R2364 v1](Yin_R_G2364_v1.md#finding) Checks the primitive span and size of rational dependencies on four powers of a strict record.
 - [R2363 v1](Yin_R_G2363_v1.md#finding) Checks unrestricted phase orders, the relative cofactor cost and the integral presentation by rotations.
 - [R2362 v1](Yin_R_G2362_v1.md#finding) Checks sampling with one law, prediction, the weighted minima and the conditional finite comparison.

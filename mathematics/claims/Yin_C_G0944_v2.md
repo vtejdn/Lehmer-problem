@@ -684,10 +684,7 @@ The order-two cover is \(z^2-1\) and fails the required irreducibility.
 | --- | --- |
 | date | 2026-12-27T18:42 |
 | status | proved |
-| reason | I accept (1) and the limiting implication after R2353.
-The weighted average selects one infinite place for both ranges of covers.
-The approximation and completion costs are uniform in that choice, and summing the errors on each of the two ranges retains the required logarithmic gain.
-The estimate still needs the discriminant lower bound on the same divisor and every indicated cover irreducibility. |
+| reason | I accept (1) and the limiting implication after R2353. The weighted average selects one infinite place for both ranges of covers. The approximation and completion costs are uniform in that choice, and summing the errors on each of the two ranges retains the required logarithmic gain. The estimate still needs the discriminant lower bound on the same divisor and every indicated cover irreducibility. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

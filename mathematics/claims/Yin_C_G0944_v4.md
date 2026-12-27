@@ -635,11 +635,7 @@ The [unrestricted contract](../tasks/Yin_T_G0002_v1.md#contract) imposes no boun
 | --- | --- |
 | date | 2026-12-27T18:53 |
 | status | proved |
-| reason | I accept (1), the constructions (6) through (10) and the arithmetic conclusion (2) after R2356.
-The lattice count takes its limit separately at each fixed input.
-The exponent difference estimate is uniform afterwards and applies in every real direction.
-For (2) I use (11) and (12) from the separately checked C944 v1 and v2, with their indicated source scope.
-The width and plane arguments themselves allow a varying field of characteristic zero. |
+| reason | I accept (1), the constructions (6) through (10) and the arithmetic conclusion (2) after R2356. The lattice count takes its limit separately at each fixed input. The exponent difference estimate is uniform afterwards and applies in every real direction. For (2) I use (11) and (12) from the separately checked C944 v1 and v2, with their indicated source scope. The width and plane arguments themselves allow a varying field of characteristic zero. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

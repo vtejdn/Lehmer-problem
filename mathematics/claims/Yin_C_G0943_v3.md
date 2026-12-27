@@ -1056,11 +1056,7 @@ The implication from small whole measure to such an upper construction remains o
 | --- | --- |
 | date | 2026-12-27T19:07 |
 | status | proved |
-| reason | I accept I through V and the conditional implications after R2362.
-The comparison of the three minima distinguishes one preselected sequence from a choice varying with the parameters.
-The growing lower bound uses the binomial minimum and all admissible laws.
-The finite transfer requires separate control of the coefficient mass at distant exponents and the indicated growth condition in the simultaneous limit.
-Small positive whole measure has not supplied the upper construction. |
+| reason | I accept I through V and the conditional implications after R2362. The comparison of the three minima distinguishes one preselected sequence from a choice varying with the parameters. The growing lower bound uses the binomial minimum and all admissible laws. The finite transfer requires separate control of the coefficient mass at distant exponents and the indicated growth condition in the simultaneous limit. Small positive whole measure has not supplied the upper construction. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

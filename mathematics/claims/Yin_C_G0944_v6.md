@@ -312,12 +312,7 @@ The estimate gives no procedure to extract a relation with the stated simultaneo
 | --- | --- |
 | date | 2026-12-27T18:54 |
 | status | proved |
-| reason | I accept (1) and (2) after R2359 and the separate checks of v1, v2, v4 and v5.
-The minimum power degree keeps the same relative field after division of the exponent gcd.
-This transfers the field discriminant to the minimum at the original width, where the covering comparison gives a contradiction with angular cancellation within the fibres.
-I checked the projective cost of the new minimal dependence separately from that of the given relation.
-The conclusion allows arbitrary powers and fields of bounded degree over the abelian closure at fixed term count.
-It retains the recorded source and external verification scope of the arithmetic estimates. |
+| reason | I accept (1) and (2) after R2359 and the separate checks of v1, v2, v4 and v5. The minimum power degree keeps the same relative field after division of the exponent gcd. This transfers the field discriminant to the minimum at the original width, where the covering comparison gives a contradiction with angular cancellation within the fibres. I checked the projective cost of the new minimal dependence separately from that of the given relation. The conclusion allows arbitrary powers and fields of bounded degree over the abelian closure at fixed term count. It retains the recorded source and external verification scope of the arithmetic estimates. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

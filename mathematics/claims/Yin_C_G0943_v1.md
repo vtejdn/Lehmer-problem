@@ -479,11 +479,7 @@ Neither the simultaneous multiplier nor the sampling obstruction supplies the re
 | --- | --- |
 | date | 2026-12-27T18:41 |
 | status | proved |
-| reason | I accept (1) through (6) after R2351.
-The common exceptional set in the Fejér test bounds the number of frequencies at each position even for arbitrarily many rows.
-The rational gcd and integral content are both charged, and the deterministic covering sets are fixed before averaging over the law.
-The case with entry one and its sampling application do not require the general factor theorem.
-I use the current pair argument checked in R2351 without assuming the historical digest in R1473 still matches. |
+| reason | I accept (1) through (6) after R2351. The common exceptional set in the Fejér test bounds the number of frequencies at each position even for arbitrarily many rows. The rational gcd and integral content are both charged, and the deterministic covering sets are fixed before averaging over the law. The case with entry one and its sampling application do not require the general factor theorem. I use the current pair argument checked in R2351 without assuming the historical digest in R1473 still matches. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |
