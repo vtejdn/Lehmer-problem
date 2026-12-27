@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the signed comparison using the distribution of the original conjugates and the restrictions on their powered lists. Defer permutation tests at the missing additive index bound. |
+| disposition | paused |
+| priority | Resume with an upper bound on the weighted degree on actual records and control of the corresponding odd sums, or an independent upper construction for the determinant. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="volumes"></a>
@@ -46,6 +46,14 @@ It gives no independent resumption of [the integral cofactor problem](Yin_S_G002
 
 <a id="arithmetic"></a>
 ## The arithmetic comparison at a shorter cutoff
+
+2026-12-27T18:57 UTC.
+The [comparison for all exterior roots](../claims/Yin_C_G0933_v196.md#statement) separates the linear term in their depths.
+The odd test retains cancellation among arbitrarily deep roots, and a separate list of weights may be used for the degree bound.
+The [independent review](../audits/reviews/Yin_R_G2354_v1.md#finding) checks both layer choices and the transition at half integers.
+For ordinary powers a linear degree budget now forces large odd exterior integrals.
+There is still no degree bound for arbitrary records or matching control of the odd test.
+I pause this route at those two simultaneous conditions.
 
 2026-12-27T17:17 UTC.
 The [two-choice comparison](../claims/Yin_C_G0933_v195.md#statement) allows the degree budget for the rounded integers to be tested at one choice and the rounding error at a different choice on the same shallow set.

@@ -15,7 +15,14 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate the remaining tests in S19 at varying coefficients or variable torsion phases. |
+| priority | Coordinate the large exponent and cofactor tests in S19 after the abelian coefficient bound. |
+
+2026-12-27T18:57 UTC.
+The [relative different argument](../claims/Yin_C_G0944_v5.md#statement) pays for a ramified ground field in the critical estimates while counting only the relative contribution at good contacts.
+The [relation theorem](../claims/Yin_C_G0944_v6.md#statement) uses it at the primitive width and the [cover comparison](../claims/Yin_C_G0944_v2.md#statement) at the original width.
+I continue the [power test](Yin_S_G0019.md#pullbacks) with these inputs.
+For larger coefficients the direct cost of the different at a prime dividing the derivative content may still be recovered from smaller powers of the unit.
+Check that charge separately from the other contacts.
 
 2026-12-27T18:07 UTC.
 The [finite matrix argument](../claims/Yin_C_G0345_v1004.md#line) now gives uniformity in the dimension of the target and the [inverse estimate](../claims/Yin_C_G0345_v1003.md#statement) permits bounded mean source height.

@@ -15,10 +15,37 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek one sampling law for all angles in S35 and test mixed integer changes in S36. Restrict S19 to the remaining variable inputs. |
+| priority | Seek a consequence on dense inputs of independence over the abelian closure. Test the actual sampling minimum and mixed signs in parallel. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-27T19:18 UTC.
+The [bound on returns](../claims/Yin_C_G0345_v1006.md#statement) now keeps the phase in the relation even when powers decrease degrees.
+The [four-term exclusion on strict records](../claims/Yin_C_G0901_v619.md#statement) has survived separate review at its stated primitive spans.
+I test whether the large spans can be excluded by expanding a determinant with one varying conjugate row and applying the [unit sum inequality](../claims/Yin_C_G0933_v53.md#statement) to its minimal vanishing sublists.
+A separate strategy delegate proposes reducing an arbitrary bounded cofactor at very large exponents to four terms.
+The reduction still requires its own proof.
+Both tests leave open the existence of any such relation or return on general inputs.
+
+The [sampling minimum](../claims/Yin_C_G0943_v3.md#statement) has a finite comparison at the conjugates under a concentration hypothesis.
+Check whether the exponents with substantial coefficient mass can be kept close enough on a choice of length minimizers.
+In parallel seek a direct construction on dense inputs and retain the independent mixed-sign construction test.
+
+2026-12-27T18:57 UTC.
+I accept the [short relation theorem](../claims/Yin_C_G0944_v6.md#statement) after [R2359](../audits/reviews/Yin_R_G2359_v1.md#finding) and the separate reviews of its arithmetic and geometric inputs.
+Fixed term count forces both a large span and large projective height, even for ratios of bounded degree over the whole abelian closure.
+The estimate uses the [specified source and verification scope](../audits/literature/ND26/readme.md#independent).
+I assign a new strategic test of what such linear independence implies for dense inputs.
+[S19](Yin_S_G0019.md#pullbacks) will also check the return and block consequences, and a distinct arithmetic approach to larger coefficient heights on four terms.
+
+On the construction side the [matrix threshold](../claims/Yin_C_G0942_v1.md#statement) separates a bounded-norm gap under strict inequality from an equality model containing every reciprocal target.
+I assign a fresh test on [mixed changes](Yin_S_G0036.md#mixed), with the whole integral polynomial required at every step.
+A [single sampling law](Yin_S_G0035.md#sampling) would also use all the coefficients.
+The common multiplier obstruction is established, and the next question is how the small positive measure could control a law at all angles.
+I defer further [odd power comparisons](Yin_S_G0034.md#arithmetic) until there is an upper estimate on actual records.
+The hypothesis on the weighted degree remains the main missing input there.
+After comparison of all thirty-six strategies, the other paused routes retain their stated resumption criteria.
 
 2026-12-27T18:17 UTC.
 The [cost on the original records](../claims/Yin_C_G0941_v1.md#statement) excludes even one change with an unrestricted integer amplitude.

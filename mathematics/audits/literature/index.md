@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Sut19](Sut19/readme.md#overview) | Unaudited discovery overview and [the different of an integral power basis](Sut19/readme.md#power-basis). |
 | [Cap01](Cap01/readme.md#overview) | Unaudited discovery overview of the binomial criterion and [numbered tests](Cap01/readme.md#edition). |
 | [Ber21b](Ber21b/readme.md#overview) | Unaudited discovery overview of preparation and resultants with the [open disc convention](Ber21b/readme.md#edition). |
 | [Che09b](Che09b/readme.md#overview) | Unaudited discovery overview of valuation polygons and the [lecture edition](Che09b/readme.md#edition). See the [critical radii and proof issues](Che09b/Yin_U001.md#che09b-u001). |

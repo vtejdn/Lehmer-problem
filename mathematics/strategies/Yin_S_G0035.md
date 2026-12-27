@@ -21,6 +21,22 @@ author: Yin
 <a id="sampling"></a>
 ## One distribution for the circle
 
+2026-12-27T19:18 UTC.
+The [comparison of minima](../claims/Yin_C_G0943_v3.md#statement) replaces a probability on independent samples by a common envelope and a finite optimization on coefficient weights.
+The [growing-size lower bound](../claims/Yin_C_G0943_v3.md#tails) holds on all minimizing completions.
+For the [comparison at the roots](../claims/Yin_C_G0943_v3.md#finite) one needs small coefficient mass far from a common exponent on the scale \(d/\mu\).
+This holds for the minimum polynomial itself, which need not minimize length over cyclotomic products.
+I assign a test of the simultaneous requirements.
+Even with that comparison the zero means at the roots still need to yield a bounded upper construction.
+
+2026-12-27T18:57 UTC.
+The [sampling obstruction](../claims/Yin_C_G0943_v1.md#statement) holds uniformly for all laws in (5) there, even using just the binomial inequalities (4).
+The same proof supplies a legal pointwise law at each fixed angle.
+The [geometric sums](../claims/Yin_C_G0943_v2.md#statement) have minimum coefficient length at every root, bounded fixed power means and unbounded sampled maxima for the stated cyclic laws.
+Their whole measures grow like the logarithm of the number of pairs of blocks.
+This rules out an argument relying only on those power means.
+Test an angular envelope using the original small measure, allowing dependence among the chosen exponents and requiring one law for each pair of sample parameters.
+
 On 27 December 2026 UTC a strategy delegate proposed the following test under S1.
 Let \(F=PC\) minimize the sum \(\Lambda\) of the absolute integer coefficients among cyclotomic multiples of an original shrinking strict record \(P\).
 Here \(C\) may have repeated factors.

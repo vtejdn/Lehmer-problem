@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test uniformity at changing coefficients and unbounded torsion phases. Defer the signed auxiliary construction. |
+| priority | Test returns of large exponent and the different at primes of the derivative content. Defer the signed auxiliary construction. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -43,6 +43,28 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 
 <a id="pullbacks"></a>
 ## Complete outputs of a varying rational substitution
+
+2026-12-27T19:18 UTC.
+I accept the [conclusion with unrestricted phase order](../claims/Yin_C_G0345_v1006.md#statement) after [R2363](../audits/reviews/Yin_R_G2363_v1.md#finding).
+The rational function height diverges at every exponent, and the normalized cofactor cost diverges at bounded \(e qh_0\).
+The [four-term bound on strict records](../claims/Yin_C_G0901_v619.md#statement) uses a separate [local recovery of the different](../claims/Yin_C_G0901_v618.md#statement) for the prime divisors of the derivative content.
+The [review](../audits/reviews/Yin_R_G2364_v1.md#finding) confirms its range \(0<\eta<32^{-18}\).
+Check the complementary large spans by a determinant of conjugate powers.
+For powers that decrease degrees, test the entire argument using the field at the minimum abelian power degree.
+The proposed reduction of a large exponent return still needs to control a possible incomplete cycle of preimages and the Fourier projections of its indicator.
+
+2026-12-27T18:57 UTC.
+I accept the [bound with the degree of the phase group](../claims/Yin_C_G0944_v3.md#statement) and the [bound on all short relations over the abelian closure](../claims/Yin_C_G0944_v6.md#statement).
+For the former the rank argument is checked in [R2357](../audits/reviews/Yin_R_G2357_v1.md#finding).
+For the latter [R2359](../audits/reviews/Yin_R_G2359_v1.md#finding) checks the same-field transfer from the primitive to the original width.
+The alternatives use separately reviewed [ramification](../claims/Yin_C_G0944_v1.md#statement) and [degree recovery](../claims/Yin_C_G0944_v2.md#statement).
+They resolve the bounded-length question with arbitrary torsion phases under the specified external inputs.
+
+Check the implications for returns including arbitrary losses of degree.
+In parallel test whether the cofactor can have bounded cost at unbounded \(e q h_0\) in the [return notation](../claims/Yin_C_G0345_v1005.md#statement).
+For four terms, [the width bound on records](../claims/Yin_C_G0944_v4.md#statement) permits coefficients of polynomial size or larger.
+A new test would pay for the common prime divisors of the differentiated coefficients through a local estimate on the same unit.
+Retain the actual degree of the original field regardless of dilation and avoid counting these primes twice.
 
 2026-12-27T18:17 UTC.
 I accept the [return restrictions](../claims/Yin_C_G0345_v1005.md#statement) at the scope of [R2348](../audits/reviews/Yin_R_G2348_v1.md#finding).

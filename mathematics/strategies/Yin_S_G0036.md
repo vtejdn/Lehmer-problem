@@ -15,11 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Check a strictly decreasing integer change, universality at the matrix threshold and the obstruction for sparse changes before testing simultaneous mixed signs. |
+| priority | Test a construction with growing support and mixed signs against the actual cancellation and the whole measure. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mixed"></a>
 ## A test with mixed signs
+
+2026-12-27T18:57 UTC.
+The [single exchange](../claims/Yin_C_G0941_v2.md#statement) lowers the measure strictly for sufficiently large odd parameters, but its limit is positive.
+There is a uniform positive lower bound for changes in the indicated single direction.
+For [both signs](../claims/Yin_C_G0941_v2.md#mixed) on shrinking records the two sums on the dyadic grid must each concentrate and the logarithm of their relative cancellation must have a growing absolute deviation.
+The [strict exterior square bound](../claims/Yin_C_G0942_v1.md#statement) reduces the entire characteristic polynomial to a rank one model and gives a gap at bounded norm.
+Equality still represents all reciprocal targets.
+I assign the next test to an actual construction satisfying the mixed conditions and defer further threshold changes.
 
 2026-12-27T18:17 UTC.
 I accept the [lower bound for coprime changes](../claims/Yin_C_G0941_v1.md#statement) at the scope of [R2349](../audits/reviews/Yin_R_G2349_v1.md#finding).

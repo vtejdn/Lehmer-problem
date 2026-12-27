@@ -27,3 +27,14 @@ The argument on [pp. 10–11](../../../literature/pdf/Dus10--arxiv-v1.pdf#page=1
 The neighboring Theorems 6.10 and 6.12 concern the sum of reciprocals and the Euler product respectively.
 This supplies a comparison for the bounded error in the weighted sum.
 The elementary factorial argument in the project provides its own constants.
+
+<a id="prime-powers"></a>
+## The Chebyshev bound with prime powers
+
+On 27 December 2026 UTC I checked the definition on [p. 1](../../../literature/pdf/Dus10--arxiv-v1.pdf#page=1) and the two displayed statements on [printed and PDF p. 4](../../../literature/pdf/Dus10--arxiv-v1.pdf#page=4) for Sheng Yin in the same version.
+The rendered formulas give \(\psi(x)-\vartheta(x)<1.00007\sqrt{x}+1.78x^{1/3}\) in Proposition 3.2 and \(\vartheta(x)-x<x/36260\) in Proposition 5.1 for \(x>0\).
+Here \(\psi(x)=\sum_{p^h\le x}\log p\) includes every positive exponent, and \(\vartheta\) retains only \(h=1\).
+Together the statements give the classical upper bound \(\psi(x)=O(x)\) for \(x\ge1\).
+This is a reference for the estimate, with no priority claim.
+The [prime sum calculation](../../../claims/Yin_C_G0901_v618.md#sum) proves the needed upper bound directly by a factorial identity.
+I have not checked the original computations or proof of the sharper estimates and use them solely to locate the classical result.
