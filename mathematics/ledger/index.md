@@ -5,6 +5,7 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0493_v2](Yin_L_G0493_v2.md#question) | Reversal of the pair | Unreviewed scalar identity before cancellation and two boundary cases. |
 | [Yin_L_G0493_v1](Yin_L_G0493_v1.md#question) | Rational approximation at half degree | Automatic coefficient agreement and an unreviewed cyclotomic test of the two measures. |
 | [Yin_L_G0492_v1](Yin_L_G0492_v1.md#question) | Two prime orders | Relative inversion forces integrality of a phase trace even after root extraction. |
 | [Yin_L_G0491_v1](Yin_L_G0491_v1.md#question) | Torsion in two orders | A local cube root with a nontrivial inertia rectangle and the limitations of reducing global separation to prime order. |
