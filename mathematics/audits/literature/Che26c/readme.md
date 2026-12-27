@@ -29,5 +29,5 @@ The record's author comment says 22 pages.
 The title page names Shiwei Chen and gives 18 December 2026.
 The public record identifies primarily AI-generated text with partial human checking.
 I made no review of its companion code or formalization.
-My [proof inspection](Yin_U001.md#che26c-u001) concerns the multiplicity estimate and the full rank determinant argument on pp. 14–15.
+My [proof inspection](Yin_U001.md#che26c-u001) concerns the growth estimate on p. 4, the [power column rank bound](Yin_U001.md#rank) on pp. 12–13, the multiplicity estimate and the full rank determinant argument on pp. 14–15.
 The other theorem statements above serve for discovery only.

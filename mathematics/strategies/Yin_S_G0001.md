@@ -15,10 +15,64 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the simultaneous modular restrictions on dense records, the next case of several inverse pairs and the endpoint obstruction for actual real roots. |
+| priority | Seek a rank loss on a positive fraction of the actual target columns for one common input power, or enough congruences at those targets to violate the product bound. Compare a different integral construction with the endpoint test. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-27T23:32 UTC.
+The [new average degree test](../claims/Yin_C_G0345_v1017.md#records) applies at every \(q\ge2\) to every hypothetical shrinking strict record of degree \(d\).
+I accept the bounds and their general equality examples after [R2422](../audits/reviews/Yin_R_G2422_v1.md#finding).
+The mean of the separately minimized degrees for the \(q-1\) lower powers is at least \(d/4-1/2\).
+A single construction with a strictly smaller leading constant on a subsequence would suffice.
+The [near equality calculation](../ledger/Yin_L_G0496_v1.md#slack) for odd \(q\ge5\) identifies a possible extra restriction on the cofactor.
+I retain it as exploration only.
+The outstanding issue for both affirmative tests is still an upper estimate using the arithmetic of the original record.
+There is no uniform source of the required violations and no negative construction.
+
+2026-12-27T23:27 UTC.
+I reviewed the unrestricted gap and construction alternatives under the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) and the [common contract](../tasks/Yin_T_G0002_v1.md#contract).
+The main change for dense inputs is a simultaneous obstruction.
+At every input exponent \(q\ge2\) on a hypothetical shrinking strict record of degree \(d\), at least half the lower exponents give [two independent rows of length](../claims/Yin_C_G0345_v1016.md#statement) \(\lfloor d/4\rfloor\).
+This is a count at each input, with no sparsity condition on the record.
+For these same targets, when \(q\mu=O(\log d)\) for \(\mu=m(P)\), the [modulus restriction](../claims/Yin_C_G0345_v1016.md#records) holds on all growing lengths \(o(d)\).
+For \(q\mu\ge C_0\log(2d)\) the total logarithmic measure outside the selected power is at least a constant times \(dq\mu\) for each of the counted targets.
+A prescribed target may be exceptional.
+The [dilation test](../claims/Yin_C_G0345_v1015.md#statement) addresses this separate quantifier.
+
+There is still no argument forcing a loss of rank or the required congruences from small total measure.
+The [two short intervals test](../claims/Yin_C_G0901_v634.md#statement) identifies necessary affine relations on both occupied sides and leaves wide supports open.
+The general obstruction of obtaining an inexpensive integral representative has moved on the lower bound side only.
+No reviewed construction in this round gives shrinking positive measure.
+
+I retain S4 and S19 for the direct comparison at one input.
+Test whether the integral coefficients force dependencies for more targets than the sharp count permits, with the original degree and the same input power throughout.
+The [moment matrices](../ledger/Yin_L_G0495_v1.md#rank) already describe the individual ranks for target one.
+A test of several targets needs a bound on the joint numerator and denominator costs that uses the shrinking measure.
+The [binomial examples](../claims/Yin_C_G0345_v1016.md#equality) attain the count at fixed positive measure.
+A proof based only on the power field degrees cannot separate them.
+The other strategies retain their recorded decisions and conditions for resumption.
+
+2026-12-27T23:10 UTC.
+I compared the restrictions on the existing routes again after the three tests of this allocation.
+The [five derivative coefficients](../claims/Yin_C_G0947_v3.md#statement) close the zero displacement test as well, so I pause [S36](Yin_S_G0036.md#mixed).
+An admissible new construction would need a different limiting profile at both ends or a different source of integral polynomials.
+The signed sampling and finite determinant routes still lack the common law and the weighted degree estimate at the original degree, respectively.
+
+The [three inverse pairs](../claims/Yin_C_G0901_v631.md#statement) give an absolute interval of allowed relative widths.
+The extension to [two short intervals](../claims/Yin_C_G0901_v632.md#statement) allows either side to have at most three positions and makes no symmetry assumption.
+For more pairs the [affine condition](../claims/Yin_C_G0901_v633.md#statement) can be checked on the positive positions alone.
+The width and affine conditions remain genuine restrictions on a parent of a general small factor.
+I test which of them a dependence must violate on each side.
+
+For the unrestricted question I give priority to the [simultaneous modular tests](../claims/Yin_C_G0948_v4.md#statement).
+Losing a fraction of the powers has a measured cost.
+For a bounded doubling ratio and a fixed positive fraction of the original degree detected modulo primes, the cost now loses one power of the number of positions.
+This estimate alone can still tend to zero.
+I ask whether the [growth of the cost of a rational return](../claims/Yin_C_G0345_v1009.md#statement) can instead rule out large products of moduli on two growing rows.
+This requires a supply of tests on dense records before it could imply a uniform gap.
+The [cost of one interpolating function on many powers](../claims/Yin_C_G0345_v1014.md#statement) is of order the logarithm of the degree in the tested range.
+It does not supply a cheap return.
 
 2026-12-27T22:13 UTC.
 I accept the [gap in two arithmetic directions](../claims/Yin_C_G0901_v628.md#statement) after [R2402](../audits/reviews/Yin_R_G2402_v1.md#finding).

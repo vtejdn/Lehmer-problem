@@ -15,7 +15,22 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test how much of a modular relation can occur over all primes on one set of independent powers, and investigate the derivative comparison with more than two directions. |
+| priority | Test a common input power with many different targets and the same determinant length, retaining the arithmetic of the original polynomial. |
+
+2026-12-27T23:27 UTC.
+The [two growing rows](../claims/Yin_C_G0948_v5.md#statement) use the actual degree of the selected power and give a product bound on the admissible prime powers.
+I accept this estimate after [R2418](../audits/reviews/Yin_R_G2418_v1.md#finding).
+The [two affine relations](../claims/Yin_C_G0901_v634.md#statement) are necessary simultaneously on both sides of any admissible two-interval partition by [R2419](../audits/reviews/Yin_R_G2419_v1.md#finding).
+These restrictions on one sparse relation suggest keeping all the lower targets of a dense input power.
+This gives [independence on the original degree scale](../claims/Yin_C_G0345_v1016.md#records) for a positive fraction, and calls for an arithmetic upper construction at the same input.
+
+2026-12-27T23:10 UTC.
+The [content estimate](../claims/Yin_C_G0901_v629.md#statement) applies at the same primes as the lower estimate for [two possible quotients](../claims/Yin_C_G0944_v25.md#statement).
+The [single long row](../claims/Yin_C_G0944_v24.md#one-plane) and the [exceptional binomial criterion](../claims/Yin_C_G0944_v26.md#statement) let the [paired reduction](../claims/Yin_C_G0901_v630.md#statement) give a [uniform interval for three pairs](../claims/Yin_C_G0901_v631.md#statement).
+I adopt that comparison at the [primitive integer normalization](../audits/reviews/Yin_R_G2414_v1.md#finding).
+The [affine version](../claims/Yin_C_G0901_v633.md#statement) uses a single section even in higher dimensions and an additional small span condition.
+It leaves the case with a separate intermediate exponent open.
+I now prioritize the modular problem on arbitrary records in [S19](Yin_S_G0019.md#pullbacks).
 
 2026-12-27T22:13 UTC.
 I accept the [upper](../claims/Yin_C_G0944_v21.md#statement) and [lower](../claims/Yin_C_G0944_v22.md#statement) bounds on the same normalized slope and the [reduction with arbitrary phases](../claims/Yin_C_G0944_v23.md#statement).

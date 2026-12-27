@@ -9,9 +9,9 @@ author: Yin
 
 On 27 December 2026 UTC for Sheng Yin I checked [Che26c, Hexagon 2612.04014v1](readme.md#edition), §6, pp. 13–15 against the [original](../../../literature/pdf/Che26c--hexagon-2612.04014v1.pdf#page=13).
 I read the statement of Theorem 3 on p. 3 and the surrounding §§5–7.
-I also inspected rendered pages 1, 3, 14 and 15, with particular attention to the exponents of the moduli and the quantifiers for the row sets.
-The proof check below accepts Lemmas 2.1 and 6.1 and the full rank argument through (6.4).
-The independent rank estimate, the numerical optimization after (6.4), the other theorems and all companion materials are outside that acceptance.
+I also inspected rendered pages 1, 3 and 12–15, with particular attention to the exponents of the moduli and the quantifiers for the row sets.
+The proof check below accepts Lemmas 2.1, 5.1, 5.2 and 6.1 and the full rank argument through (6.4).
+The numerical optimization after (6.4), the other theorems and all companion materials are outside that acceptance.
 
 <a id="growth"></a>
 ## Growth of the successive sumsets
@@ -27,6 +27,57 @@ Count deletions with multiplicity.
 Each resulting sum with vector \(w\) can receive at most \(w_i+1\) deletions of label \(i\), since that label and the target determine the source sum.
 The total incoming weight is at most \(\sum_i(w_i+1)=n+k-1\).
 The full rank argument above the numerical optimization only needs the sizes of the nested sets, while this additional estimate bounds their ratios without using the actual exponents.
+
+<a id="rank"></a>
+## Power columns on the interval of the test
+
+I checked [Lemmas 5.1 and 5.2, pp. 12–13](../../../literature/pdf/Che26c--hexagon-2612.04014v1.pdf#page=12) using the [definition of the threshold on p. 3](../../../literature/pdf/Che26c--hexagon-2612.04014v1.pdf#page=3).
+Let \(\alpha\) be a nonzero nontorsion algebraic integer of degree \(d\), absolute logarithmic height \(h\) and conjugates \(z_i\).
+For \(k\ge2\) and \(Nh\le1/(1024k^2)\), every \(k\) distinct columns \((z_i^j)_i\) with \(0\le j\le N\) are independent over \(\mathbb C\).
+If \(N<d\), polynomial division by the minimal polynomial, or ordinary root counting, suffices.
+
+Here are the checks for \(N\ge d\).
+For \(1\le b\le N\) let \(y_i\) run over the \(r\) distinct conjugates of \(\beta=\alpha^b\) and put \(w(y)=y/\max(1,|y|)^2\).
+The estimate
+\[
+       \left|r^{-1}\sum_i w(y_i)\right|^2
+             \le 2(1+\log r)/r+4bh
+\]
+for \(r\ge2\) uses the discriminant of the minimal polynomial of \(\beta\).
+For the off-diagonal terms one has
+\[
+  \frac{|y_i-y_j|}{\max(1,|y_i|)\max(1,|y_j|)}
+     \le |1-\overline{w(y_i)}w(y_j)|.
+\]
+For equal sides of the unit circle this follows from the nonnegative product of the two deficits of the squared reflected radii, and for opposite sides there is equality.
+For \(0<\rho<1,\ |u|\le1\), squaring gives \(|1-\rho u|^2\ge\rho|1-u|^2\).
+Applying these bounds to the expansion of the negative logarithm of \(|1-\rho\overline{w(y_i)}w(y_j)|\), then summing in \(i,j\), gives an upper bound
+\[
+       r\log(1/(1-\rho))-\tfrac12 r(r-1)\log\rho+2r(r-1)bh .
+\]
+The three costs are the diagonal, the change of radius and the heights, since the nonzero integral discriminant has absolute value at least one.
+The first term of the nonnegative series after summation is \(\rho|\sum_i w(y_i)|^2\).
+Taking \(\rho=1-1/r\) gives the displayed estimate.
+
+Set \(\ell=\lceil\log_2(2k)\rceil,\ R=128k^2\ell\).
+The relative norm \(\gamma\) of \(\alpha\) down to \(\mathbb Q(\beta)\) satisfies \(\gamma^b=\beta^{d/r}\), so it is nontorsion of height \(dh/r\) and degree \(q\le r\).
+Thus its total measure is at most \(dh\le Nh\).
+Degree one is excluded by the integer bound \(\log 2\).
+If \(2\le q\le r<R\), [Voutier's Corollary 2](../Vou96/Yin_U001.md#height) gives a lower bound greater than \(2/\log^3(3R)\).
+This is at least \(1/(864k^2)\), since \(\log(3R)\le 6\ell\) and \(\ell^3\le2^{2\ell-1}<8k^2\).
+The cubic inequality starts at \(\ell=2\) with equality and each increment multiplies the left side by at most \(27/8<4\).
+The logarithmic bound follows from \(k\le2^{\ell-1}\), \(\ell\le2^\ell\) and \((7+3\ell)\log 2\le6\ell\).
+This contradiction gives \(r\ge R\).
+
+Dividing each row by \(\max(1,|z_i|)^N\), take the Gram matrix divided by \(d\).
+At positive column difference \(b\), equal embedding counts allow comparison with the average of \(w(y_i)\).
+The extra factor in each summand is \(\exp(-2t|\log |z_i||)\) for some \(0\le t\le N\), according to the two exponents and the side of the circle.
+The row average of the resulting error is at most \(4Nh\) since \(\sum_i|\log |z_i||\le2dh\) by integrality of the nonzero norm.
+The same bound applies at the diagonal relative to one.
+The squared reflected average is less than \(1/(9k^2)\) because \(12/128+4/1024<1/9\) and \(1+\log R\le6\ell\).
+The errors from the identity are therefore smaller than \(1/(2k)\) entrywise.
+Strict diagonal dominance gives invertibility.
+The Voutier input carries its original statement-level verification limit.
 
 <a id="multiplicity"></a>
 ## The multiplicity comparison

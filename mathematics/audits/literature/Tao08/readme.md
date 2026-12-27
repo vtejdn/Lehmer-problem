@@ -18,3 +18,11 @@ For nonempty finite subsets \(A,B,C\) of an abelian group, the counting-measure 
 \]
 This is the cardinality comparison in the proof of the triangle inequality for the logarithmic Ruzsa distance.
 The check supplies attribution for its direct finite proof only.
+
+<a id="covering"></a>
+## Ruzsa's covering lemma
+
+On 27 December 2026 UTC I checked the statement and proof of [Lemma 3.6 on p. 7](../../../literature/pdf/Tao08--arxiv-v3.pdf#page=7) in the same revised preprint.
+For nonempty finite sets in an abelian group, \(|A+B|\le K|A|\) gives a subset \(X\subseteq B\) of size at most \(K\) with \(B\subseteq X+A-A\).
+Maximality of pairwise disjoint translates of \(A\) by elements of \(X\) yields the inclusion, and counting the translates gives their number.
+This is the counting measure specialization of the first orientation in the source.

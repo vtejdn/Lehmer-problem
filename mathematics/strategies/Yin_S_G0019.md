@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test simultaneous relations after reduction at primes on a common set of powers, and the cost of a rational return on unrestricted shrinking records. |
+| priority | Compare the degrees of the separately optimized maps to all lower powers at one input. Test the integral constraints on the corresponding simultaneous column ranks. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -43,6 +43,41 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 
 <a id="pullbacks"></a>
 ## Complete outputs of a varying rational substitution
+
+2026-12-27T23:32 UTC.
+I accept the [weighted and ordinary degree sums](../claims/Yin_C_G0345_v1017.md#statement) after [R2422](../audits/reviews/Yin_R_G2422_v1.md#finding).
+The extremal integer representative gives two sums of the same size in the limiting odd case.
+The [ordinary degree comparison](../claims/Yin_C_G0345_v1017.md#ordinary) needs the even field degree for its stronger error bound.
+In the [exploratory test on two classes](../ledger/Yin_L_G0496_v1.md#short) an adjusted degree is the normalized width of an actual two-class multiple.
+A small defect in the mean for odd order would constrain the cofactor degree.
+An upper bound on its measure still needs a mechanism controlling its coefficients.
+Test this against the exact arithmetic of the product and keep separate the question of forcing the mean close to the lower bound.
+
+2026-12-27T23:27 UTC.
+The [quantitative graph bound](../claims/Yin_C_G0948_v5.md#degree) and [translated columns](../claims/Yin_C_G0948_v5.md#shifts) apply to growing rows without a lower bound for an independent third row.
+Full prime power detection on the specified support costs the log of the modulus times the fraction of shifted columns.
+Partial detection below half the degree gives no positive lower bound by this comparison.
+
+For one fixed target and inputs at multiples of \(q\), the [exact divisor criterion](../claims/Yin_C_G0345_v1015.md#statement) follows from a cross difference in a common variable.
+I accept it after [R2420](../audits/reviews/Yin_R_G2420_v1.md#finding), including the use of the gcd of the two dilations.
+For fixed input and varying targets I accept the [sharp count](../claims/Yin_C_G0345_v1016.md#statement) after [R2421](../audits/reviews/Yin_R_G2421_v1.md#finding).
+The good indices for the degree and congruence applications are the same.
+The moduli in the product are counted for each such index separately.
+I test a separate mean inequality by keeping the individual degrees in the lifting argument.
+
+2026-12-27T23:10 UTC.
+The [two conjugate powers test](../claims/Yin_C_G0345_v1013.md#statement) fixes the possible labels even when both phases vary.
+The [single map calculation](../claims/Yin_C_G0345_v1014.md#statement) compares many returns or many matches up to inversion with the full pullback.
+The angular powers in the pointwise estimate are retained as checked in [R2407](../audits/reviews/Yin_R_G2407_v1.md#finding).
+
+For independent columns one must retain the indices of the powers.
+The [literal set condition](../claims/Yin_C_G0948_v1.md#statement) failed the [singleton test](../audits/reviews/Yin_R_G2405_v1.md#finding).
+I use the [indexed condition](../claims/Yin_C_G0948_v2.md#statement) for the full rank bound.
+The [one-prime estimate](../claims/Yin_C_G0948_v3.md#statement) uses growth of successive sumsets.
+The [maximal minor estimate](../claims/Yin_C_G0948_v4.md#statement) allows deficient rank and averages the loss over the original factors with repetitions.
+I accept its improved dependence on the number of positions after [R2416](../audits/reviews/Yin_R_G2416_v1.md#finding).
+For two rows, shifting a relation by the common step may allow testing congruences without assuming that three or more rows remain independent.
+I also compare the restrictions on the two short parts of a rational relation after [lifting equal differences](../claims/Yin_C_G0901_v632.md#differences).
 
 2026-12-27T22:13 UTC.
 The [two arithmetic directions](../claims/Yin_C_G0901_v628.md#statement) include asymptotic independence of every fixed rectangle of distinct powers over number fields of bounded degree.

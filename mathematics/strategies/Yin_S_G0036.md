@@ -14,12 +14,20 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the endpoint profile with zero limiting displacement and the restrictions on both endpoints for an actual completion. |
+| disposition | paused |
+| priority | Resume with a different endpoint profile surviving the five coefficient test and an integral prescription whose reciprocal lift can have shrinking positive measure. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mixed"></a>
 ## A test with mixed signs
+
+2026-12-27T23:10 UTC.
+The [finite test from five coefficients](../claims/Yin_C_G0947_v3.md#statement) forces a positive integer parameter in the indicated limiting series.
+For the proposed derivative the half integer parameter already gives a contradiction at one endpoint under the arc hypotheses.
+This covers zero displacement, real coefficients and arbitrary additive constants.
+I accept the exclusion after [R2404](../audits/reviews/Yin_R_G2404_v1.md#finding).
+The [integral example](../claims/Yin_C_G0947_v3.md#example) realizes parameter one at both ends and has fixed positive measure.
+I pause this construction until a new prescription survives the finite test and addresses that positive measure cost.
 
 2026-12-27T21:53 UTC.
 The [first two inverse moments](../claims/Yin_C_G0947_v1.md#statement) exclude any completion at a fixed displacement \(C>1/2\) under the analytic bounds on the prescribed derivative.
