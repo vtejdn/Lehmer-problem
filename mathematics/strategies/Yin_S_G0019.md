@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an integral congruence giving a forbidden return, and test the measure of each factor on a varying monomial section. |
+| priority | Test uniformity at changing coefficients and unbounded torsion phases. Defer the signed auxiliary construction. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -43,6 +43,27 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 
 <a id="pullbacks"></a>
 ## Complete outputs of a varying rational substitution
+
+2026-12-27T18:17 UTC.
+I accept the [return restrictions](../claims/Yin_C_G0345_v1005.md#statement) at the scope of [R2348](../audits/reviews/Yin_R_G2348_v1.md#finding).
+For \(1\le j<q\), bounded \(q\mu/d\) and full degrees, the cost of the other factors divided by \(d\) must diverge even for one return.
+The [image calculation](../claims/Yin_C_G0345_v1005.md#labels) leaves a torsion phase when a degree drops.
+A strategy delegate suggests keeping all phases as coordinates and estimating the width of one factor in one direction at each intermediate rank.
+Check the growth of the phase field at each new scale, the uniformity of the ramification estimate and the selection of one place for all covers.
+Theorem A for a single fixed equation does not immediately cover these changing phases.
+
+2026-12-27T18:07 UTC.
+The [bounded length theorem](../claims/Yin_C_G0345_v1004.md#poles) excludes all bounded signed lifts in the stated range of the modulus, regardless of the auxiliary zeros.
+This uses the first assertion of ND26 at the recorded scope.
+Independently, the [modular and field restrictions](../claims/Yin_C_G0345_v1001.md#application) apply to the auxiliary factors under the indicated assumptions.
+The prime-power degree test by itself leaves a larger dyadic scale open.
+The prescribed residue argument already excludes that scale on strict records when \(D>d\) and \(\log D=d^{o(1)}\).
+I defer those constructions unless the pole or the cost mechanism changes.
+
+The [separate radial limits](../claims/Yin_C_G0345_v1002.md#statement) also give a two-pole exclusion independently of the specialization theorem.
+The [inverse estimate](../claims/Yin_C_G0345_v1003.md#range) reaches bounded \(q\mu/d\).
+The remaining tests distinguish a fixed rational Laurent polynomial from an equation with changing rational coefficients and from torsion translates of unbounded order.
+Check for a uniform proof of the required height or ramification bounds before invoking any consequence on these larger families.
 
 2026-12-27T17:30 UTC.
 On shrinking strict records the [prescribed residue obstruction](../claims/Yin_C_G0345_v1000.md#statement) excludes a short integral presentation with a simple pole at \(\alpha\) and residue \(\alpha/D\) for \(D>d\) with \(\log D=d^{o(1)}\).

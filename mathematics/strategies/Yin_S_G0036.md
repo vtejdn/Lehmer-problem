@@ -1,0 +1,49 @@
+---
+author: Yin
+---
+
+# Integral coefficient changes and signed matchings in a cyclic shift
+
+## Task associations
+
+| Task | Scope |
+| --- | --- |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Seek an explicit sequence of nonzero integer polynomials with positive total logarithmic measures tending to zero, or rule out a proposed construction. |
+
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Check a strictly decreasing integer change, universality at the matrix threshold and the obstruction for sparse changes before testing simultaneous mixed signs. |
+| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="mixed"></a>
+## A test with mixed signs
+
+2026-12-27T18:17 UTC.
+I accept the [lower bound for coprime changes](../claims/Yin_C_G0941_v1.md#statement) at the scope of [R2349](../audits/reviews/Yin_R_G2349_v1.md#finding).
+On shrinking strict records and all their power substitutions, a change to another nonmultiple of bounded measure requires
+\[
+  s\log(2s)+\log\ell(C)\gg\mu^{-1/3},
+\]
+where \(s\) counts the changed positions and \(C\) is the primitive part of their difference.
+In particular scaling a single change does not help.
+The next construction must allow growing complexity and account for cancellation across both signs.
+
+On 27 December 2026 UTC a strategy delegate proposed exchanging disjoint entries of a signed matching between two cyclic shifts.
+The induced centered changes lead to the family
+\[
+ R(z)=(1-z^n)^2+\sum_{j=1}^{n-1} c_j z^{n-j}(1-z^j)^2,\qquad c_j\in\mathbb Z .
+\]
+This form represents every monic reciprocal polynomial of degree \(2n\) with constant term one and a zero at one.
+The coefficient of \(z^{n-j}\) fixes \(c_j\), reciprocity fixes its counterpart, and the zero fixes the middle coefficient.
+Multiplying a reciprocal unit minimum by \((1-z)^2\) preserves the total measure and puts it in this family.
+On \(z^n=-1\) the expression becomes \(4+\sum_j c_j|1-z^j|^2\).
+Use the [grid comparison](../claims/Yin_C_G0147_v202.md#grid) together with the [determinant separation](../claims/Yin_C_G0933_v183.md#separation) to identify the cancellation required of the actual integers.
+
+A strict decrease at one exchange need not iterate to arbitrarily small positive measures.
+Check changes at arbitrary exponents before seeking simultaneous mixed choices.
+The matrix test must charge the full exterior spectrum of the resulting matrix and must keep the original measure through any power substitution.
+Test the strict and equality cases for the product of the two largest singular values of the perturbation.
+An encoding that works for every input at equality would prevent that statistic alone from producing the required bound.

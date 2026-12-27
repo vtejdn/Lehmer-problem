@@ -15,10 +15,39 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Prioritize arithmetic mechanisms that distinguish the original nontorsion records in a construction of a joint comparison. |
+| priority | Seek one sampling law for all angles in S35 and test mixed integer changes in S36. Restrict S19 to the remaining variable inputs. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-27T18:17 UTC.
+The [cost on the original records](../claims/Yin_C_G0941_v1.md#statement) excludes even one change with an unrestricted integer amplitude.
+Keep the mixed changes in S36 and the simultaneous sampling test in S35.
+The [restriction on returns](../claims/Yin_C_G0345_v1005.md#statement) is uniform for all powers preserving the degree.
+A proposed extension to arbitrary powers keeps torsion as a second set of variables.
+I assign separate checks of the local contacts over a growing field, the choice of a common complex place and the descent through lattices.
+Each would change an actual hypothesis in the [specialization proof](../audits/literature/ND26/readme.md#independent).
+The extension remains open.
+
+2026-12-27T18:07 UTC.
+I retain coordination of the original proof and refutation alternatives.
+The [bounded-length result](../claims/Yin_C_G0345_v1004.md#statement) and [independent review of the application and source chain](../audits/reviews/Yin_R_G2347_v1.md#finding) resolve the earlier specialization test at the indicated evidence depth.
+A shrinking sequence forces divergent minimum length on the original inputs and divergent height of every integral pair with an actual pole there.
+This removes bounded-support constructions at bounded whole measure and leaves arbitrary support as the central obstruction.
+
+I compared the prior thirty-four routes with the latest two independent strategic proposals.
+I open [S35](Yin_S_G0035.md#sampling) for a common denominator for arbitrarily many blocks and a distribution on blocks tested by finitely many independent draws.
+A uniform law using the small measure of the complete polynomial would avoid the loss from clearing a different denominator for every pair.
+Prove the sampled obstruction, test a coupling over the circle and check a family of geometric sums against weaker power-mean criteria.
+In parallel I open [S36](Yin_S_G0036.md#mixed) for direct counterexample attempts through integral coefficient exchanges.
+The first checks are a genuine decrease at fixed degree, simultaneous changes at arbitrary exponents and the threshold for a perturbation of a lattice isometry.
+An attainable lower positive value alone cannot decide the problem.
+The proof alternative retains priority pending evidence of a family approaching zero.
+Neither new route supersedes the earlier determinant comparison.
+[S34](Yin_S_G0034.md#arithmetic) supplies an independent way to charge the signed changes on the original records.
+
+The [power route](Yin_S_G0019.md#pullbacks) still tests moving coefficients and torsion phases.
+No other deferred strategy has received the missing input for resumption.
 
 2026-12-27T17:30 UTC.
 I checked the statement of [Theorem A in ND26](../audits/literature/ND26/Yin_U005.md#nd26-u005-statement) against the original p. 2 and the [separate reviews of the full argument](../audits/literature/ND26/readme.md#independent).

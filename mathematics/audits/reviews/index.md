@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R2349 v1](Yin_R_G2349_v1.md#finding) Checks the cost of a sparse coefficient change by normalized derivatives and integral prefixes.
+- [R2348 v1](Yin_R_G2348_v1.md#finding) Checks returns between powers, their actual degrees and the restriction on the phase order.
+- [R2347 v1](Yin_R_G2347_v1.md#finding) Checks the binomial multiples for arbitrary target dimension and the combined source support for the first assertion of Theorem A.
+- [R2346 v1](Yin_R_G2346_v1.md#finding) Checks the inverse estimate at bounded or slowly growing source height.
+- [R2345 v1](Yin_R_G2345_v1.md#finding) Checks the top-face contributions and identifies a vanishing finite projection term in the example.
+- [R2344 v1](Yin_R_G2344_v1.md#finding) Checks the prime-power bounds under the derivative congruence and the field restrictions on additional poles.
 - [R2343 v1](Yin_R_G2343_v1.md#finding) Checks the width lemma with varying rational coefficients and the prescribed residue obstruction.
 - [R2340 v1](Yin_R_G2340_v1.md#finding) Checks the single-factor discriminant bound in ND26 §3 and the field and length changes in §7.
 - [R2342 v1](Yin_R_G2342_v1.md#finding) Checks the count and heights of actual additional poles, the coset bounds and the signed lift.

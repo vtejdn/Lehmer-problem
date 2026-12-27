@@ -15,7 +15,12 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the cost of the other factors on the original power sequence in S19. |
+| priority | Coordinate the remaining tests in S19 at varying coefficients or variable torsion phases. |
+
+2026-12-27T18:07 UTC.
+The [finite matrix argument](../claims/Yin_C_G0345_v1004.md#line) now gives uniformity in the dimension of the target and the [inverse estimate](../claims/Yin_C_G0345_v1003.md#statement) permits bounded mean source height.
+I defer further tests with a fixed coefficient list and no new torsion phases.
+The two tests of variable data in [S19](Yin_S_G0019.md#pullbacks) ask where the required uniformity first fails.
 
 2026-12-27T17:17 UTC.
 The [individual factor limit](../claims/Yin_C_G0345_v997.md#statement) now applies even to a vanishing share of the degree.
