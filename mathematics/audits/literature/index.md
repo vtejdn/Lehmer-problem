@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [EGHLSVY11](EGHLSVY11/readme.md#overview) | Unaudited discovery overview and [orthogonality of matrix elements](EGHLSVY11/readme.md#matrices) for attribution. |
+| [KS20](KS20/readme.md#overview) | Unaudited discovery overview and [the rank-one determinant formula](KS20/readme.md#rank-one) for attribution. |
+| [Sta16b](Sta16b/readme.md#overview) | Unaudited discovery overview and [integer Smith factors and minors](Sta16b/readme.md#smith) for attribution. |
 | [Kra99](Kra99/readme.md#overview) | Unaudited discovery overview and [Cauchy’s double alternant](Kra99/readme.md#cauchy) for attribution. |
 | [EH14](EH14/readme.md#overview) | Unaudited preprint overview and [Hellinger normalization](EH14/readme.md#hellinger) for attribution. |
 | [SC21](SC21/readme.md#overview) | Unaudited chapter overview and [the finite-alphabet Fano bound](SC21/readme.md#finite) for attribution. |

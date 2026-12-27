@@ -8,7 +8,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. Test arithmetic upper bounds for the short determinant in S34 and complete integral substitutions in S19. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. Test arithmetic upper bounds for the short determinant in S34. Keep the two-value and exceptional substitutions in view when assessing new proposals. |
 
 ## Route
 
@@ -19,6 +19,32 @@ author: Yin
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-27T14:27 UTC.
+I compared all thirty-four strategies again after two fresh strategy searches.
+The [two-order comparison](../claims/Yin_C_G0933_v193.md#powers) gives a way to test an arithmetic upper construction in [S34](Yin_S_G0034.md#arithmetic).
+Check what preservation of all degrees saves in the reflected sums and which part of the signed comparison still needs an estimate.
+Separate this from the effects of individual interior poles on ordinary sums.
+
+Return to [S4](Yin_S_G0004.md#route) for a new question in [S19](Yin_S_G0019.md#pullbacks) about a selected factor on the original sequence.
+One proposed implication would convert a bound on the measure of the other factors into a short rational expression for one power in terms of another.
+Test that implication and the actual constraints on those expressions separately.
+The general lower bound and the construction of small positive values remain open.
+The other deferred routes have no new input meeting their return conditions.
+
+2026-12-27T13:51 UTC.
+After the [two tests of complete substitutions](Yin_S_G0019.md#pullbacks) I compared the current root and sibling routes again.
+Pause [S4](Yin_S_G0004.md#route) together with that test.
+The complete outputs with many distinct source values outside the classified exceptions are excluded even when the joint height grows.
+The number of distinct values can stay equal to two, so this still leaves all the hypothetical records.
+Keep a bounded search for a different use of the classification or a new refutation mechanism.
+
+Continue [S34](Yin_S_G0034.md#arithmetic) at the gap between the determinant lower bound and a possible upper construction.
+One new test permits both signs on the cyclotomic entries while charging their full weighted degrees.
+The [lower estimate](../claims/Yin_C_G0933_v192.md#statement) applies to the actual low frequencies with a constant multiple of the degree as the total budget.
+Investigate the upper estimate on the actual conjugate angles and compare that requirement with the [existing arithmetic obstruction](Yin_S_G0008.md#signed-frobenius).
+A separate test of [permutations](../claims/Yin_C_G0933_v190.md#statement) requires an upper estimate for the actual group exponents.
+Keep both steps tied to the same original polynomial throughout each comparison.
 
 2026-12-27T12:59 UTC.
 The [short determinant bound](../claims/Yin_C_G0933_v181.md#linear) forces growth at twice the degree and strengthens the prediction test across every signature.

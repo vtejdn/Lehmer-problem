@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test the negative alternative on genuine integer lifts with a varying denominator, including the cost of extracting an individual factor. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Investigate the factors omitted in a return from one power of a strict record to another. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Check the proposed growing family and the separate argument for many source values. Retain the requirement to account for every omitted factor. |
+| priority | Test whether bounded total cost per source root forces bounded coefficient length and restricts the allowed powers. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -43,6 +43,34 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 
 <a id="pullbacks"></a>
 ## Complete outputs of a varying rational substitution
+
+2026-12-27T14:27 UTC.
+Reopen for a question about an individual factor on every hypothetical shrinking record.
+Let \(\alpha\) be a root of a degree \(d\) record of measure \(\mu\), write \(P_i\) for the minimum of \(\alpha^i\), and take \(q\to\infty\) with \(q\mu=O(1)\).
+For which \(1\le j<q\) can the [primitive pullback](../claims/Yin_C_G0345_v919.md#pullback) of \(P_j\) under a rational function have \(P_q\) as one factor with all remaining factors of combined measure \(O(d)\)?
+Allow unbounded degrees of the maps.
+Test whether this budget implies the existence of a presentation by two integer polynomials of bounded coefficient length.
+A separate step would use the [selection theorem](../claims/Yin_C_G0345_v920.md#selection) and the [length bound for powers](../claims/Yin_C_G0345_v208.md#statement) to restrict the exponents.
+An obstruction to these returns would leave the original gap open without an independent way to force them.
+
+2026-12-27T13:51 UTC.
+The [new theorem for many values](../claims/Yin_C_G0345_v991.md#statement) removes both restrictions on the generators for the complete substitution.
+For coprime \(U,V\in\mathbb Z[z]\) with \(U(0)=1\) and \(b=\operatorname{ord}_0 V\ge1\) finite, take a monic integral source \(S\) of degree \(N\) with \(n\) distinct roots.
+For absolute \(c>0\) and sufficiently large \(n\), the total measure of \(V^NS(U/V)\) is at least \(cn\), unless
+\[
+           V=\pm z^b,\qquad U=1+az^b+s z^{2b},
+                 \qquad a\in\mathbb Z,\quad s\in\{-1,0,1\}.
+\]
+The constants are unspecified.
+Each [exceptional type](../claims/Yin_C_G0345_v991.md#scope) permits zero measure at arbitrarily large \(n\), and the usual trace substitution is among them.
+The [representation by two values](../claims/Yin_C_G0345_v953.md#rotations) still includes every hypothetical shrinking record.
+For a proposed individual factor of small measure outside the exceptions the other factors would have to carry at least \(cn\) less that small measure.
+
+The [explicit integral family](../claims/Yin_C_G0345_v992.md#statement) has a pole of negligible relative order, unbounded minimum joint height and preservation of degree under every positive power.
+Its [total measure grows](../claims/Yin_C_G0345_v992.md#limits) even for a fixed source degree and the complete output is irreducible.
+No fixed window is reached.
+Pause this construction route.
+Return with a new mechanism in the bounded number of values or exceptional cases that imposes an additional quantitative restriction on the original records, or with an estimate on a specific factor that accounts for the complete cofactor.
 
 2026-12-27T12:59 UTC.
 A strategy delegate proposed the following test after the [rational trace restriction](../claims/Yin_C_G0345_v953.md#trace).

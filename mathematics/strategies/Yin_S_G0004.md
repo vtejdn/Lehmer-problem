@@ -8,14 +8,27 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Check the complete outputs proposed in S19. Keep the prime and lattice tests subject to their own restart conditions. |
+| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the new test of a selected power factor in S19. Keep the prime and lattice tests subject to their own restart conditions. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate the two tests of complete substitutions in S19. Keep the restrictions on the other routes. |
+| priority | Test the cost of the other factors on the original power sequence in S19. |
+
+2026-12-27T14:27 UTC.
+Resume for the [selected factor test](Yin_S_G0019.md#pullbacks) alone.
+A bound for the full primitive output at linear cost in the source degree would control the omitted factors on returns between powers.
+The proposed use of that bound for an individual factor still requires proof.
+All other deferred tests retain their own return conditions.
+
+2026-12-27T13:51 UTC.
+The two tests of complete substitutions are [settled at their actual scope](Yin_S_G0019.md#pullbacks).
+They leave the unrestricted problem open because the two-value representation still accepts all the original inputs and the exceptional trace substitution remains available.
+Pause S4 including S19 and all previously deferred children.
+The return conditions on the other branches are unchanged.
+A smaller number of source values alone would supply no new construction.
 
 2026-12-27T12:59 UTC.
 Resume the [test of complete integral pullbacks](Yin_S_G0019.md#pullbacks) alone.

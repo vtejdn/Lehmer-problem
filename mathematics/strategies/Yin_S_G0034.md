@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test upper bounds at twice the degree through the original coefficients and through the groups obtained by permuting a recurrence block. |
+| priority | Test the signed comparison using the distribution of the original conjugates and the restrictions on their powered lists. Defer permutation tests at the missing additive index bound. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="volumes"></a>
@@ -43,6 +43,66 @@ The [terms in a single determinant](../claims/Yin_C_G0933_v178.md#inputs) are lo
 An upper construction for them may use real coefficients.
 The power comparison must charge the measure of each power and use the same record throughout.
 It gives no independent resumption of [the integral cofactor problem](Yin_S_G0022.md#mechanism-and-duality).
+
+<a id="arithmetic"></a>
+## The arithmetic comparison at a shorter cutoff
+
+2026-12-27T14:27 UTC.
+On the [two-order family](../claims/Yin_C_G0933_v193.md#statement) all signed weights at orders up to \(d^{1-\delta}\), for each fixed \(\delta>0\), fail the proposed upper estimate even without a degree charge.
+The [error after averaging within each primitive orbit](../claims/Yin_C_G0933_v193.md#farey) can be large despite a good preliminary interpolation.
+The two large primes in the construction each support a fixed fraction of the required reflected energy on their multiples.
+On the actual shrinking records [preservation of degree](../claims/Yin_C_G0933_v193.md#powers) excludes this concentration.
+Investigate simultaneous bounds for many primes and the cost of signed binomial weights from the later reflected sums.
+For ordinary sums check the restriction from continuation around the deepest interior zeros before using fractional powers.
+Keep the permutation test deferred.
+
+2026-12-27T14:14 UTC.
+The [shift comparison](../claims/Yin_C_G0933_v191.md#statement) bounds the number of shifts needed to reach the periodic subgroup by the number of cycles of the indicated commutator.
+The population hypothesis there follows for the same shrinking inputs from [the determinant average and the rank estimate](../claims/Yin_C_G0933_v190.md#statement).
+After one shift the [large order](../claims/Yin_C_G0933_v191.md#records) therefore requires either a large additive index or a large integral of \(\log^+|P|\) on a set of small measure.
+The cyclic rotations lose a fixed part of the leading determinant coefficient.
+Defer this approach until there is an estimate on the additive index, a joint estimate on both costs, or a new bound for a sufficiently large family of permutations on which the matching is more rigid.
+
+2026-12-27T14:11 UTC.
+For a rational approximation \(A/B\) agreeing with the Taylor series of \(P\) through \(N\) coefficients, write \(p,q\) for the respective support sizes below \(N\) and \(s=\max(2,p,q)\).
+The [product estimate](../claims/Yin_C_G0917_v243.md#records) gives
+\[
+                 p q\log(2s)\gg NG/d \qquad(1\le N\le d).
+\]
+It allows arbitrary complex coefficients and does not ask for a bound on either height.
+The proof uses an additive gap in the denominator after a possible interchange of the entries.
+Defer further improvement of the logarithm until there is an arithmetic construction in the relevant range of support sizes.
+
+The [signed comparison](../claims/Yin_C_G0933_v192.md#statement) now applies without a net resultant condition on the cyclotomic weights.
+It keeps the degree charge with absolute weights.
+It also gives the [ordinary sum bound](../claims/Yin_C_G0933_v192.md#cutoff) without identifying the reflected sums with integral traces.
+Use the folded sums to test whether one can discard multiples of several large primes at once.
+The [discriminant estimate](../claims/Yin_C_G0345_v987.md#layers) for each powered list requires control of all multiplicities.
+Test this requirement with a squarefree integer example containing two high order factors and a single nontorsion factor of relative degree tending to one.
+The point is to decide whether averaging on primitive orbits can ignore power collisions beyond a fixed range.
+For an upper estimate, the unresolved step is to bound the actual deviations within each orbit, or to construct different signed weights that achieve the required approximation.
+The two tests of growth in [S4](Yin_S_G0004.md#route) give no such approximation.
+
+2026-12-27T13:51 UTC.
+The [two-block argument](../claims/Yin_C_G0933_v190.md#records) forces
+\[
+             \log E_\Pi \ge (G/32-1/8)\log d
+\]
+for the exponent of the finite group defined by a recurrence block and its permuted successor, on a proportion at least \(e^{-5d}\) of the permutations.
+The same permutations have \(p\)-rank at most \(16d/\log d\) for every prime.
+The [adjacent swaps](../claims/Yin_C_G0933_v190.md#adjacent) can give a trivial invariant subgroup inside an exponentially large group.
+Test how much of the order is lost after imposing the same condition at later starts.
+An upper bound must pay for that loss, including on permutations without any prescribed order of the indices.
+
+In parallel test signed combinations of the logarithms of cyclotomic polynomials, with the sum of absolute weights times degrees bounded by a fixed multiple of \(d\).
+The mechanism uses negation, squaring and negated squaring to retain a positive comparison.
+For an upper estimate, use the [barycentric projection](../claims/Yin_C_G0147_v44.md#compression) and [centering before averaging](../claims/Yin_C_G0147_v47.md#centered).
+Averaging the projected masses on each primitive order gives admissible weights.
+The remaining deviations within each orbit would need to have a logarithmic potential of norm \(o(G)\) on a subsequence of every shrinking record sequence.
+The [pairs with common initial traces](../claims/Yin_C_G0147_v48.md#pair) retain torsion factors and do not test this on the original records.
+
+The [ray variation bound](../claims/Yin_C_G0917_v241.md#factor) and the [supremum of exceptional depths](../claims/Yin_C_G0917_v242.md#statement) permit a test with growing support sizes.
+Do not infer a sparse rational presentation from the integrality of a Taylor series.
 
 <a id="short"></a>
 ## The cost at twice the degree
