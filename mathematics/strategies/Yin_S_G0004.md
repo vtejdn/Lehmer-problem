@@ -8,14 +8,22 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Reconsider S19 on a construction outside the rational trace restriction. Keep the prime and lattice tests subject to their own restart conditions. |
+| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Check the complete outputs proposed in S19. Keep the prime and lattice tests subject to their own restart conditions. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | A new construction must control the complete output or pay for the discarded part of the same input. A new power estimate must meet the criterion in S22. |
+| disposition | active |
+| priority | Coordinate the two tests of complete substitutions in S19. Keep the restrictions on the other routes. |
+
+2026-12-27T12:59 UTC.
+Resume the [test of complete integral pullbacks](Yin_S_G0019.md#pullbacks) alone.
+A strategy delegate supplied specific generators, a proposed irreducibility argument and a separate method of comparing many values of the same rational function.
+The proposal uses the pole order without a lower bound on its ratio to the degree.
+Check both mechanisms before relying on them.
+The [bounded height and positive relative order hypotheses](../claims/Yin_C_G0345_v953.md#statement) have to be tested separately on the proposed family.
+The other branches remain paused with their own return conditions.
 
 2026-12-26T03:43 UTC.
 The [strict record trace](../claims/Yin_C_G0345_v952.md#records) is eventually indecomposable under the shrinking hypothesis.

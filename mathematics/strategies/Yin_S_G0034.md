@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine how much of the arithmetic lower bound must already be paid at lengths proportional to the degree. Test real prediction and a common boundary density at that scale. |
+| priority | Test upper bounds at twice the degree through the original coefficients and through the groups obtained by permuting a recurrence block. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="volumes"></a>
@@ -43,6 +43,45 @@ The [terms in a single determinant](../claims/Yin_C_G0933_v178.md#inputs) are lo
 An upper construction for them may use real coefficients.
 The power comparison must charge the measure of each power and use the same record throughout.
 It gives no independent resumption of [the integral cofactor problem](Yin_S_G0022.md#mechanism-and-duality).
+
+<a id="short"></a>
+## The cost at twice the degree
+
+2026-12-27T12:59 UTC.
+Write \(G=\gamma_{2d}(P)\) and \(q=\log(D_{2d+1}/D_{2d})-2\mu\).
+The [comparison of lengths](../claims/Yin_C_G0933_v181.md#linear) yields
+\[
+  \gamma_{d+dk/2}(P)\ge(1/2-o(1))\tau,\qquad
+  G+(512+o(1))q\log k\ge(1-o(1))\tau,\qquad
+  G\ge (1/512-o(1))k.
+\]
+Thus one cannot use a subsequence on which the first of these costs is negligible relative to \(\tau\).
+The [comparison with displaced roots](../claims/Yin_C_G0933_v183.md#length) works in both directions up to absolute constants and an additive constant.
+The [low frequencies](../claims/Yin_C_G0933_v186.md#statement) through a constant times \(d/G\) retain a lower bound even on removing the multiples of any one integer greater than one.
+These are tests for a prospective approximation by integer polynomials.
+The [small positive exponents](../claims/Yin_C_G0933_v182.md#records) still detect a large cost after a growing number of the closest distances have been discarded within the stated range.
+
+A real derivative gives a [small perturbation](../claims/Yin_C_G0933_v184.md#derivative).
+Scaling and correcting it requires integrality of all the resulting coefficients.
+The [successive corrections](../claims/Yin_C_G0933_v189.md#statement) test a specific bound at every occupied exponent.
+The bound suffices analytically but precludes any nonzero integral choice on the shrinking inputs.
+Defer this choice unless there is a source of joint integer solutions or a new estimate for cancellation beyond the individual bounds.
+The [residue class comparison](../claims/Yin_C_G0933_v185.md#test) gives a different arithmetic test when \(q=o(k)\).
+It still needs an upper bound on the disjoint minors relative to the index.
+
+The [rational example](../claims/Yin_C_G0933_v187.md#statement) retains all the numerical record comparisons against integer polynomials with just one fractional coefficient.
+Its [small resultant](../claims/Yin_C_G0933_v187.md#resultants) prevents using the integral lower bound.
+The [ordinary integer traces](../claims/Yin_C_G0933_v188.md#records) retain a lower bound through a constant times \(d/G\) for integral nonmultiples of degree \(O(d)\) and bounded measure.
+The proof keeps distinct interior poles, which affects the length when the measure grows.
+The [regularized minimum](../claims/Yin_C_G0933_v188.md#limits) would need simultaneous upper estimates on both terms.
+Test arithmetic constructions at this cutoff.
+For the [actual Taylor coefficients](../claims/Yin_C_G0917_v240.md#records) of the polynomial or its indicated power quotients, any fixed positive fraction of the initial interval has at least a constant times \(G\) occupied positions.
+An [independently chosen denominator](../claims/Yin_C_G0917_v97.md#statement) changes the problem.
+Check whether a bound useful at growing support size survives without a coefficient height assumption.
+Separately compare consecutive blocks of a recurrence modulo one under all permutations.
+The proposal is to bound the number or orders of the resulting finite groups using the original polynomial.
+A large determinant alone gives no such upper estimate.
+Continue this test only if it can distinguish the joint arithmetic restriction from the growth already forced by the determinant.
 
 <a id="tests"></a>
 ## How early does the cost arise?

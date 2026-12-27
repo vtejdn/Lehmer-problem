@@ -8,7 +8,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. Use the sharp pressure estimate for all signatures and seek the missing integral comparison. Defer neutral coefficient selection by sparse counting. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. Test arithmetic upper bounds for the short determinant in S34 and complete integral substitutions in S19. |
 
 ## Route
 
@@ -19,6 +19,21 @@ author: Yin
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-27T12:59 UTC.
+The [short determinant bound](../claims/Yin_C_G0933_v181.md#linear) forces growth at twice the degree and strengthens the prediction test across every signature.
+The [rational example](../claims/Yin_C_G0933_v187.md#resultants) shows why the coefficient restriction enters even after degree preservation and the numerical record comparisons.
+After comparing all current alternatives I retain [S34](Yin_S_G0034.md#short) as the main direction.
+Test arithmetic upper bounds using the original coefficients and consecutive recurrence blocks.
+The block test uses permutations of the full block of length equal to the degree.
+It asks for simultaneous control of the finite groups for many permutations and has no fixed bound on the size of the minors.
+The previous [finite selection tests](Yin_S_G0006.md#route) remain deferred.
+
+A separate proposal meets the design of the [construction test in S19](Yin_S_G0019.md#pullbacks).
+Resume [S4](Yin_S_G0004.md#route) for that test alone, using an explicit varying substitution and a comparison across all source values.
+The mathematical assertions of the proposal still need verification.
+A solution of the original Task requires control on unrestricted inputs or a genuine sequence with vanishing positive total measure.
+No construction from the rational comparison or the other paused routes yet meets that condition.
 
 2026-12-27T11:35 UTC.
 The [arithmetic lower bound](../claims/Yin_C_G0933_v178.md#statement) changes the length scale on the original records and includes every proportion of unit circle roots.

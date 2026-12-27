@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume for a genuine construction with a negligible relative pole order and diverging minimum joint height, or a separate estimate paying for the omitted factors in an individual branch. |
+| disposition | active |
+| priority | Check the proposed growing family and the separate argument for many source values. Retain the requirement to account for every omitted factor. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -40,6 +40,24 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 **Suspended templates (do not rerun):**
 - Fixed-sparsity and bounded-term-count scans ([C147v171](../claims/Yin_C_G0147_v171.md#bounds)), bounded-Boyd-seed completions ([C147v184](../claims/Yin_C_G0147_v184.md#ratio)), bounded nonreciprocal Pisot seeds with torsion-only complement ([C147v199](../claims/Yin_C_G0147_v199.md#returns)), irreducible perturbations of bounded exponent span ([C345v900](../claims/Yin_C_G0345_v900.md#gap)), bounded-prime-count central shifts ([L457v2](../ledger/Yin_L_G0457_v2.md#bounded-prime-count-completion)), and bounded-parameter Type IV triples ([C147v200](../claims/Yin_C_G0147_v200.md#radii)).
 - Calibration guardrails from December 12 proved controls: raising two-sided primitive-conductor logarithmic-mean thresholds \(H_m^\pm\) without excluding roots of unity cannot certify positive measure, since \(r\)-prime squarefree cyclotomics \(\Phi_Q\) achieve \(H_m^\pm(\Phi_Q)\to C_r\sim\sqrt{\pi/24}\,2^{r/2}\) across almost all \(1\le m\le L\sqrt{d\log(2d)}\) with exact unit resultants \(|\operatorname{Res}(\Phi_Q,X^m-1)| = 1\) throughout the window ([C147v189](../claims/Yin_C_G0147_v189.md#profile)); likewise, matching any finite family of higher-order periodic jets \(\{(X^{L_i}-1)^{j_i}\}\) fails to isolate a unique irreducible Salem polynomial, since distinct irreducible Salem pairs attain simultaneous congruence at the exact optimal degree \(N = d + 2\) without period divisibility restrictions and retain small-measure limits for even \(j\ge 4\) ([C904v269](../claims/Yin_C_G0904_v269.md#statement)).
+
+<a id="pullbacks"></a>
+## Complete outputs of a varying rational substitution
+
+2026-12-27T12:59 UTC.
+A strategy delegate proposed the following test after the [rational trace restriction](../claims/Yin_C_G0345_v953.md#trace).
+Take \(x=z^{2L}\) with \(L\) a growing power of two.
+Use powers of \(1+x\) and \(1+x+x^2+x^3+x^4\) in the two generators and relatively prime factors in \(z\) of smaller degree.
+Make the degrees of the generators differ by one and retain a factor \(z\) in the denominator.
+Check the order of the pole, the infimum of the joint height under integral changes of basis and irreducibility of the complete substitution using a shifted Eisenstein condition.
+Measure the entire polynomial and test whether a large [prediction cost](../claims/Yin_C_G0933_v181.md#linear) can coexist with bounded or vanishing total measure.
+
+In parallel test a proposed argument for many distinct source values by comparing three fibers in an annulus and then using the discriminant of the source.
+The two tests have different quantifiers.
+Growth of the measure on the explicit family would exclude that family alone.
+An exclusion for many distinct values must have uniform constants independent of both degrees and all coefficient heights.
+Neither test can charge an individual factor by the cost of the complete output without controlling the other factors.
+Keep the earlier templates deferred.
 
 <a id="unexcluded-corridors"></a>
 ## Candidate constructions and the condition for returning to type IV
