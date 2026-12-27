@@ -15,10 +15,38 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test actual constructions across periods and compare the prime cycle and exterior multiset obstructions. |
+| priority | Seek a construction using the shrinking hypothesis itself or a weaker return criterion supplied by the actual records. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-27T05:28 UTC.
+I compared all eight main strategies, the new prime cycle result and the restart conditions of the other branches.
+[S29](Yin_S_G0029.md#verdict) resolves its large prime comparison.
+The [trace bound for arbitrary denominators](../claims/Yin_C_G0933_v159.md#cyclotomic) replaces the prescribed denominator in that test, but it does not convert an arbitrary small norm into a short fraction.
+The [two-prime phase quotient](../ledger/Yin_L_G0492_v1.md#question) collapses by inversion even for individual factors after root extraction.
+Further restrictions on possible fractions alone would leave the missing upper bound untouched.
+
+The [sharp complement comparison](../claims/Yin_C_G0938_v3.md#statement) charges essentially the full logarithm of the prime when the selected factors supply a negligible share of the positive degree.
+Even the [radicals of the units of a fixed splitting field](../claims/Yin_C_G0938_v3.md#exceptions) cannot supply a large share within a logarithmic measure allowance outside a sparse exceptional set of primes.
+Defer this construction pending a rule for choosing the exceptional primes for varying fields or for generating the other factors.
+There is no new input meeting the earlier restart conditions.
+Prioritize a direct construction or an arithmetic selection on the original records before any further refinement of the group estimates.
+Check whether the pressure argument's use of a common integral return can be replaced by a weaker requirement that actually follows from the records.
+
+2026-12-27T05:10 UTC.
+I compared the dispositions of all eight main strategies and their descendants.
+The [image of the descent](../claims/Yin_C_G0933_v155.md#statement) can be the full inverse ideal modulo integral elements, but realizing a prescribed element still requires a numerator.
+The [bound on admissible sums](../claims/Yin_C_G0933_v155.md#average) also charges the smaller auxiliary periods.
+Defer this construction until there is control of the length in the same class.
+The [affine blocks](../claims/Yin_C_G0938_v2.md#universality) can contain every unit minimum individually.
+The [total measure comparison](../claims/Yin_C_G0938_v2.md#block) excludes bounded total cost.
+Check the reverse use of a complete set of residual roots before deferring the affine construction.
+I see no new uniform control of the early [exterior errors](../claims/Yin_C_G0909_v9.md#criterion) from the supplied asymptotic conditions.
+
+Open [S29](Yin_S_G0029.md#mechanism) to separate the effect of the cyclic group from that of the polynomial.
+The new [conditional information estimate](../claims/Yin_C_G0933_v157.md#mechanism) makes it possible to test separated intervals without uniform approximation of every coordinate.
+The other routes have no new inputs meeting their resumption conditions.
 
 2026-12-27T04:34 UTC.
 I compared the eight main routes, their descendants and the deferred tests again.

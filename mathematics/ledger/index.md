@@ -5,6 +5,7 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0492_v1](Yin_L_G0492_v1.md#question) | Two prime orders | Relative inversion forces integrality of a phase trace even after root extraction. |
 | [Yin_L_G0491_v1](Yin_L_G0491_v1.md#question) | Torsion in two orders | A local cube root with a nontrivial inertia rectangle and the limitations of reducing global separation to prime order. |
 | [Yin_L_G0490_v1](Yin_L_G0490_v1.md#question) | Rotations of the reflected quotient on a square | Unreviewed formal obstruction for bounded initial ranges and a test using the two separate lists of power sums. |
 | [Yin_L_G0489_v1](Yin_L_G0489_v1.md#question) | Changing the lattice in a volume argument | The original discriminant loss on strict records and the cost of the first shift in a replacement lattice. |

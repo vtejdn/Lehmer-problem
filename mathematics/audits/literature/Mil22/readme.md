@@ -44,3 +44,12 @@ The proof on pp. 100–101 orders by total degree and then lexicographically.
 The [leading monomial and subtraction in (11)–(12), p. 101](../../../literature/pdf/Mil22.pdf#page=111) use the differences of successive exponents.
 I checked the statement, ring convention and this proof step in the text and the rendered book pages for attribution.
 I did not audit the source proof.
+
+<a id="simple-extension"></a>
+## A generator of a finite separable extension
+
+On 27 December 2026 UTC I checked the heading and examples on printed p. 77 and the rendered statement, proof and remark on [p. 78](../../../literature/pdf/Mil22.pdf#page=88) for attribution.
+Theorem 5.1 gives a single generator for a finite extension given by finitely many generators when all but possibly the first are separable.
+This includes the splitting field of a polynomial over the rationals.
+Remark 5.2 explains the linear choice of a generator over an infinite field and the test by nonidentity automorphisms in the Galois case.
+The additional restriction to an integral parameter in a particular linear combination requires a separate choice argument.
