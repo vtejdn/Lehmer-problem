@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Determine whether one can combine small values at all conjugates of shrinking records to obtain an integral recurrence with the short periodic return required for a contradiction. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer further classification of interpolated units and lower bounds on separated intervals. The missing input is a single low-cost integral assignment after descent. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the centered cost remaining after weighted descent, including attempts to cancel several neutral directions together. |
+| disposition | paused |
+| priority | Resume on a construction with a common numerator controlling the full centered return or a law retaining enough entropy across the uncovered interval. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mechanism"></a>
@@ -70,6 +70,29 @@ The [weighted trace](../claims/Yin_C_G0933_v146.md#descent) can reach a whole su
 At the primes in [the length estimate](../claims/Yin_C_G0933_v146.md#primes), a single interval of real recurrence with energy at most one leaves about \((s/2)\log n\) in the length of the complement multiplied by \(\mu\), up to \(O(d\log(2d))\), where \(s\) counts all roots of modulus one.
 Centering on the complement matters because [its cost](../claims/Yin_C_G0933_v146.md#centered) must diverge after multiplication by \(\mu\) if the records shrink.
 The length estimate by itself says nothing about this lower bound.
-Test whether one can use several separated intervals with the same integral data, or compensate neutral components before the final reduction modulo one.
+Several separated intervals must use the same integral data, including any compensation of the neutral components before the final reduction modulo one.
 The [local cost of an isolated error block](../claims/Yin_C_G0933_v142.md#statement) is a constraint on any such construction for Salem inputs.
-For an alternative based on a law, charge the [joint entropy and coordinate bias](../claims/Yin_C_G0933_v138.md#pressure) on the actual group and check the [restriction on corrections](../claims/Yin_C_G0933_v144.md#lifts).
+For an alternative based on a law, the [joint entropy and coordinate bias](../claims/Yin_C_G0933_v138.md#pressure) on the actual group and the [restriction on corrections](../claims/Yin_C_G0933_v144.md#lifts) are relevant.
+
+<a id="intervals"></a>
+## Local energy and the range of periods
+
+2026-12-27T04:08 UTC.
+For a [fixed integral numerator](../claims/Yin_C_G0933_v147.md#statement), multiplication by two at the boundary eliminates the small divisors at neutral roots.
+This permits a common set of almost all lengths, with the subgroup cost included.
+A separate [periodic approximation from the difference of two continuations](../claims/Yin_C_G0933_v153.md#comparison) detects a genuine jump even if the original subgroup order is small, at the explicit scales there.
+The [cost per jump](../claims/Yin_C_G0933_v153.md#cyclic) allows a varying number of intervals.
+For the [diagonal Gaussian laws on the trace lattice](../claims/Yin_C_G0933_v149.md#intervals), positive limiting normalized entropy and equality in the threshold bound force a single interval of biased positions whenever that set is nonempty.
+The [examples at equality](../claims/Yin_C_G0933_v149.md#sharpness) retain the full cost of passing to the quotient.
+They do not give the positive excess needed to contradict the pressure estimate.
+
+The direct [local bound](../claims/Yin_C_G0933_v148.md#statement) compares integral differences on two ends without an auxiliary period.
+The [discriminant and inverse weight determinant](../claims/Yin_C_G0933_v150.md#determinant) allow us to [count overlaps](../claims/Yin_C_G0933_v150.md#overlap) without charging the largest entry at every position.
+For small energy, [different binary collisions on different intervals](../claims/Yin_C_G0933_v151.md#multiple) then force a product with few intervals of error.
+The [two subdivisions](../claims/Yin_C_G0933_v151.md#branching) and the [cyclotomic case](../claims/Yin_C_G0933_v151.md#prime) now give divergence for all nonconstant points at primes \(n\ge d\log^{22+\epsilon}(3d)\) for any fixed \(\epsilon>0\).
+The [criterion for constant points](../claims/Yin_C_G0933_v151.md#statement) is separate.
+The [rank bound on the generated group](../claims/Yin_C_G0933_v152.md#statement) also precludes a small-order explanation of low cost at those primes, independently of pressure.
+
+A construction on a subsequence of every shrinking record sequence would suffice even in this smaller range of periods.
+We do not know how to supply one.
+Set aside refinements of the separated intervals, of the logarithmic exponent and of the diagonal widths pending an upper construction using those changes.
