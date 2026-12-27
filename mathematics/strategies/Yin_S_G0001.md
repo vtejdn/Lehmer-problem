@@ -15,10 +15,41 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a construction using the shrinking hypothesis itself or a weaker return criterion supplied by the actual records. |
+| priority | Seek direct integral comparisons on the original records and test the cost of matching the two ends of a polynomial. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-27T07:11 UTC.
+I compared the eight main strategies, their descendants and the conditions for resuming deferred work.
+The [full determinant of any word](../claims/Yin_C_G0889_v3.md#statement) from a fixed collection has a gap, including the [paired signs](../claims/Yin_C_G0889_v3.md#paired) with every order and imbalance.
+This eliminates one proposed source of complete small polynomials.
+The conclusion cannot select one positive factor while discarding others of positive measure.
+Pause [S31](Yin_S_G0031.md#comparison) after the [equivalence for rational inputs](../claims/Yin_C_G0345_v982.md#statement).
+Any construction using a growing field in that test still needs the absolute logarithmic bound on the same polynomial.
+
+The remaining comparison for [two end blocks](Yin_S_G0025.md#choice) has an explicit bottleneck.
+For a reciprocal input with a central gap of fixed relative length, a uniform bound for the measure of the first block would supply a competing polynomial of proportional agreement and smaller degree.
+A [rational example](../claims/Yin_C_G0345_v963.md#statement) precludes using the root locations alone.
+Test an integral determinant at both ends or on complementary grids before pursuing a general approximation argument.
+Such a result on separated blocks would still require an arithmetic mechanism for producing that separation on unrestricted inputs.
+There is no new reason to restart the other deferred tests.
+
+2026-12-27T06:41 UTC.
+I compared the eight main strategies, the outcomes of the last two branches and the previous resumption conditions.
+Pause [S30](Yin_S_G0030.md#comparison) after the correction cost comparison.
+Changing the integral lift can conserve information but still requires a biased output of high entropy on the original system.
+The unavailability of that law motivates two tests of the opposite direction.
+The [remaining paired word](../drafts/Yin_D_G0024.md#paired-continuant-interface) can now be tested through initial agreement with the polynomial of a cut matrix, independently of a topological realization.
+Open [S31](Yin_S_G0031.md#mechanism) for interlacing and Fourier decomposition without a coefficient field degree bound.
+The earlier deferred strategies retain their thresholds.
+
+2026-12-27T05:38 UTC.
+The strategy comparison led to [S30](Yin_S_G0030.md#mechanism).
+The stationary correction can have unbounded range even when its entropy rate is very small.
+This offers a way to test actual arithmetic returns without restricting the total energy of a single impulse.
+Give priority to constructing such corrections and checking the bias of the same law.
+The earlier restart conditions are unchanged.
 
 2026-12-27T05:28 UTC.
 I compared all eight main strategies, the new prime cycle result and the restart conditions of the other branches.

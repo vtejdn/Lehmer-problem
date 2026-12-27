@@ -1,5 +1,17 @@
 # Reviews Index
 
+- [R2276 v1](Yin_R_G2276_v1.md#finding) Checks the equivalence with the scalar integral, including the prescribed power and substitution in C345 v982.
+- [R2275 v1](Yin_R_G2275_v1.md#finding) Checks the mean square Fourier argument, three geometric conditions and integrality test of C345 v981.
+- [R2274 v1](Yin_R_G2274_v1.md#finding) Checks the full cyclic determinant, cut blocks, local eigenvalues and paired signs in C889 v3.
+- [R2273 v1](Yin_R_G2273_v1.md#finding) Checks the two Jensen differences and all Galois components of C904 v301.
+- [R2272 v1](Yin_R_G2272_v1.md#finding) Independently checks the whole representation in C939 v1, including the arbitrary conductor and coefficient recovery.
+- [R2271 v1](Yin_R_G2271_v1.md#finding) Checks the cyclotomic integer representation in C939 v1, including the inductive cap.
+- [R2270 v1](Yin_R_G2270_v1.md#finding) Checks the mutual information bound, separate disclosures and direct Salem estimate of C319 v6.
+- [R2269 v1](Yin_R_G2269_v1.md#finding) Checks changes of control basis, averaged factorization and the entropy allowance in C319 v5.
+- [R2268 v1](Yin_R_G2268_v1.md#finding) Checks the correction infimum, finite code and Haar and Poisson comparisons in C319 v7.
+- [R2267 v1](Yin_R_G2267_v1.md#finding) Checks the exponential sum recovery, neutral boundary obstruction and control for bounded exterior count in C319 v4.
+- [R2266 v1](Yin_R_G2266_v1.md#finding) Checks the biased character bound, stationary construction, phase approximation and fixed-input limit of C319 v3.
+- [R2265 v1](Yin_R_G2265_v1.md#finding) Checks recovery from exterior observations and the finite-information correction bound of C319 v2.
 - [R2264 v1](Yin_R_G2264_v1.md#finding) Checks the full prime cycle and cyclotomic bounds of C933 v159 independently, including integral completion and repeated factors.
 - [R2263 v1](Yin_R_G2263_v1.md#finding) Checks the prime cycle theorem, all stages of its rank and pressure argument, and the ideal bound in C933 v159.
 - [R2262 v1](Yin_R_G2262_v1.md#finding) Checks the sharp complement rate, radical compression and exceptional primes for a fixed field in C938 v3.

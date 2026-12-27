@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [EH14](EH14/readme.md#overview) | Unaudited preprint overview and [Hellinger normalization](EH14/readme.md#hellinger) for attribution. |
+| [SC21](SC21/readme.md#overview) | Unaudited chapter overview and [the finite-alphabet Fano bound](SC21/readme.md#finite) for attribution. |
 | [Wal05](Wal05/readme.md#overview) | Unaudited discovery overview and [the two congruence statements](Wal05/readme.md#splitting) used for attribution. |
 | [MP24](MP24/readme.md#overview) | Unaudited discovery overview and [cyclic terms in Heisenberg determinants](MP24/readme.md#blocks). |
 | [CMS10](CMS10/readme.md#overview) | Unaudited discovery overview and [the scalar mean-square bound of Cassels](CMS10/readme.md#cassels). |
