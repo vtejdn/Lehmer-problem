@@ -14,12 +14,39 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Choose a nonzero combination without a target point by using two lengths and cancelling the common factors of their endpoint polynomials. Test its centered coefficients. |
+| disposition | paused |
+| priority | Resume with an estimate of all centered coordinates for varying inputs or an arithmetic choice of scalars that also pays for the other primary components. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="scalars"></a>
+## Scalar choices on the selected pairs
+
+2026-12-27T10:24 UTC.
+After division by the reciprocal quadratic, the [unit from the higher digits](../claims/Yin_C_G0933_v170.md#digits) can be absorbed in one scalar.
+The [two norm derivatives](../claims/Yin_C_G0933_v170.md#norm) have the same order on the selected pairs.
+For the [fixed quartic](../claims/Yin_C_G0933_v170.md#quartic) the first derivative has divergent centered energy even after multiplication by any nonzero integer of subexponential size.
+The other [trace expression](../claims/Yin_C_G0933_v170.md#trace) retains the ratio of the absolute norm to the selected modulus and a constant depending on the polynomial.
+The order alone does not control either quantity.
+The [uncorrected full trace](../claims/Yin_C_G0933_v168.md#trace) also has a large residual on shrinking records.
+Defer this scalar approach.
+The independent finite comparison continues in [S33](Yin_S_G0033.md#forcing).
 
 <a id="mechanism"></a>
 ## Periodicity after addition
+
+2026-12-27T10:13 UTC.
+The [two lists](../claims/Yin_C_G0933_v165.md#statement) give an output of maximal primary order by [division before cross multiplication](../claims/Yin_C_G0933_v165.md#construction).
+This removes the need to choose a target point first.
+The [initial computation](../claims/Yin_C_G0933_v164.md#decision-missing-constant) omitted the signed power sum at index zero.
+The [corrected derivative](../claims/Yin_C_G0933_v165.md#derivative) has the opposite sign in its last binomial.
+Use the corrected version.
+
+A delegate proposed comparing the contributions of the selected roots with the sum over all trace roots.
+The [full trace](../claims/Yin_C_G0933_v168.md#trace) gives an explicit point with an expensive real lift, even allowing a separate fit in each window.
+The [moving quotients](../claims/Yin_C_G0933_v168.md#moving) also require substantial corrections in the indicated ranges.
+Test a scalar computed from the norm at the selected pairs and keep the cost of the missing primary components visible.
+The [local test on a cycle](../claims/Yin_C_G0933_v167.md#statement) allows the same short window even when the period is arbitrarily large.
+The independent search for a suitable integral polynomial on the line continues in [S33](Yin_S_G0033.md#forcing).
 
 2026-12-27T09:15 UTC.
 I separated this construction from the [initial projection test](Yin_S_G0001.md#adaptive-allocation) when the possibility of combining intervals called for a separate choice of lengths, inputs and coefficients.
@@ -36,8 +63,5 @@ It also covers [circuits with separate joins](../claims/Yin_C_G0933_v162.md#circ
 
 Requiring only the sum to solve the recurrence allows [every point of coordinate sum zero](../claims/Yin_C_G0933_v163.md#periods) at almost all these primes.
 The [one interval construction](../claims/Yin_C_G0933_v163.md#reach) uses a preimage of a specified point and may require translates across the whole period.
-Test two intervals for which the endpoint polynomials have a common factor at the selected frequencies.
-Divide out that factor before cross multiplication.
-Check that the periodic output survives at maximal order and that only a short range of translates is needed.
-A short range alone need not control the centered coefficients after folding.
-The next comparison should charge any scalar multiplier and all residues of the final sum.
+I proposed using the common factor of two endpoint polynomials and dividing it out before cross multiplication.
+A short range of translates alone need not control the centered coefficients after folding.

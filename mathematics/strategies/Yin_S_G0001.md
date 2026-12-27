@@ -20,11 +20,34 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
+2026-12-27T10:24 UTC.
+A [fixed quartic obstruction](Yin_S_G0032.md#scalars) distinguishes the two scalar choices on the selected pairs.
+Neither choice yet yields an estimate on the centered sum for varying inputs.
+Pause S32 and concentrate on [S33](Yin_S_G0033.md#tails), where the entire integral remainder is free and the cost depends on finite autocorrelations.
+Test a long middle interval with the same two real continuations and test the possibility of producing the needed autocorrelations directly.
+The [signed bound](../claims/Yin_C_G0933_v169.md#statement) now excludes a short middle independently of cancellation among the roots.
+Both proposed constructions must retain integrality at the original degree and a nonzero residue at the original polynomial.
+The span of the forcing itself is unrestricted.
+
+2026-12-27T10:13 UTC.
+I compared the dispositions of the main strategies and their descendants, including the independent requirements for resuming the earlier tests.
+The [two interval construction](Yin_S_G0032.md#mechanism) now produces a point of maximal primary order without a target.
+Retain the test of scalar choices on the actual group and charge all centered coordinates.
+The [positive weight comparison](Yin_S_G0025.md#automatic) leaves the integral selection unresolved on shrinking records.
+The remaining deferred routes have no new inputs meeting their conditions.
+
+I separated [the finite inverse Gram problem](Yin_S_G0033.md#forcing) because it permits an arbitrary integral polynomial on the line and does not require the prior choice of a prime period.
+Give this approach priority.
+One must supply a polynomial outside the principal ideal with a small cost at the stated lengths.
+A strategy delegate proposed distributing the poles between the two tails.
+Use the joint cost of those tails and the same integral correction in the middle.
+Keep the [periodic construction](Yin_S_G0032.md#mechanism) as a separate test of whether the arithmetic choice of a point can be turned into an upper bound.
+
 2026-12-27T09:15 UTC.
 I compared the dispositions of the main strategies, their descendants and the deferred mechanisms.
 The [positive prediction test](Yin_S_G0025.md#automatic) separates the rational solution from the arithmetic cost at every width.
 Pause this branch unless a different construction supplies an integral pair of controlled cost.
-A strategy delegate is assessing possible replacements.
+I asked a strategy delegate to assess possible replacements.
 
 For the periodic comparison the [open interval construction](../claims/Yin_C_G0933_v163.md#statement) meets the arithmetic condition for an entire group of points.
 The present coefficients depend on a preimage of a given point.

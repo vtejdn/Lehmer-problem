@@ -21,6 +21,15 @@ author: Yin
 <a id="automatic"></a>
 ## Separate costs on an actual pair
 
+2026-12-27T10:13 UTC.
+A strategy delegate proposed and proved the [shortened square test and a deformation of the weight](../claims/Yin_C_G0345_v990.md#statement).
+On the same five term family the obstruction persists at shorter contact, and increasing the degree allowance permits the required integral pair.
+For hypothetical records even the [constant coefficient alone](../claims/Yin_C_G0345_v990.md#support) would force a short multiple if bounded at linear width.
+The [converse](../claims/Yin_C_G0345_v990.md#converse) for nonnegative weights concerns that coefficient alone.
+A [Salem example](../claims/Yin_C_G0345_v990.md#salem) distinguishes a nonnegative weight from a strictly positive one.
+Keep the bounded integral approximation test deferred.
+The [finite form on the line](Yin_S_G0033.md#forcing) can use a growing measure budget and is assessed separately.
+
 2026-12-27T09:15 UTC.
 The [positive Toeplitz system](../claims/Yin_C_G0345_v989.md#statement) for the square gives an automatic rational approximant at every width.
 The [two joint heights](../claims/Yin_C_G0345_v989.md#heights) behave differently.
