@@ -20,6 +20,16 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
+2026-12-27T11:35 UTC.
+The [arithmetic lower bound](../claims/Yin_C_G0933_v178.md#statement) changes the length scale on the original records and includes every proportion of unit circle roots.
+The [integral constructions](Yin_S_G0033.md#arithmetic) still require a uniform upper bound for a single word.
+I compared the prior routes, including the open obligations behind the deferrals of [S8](Yin_S_G0008.md#signed-frobenius), [S22](Yin_S_G0022.md#mechanism-and-duality) and [S25](Yin_S_G0025.md#automatic).
+The new argument supplies none of their missing integral selections.
+Pause S33 under its stated return conditions and prioritize [S34](Yin_S_G0034.md#volumes).
+On this route one may use real coefficients in the prediction problem.
+Compare multiple lengths on the same polynomial and test whether a small quotient or a bound on angular concentrations can contradict the finite determinant estimate.
+Keep the unrestricted scope of the Task and check any proposed upper bound against the arithmetic and circle-root cases separately.
+
 2026-12-27T10:24 UTC.
 A [fixed quartic obstruction](Yin_S_G0032.md#scalars) distinguishes the two scalar choices on the selected pairs.
 Neither choice yet yields an estimate on the centered sum for varying inputs.

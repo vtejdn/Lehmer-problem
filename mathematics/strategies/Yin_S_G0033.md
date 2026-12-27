@@ -8,15 +8,41 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Seek an integral Laurent polynomial outside the ideal of a shrinking record with bounded scaled cost in the inverse Gram form of its shifts. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer the construction of an integral nonmultiple of small inverse Gram cost until a uniform arithmetic upper construction is available. The separate determinant comparison proceeds in [S34](Yin_S_G0034.md#volumes). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Choose an integral remainder and an integral correction working on both sides of a long middle interval. Bound the total cost, including the middle. |
+| disposition | paused |
+| priority | Resume with control of the joint middle and tail costs or a construction of a cheap integral nonmultiple. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="arithmetic"></a>
+## The longer middle and the two integral tests
+
+2026-12-27T11:35 UTC.
+The [finite projection estimate](../claims/Yin_C_G0933_v177.md#statement) removes the logarithmic loss in the observation length for short forcing, even at circle roots.
+It uses a [density with controlled entropy](../claims/Yin_C_G0933_v176.md#statement) and the [boundary fiber comparison](../claims/Yin_C_G0933_v172.md#fibers).
+For strict records the [arithmetic determinant estimate](../claims/Yin_C_G0933_v178.md#intervals) forces both a longer middle at small signed tail cost and a [larger span](../claims/Yin_C_G0933_v178.md#forcing) at small forcing cost.
+At \(L\ge d\log^{10}(3d)\), with \(B=1/\mu\to\infty\), either corresponding length has to be at least
+\[
+             (1-o(1))\frac{2^{1/3}}3\,d B^{4/3}\log B
+\]
+for a cost \(O(B)\).
+The proof uses the actual jump matrix at both intervals.
+The [causal prediction criterion](../claims/Yin_C_G0933_v174.md#statement) measures the price of an integral terminal recurrence through all intermediate steps.
+A cheap start and one successful cut do not yet bound this total.
+
+The [filtered block argument](../claims/Yin_C_G0933_v173.md#statement) requires a stronger domination than the inverse Gram trace.
+The [fixed residue construction](../claims/Yin_C_G0933_v175.md#statement) supplies the rational norm identity under a field condition.
+At prescribed positive scalar the [finite tests](../claims/Yin_C_G0933_v179.md#statement) now decide integral feasibility, and one [cyclic solution](../claims/Yin_C_G0933_v179.md#cycle) at a sufficient period would retain both nonmultiples and bound their total finite cost.
+These pair constructions exclude the circle-root case and have no uniform upper construction at the required scalar.
+The [quadratic example](../claims/Yin_C_G0933_v179.md#quadratic) keeps the residue fixed within each comparison while allowing arbitrary width, at a fixed positive measure.
+
+Defer further tests at prescribed scalar and refinements of the necessary length.
+Resume with a construction of one feasible integral word on the actual inputs, a comparison controlling the joint cost of the middle and the tails, or another arithmetic estimate producing the unrestricted span input in the [line criterion](#forcing).
+The [determinant route](Yin_S_G0034.md#volumes) uses the new lower bound on its own and keeps the original Task.
 
 <a id="tails"></a>
 ## Paying for the interval between the two real tails

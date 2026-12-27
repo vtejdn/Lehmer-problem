@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Kra99](Kra99/readme.md#overview) | Unaudited discovery overview and [Cauchy’s double alternant](Kra99/readme.md#cauchy) for attribution. |
 | [EH14](EH14/readme.md#overview) | Unaudited preprint overview and [Hellinger normalization](EH14/readme.md#hellinger) for attribution. |
 | [SC21](SC21/readme.md#overview) | Unaudited chapter overview and [the finite-alphabet Fano bound](SC21/readme.md#finite) for attribution. |
 | [Wal05](Wal05/readme.md#overview) | Unaudited discovery overview and [the two congruence statements](Wal05/readme.md#splitting) used for attribution. |
@@ -28,7 +29,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [RW06](RW06/readme.md#overview) | Unaudited discovery overview of Appendix A and [conditional Gaussian and entropy formulas](RW06/readme.md#conditional). |
 | [Axl24](Axl24/readme.md#overview) | Unaudited discovery overview of linear algebra and [complex Schur triangularization](Axl24/readme.md#schur). |
 | [Day22](Day22/readme.md#overview) | Unaudited discovery overview of systems of model spaces and [the Bessel and separation conditions](Day22/readme.md#systems). |
-| [GR13b](GR13b/readme.md#overview) | Unaudited discovery overview of truncated Toeplitz operators and [conjugation on a model space](GR13b/readme.md#conjugation). |
+| [GR13b](GR13b/readme.md#overview) | Unaudited discovery overview of truncated Toeplitz operators, [conjugation on a model space](GR13b/readme.md#conjugation) and the [finite orthonormal basis](GR13b/readme.md#finite-basis). |
 | [Tes12](Tes12/readme.md#overview) | Unaudited discovery overview of differential equations and dynamics and [decay along the stable and unstable subspaces](Tes12/readme.md#dichotomy). |
 | [GMN12](GMN12/readme.md#overview) | Unaudited discovery overview of higher Newton polygons and [the degree-one criterion](GMN12/readme.md#criterion). |
 | [Mit20](Mit20/readme.md#overview) | Unaudited discovery overview of real analytic zero sets and [the several-variable null-set assertion](Mit20/readme.md#zero). |

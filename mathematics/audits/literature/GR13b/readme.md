@@ -35,3 +35,18 @@ The authors introduce the assumption \(u(0)=0\) separately when discussing Clark
 This is a statement and notation check for one model space.
 The [Riesz system comparison](../Day22/readme.md#systems) concerns families of such spaces.
 No source proof or project argument was audited, and this attribution makes no priority claim.
+
+<a id="finite-basis"></a>
+## Yin’s attribution for the finite orthonormal basis
+
+At 2026-12-27T11:27 UTC I inspected the rendered p. 9 and the top of p. 10 of the same 38-page author copy for Sheng Yin.
+The SHA-256 agrees with the [earlier inspection](#conjugation).
+In [§2.8, p. 9, (2.17)](../../../literature/pdf/GR13b--author.pdf#page=9), the \(N\) zeros \(\lambda_i\) of the finite Blaschke product \(u\) are counted with multiplicity.
+The space \(\mathcal K_u\) consists of the quotients with numerator of degree below \(N\) and denominator \(\prod_i(1-\bar\lambda_i z)\).
+Equation (2.18) takes the normalized kernel at \(\lambda_n\) and multiplies it by the product of \((z-\lambda_j)/(1-\bar\lambda_j z)\) over \(j<n\).
+[Theorem 2.11 on p. 10](../../../literature/pdf/GR13b--author.pdf#page=10) identifies the resulting \(N\) functions as an orthonormal basis and attributes this finite result to Takenaka.
+The subsequent normalization \(u(0)=0\) for the Clark bases does not restrict Theorem 2.11.
+
+For \(N=d,\ \lambda_i=b_i,\ u=\Theta\), this gives exactly the basis used in [the finite evaluation estimate](../../../claims/Yin_C_G0933_v177.md#trace), including the repeated reflected points.
+That argument proves orthonormality and completeness directly.
+This source check supplies attribution only and makes no priority claim.
