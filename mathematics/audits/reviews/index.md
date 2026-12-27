@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R2283 v1](Yin_R_G2283_v1.md#finding) Checks discriminants, repeated factors, both end ranks and all automatic pairs in C345 v987.
+- [R2282 v1](Yin_R_G2282_v1.md#finding) Checks the powering and approximation tests of C345 v988 and identifies the normalization in (5).
+- [R2281 v1](Yin_R_G2281_v1.md#finding) Checks fixed and varying products of conjugate denominators and the coset obstruction in C933 v160.
+- [R2280 v1](Yin_R_G2280_v1.md#finding) Checks the variable radius, Green identity and two root costs in C345 v986, including coprimality in its application.
+- [R2279 v1](Yin_R_G2279_v1.md#finding) Checks the separate measure and individual factor bounds in C345 v985, including all solutions of the half degree system.
 - [R2278 v1](Yin_R_G2278_v1.md#finding) Checks the rational approximation theorem of C345 v984, including normalization, both measure estimates and both coefficient ends.
 - [R2277 v1](Yin_R_G2277_v1.md#finding) Checks the integral kernel, projected volume and extra factor in the interval rank theorem of C345 v983.
 - [R2276 v1](Yin_R_G2276_v1.md#finding) Checks the equivalence with the scalar integral, including the prescribed power and substitution in C345 v982.

@@ -14,9 +14,31 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume on an arithmetic construction of a sufficiently low degree or low height approximant on actual records, or on joint control of an interior interval and the volume of multiples. |
+| disposition | active |
+| priority | Test the positive Toeplitz system for the square of a record and measure the entire cost of passing to an integral pair. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="automatic"></a>
+## Separate costs on an actual pair
+
+2026-12-27T08:40 UTC.
+The [automatic system](../claims/Yin_C_G0345_v985.md#automatic) always has an integral solution before cancellation of a possible common initial monomial.
+The [separate measure test](../claims/Yin_C_G0345_v985.md#statement) shows that even at this linear scale a bounded sum of the two measures would suffice.
+The [variable region Jensen estimate](../claims/Yin_C_G0345_v986.md#jensen) counts the depths of the contributing numerator roots.
+The [denominator estimate](../claims/Yin_C_G0345_v986.md#denominator) retains every finite place.
+The [layer argument](../claims/Yin_C_G0345_v987.md#statement) allows repeated factors and gives [necessary conditions for every automatic pair](../claims/Yin_C_G0345_v987.md#automatic) without controlling the original shift volume.
+
+One strategy delegate proposed the [five term family](../claims/Yin_C_G0345_v988.md#statement).
+I proposed the [divisibility test](../claims/Yin_C_G0345_v988.md#three) for its integral approximants.
+The normalized rational solution can have bounded joint height after dropping a vanishing fraction of the equations, while the integral costs escape even at much shorter contact with a nonzero constant term.
+The family has a long initial gap and its total measure is bounded away from zero.
+For records we do not yet have a selection with small root costs, bounded integral measures or bounded normalized joint height.
+
+Use the square of a reciprocal record to obtain an automatic linear system with positive definite [Toeplitz matrix](../claims/Yin_C_G0147_v77.md#determinant).
+The predicted product has a small mean square at large degrees.
+Test the two measures under normalization at zero and the exact scalar needed to clear denominators.
+The [individual factor estimate](../claims/Yin_C_G0345_v985.md#statement) needs the entire integral cost and a comparable degree.
+Check both before extending the method.
 
 <a id="rank"></a>
 ## Agreement at the ends and in the interior
