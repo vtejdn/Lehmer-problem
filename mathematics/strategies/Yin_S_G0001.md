@@ -20,6 +20,36 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
+2026-12-27T17:30 UTC.
+I checked the statement of [Theorem A in ND26](../audits/literature/ND26/Yin_U005.md#nd26-u005-statement) against the original p. 2 and the [separate reviews of the full argument](../audits/literature/ND26/readme.md#independent).
+I accept the first assertion over \(\mathbb Q\) for the next factor test, for fixed irreducible Laurent equations after exclusion of geometric torsion factors.
+The [two-step specialization](../audits/literature/Ser26/Yin_U001.md#verification) uses the reported external kernel checks, the checked translation and the [export inspection](../computations/programs/Yin_J_G0218/readme.md#results).
+The [finite-place argument](../claims/Yin_C_G0940_v1.md#statement) replaces the disputed proof of the closed-disc step.
+The earlier sections supply the precise height, discriminant, cover and plane inputs of the final descent.
+The geometric and arithmetic inspections record the alternative supporting passages and the attributions that remain unchecked.
+Verify the actual implication for integral multiples, including coefficient content and all nonprimitive exponents.
+Keep pursuing the original unrestricted support problem and its refutation separately.
+
+2026-12-27T17:17 UTC.
+I compared the dispositions of all thirty-four strategies again.
+The [two new tests of the asymmetric inequality](../ledger/Yin_L_G0494_v1.md#question) have different missing steps.
+In the field of a root the error dominates the target at the determinant length.
+Over the rationals the test preserves a deficit for many orders at once but needs an upper bound on the large prime support of a different integer.
+I defer those tests.
+
+The [power interpolation and the pole test](Yin_S_G0019.md#pullbacks) and the [weighted rounding comparison](Yin_S_G0034.md#arithmetic) address the arithmetic of an actual input.
+The cubic construction demonstrates why rational approximation with fixed endpoint coefficients alone fails.
+The new integral congruence permits auxiliary factors of unrestricted degree.
+Check whether they can have the necessary heights, multiplicative relations, reductions at primes and field degrees simultaneously.
+Independently finish the [inspection of the proposed specialization theorem](../audits/literature/ND26/readme.md#inspection) and verify its consequences at their exact scope.
+Even a proof of the bounded-length gap would leave the original unrestricted support problem.
+
+For the opposing direction a candidate sequence with positive measures tending to zero must survive the existing [reduction to units without short relations](../claims/Yin_C_G0345_v183.md#statement).
+That reduction can replace the input by a power.
+It does not show that the length goes to infinity on the original sequence.
+Do not identify a failed upper construction with a counterexample to the gap.
+The other deferred routes have no new supply meeting their recorded return conditions.
+
 2026-12-27T15:23 UTC.
 A [recent preprint on Schinzel's factorization conjecture](../audits/literature/ND26/readme.md#overview) could resolve the specialization input used conditionally in the [bounded length reduction](../ledger/Yin_L_G0462_v193.md#length).
 Examine the asymmetric height inequality and its exact Witt hypothesis, ramification in one factor, cyclic covers, the geometric construction and the final descent separately.

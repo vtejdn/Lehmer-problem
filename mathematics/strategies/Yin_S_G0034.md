@@ -47,6 +47,15 @@ It gives no independent resumption of [the integral cofactor problem](Yin_S_G002
 <a id="arithmetic"></a>
 ## The arithmetic comparison at a shorter cutoff
 
+2026-12-27T17:17 UTC.
+The [two-choice comparison](../claims/Yin_C_G0933_v195.md#statement) allows the degree budget for the rounded integers to be tested at one choice and the rounding error at a different choice on the same shallow set.
+The underlying Fourier divisor bound has an exponential gain above a fixed threshold.
+The comparison retains the early divisors and applies even to exact rounding ties.
+It leaves the weighted degree of the late coefficients and the residual fractional parts of the deeper exterior roots uncontrolled.
+Test whether the linear term in the change of power sums can carry all the large Möbius divisor losses.
+This could replace the individual depth cutoff by a constraint on the total contribution of different depths.
+Defer the [order discriminant test](../ledger/Yin_L_G0494_v1.md#radicals) unless a new argument controls primes in the differences.
+
 2026-12-27T15:23 UTC.
 For the [folded comparison after deleting many progressions](../claims/Yin_C_G0933_v194.md#statement) the signed weights can be combined before charging the degree.
 The [finite construction](../claims/Yin_C_G0933_v194.md#transform) already meets the degree budget for two choices but gives no sufficiently small error.

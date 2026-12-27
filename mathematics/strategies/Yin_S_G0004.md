@@ -17,6 +17,12 @@ author: Yin
 | disposition | active |
 | priority | Test the cost of the other factors on the original power sequence in S19. |
 
+2026-12-27T17:17 UTC.
+The [individual factor limit](../claims/Yin_C_G0345_v997.md#statement) now applies even to a vanishing share of the degree.
+Check the joint numerator and denominator of the new [integral congruence](Yin_S_G0019.md#pullbacks), where an auxiliary polynomial can contribute genuine poles.
+I defer the [trace discriminant comparison](../ledger/Yin_L_G0494_v1.md#radicals) at the missing prime support bound.
+A bound on the index alone does not control the required difference.
+
 2026-12-27T15:23 UTC.
 The [new bounds on the full complement](Yin_S_G0019.md#pullbacks) give an unconditional cost test on hypothetical records.
 Continue for the proposed congruence construction and the individual factor problem.

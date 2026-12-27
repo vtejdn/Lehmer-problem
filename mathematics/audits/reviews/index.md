@@ -1,5 +1,17 @@
 # Reviews Index
 
+- [R2343 v1](Yin_R_G2343_v1.md#finding) Checks the width lemma with varying rational coefficients and the prescribed residue obstruction.
+- [R2340 v1](Yin_R_G2340_v1.md#finding) Checks the single-factor discriminant bound in ND26 §3 and the field and length changes in §7.
+- [R2342 v1](Yin_R_G2342_v1.md#finding) Checks the count and heights of actual additional poles, the coset bounds and the signed lift.
+- [R2341 v1](Yin_R_G2341_v1.md#finding) Checks §7 of ND26 under the precise earlier inputs and gives a counterexample to the unused scalar clause in JP18.
+- [R2339 v1](Yin_R_G2339_v1.md#finding) Checks toric Bertini and the simultaneous plane construction in ND26 §§5–6.
+- [R2338 v1](Yin_R_G2338_v1.md#finding) Checks the argument on cyclic covers in ND26 §4 and its uses under the specified hypotheses.
+- [R2337 v1](Yin_R_G2337_v1.md#finding) Checks the uniform asymmetric inequality in ND26 §2 at the stated Witt input.
+- [R2336 v1](Yin_R_G2336_v1.md#finding) Checks the closed-disc formulas and their application to the local derivative estimate.
+- [R2335 v1](Yin_R_G2335_v1.md#finding) Checks the Fourier divisor estimates and the two independent choices of reflected powers.
+- [R2334 v1](Yin_R_G2334_v1.md#finding) Checks the two-step Witt specialization and its correspondence to the selected formal source and export.
+- [R2333 v1](Yin_R_G2333_v1.md#finding) Checks the height and radial limits for one factor of a monomial section, including vanishing degree shares.
+- [R2332 v1](Yin_R_G2332_v1.md#finding) Checks the cubic congruence, denominator growth and derivative interpolation.
 - [R2331 v1](Yin_R_G2331_v1.md#finding) Checks the two orientations, uniqueness, cost thresholds, exponent counts and adjacent levels.
 - [R2330 v1](Yin_R_G2330_v1.md#finding) Checks the product probability argument, both orders, quantitative length and the growth threshold for the two means.
 - [R2328 v1](Yin_R_G2328_v1.md#finding) Checks simultaneous deletions, angular hypotheses, approximation cost, radial estimate and prime selection.

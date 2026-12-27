@@ -44,6 +44,41 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 <a id="pullbacks"></a>
 ## Complete outputs of a varying rational substitution
 
+2026-12-27T17:30 UTC.
+On shrinking strict records the [prescribed residue obstruction](../claims/Yin_C_G0345_v1000.md#statement) excludes a short integral presentation with a simple pole at \(\alpha\) and residue \(\alpha/D\) for \(D>d\) with \(\log D=d^{o(1)}\).
+For (4) of [the integral congruence](../claims/Yin_C_G0345_v999.md#congruence), bounded measure would supply exactly that presentation on a subsequence by [the two-sided estimate and (10)](../claims/Yin_C_G0345_v999.md#boundary).
+Consequently this construction fails in that range even with arbitrary auxiliary factors.
+This specifically covers the proposed \(D=2d+1\).
+Check what can be proved about the individual roots of auxiliary factors when the modulus restriction is dropped.
+Separately, test whether bounded average source height suffices for the inverse estimate on primitive pullbacks.
+Such a result could treat powers of order \(d/\mu\) in the return problem.
+
+2026-12-27T17:24 UTC.
+For a bounded [joint height with an actual pole](../claims/Yin_C_G0345_v999.md#statement), even after cancellation there must be \(\asymp d/\mu\) other poles of comparable height, with only boundedly many in any one translate of a group of bounded rank.
+This excludes the [periodic lifts](../claims/Yin_C_G0345_v999.md#period) and arbitrary combinations of powers, radicals and torsion translates of the original conjugates in that construction.
+The proof is independent of ND26.
+Test new poles against the prescribed residue, including when their heights are not separated from the original one.
+A restriction on the degree of the auxiliary polynomial alone would miss the proposed unrestricted construction.
+
+2026-12-27T17:17 UTC.
+The [single-factor comparison](../claims/Yin_C_G0345_v997.md#statement) proves the same limiting height times width for each nontorsion factor on the indicated monomial sections of a fixed rationally irreducible equation.
+It also gives the radial limit for every such choice.
+It allows vanishing degree shares.
+This makes it possible to test which other poles must accompany the specified pole of a rational function.
+
+For [the cubic congruence](../claims/Yin_C_G0345_v998.md#statement), fixing the two endpoint coefficients and excluding closed-disc zeros is possible over the rationals in all sufficiently large degrees at each admissible input.
+The cost after clearing the denominator diverges as the common exponent grows.
+The interpolation using the derivative of the higher minimum violates the reciprocal identity and also has divergent cost in the indicated range.
+Defer both constructions for bounded cost.
+
+For a new test let \(P\) be a strict record, \(d=2g\), \(W=zP'-gP\).
+Choose an integral reciprocal auxiliary polynomial \(H\) not divisible by \(P\), an integer \(D\ge g\) and a skew reciprocal \(Y\) of the same grade as \(H\).
+The proposal from a strategy delegate asks for \(PY\equiv HW\bmod D\) and bounded \(m(H+Y/D)\).
+At a root \(\alpha\) of \(P\) the resulting rational function \((HW-PY)/(DPH)\) has residue \(\alpha/D\).
+Test the actual poles after cancellation, the degree needed in reduction modulo primes and the rational relation forced by this residue.
+Admissible lifts can exist with no known bound on their measure.
+An alternative test is whether the radial information of an individual orbit separates the contributions of different face factors.
+
 2026-12-27T15:23 UTC.
 For a [full primitive output of bounded measure per root](../claims/Yin_C_G0345_v993.md#statement), bounded total source measure suffices to obtain an integer presentation of bounded coefficient length.
 A second conclusion allows a translation of the labels in the more general normalized problem.

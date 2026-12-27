@@ -5,7 +5,18 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
-| [ND26](ND26/readme.md#overview) | Unaudited discovery overview of the proposed factorization theorem and [preprint edition](ND26/readme.md#edition). |
+| [Cap01](Cap01/readme.md#overview) | Unaudited discovery overview of the binomial criterion and [numbered tests](Cap01/readme.md#edition). |
+| [Ber21b](Ber21b/readme.md#overview) | Unaudited discovery overview of preparation and resultants with the [open disc convention](Ber21b/readme.md#edition). |
+| [Che09b](Che09b/readme.md#overview) | Unaudited discovery overview of valuation polygons and the [lecture edition](Che09b/readme.md#edition). See the [critical radii and proof issues](Che09b/Yin_U001.md#che09b-u001). |
+| [Gro03](Gro03/readme.md#overview) | Unaudited discovery overview of finite covers and [analytic comparison in Exposé XII](Gro03/readme.md#edition). |
+| [Mum61](Mum61/readme.md#overview) | Unaudited discovery overview of normal surfaces and [the two intersection arguments](Mum61/readme.md#edition). |
+| [Vak25](Vak25/readme.md#overview) | Unaudited discovery overview of degree and the Hodge index theorem in the [author's October edition](Vak25/readme.md#edition). |
+| [AAS25](AAS25/readme.md#overview) | Unaudited discovery overview and the [bounded common-zero character](AAS25/Yin_U001.md#aas25-u001). |
+| [Sol09](Sol09/readme.md#overview) | Unaudited discovery overview and the [adjacent-slope count](Sol09/readme.md#slopes) for attribution. |
+| [CCG26b](CCG26b/readme.md#overview) | Unaudited discovery overview of the 19 December proof outline and the [Witt locator](CCG26b/readme.md#edition). |
+| [Ser26](Ser26/readme.md#overview) | Unaudited discovery overview and the [two-step Witt input](Ser26/Yin_U001.md#ser26-u001) with its [verification evidence](Ser26/Yin_U001.md#verification). |
+| [Sut26b](Sut26b/readme.md#overview) | Unaudited discovery overview of the MIT report on Sernau's release and the [selected verification artifacts](Sut26b/readme.md#edition). |
+| [ND26](ND26/readme.md#overview) | Unaudited discovery overview and [inspections of the factorization argument](ND26/readme.md#inspection) with remaining dependencies. |
 | [EGHLSVY11](EGHLSVY11/readme.md#overview) | Unaudited discovery overview and [orthogonality of matrix elements](EGHLSVY11/readme.md#matrices) for attribution. |
 | [KS20](KS20/readme.md#overview) | Unaudited discovery overview and [the rank-one determinant formula](KS20/readme.md#rank-one) for attribution. |
 | [Sta16b](Sta16b/readme.md#overview) | Unaudited discovery overview and [integer Smith factors and minors](Sta16b/readme.md#smith) for attribution. |
