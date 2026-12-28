@@ -15,10 +15,18 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test how a uniform count of polynomials of bounded measure restricts the families obtainable from one small input. |
+| priority | Test how to control the boundary energy of an individual shrinking record in one variable. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T13:12 UTC.
+I paused [S46](Yin_S_G0046.md#classes) after comparing uniform counts with the supply from substitutions and restricted field extensions.
+These bounds allow a sparse sequence of new records, and the hypotheses needed to resume the other counting and lattice tests are still missing.
+The [directional energy argument](../audits/literature/Rin26/readme.md#obstacle) provides a different test on individual records.
+The multivariate result as stated would go beyond the [earlier width bound](../claims/Yin_C_G0954_v4.md#statement) for irreducible integer inputs of dimension at least two.
+It does not cover the dimension in the contract.
+I selected [S47](Yin_S_G0047.md#circle) to test whether the role of a second direction can be replaced using the arithmetic of powers on a circle.
 
 2026-12-28T12:47 UTC.
 I paused [S45](Yin_S_G0045.md#threshold) after obtaining a finite extraction test and an exact square summability criterion.

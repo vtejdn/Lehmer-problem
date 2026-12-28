@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R2512 v1](Yin_R_G2512_v1.md#finding) Checks the number of small polynomials over towers excluding an alternating section and the fixed-field quasi-polynomials.
+- [R2511 v1](Yin_R_G2511_v1.md#finding) Checks weighted counts in a single coefficient class by root orders and confluent determinants.
+- [R2510 v1](Yin_R_G2510_v1.md#finding) Checks reverse prediction on integral Euler coordinates, the radius restriction and the cyclotomic examples.
+- [R2509 v1](Yin_R_G2509_v1.md#finding) Checks prediction by conditional means, general leading coefficients, congruence counts and comparison with Ringer.
 - [R2508 v1](Yin_R_G2508_v1.md#finding) Checks exact realization under the unweighted quadratic condition and the slower growth test of C909 v16.
 - [R2507 v1](Yin_R_G2507_v1.md#finding) Checks the single-cutoff estimate, the finite extraction restrictions and the parameter cover of C917 v245.
 - [R2506 v1](Yin_R_G2506_v1.md#finding) Checks the fixed-list rank bound, energy criterion and sharpness for arbitrary sequences in C909 v15.

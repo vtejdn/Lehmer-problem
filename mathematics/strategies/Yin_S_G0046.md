@@ -14,9 +14,26 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Bound the information in the whole coefficient sequence without restricting the number of exterior roots, then test whether a small measure forces too many distinct outputs. |
+| disposition | paused |
+| priority | Resume with control of the growth degree across fields or a construction forcing enough independent outputs outside the restricted towers. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="classes"></a>
+## Which families can the count exclude?
+
+On 28 December 2026 UTC I paused this route in full.
+The [conditional expectation estimate](../claims/Yin_C_G0345_v1020.md#statement) removes the restriction on the number of exterior roots and retains the saving in the common modulus for a squarefree family.
+For the unrestricted count a [recent preprint](../audits/literature/Rin26/readme.md#count) states a stronger order.
+The [reverse prediction bound](../claims/Yin_C_G0345_v1021.md#statement) removes the logarithmic loss in the degree under a house restriction.
+At modulus two the [cyclotomic examples](../claims/Yin_C_G0345_v1021.md#obstruction) attain that order.
+With no restriction on the splitting field the [weighted count by factors](../claims/Yin_C_G0345_v1022.md#packing) also permits repeated factors in its measure range.
+
+The [product construction](../claims/Yin_C_G0345_v1022.md#cost) from a single input produces many choices only at the cost of the available multiplicity budget.
+Even a [tower with arbitrary radical adjunctions](../claims/Yin_C_G0345_v1023.md#field-count) starting from all roots of one polynomial cannot supply logarithmic count of order the square root of the degree cutoff for products with only nonzero nontorsion roots, at bounded measure and cutoffs at least the starting degree.
+For each fixed base there is an [exact growth degree](../claims/Yin_C_G0345_v1023.md#fixed).
+Its uniform boundedness over all bases remains open.
+Resume with a way of limiting this exponent independently of the field or of producing sufficiently many independent outputs outside the restricted extensions at controlled cost.
+The [one-circle test](Yin_S_G0047.md#circle) addresses an individual survivor.
 
 <a id="prediction"></a>
 ## Can the cost of predicting the exterior roots be shared across the coefficients?

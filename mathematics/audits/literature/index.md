@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [ABPST13](ABPST13/readme.md#overview) | Unaudited discovery overview and the second moment bound for the running maximum. |
+| [Rin26](Rin26/readme.md#overview) | Unaudited discovery overview, counts by prediction, radicals, joint cyclotomic completion and directional energy. |
 | [WW16](WW16/readme.md#overview) | Unaudited discovery overview and the maximum volume construction of an Auerbach basis. |
 | [BK15](BK15/readme.md#overview) | Unaudited discovery overview and the volume product of a symmetric convex body. |
 | [HS07](HS07/readme.md#overview) | Unaudited discovery overview and the lowest vertex of a typical cell. |
