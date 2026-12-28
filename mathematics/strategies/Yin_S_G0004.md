@@ -8,14 +8,23 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the cost of a return in S19 and the derivative comparison after taking powers. Keep the prime and lattice tests subject to their own restart conditions. |
+| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Test the quantitative scaling bridge from two-direction Witt factor gaps (C901v628, ND26) to dense records by comparing explicit growing-bidegree decay of the gap constant against Siegel auxiliary-parent embedding costs, while gating child S19 on its finite reachability probe and keeping paused subroutes under their recorded restart conditions. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test a common input power with many different targets and the same determinant length, retaining the arithmetic of the original polynomial. |
+| priority | Curtail fixed-complexity qualitative extensions beyond five terms, two directions and two short intervals. Quantify the explicit asymptotic decay of the two-direction Mahler threshold in C901v628 as partial degree b grows and compare it against Siegel auxiliary-polynomial embedding costs on dense shrinking records; pause the Witt auxiliary-parent branch if an exponent gap blocks coverage. |
+
+2026-12-28T03:26 UTC.
+Under the [rebalanced macro-allocation](Yin_S_G0001.md#adaptive-allocation), I curtail qualitative fixed-complexity extensions of [C901v625](../claims/Yin_C_G0901_v625.md#statement) (beyond five terms), [C901v628](../claims/Yin_C_G0901_v628.md#statement) (beyond two arithmetic directions at fixed partial degree), and [C901v634](../claims/Yin_C_G0901_v634.md#statement) (beyond two short intervals).
+At fixed parent complexity those theorems already apply to integral divisors of unrestricted support, yet they leave the central dense-input obstruction unmoved because no theorem supplies a bounded-complexity parent for an arbitrary shrinking strict record.
+
+The sole remaining discriminating question for the Witt-slope factor-gap mechanism in S4 is the **inverse quantitative scaling comparison as partial degree \(b\to\infty\)**:
+1. Track the explicit dependence on \(b\) of the positive threshold \(\kappa_{b,1}\) through the branch-multiplicity and asymmetric-height upper bound in [C944v21](../claims/Yin_C_G0944_v21.md#height) (using [ND26 Theorem 2.1](../audits/literature/ND26/Yin_U001.md#nd26-u001) with \(C_*=32^{18}\) and projection degrees \(m_X,m_Y\) growing with \(b\)), the complex-disk Cauchy bound and slope-equation degree \(r\le b\) in [C944v22](../claims/Yin_C_G0944_v22.md#complex), and the component-norm height saving \(c_b\) in [C944v22](../claims/Yin_C_G0944_v22.md#power) and [C944v19](../claims/Yin_C_G0944_v19.md#statement).
+2. Compare the resulting decay rate of \(\kappa_{b,1}\) directly against the minimum bidegree \(b\) and logarithmic coefficient height \(L\) required by Siegel's lemma or pigeonhole elimination over \(\mathbb Z\) for an arbitrary dense degree-\(d\) unit record \(P\) of measure \(\mu\) to divide a nonzero two-direction specialization \(P_{\rm aux}(Z^{a_1},Z^{a_2})\ne 0\).
+3. **Decision gate:** if \(\kappa_{b,1}\) decays strictly faster with \(b\) than the measure threshold reachable by any unconditional two-direction auxiliary parent on dense degree-\(d\) inputs, record the explicit quantitative barrier and pause the Witt auxiliary-parent branch in S4 (and pause S4 itself once [S19](Yin_S_G0019.md#pullbacks) completes its reachability gate, unless [S37](Yin_S_G0037.md#upper-bound-separation) supplies a sub-Siegel structured multiple).
 
 2026-12-27T23:27 UTC.
 The [two growing rows](../claims/Yin_C_G0948_v5.md#statement) use the actual degree of the selected power and give a product bound on the admissible prime powers.

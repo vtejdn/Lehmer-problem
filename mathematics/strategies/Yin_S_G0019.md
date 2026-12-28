@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Compare degree, height and omitted factors in rational returns and test the different at a specified factor of a relation among powers. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Run the premise-first reachability comparison on known small-measure primitive Salem polynomials versus fixed-measure binomial controls for the C345v1017 multi-target return-degree sum and the C948v5 two-row modular product before any further near-equality cofactor or return-degree lower-bound work. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare the degrees of the separately optimized maps to all lower powers at one input. Test the integral constraints on the corresponding simultaneous column ranks. |
+| priority | Halt unbridged fixed-cofactor-degree extensions beyond L496--L497. Compare actual multi-target minimal return degrees and two-row modular collision products on small-measure primitive Salem polynomials against equal-scale binomial controls Z^D - 2; pause S19 immediately if genuine small-measure Salem records remain separated from the binomial floor and modular ceiling, pending an upper-bound supply from S37. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -43,6 +43,15 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 
 <a id="pullbacks"></a>
 ## Complete outputs of a varying rational substitution
+
+2026-12-28T03:26 UTC.
+Under the [anti-inertia premise gate](Yin_S_G0001.md#adaptive-allocation), I suspend unbridged one-sided lower-bound expansions around [C345v1016](../claims/Yin_C_G0345_v1016.md#statement)--[C345v1017](../claims/Yin_C_G0345_v1017.md#statement) and fixed-cofactor-degree progressions \(R=1,2,\ldots\) beyond the exploratory calculations in [L496](../ledger/Yin_L_G0496_v1.md#slack) and [L497](../ledger/Yin_L_G0497_v1.md#return).
+Because the leading \(D/4\) average return-degree lower bound in [C345v1017](../claims/Yin_C_G0345_v1017.md#sharp) is attained at fixed positive measure \(\log 2\) by non-unit binomials \(Z^D-2\), sharpening near-equality exclusions at small defect \(\Delta=q\sum_{i=1}^{q-1}e_i-t(t+1)d\) cannot move the unrestricted [Task](../tasks/Yin_T_G0001_v1.md#contract) unless small positive Mahler measure actually pulls reciprocal integer units toward the \(\Delta=o(d)\) or \(Q\asymp l\) boundary.
+
+Before any further proof investment in S19, execute one bounded **reachability and separation probe**:
+1. On known small-measure primitive Salem polynomials (starting from Lehmer's degree-ten polynomial and higher-degree small-measure Salem records) alongside comparable-degree binomial controls \(Z^D-2\), compute or bound at small odd \(q\ge 3\) (such as \(q=3,5,7\)) the exact vector of minimal rational return degrees \((n_1,\ldots,n_{q-1})\) from \(x=\alpha^q\) to \(\alpha^j\) and the adjusted defect \(\Delta\) in [C345v1017](../claims/Yin_C_G0345_v1017.md#statement).
+2. On the same small-measure Salem inputs, test the maximum two-row modular prime-power collision product \(Q=\prod p^b\) and gcd fraction \(\Delta_p\) on \(S_l=\{iq,iq+j:0\le i\le l\}\) against the \(l^{1+o(1)}\) ceiling of [C948v5](../claims/Yin_C_G0948_v5.md#statement).
+3. **Decision gate:** if genuine small-measure Salem polynomials sit far above the \(d/4\) binomial return-degree baseline (with \(\Delta\) proportional to \(d\) rather than near zero) and exhibit no growth of \(Q\) toward \(l\), **pause S19 immediately** at the missing-upper-construction barrier, transferring active upper-bound discovery to [S37](Yin_S_G0037.md#upper-bound-separation) and reopening S19 only when S37 forces shrinking records into the sub-\(d/4\) or super-linear-\(Q\) regime or when a new genuine-\(\mathbb Z[z]\) counterexample family escapes the two-value trace exception of [C345v991](../claims/Yin_C_G0345_v991.md#scope).
 
 2026-12-27T23:38 UTC.
 The [bounded cofactor calculation](../ledger/Yin_L_G0497_v1.md#evaluation) uses a truncation of the integral power sums in a logarithmic derivative.
