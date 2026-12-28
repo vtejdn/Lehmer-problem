@@ -15,10 +15,27 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek integral characteristic polynomials with an exterior root after strict decrease on the original degree. Test the choice of a completed grid separately. |
+| priority | Test the remaining freedom in the isometry construction and compare it with a new mechanism for the unrestricted question. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T07:17 UTC.
+For [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common problem](../tasks/Yin_T_G0002_v1.md#contract), I reduce the [isometry search](Yin_S_G0039.md#remaining) to two tests of arithmetic freedom.
+The [single block result](../claims/Yin_C_G0957_v4.md#scope) excludes the proposed descent with a nonreal trace conjugate and an isometry that fails trace-field linearity in that case.
+The [rotation bounds](../claims/Yin_C_G0957_v5.md#statement) rule out small total changes even on arbitrary supports.
+I assign one test of mixing across classes and another of the original order with equal weights, where I will also compare the finite denominators against the sizes of the Galois orbits.
+These tests can close branches of the construction and do not yet justify assigning the whole problem to this route.
+
+I curtail the attempt to obtain a small number of sign changes from the degree of a cyclotomic completion.
+Even with unbounded degrees one has the [local count obstruction](../claims/Yin_C_G0956_v2.md#statement).
+On low-degree completions, the [parity calculation](../claims/Yin_C_G0956_v2.md#defect) identifies the needed upper bound on the number of roots off the circle and the pairs in individual grid intervals.
+The [unique minimum example](../claims/Yin_C_G0956_v2.md#example) fails at bounded positive measure.
+Reconsider the test with a mechanism controlling both counts on shrinking records or supplying an upper estimate at a tested scale for a larger completion.
+
+All other root mechanisms have been tested or replaced and remain subject to the missing inputs at their last comparisons.
+I assign a fresh strategy search for a way to avoid the recurring need to construct an integral object satisfying a second analytic constraint.
+It must compare a genuine construction toward measure one against another global mechanism and return a test that can distinguish the proposed mechanism from the same obstruction in a different form.
 
 2026-12-28T06:51 UTC.
 I select the [rational isometries of S39](Yin_S_G0039.md#mechanism) for the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common problem](../tasks/Yin_T_G0002_v1.md#contract).

@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [FPR96](FPR96/readme.md#overview) | Unaudited discovery overview and the attribution of measure preservation for an inner function fixing zero. |
 | [Amo08](Amo08/readme.md#overview) | Unaudited discovery overview of the maximum partial degree and the codimension of the stabilizer in a Mahler height estimate. |
 | [AZ00](AZ00/readme.md#overview) | Unaudited discovery overview of a lower bound using the minimum partial degree and relative heights. |
 | [AD00b](AD00b/readme.md#overview) | Unaudited discovery overview of hypersurface height, projective degree and torsion projections. |

@@ -1,5 +1,8 @@
 # Reviews Index
 
+- [R2449 v1](Yin_R_G2449_v1.md#finding) Checks the counts of changes of sign, local and global bounds, the mesh parity test and the example.
+- [R2448 v1](Yin_R_G2448_v1.md#finding) Checks the weighted rotation estimates, the common form and the group consequences for varying nullity.
+- [R2447 v1](Yin_R_G2447_v1.md#finding) Checks the isometry representation for a nonreal trace conjugate and exclusions for the small field actions.
 - [R2446 v1](Yin_R_G2446_v1.md#finding) Checks the Krylov obstruction for arbitrary spectral weights, the cross determinant bound and deletion of nodes.
 - [R2445 v1](Yin_R_G2445_v1.md#finding) Checks the linear isometry group for totally real trace, both integral compressions, the converse and the decomposition for odd constant term.
 - [R2444 v1](Yin_R_G2444_v1.md#finding) Checks strict decrease under rational isometries, the two Galois alternatives, determinant tests and the example of a rational rotation.

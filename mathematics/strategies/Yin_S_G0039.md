@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine when the product has integral characteristic polynomial and retains an exterior root, distinguishing a common lattice from integrality of the output alone. |
+| priority | Test mixing between classes of roots and determine how the original order restricts a change for totally real traces. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mechanism"></a>
@@ -60,3 +60,22 @@ For a trace with a nonreal conjugate I assign a test of the low rank term from [
 On Salem inputs [an integral change supported on a Krylov subspace](../claims/Yin_C_G0957_v3.md#statement) requires a span of dimension at least a constant times \(\sqrt{m/\log(2m)}\) at sufficiently small measure, where \(m\) is the degree of the trace.
 This rules out short spans even when one can choose the metric and all coefficients of the skew part.
 The next test concerns arbitrary supports and many small rotations.
+
+<a id="remaining"></a>
+## Which tests still distinguish possible outputs?
+
+On 28 December 2026 UTC I curtailed small changes of the operator.
+For [a unitary change with different integral polynomial](../claims/Yin_C_G0957_v5.md#statement), even the sum of the rotation angles with a logarithmic weight must grow at least as a constant times \(\mu^{-1/3}\).
+The [common form](../claims/Yin_C_G0957_v5.md#index) gives a stronger estimate in [trace coordinates](../claims/Yin_C_G0957_v5.md#trace) when the exterior count is small enough.
+These estimates apply even if the output has no exterior root.
+
+For a nonreal trace conjugate the [normalization of the isometry](../claims/Yin_C_G0957_v4.md#statement) reduces the change to a fixed action on pairs and another action on a small subfield.
+I stop the single block test and the [main term reversing all pairs](../claims/Yin_C_G0957_v4.md#inversion).
+They cannot supply the needed positive measure within the non-trace-linear construction on shrinking records.
+I assign the [case of mixing between classes](../claims/Yin_C_G0957_v4.md#denominators), asking whether integrality of the whole determinant also eliminates denominators when the individual factors cease to be available.
+This still leaves a possible mixed action on each pair in some signatures and large changes with a torsion multiplier.
+
+For a totally real trace I assign the test of whether isometries of the original order with equal weights must preserve enough small powers to determine the entire map.
+The [bound on elements outside a small subfield and a multiplicative line](../claims/Yin_C_G0345_v277.md#line) is relevant because each image has prescribed Euclidean length.
+I also test the denominators permitted by this order when trace roots coincide at a finite place.
+The distinction between the original order and an integral output alone remains necessary.
