@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R2488 v1](Yin_R_G2488_v1.md#finding) Checks the common cyclotomic multiple using a single flag, sparse rational functions and the double exponential bound on pole mass.
+- [R2487 v1](Yin_R_G2487_v1.md#finding) Checks the short character proof for two equations, the degree and height inputs and the treatment of dimension one.
+- [R2486 v1](Yin_R_G2486_v1.md#finding) Checks the exact orders of a real multiplier giving a positive circle measure and the examples with one exceptional point.
+- [R2485 v1](Yin_R_G2485_v1.md#finding) Checks the quantitative pole gap and multiplier bound, including the limits and necessary qualifications of the character argument.
+- [R2484 v1](Yin_R_G2484_v1.md#finding) Checks angular concentration of exceptional crossings, including the version allowing deletions.
+- [R2483 v1](Yin_R_G2483_v1.md#finding) Checks the positive real part argument for reciprocal sums, the uniform loss estimate and the integral pole test.
+- [R2482 v1](Yin_R_G2482_v1.md#finding) Checks sharpness of the quadratic loss for both canonical seeds, including the heights and the rational perturbation.
+- [R2481 v1](Yin_R_G2481_v1.md#finding) Checks signed circle crossings, low exterior counts, bounded chambers and sharpness by irreducible integer seeds.
 - [R2480 v1](Yin_R_G2480_v1.md#finding) Checks effective block counts, determinant growth and the bound for an affine skew perturbation.
 - [R2479 v1](Yin_R_G2479_v1.md#finding) Checks affine projections of strictly smaller positive measures, the common denominator and exceptions to the rank bound.
 - [R2478 v1](Yin_R_G2478_v1.md#finding) Checks the separation of two lattices for the same irreducible Salem polynomial, including the change at powers of three.

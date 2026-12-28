@@ -15,8 +15,40 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test angular concentration in the measure estimate and control of the seed by an integral inverse construction. |
+| priority | Test the cost of the circle crossings and visible poles for integral inverses with freely chosen padding. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="supply"></a>
+## Which integer seeds have controlled angular cost?
+
+On 28 December 2026 UTC I separated the loss estimate from the existence of the required integral seed.
+For a fixed Salem input the [crossing calculation](../claims/Yin_C_G0961_v1.md#statement) bounds the cases of one and two exterior roots at suitable delays.
+The [bounded regions in coefficient space](../claims/Yin_C_G0961_v2.md#threshold) end exactly at the delay plus the number of prescribed low coefficients for padding by \(z+1\) in the stated range.
+At the boundary there can be infinitely many irreducible integral seeds.
+An argument based on coefficient size alone must account for that threshold.
+
+For an arbitrary real seed the [positive real part estimate](../claims/Yin_C_G0961_v4.md#statement) uses a nonnegative trigonometric polynomial vanishing at the exceptional crossings and the interior zeros of the output.
+The cost of treating the \(k\) exceptional points separately is \(O(k^2/n)\) when \(k<n\).
+The [integral examples](../claims/Yin_C_G0961_v3.md#integer) attain this order for both standard seeds but have growing output measure.
+The [arithmetic conclusion](../claims/Yin_C_G0961_v4.md#arithmetic) forces \(k/\sqrt n\to\infty\) for each standard seed along any shrinking sequence.
+Even a linear number of defects can be treated together if they are sufficiently separated.
+With \(O(\sqrt n)\) interior zeros the [short arc criterion](../claims/Yin_C_G0961_v5.md#statement) therefore forces crowding after deleting any \(O(\sqrt n)\) exceptional circle points, including for Salem inputs.
+
+For moment sequences a [multiplier of bounded logarithmic cost](../claims/Yin_C_G0147_v285.md#statement) gives a gap for one simple disk pole, however small its positive weight.
+The [local orders](../claims/Yin_C_G0147_v286.md#statement) show which zeros of a real multiplier are necessary for positivity.
+The [one negative atom example](../claims/Yin_C_G0147_v286.md#variation) prevents replacing the cost by a bound for unweighted variation.
+The [general quantitative estimate](../claims/Yin_C_G0147_v285.md#gap) treats the sum over all actual disk poles.
+For the step with varying equations we use [a separate argument for the pair](../claims/Yin_C_G0147_v287.md#statement).
+
+The remaining test is arithmetic supply.
+For a reciprocal input \(P\) of degree \(2g\) and \(m>g\), the choice \(n=m+g\), \(Q=z^{m-g}P+1\) gives \(z^nQ-Q^*=(z^{2m}-1)P\).
+This separates the regularly spaced new roots from the original roots and gives control of the signs to test.
+I assigned the investigation of such padding and the possibility of allowing both signs of the multiplier.
+Separately I assigned the question of treating all dimension reductions in the pole estimate on a single flag.
+The [single flag proof](../claims/Yin_C_G0147_v288.md#flag) uses a derivative of one original equation after the last common nontorsion zero.
+It gives [one cyclotomic multiple for both reduced parts](../claims/Yin_C_G0147_v288.md#box) and lowers the [bound for the inverse pole sum](../claims/Yin_C_G0147_v288.md#poles) to a double exponential.
+Thus a characteristic of order \(o(\log\log(1/\mu))\) would suffice to contradict a shrinking total pole mass \(\mu\).
+The unrestricted question still requires a construction or an independent obstruction to concentration.
 
 <a id="mechanism"></a>
 ## Can a choice of seed prevent the loss of exterior mass?

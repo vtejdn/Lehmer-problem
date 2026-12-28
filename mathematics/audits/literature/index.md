@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Sel10](Sel10/readme.md#overview) | Unaudited discovery overview and the formula for a fractional delay. |
 | [Yu26](Yu26/readme.md#overview) | Unaudited discovery overview and the uniform radial error estimate. |
 | [vLM78](vLM78/readme.md#overview) | Unaudited discovery overview and the square root bound for a quadratic residue code. |
 | [Bed23](Bed23/readme.md#overview) | Unaudited discovery overview and the report of Straus's bound on unique differences. |
@@ -40,7 +41,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Gro03](Gro03/readme.md#overview) | Unaudited discovery overview of finite covers and [analytic comparison in Exposé XII](Gro03/readme.md#edition). |
 | [Mum61](Mum61/readme.md#overview) | Unaudited discovery overview of normal surfaces and [the two intersection arguments](Mum61/readme.md#edition). |
 | [Vak25](Vak25/readme.md#overview) | Unaudited discovery overview of degree and the Hodge index theorem in the [author's October edition](Vak25/readme.md#edition). |
-| [AAS25](AAS25/readme.md#overview) | Unaudited discovery overview and the [bounded common-zero character](AAS25/Yin_U001.md#aas25-u001). |
+| [AAS25](AAS25/readme.md#overview) | Unaudited discovery overview, [bounded common-zero character](AAS25/Yin_U001.md#aas25-u001) and [inputs and limits for varying equations](AAS25/Yin_U002.md#bound). |
 | [Sol09](Sol09/readme.md#overview) | Unaudited discovery overview and the [adjacent-slope count](Sol09/readme.md#slopes) for attribution. |
 | [CCG26b](CCG26b/readme.md#overview) | Unaudited discovery overview of the 19 December proof outline and the [Witt locator](CCG26b/readme.md#edition). |
 | [Ser26](Ser26/readme.md#overview) | Unaudited discovery overview and the [two-step Witt input](Ser26/Yin_U001.md#ser26-u001) with its [verification evidence](Ser26/Yin_U001.md#verification). |
@@ -185,7 +186,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [AS18](AS18/readme.md) | [Schinzel's rational specialization conjecture and the function-field theorem](AS18/Yin_U001.md#as18-u001) |
 | [ASZ17](ASZ17/readme.md) | [Effective intersections with torsion curves and simultaneous proper subsums](ASZ17/Yin_U001.md#asz17-u001) and [the auxiliary two-torus, degree and height bounds](ASZ17/Yin_U002.md#asz17-u002) |
 | [AV09](AV09/readme.md) | [Yin_U001](AV09/Yin_U001.md) |
-| [AV12](AV12/readme.md) | [Height outside torsion cosets and a rational hyperplane example](AV12/Yin_U001.md#av12-u001) · [Products of independent heights](AV12/Yin_U002.md#product) |
+| [AV12](AV12/readme.md) | [Height outside torsion cosets and a rational hyperplane example](AV12/Yin_U001.md#av12-u001) · [Products of independent heights](AV12/Yin_U002.md#product) · [Essential minimum in dimension at least two](AV12/Yin_U003.md#minimum) |
 | [AV19](AV19/readme.md#edition) | [Coefficient bounds indexed by position in the ordered support](AV19/Yin_U001.md#av19-u001) |
 | [AZ10](AZ10/readme.md) | [Yin_U001](AZ10/Yin_U001.md) |
 | [AZ90](AZ90/readme.md) | [Yin_U001](AZ90/Yin_U001.md) |

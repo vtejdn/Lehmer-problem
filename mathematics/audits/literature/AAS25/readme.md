@@ -17,3 +17,4 @@ The [retained preprint](../../../literature/pdf/AAS25--arxiv-v2.pdf#page=2) is t
 The theorem is on printed p. 2 and PDF p. 2.
 The proof starts in §6 on p. 13.
 See [the fixed-system use and descent to a number field](Yin_U001.md#aas25-u001).
+For quantitative use see the [degree and height inputs](Yin_U002.md#inputs), [limitations of the source argument](Yin_U002.md#limits) and the [two-equation derivation](../../../claims/Yin_C_G0147_v287.md#statement).

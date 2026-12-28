@@ -1,3 +1,9 @@
+## Selesnick's fractional delay formula
+
+Obtain the complete 20 May 2010 NYU notes and check the correspondence of [equation (5)](audits/literature/Sel10/readme.md#edition) on page 4.
+Certificate validation failed on direct download from the course site.
+The passage available in the web reader suffices for attribution.
+
 ## English translation of the article on Whitney's theorems
 
 Obtain the complete English PDF of [Kel'mans 1988](audits/literature/Kel88/readme.md#edition), pp. 239–241.

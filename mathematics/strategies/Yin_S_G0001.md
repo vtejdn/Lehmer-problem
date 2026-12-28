@@ -15,10 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test angular concentration in reciprocal sums and the existence of an integral seed with small loss. |
+| priority | Seek controlled integer seeds or an obstruction to the necessary concentration in reciprocal sums. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T10:46 UTC.
+I retain [S42](Yin_S_G0042.md#supply) for a direct arithmetic test.
+Both standard integral seeds must exhibit [large exterior counts](../claims/Yin_C_G0961_v4.md#arithmetic), and in the Salem case the [crowding condition](../claims/Yin_C_G0961_v5.md#statement) survives a growing number of deletions.
+The [examples reaching the quadratic loss](../claims/Yin_C_G0961_v3.md#integer) do not have small output measure.
+I assign one delegate the construction of seeds with regularly spaced extra roots and another the quantitative [integer series estimate](../claims/Yin_C_G0147_v285.md#gap).
+I will check whether the forced concentration can persist for all choices of the free coefficients.
+The tests apply to the [joint contract](../tasks/Yin_T_G0002_v1.md#contract) under [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns).
+They leave both alternatives open.
 
 2026-12-28T10:07 UTC.
 I pause [S41 and its branches](Yin_S_G0041.md#lattice-choice).
