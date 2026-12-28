@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R2528 v1](Yin_R_G2528_v1.md#finding) Checks the bound after estimating the order of differentiation, integral moments and their concentration, two indices and hyperbolic displacements.
+- [R2527 v1](Yin_R_G2527_v1.md#finding) Checks homogeneous cyclotomic forms, two isolated final coefficients and nonzero images of the entire denominator.
+- [R2526 v1](Yin_R_G2526_v1.md#finding) Checks the shifted Toeplitz minimum, its projection and the distinction between squared and logarithmic costs.
+- [R2525 v1](Yin_R_G2525_v1.md#finding) Checks finite quadratic minima for a rational fit, the sharp estimates beyond twice its degree and the endpoint example.
+- [R2524 v1](Yin_R_G2524_v1.md#finding) Checks the cyclic variation estimate, simultaneous compression, binomial products and the family of lifts in characteristic two.
+- [R2523 v1](Yin_R_G2523_v1.md#finding) Checks transferred costs of rational presentations, prescribed poles, transformed moments and sharp generator growth after a complex change of coordinates.
+- [R2522 v1](Yin_R_G2522_v1.md#finding) Checks selection before the second monomial map, the simultaneous sumset estimate and applications to minima and moments.
+- [R2521 v1](Yin_R_G2521_v1.md#finding) Checks complex initial coefficients, Laurent presentations, a companion of measure zero and Hermitian specializations.
+- [R2520 v1](Yin_R_G2520_v1.md#finding) Checks the exact optimization for a power of the denominator, finite upper error and changes with the permitted degree.
+- [R2519 v1](Yin_R_G2519_v1.md#finding) Checks the single exponential bound for signed orders, unrestricted partners, pole mass, moment variation and powers.
 - [R2518 v1](Yin_R_G2518_v1.md#finding) Checks the current proof of compatible dyadic changes, its Euler recursion and the conditional determinant test.
 - [R2517 v1](Yin_R_G2517_v1.md#finding) Checks the least admissible circle majorant, signed rate identities and the uniform lower bound on records.
 - [R2516 v1](Yin_R_G2516_v1.md#finding) Checks integral bases with a unit resultant and the fixed-input exponential rates.

@@ -31,9 +31,14 @@ These observations concern the argument in that edition.
 I have not certified the chapter as a theorem dependency.
 
 <a id="completion"></a>
-## Other leads
+## Simultaneous completion and a distance to cyclotomic factors
 
-I also inspected the statement of joint completion on [page 96](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=96), the height comparison on [pages 98–99](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=98) and the trace criterion on [pages 101–102](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=101).
+I read the statement of Theorem IV.1.1 on [page 96](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=96), the convolution and rounding argument on pages 96–97 and the criterion of Corollary IV.5.1 on [pages 98–99](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=98).
+For fixed tuple size and bounded joint height the theorem asserts a common multiplier of measure one giving bounded coefficient sum, assuming coprimality over the rational Laurent ring.
+For a pair the logarithm of the joint height there differs from the integral of the logarithm of the larger modulus by at most \((\log 2)/2\).
+The [trace criterion on pages 101–102](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=101) formulates completion for bounded-measure inputs without cyclotomic factors in terms of the squared norm after rounding the Euler coordinates.
+These comparisons concern the stated qualitative criteria.
+I did not verify all the steps removing common factors or use these theorems as premises of the quantitative argument.
 These are leads for testing the cost of a short multiple.
 This selection does not assess the results on the house, the computer-assisted arguments or the preprint as a whole.
 
@@ -56,12 +61,12 @@ Lemmas I.2.6 and I.2.7 concern a single circle and suggest a comparison with fin
 These are method and statement locators.
 I have not certified the matrix determinant estimates or either main theorem of Chapter I.
 
-<a id="completion"></a>
-## Simultaneous completion and a distance to cyclotomic factors
+<a id="positive"></a>
+## Positive kernels and expansive polynomials
 
-I read the statement of Theorem IV.1.1 on [page 96](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=96), the convolution and rounding argument on pages 96–97 and the criterion of Corollary IV.5.1 on [pages 98–99](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=98).
-For fixed tuple size and bounded joint height the theorem asserts a common multiplier of measure one giving bounded coefficient sum, assuming coprimality over the rational Laurent ring.
-For a pair the logarithm of the joint height there differs from the integral of the logarithm of the larger modulus by at most \((\log 2)/2\).
-The [trace criterion on pages 101–102](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=101) formulates completion for bounded-measure inputs without cyclotomic factors in terms of the squared norm after rounding the Euler coordinates.
-These comparisons concern the stated qualitative criteria.
-I did not verify all the steps removing common factors or use these theorems as premises of the quantitative argument.
+I checked [Section VIII.1.6, pp. 167–168](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=167) in the same edition on 28 December 2026 UTC.
+Theorem VIII.1.8 on page 167 defines two indices for Salem numbers, one by expansive polynomials and the other by positive semidefinite integer data with a real exponential subtracted.
+It compares the indices on bounded intervals and states a logarithmic lower bound for the expansive index as the Salem number approaches one.
+The moment representation and the second difference in (VIII.1.3) on page 168 suggest a comparison with the integral displacement representation in [C904 v78](../../claims/Yin_C_G0904_v78.md#moments).
+I checked the definitions and the comparison of the formulas.
+I do not use the theorem or its proof as a premise.

@@ -15,10 +15,17 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare joint height against unrestricted polynomial partners and test which supports survive cancellation. |
+| priority | Compare the costs of integral partners at two powers when other factors are uncontrolled. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T14:52 UTC.
+The [selection argument](Yin_S_G0048.md#comparison) reaches logarithmic growth of the cost even at unrestricted degrees.
+The construction attempts still have a degree loss or require information about a particular factor unavailable from the whole polynomial.
+I kept S48 active for [a test on powers](Yin_S_G0048.md#powers) proposed in the strategy search.
+It allows two unrelated equations and other factors, which can be essential when a short representation of the minimum itself is unavailable.
+The [earlier pullback route](Yin_S_G0019.md#pullbacks) still lacks the required supply of low cost maps.
 
 2026-12-28T13:42 UTC.
 I paused [S47](Yin_S_G0047.md#comparison) after comparing scalar weights, arc counts and divisibility at a fixed degree ratio.
