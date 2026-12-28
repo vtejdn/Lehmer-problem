@@ -15,10 +15,29 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the remaining freedom in the isometry construction and compare it with a new mechanism for the unrestricted question. |
+| priority | Seek positive measure from two integral forms differing by a square and test the size of the minors required of their column decompositions. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T07:47 UTC.
+For [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common problem](../tasks/Yin_T_G0002_v1.md#contract), I give priority to constructing counterexamples through [two integral forms](Yin_S_G0040.md#mechanism).
+The new proposal makes integrality automatic and bounds total measure by the relative cost of one square.
+It leaves one spectral test, the presence of an exterior eigenvalue.
+The [converse for each polynomial](../claims/Yin_C_G0958_v1.md#chain) shows why a general obstruction here would also settle the gap question.
+I assign [two different column lists](Yin_S_G0040.md#tests) and test whether a restriction on just one list can exclude small positive measure.
+A second assignment tests the effect of degree drops on the lower bound for minors.
+
+I set aside periodic constructions whose reciprocal polynomial is the norm of a monic polynomial of bounded trace degree over a cyclotomic field with integral coefficients in that field.
+For a shrinking positive total measure, every conjugate reciprocal polynomial has roots of modulus at most two eventually.
+Their inverses are also roots, so the trace roots have modulus at most four.
+Bounded trace degree then bounds the coefficients and the quotient integral in [C345 v981](../claims/Yin_C_G0345_v981.md#statement) with no poles.
+Its positive lower bound for the average contradicts shrinking total measure even if the conductor varies.
+Reconsider this comparison with genuinely growing trace degree and an unbounded quotient.
+
+The [tests of the original order](Yin_S_G0039.md#original-order) have removed the equal weight option and a neighborhood of it.
+The other remaining test concerns mixed actions on pairs with no control over denominators.
+I limit it to sampling the output at roots of unity and comparing multiplicities, while the main construction proceeds independently.
 
 2026-12-28T07:17 UTC.
 For [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common problem](../tasks/Yin_T_G0002_v1.md#contract), I reduce the [isometry search](Yin_S_G0039.md#remaining) to two tests of arithmetic freedom.

@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R2454 v1](Yin_R_G2454_v1.md#finding) Checks the comparable weight theorem independently, including uniformity, averaging and the two norm argument.
+- [R2453 v1](Yin_R_G2453_v1.md#finding) Checks finite places for changes mixing classes of roots, including the Laurent expansions and cycles.
+- [R2452 v1](Yin_R_G2452_v1.md#finding) Checks the exact cost infimum for two integral involutions, the column chains and the determinant sign.
+- [R2451 v1](Yin_R_G2451_v1.md#finding) Checks the effect of comparable weights and small mean deviation on the recovery of the rational isometry.
+- [R2450 v1](Yin_R_G2450_v1.md#finding) Checks rigidity of the equal weight metric on the first half of the even power sequence.
 - [R2449 v1](Yin_R_G2449_v1.md#finding) Checks the counts of changes of sign, local and global bounds, the mesh parity test and the example.
 - [R2448 v1](Yin_R_G2448_v1.md#finding) Checks the weighted rotation estimates, the common form and the group consequences for varying nullity.
 - [R2447 v1](Yin_R_G2447_v1.md#finding) Checks the isometry representation for a nonreal trace conjugate and exclusions for the small field actions.
