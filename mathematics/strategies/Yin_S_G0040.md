@@ -15,8 +15,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test fixed integral pairs with unrestricted minors and the denominators of nearby isometries. |
+| priority | Compare rational isometries of small rank difference with the denominators in the bordered pencil. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="fixed-spectra"></a>
+## What can be learned with the spectrum fixed?
+
+On 28 December 2026 UTC I ended the test of complementary fixed lattices as a restriction on the spectrum.
+They already allow [every monic reciprocal integral polynomial of positive even degree with constant term one](../claims/Yin_C_G0958_v7.md#blocks).
+For a prescribed integral pair, the [Jordan criterion](../claims/Yin_C_G0958_v7.md#criterion) is exact.
+Whenever feasible, one can approximate the spectral lower bound for the cost even in [any prescribed feasible residue classes](../claims/Yin_C_G0958_v7.md#residues).
+One can also use [a common list](../claims/Yin_C_G0958_v7.md#orbit), separately from the residue assertion.
+These operations hold the polynomial fixed throughout.
+
+I retain one comparison with the [bordered pencil](Yin_S_G0041.md#tests).
+When one changes a single involution to preserve the second form exactly, can the characteristic polynomial of the resulting rational isometry have a small denominator?
+Test both a single irreducible input and the effect of cyclotomic factors.
+I defer further choices of integral pairs without a mechanism to give a new exterior spectrum.
 
 <a id="large-minors"></a>
 ## Which restrictions survive a change of columns?

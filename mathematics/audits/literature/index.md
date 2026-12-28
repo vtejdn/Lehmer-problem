@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [AN16](AN16/readme.md#overview) | Unaudited discovery overview and a comparison with near invariance of the hypercube. |
+| [BBLM05](BBLM05/readme.md#overview) | Unaudited discovery overview and entropy tensorization on independent coordinates. |
+| [CSS12](CSS12/readme.md#overview) | Unaudited discovery overview and the sign, square and congruence identities for Pfaffians. |
 | [Sey80](Sey80/readme.md#overview) | Unaudited discovery overview and [the small separation alternative](Sey80/Yin_U001.md#decomposition) in the proof of the regular matroid decomposition theorem. |
 | [Kel88](Kel88/readme.md#overview) | Unaudited discovery overview and the three-connected case of Whitney's theorem in the English translation. |
 | [SW10](SW10/readme.md#overview) | Unaudited discovery overview and a comparison with recognition of integral cut lattices of regular matroids. |
@@ -140,7 +143,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [CC23](CC23/readme.md#editions) | The Gomory–Hu comparison in the journal and preliminary texts. |
 | [Gra84](Gra84/readme.md#edition) | [Canonical lattice slopes and the finite fibres of the exterior lattice assignment](Gra84/Yin_U001.md#gra84-u001). |
 | [For19](For19/readme.md#edition) | Andréief's integration formula for weighted evaluation determinants. |
-| [Fuk19](Fuk19/readme.md#edition) | Blichfeldt's theorem and Minkowski's convex body theorem for the integer lattice. |
+| [Fuk19](Fuk19/readme.md#overview) | Unaudited discovery overview and [selected statements](Fuk19/readme.md#edition) on lattice points, reduced bases and sums of four squares. |
 | [Kla22](Kla22/readme.md#edition) | Log-concavity of projections of uniform measures on convex bodies. |
 | [Mes06](Mes06/readme.md) | [Support of the finite Fourier transform](Mes06/Yin_U001.md#mes06-u001) for arbitrary finite abelian groups. |
 | [Tao05](Tao05/readme.md#edition) | Prime cyclic case of the finite Fourier inequality and its normalization. |

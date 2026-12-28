@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R2468 v1](Yin_R_G2468_v1.md#finding) Checks the realization of every Salem number by a bordered pencil and the sharp limiting cost.
+- [R2467 v1](Yin_R_G2467_v1.md#finding) Checks the rank estimates from a lattice index or cube images and the application to a path with arbitrary skew part.
+- [R2466 v1](Yin_R_G2466_v1.md#finding) Checks the Pfaffian expansion and the obstruction for an arbitrary weighted matching.
+- [R2465 v1](Yin_R_G2465_v1.md#finding) Checks feasibility and approximation at a fixed pair of integral involutions, including the prescribed residues.
+- [R2464 v1](Yin_R_G2464_v1.md#finding) Checks the single real pair, the two cost tests and the uniform gap for arbitrary tridiagonal splittings of the path.
 - [R2463 v1](Yin_R_G2463_v1.md#finding) Checks the linear orbit length bound and the cost of a unimodular presentation.
 - [R2462 v1](Yin_R_G2462_v1.md#finding) Checks the full current argument for the simultaneous lattice slope bound and its applications.
 - [R2461 v1](Yin_R_G2461_v1.md#finding) Checks the completion of a dense graph in a unimodular list and the example at lower connectivity.

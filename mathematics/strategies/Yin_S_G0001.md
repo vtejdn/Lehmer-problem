@@ -15,10 +15,22 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether fixed integral involutions constrain the spectrum and seek a construction with a certificate of positive measure. |
+| priority | Test the bordered pencil for a shrinking positive spectrum and determine how far it extends beyond Salem numbers. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T08:57 UTC.
+For [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [the joint problem](../tasks/Yin_T_G0002_v1.md#contract), I give priority to [bordered integral pencils](Yin_S_G0041.md#mechanism).
+The construction forces positive measure, and the sharp cost over presentations is now known for every Salem number.
+The next tests separate two issues.
+One is whether the congruence and the large determinant forced by small measure permit a construction on an explicitly described lattice.
+The other is whether a comparable cost test can retain the [entire expanding spectrum](Yin_S_G0041.md#several) of an unrestricted reciprocal polynomial.
+I assign the lattice and realization tests separately and take responsibility for the full cost comparison.
+
+The [fixed pair test](Yin_S_G0040.md#fixed-spectra) leaves the choice of a small positive spectrum open even with prescribed residues.
+I retain the denominator comparison for both approaches and defer more tests of the same spectra.
+In particular, excluding a path presentation or proving the Salem case alone would leave the full objective open.
 
 2026-12-28T08:26 UTC.
 For [the common problem](../tasks/Yin_T_G0002_v1.md#contract) under [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns), the priority is still to produce small positive total measure.
