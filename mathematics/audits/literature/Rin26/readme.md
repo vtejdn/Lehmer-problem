@@ -55,3 +55,13 @@ No such covector is available in one dimension.
 Lemmas I.2.6 and I.2.7 concern a single circle and suggest a comparison with finite Gram determinants.
 These are method and statement locators.
 I have not certified the matrix determinant estimates or either main theorem of Chapter I.
+
+<a id="completion"></a>
+## Simultaneous completion and a distance to cyclotomic factors
+
+I read the statement of Theorem IV.1.1 on [page 96](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=96), the convolution and rounding argument on pages 96–97 and the criterion of Corollary IV.5.1 on [pages 98–99](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=98).
+For fixed tuple size and bounded joint height the theorem asserts a common multiplier of measure one giving bounded coefficient sum, assuming coprimality over the rational Laurent ring.
+For a pair the logarithm of the joint height there differs from the integral of the logarithm of the larger modulus by at most \((\log 2)/2\).
+The [trace criterion on pages 101–102](../../../literature/pdf/Rin26--hexagon-v1.pdf#page=101) formulates completion for bounded-measure inputs without cyclotomic factors in terms of the squared norm after rounding the Euler coordinates.
+These comparisons concern the stated qualitative criteria.
+I did not verify all the steps removing common factors or use these theorems as premises of the quantitative argument.

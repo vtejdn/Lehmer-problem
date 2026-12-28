@@ -15,10 +15,16 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test how to control the boundary energy of an individual shrinking record in one variable. |
+| priority | Compare joint height against unrestricted polynomial partners and test which supports survive cancellation. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T13:42 UTC.
+I paused [S47](Yin_S_G0047.md#comparison) after comparing scalar weights, arc counts and divisibility at a fixed degree ratio.
+The unit construction identifies the exact rate in the positive range but does not bound that rate on a sequence of records.
+I selected [S48](Yin_S_G0048.md#sumsets) to test arbitrary degrees using the additive structure of supports before cancellation.
+The other deferred constructions still lack their required control on the original records.
 
 2026-12-28T13:12 UTC.
 I paused [S46](Yin_S_G0046.md#classes) after comparing uniform counts with the supply from substitutions and restricted field extensions.

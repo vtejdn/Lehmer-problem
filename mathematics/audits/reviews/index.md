@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R2518 v1](Yin_R_G2518_v1.md#finding) Checks the current proof of compatible dyadic changes, its Euler recursion and the conditional determinant test.
+- [R2517 v1](Yin_R_G2517_v1.md#finding) Checks the least admissible circle majorant, signed rate identities and the uniform lower bound on records.
+- [R2516 v1](Yin_R_G2516_v1.md#finding) Checks integral bases with a unit resultant and the fixed-input exponential rates.
+- [R2515 v1](Yin_R_G2515_v1.md#finding) Checks clipped arc discrepancies, comparisons with signed corrections and lower bounds on Euler exponents.
+- [R2514 v1](Yin_R_G2514_v1.md#finding) Checks the residue-class obstruction for scalar weights and the test for concentrated fibers.
+- [R2513 v1](Yin_R_G2513_v1.md#finding) Checks compulsory factors, joint minimization and the finite distribution of successive minima.
 - [R2512 v1](Yin_R_G2512_v1.md#finding) Checks the number of small polynomials over towers excluding an alternating section and the fixed-field quasi-polynomials.
 - [R2511 v1](Yin_R_G2511_v1.md#finding) Checks weighted counts in a single coefficient class by root orders and confluent determinants.
 - [R2510 v1](Yin_R_G2510_v1.md#finding) Checks reverse prediction on integral Euler coordinates, the radius restriction and the cyclotomic examples.

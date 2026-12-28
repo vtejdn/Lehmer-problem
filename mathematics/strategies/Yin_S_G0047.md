@@ -14,9 +14,23 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test how much of the cost survives angular smoothing and how divisibility constrains a competing upper bound in one variable. |
+| disposition | paused |
+| priority | Resume with arithmetic control of the exceptional fibers or a small signed discrepancy on the actual records. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="comparison"></a>
+## Decision after the circle tests
+
+On 28 December 2026 UTC I paused this route without subroutes.
+The [successive minima comparison](../claims/Yin_C_G0933_v208.md#statement) bounds how much a dimension count can gain from the compulsory factors.
+The [residue-class test](../claims/Yin_C_G0933_v209.md#obstruction) gives a finite obstruction to the proposed improvement by scalar weights, with [a necessary condition on concentrated fibers](../claims/Yin_C_G0933_v209.md#test).
+The [arc count estimate](../claims/Yin_C_G0933_v210.md#statement) recovers the cost by clipped local discrepancies for positive measures and yields [lower bounds for the Euler exponents](../claims/Yin_C_G0933_v210.md#euler) even after deletion of multiples.
+The [unit construction](../claims/Yin_C_G0933_v211.md#statement) and [least admissible majorant](../claims/Yin_C_G0933_v212.md#statement) identify the exact positive exponential cost of avoiding the input at each fixed polynomial.
+At every fixed cap \(R+1>2\) this [cost on shrinking records](../claims/Yin_C_G0933_v212.md#records) grows at least as fast as \(\mu^{-1/3}\).
+The construction attains the forced rate as the cutoff grows.
+It gives no independent upper estimate on the rate as the input varies.
+Resume with a mechanism controlling the actual weights on the exceptional fibers in (7) of the residue test or giving the [small signed discrepancy](../claims/Yin_C_G0933_v210.md#limits) on the records.
+The next test in [S48](Yin_S_G0048.md#sumsets) removes the restriction on the degree of the comparison polynomial.
 
 <a id="circle"></a>
 ## Which step really needs another variable?
@@ -37,8 +51,8 @@ In the multivariate argument a short side of the exponent rectangle restricts th
 The width needed to pay for changing the circle density is measured in a separate direction.
 In one variable the two widths coincide.
 A strategy delegate and I independently selected residue classes of exponents as a way to limit the multiplicity in one variable.
-The delegate will test the retained frequencies.
-I will compare the successive minima of a weighted space of integer polynomials with the dimensions lost by requiring divisibility by powers of the input.
+The delegate tested the retained frequencies.
+I compared the successive minima of a weighted space of integer polynomials with the dimensions lost by requiring divisibility by powers of the input.
 On a strict record, replacing the root by a power preserves its degree.
 This can reduce the possible multiplicity relative to the span.
 One must still show that the frequencies retained by the test carry enough of the original energy and pay for both the measure and the changed mean.
