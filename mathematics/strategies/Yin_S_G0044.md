@@ -14,9 +14,21 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether a construction using the total measure can control a single integral square after allowing a denominator of bounded measure. |
+| disposition | paused |
+| priority | Resume with arithmetic control of the square class of a short multiple on strict records. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="denominator"></a>
+## Decision after testing denominators and cyclotomic factors
+
+On 28 December 2026 UTC I paused the search for a bounded-cost denominator.
+The delegate's [reduction](../claims/Yin_C_G0962_v3.md#cost) shows that for squares on squarefree inputs of bounded measure the same question can be asked with no denominator, by seeking bounded coefficient sum of \(P D^2\) for some nonzero integral Laurent polynomial \(D\).
+The reduction also covers each fixed higher power on this class.
+The [cyclotomic obstruction](../claims/Yin_C_G0962_v3.md#cyclotomic) forces arbitrarily many terms already for measure zero, and survives adjoining a nontorsion factor.
+Strict records have no such cyclotomic factor.
+For those inputs the [test with powers of an original root](../claims/Yin_C_G0962_v3.md#records) instead shows that the total weight of the corrections must grow at least on the reciprocal measure scale for squares, unless some other nontorsion sources are used.
+These tests leave the original construction open.
+I would resume with a mechanism forcing a short multiple in this prescribed square class on the strict records, or evidence that [orders after reduction](../claims/Yin_C_G0962_v3.md#test) impose a new restriction on those records.
 
 <a id="powers"></a>
 ## The weaker inequality and the cost of a denominator

@@ -5,6 +5,11 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [WW16](WW16/readme.md#overview) | Unaudited discovery overview and the maximum volume construction of an Auerbach basis. |
+| [BK15](BK15/readme.md#overview) | Unaudited discovery overview and the volume product of a symmetric convex body. |
+| [HS07](HS07/readme.md#overview) | Unaudited discovery overview and the lowest vertex of a typical cell. |
+| [Pre73](Pre73/readme.md#overview) | Unaudited discovery overview and log concavity under integration on a convex set. |
+| [PS13](PS13/readme.md#overview) | Unaudited discovery overview and erasures along eigenvalue cycles. |
 | [LN06](LN06/readme.md#overview) | Unaudited discovery overview and the homoclinic coupling requirement for denoising. |
 | [NZ20](NZ20/readme.md#overview) | Unaudited discovery overview and the Gaussian overlap criterion. |
 | [AW10](AW10/readme.md#overview) | Unaudited discovery overview and the causal and noncausal Poisson information formulas. |

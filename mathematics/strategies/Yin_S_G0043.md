@@ -14,9 +14,26 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Separate the fine-resolution effect at fixed input from predictions uniform on shrinking sequences and seek an incompatible lower bound for posterior error. |
+| disposition | paused |
+| priority | Resume with an arithmetic lower bound on uncertainty that distinguishes shrinking measure. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="uniform"></a>
+## Decision after estimating the collision integral
+
+On 28 December 2026 UTC I paused the test based on the existence of the two-sided transition.
+The first delegate proved the [fine-width limit at fixed input](../claims/Yin_C_G0933_v202.md#statement) and identified the [thin support](../claims/Yin_C_G0933_v202.md#thin) needed for a mixture of translations.
+For the strict past I obtained a [weighted volume estimate](../claims/Yin_C_G0933_v200.md#statement) and a delegate determined the [negative determinant threshold](../claims/Yin_C_G0933_v201.md#statement).
+Combining the [estimate for translated boxes](../claims/Yin_C_G0933_v203.md#statement) with the [information cost of the anchor](../claims/Yin_C_G0933_v204.md#statement) identifies a real model for the strict-past error for bounded exterior count.
+
+A separate [Gaussian estimate for the actual collision integral](../claims/Yin_C_G0933_v205.md#statement) gives the two-sided transition independently of degree, number of exterior roots and distance of the positive measure from zero, under any fixed measure bound.
+In particular the [deletions and extra past data](../claims/Yin_C_G0933_v205.md#consequence) can also be handled without a shrinking assumption.
+The [random corrections](../claims/Yin_C_G0933_v206.md#statement) supplied by a delegate give nonzero displacements with finite second moment below the threshold at sufficiently fine resolution on every fixed irreducible input with both expansion and neutral roots.
+Above the threshold the [contact count](../claims/Yin_C_G0933_v206.md#contacts) constrains other possible displacements.
+Finiteness alone would still leave open the size of the moment on a varying family.
+
+A useful new test would have to distinguish shrinking measure, for instance through an upper construction on strict records contradicting the [single-frequency restrictions](../claims/Yin_C_G0933_v136.md#statement) at a fixed width.
+Further improvement of the resolution error alone has no identified implication for the common question.
 
 <a id="threshold"></a>
 ## Which observations would contradict small measure?

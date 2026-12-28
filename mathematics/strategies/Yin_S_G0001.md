@@ -15,10 +15,22 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test uncertainty of observed torus orbits and the construction of rational functions with a controlled square. |
+| priority | Compare finite realization criteria for exterior points with the cost of constructing the required observations. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T12:14 UTC.
+I paused [S43](Yin_S_G0043.md#uniform) and [S44](Yin_S_G0044.md#denominator).
+The prediction transition at vanishing widths holds at every bounded positive measure independently of exterior count.
+The square test with denominators still requires a short multiple in a prescribed square class on the strict records.
+The alternatives left open in these two tests require additional arithmetic information.
+
+I selected [finite observations of the exterior roots](Yin_S_G0045.md#prefix) for [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common question](../tasks/Yin_T_G0002_v1.md#contract).
+The infinite criterion is already available.
+I separated the extraction of an integer polynomial from the construction of data that might force such extraction.
+I also assigned a test of the quadratic summability condition before inversion of the divisor sums.
+The decision to proceed will depend on the comparison between the cost of the available data and the length needed for extraction.
 
 2026-12-28T11:29 UTC.
 I paused [S42](Yin_S_G0042.md#selection) after testing both the signs for regular padding and the freedom in the central coefficients.

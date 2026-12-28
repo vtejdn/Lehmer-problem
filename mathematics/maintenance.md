@@ -1,3 +1,9 @@
+## Hyperplane tessellations
+
+Obtain the complete [Hug and Schneider article](audits/literature/HS07/readme.md#edition) and check the correspondence of Section 3 and the relation between the two sampling laws.
+The author's download now redirects to a profile and the publisher returned HTTP 503.
+The web reader supplied the passages needed for comparison.
+
 ## Selesnick's fractional delay formula
 
 Obtain the complete 20 May 2010 NYU notes and check the correspondence of [equation (5)](audits/literature/Sel10/readme.md#edition) on page 4.
