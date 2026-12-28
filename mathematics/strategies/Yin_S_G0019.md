@@ -44,6 +44,10 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 <a id="pullbacks"></a>
 ## Complete outputs of a varying rational substitution
 
+On 28 December 2026 UTC I retained the pause after the [five-disk comparison](../claims/Yin_C_G0345_v1018.md#rotations).
+The [fixed rotation pencil](../claims/Yin_C_G0345_v1019.md#scope) excludes whole rotated power substitutions at the endpoints without bounding their measures below.
+The [two known values](../claims/Yin_C_G0345_v953.md#rotations) still supply no upper estimates for the three additional values.
+
 2026-12-28T04:20 UTC.
 The [bounded comparison](../computations/programs/Yin_J_G0219/readme.md#results) tests every target at \(q=3,5,7\) on 72 primitive Salem inputs and comparable binomials.
 An adjusted equality at rank 14 for \(q=3\) and slack \(d/5\) at rank 28 for \(q=5\) rule out claiming uniform separation from the adjusted floor.

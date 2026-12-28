@@ -15,10 +15,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the two low-cost values obtained from a shrinking record can be extended to a finite set forcing an exceptional rational map. Require an actual supply of values before further fixed-family exclusions. |
+| priority | Test whether the relative width bound leads to a construction on many short directions or a conditional comparison supplied by every shrinking record. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T05:55 UTC.
+Under the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common contract](../tasks/Yin_T_G0002_v1.md#contract), I select [S38](Yin_S_G0038.md#mechanism) for a bounded comparison in both directions.
+The [five disks](../claims/Yin_C_G0345_v1018.md#statement) suffice for the exceptional rational map test.
+The two known inexpensive values supply no such set.
+The [endpoint obstruction](../claims/Yin_C_G0345_v1019.md#statement) excludes completing that set by the specified products, and the [individual root test](../claims/Yin_C_G0345_v1019.md#partial) requires a further field hypothesis.
+I curtail this search until a construction gives more values from the actual input.
+
+The [short word comparison](../claims/Yin_C_G0952_v1.md#density) and [equivalence at two](../claims/Yin_C_G0953_v1.md#equivalence) leave missing upper estimates or local congruences, as recorded in [S2](Yin_S_G0002.md#three-spectra) and [S37](Yin_S_G0037.md#separated-sums).
+Both remain paused, as does [S19](Yin_S_G0019.md#pullbacks).
+A separate search for a construction led to the [relative width bound](../claims/Yin_C_G0954_v1.md#face), which works with arbitrarily many terms and arbitrary coefficients on the face.
+I assigned the [two tests in S38](Yin_S_G0038.md#tests) to determine whether many short directions can support shrinking positive measure and whether a conditional comparison can be forced by actual one-variable records.
+The distinction between the two support dimensions is essential for assessing any return to the contract.
 
 2026-12-28T05:16 UTC.
 I pause [S37](Yin_S_G0037.md#mechanisms) after testing both directions of the [common contract](../tasks/Yin_T_G0002_v1.md#contract) under [the individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns).

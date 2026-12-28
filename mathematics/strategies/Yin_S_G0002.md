@@ -17,6 +17,16 @@ author: Yin
 | disposition | paused |
 | priority | Paused together with child S7 after C856v1 excluded uniform critical-mean caps across units and L451v1--v2 isolated the dyadic and norm-ratio costs of fixed-dimensional Breuillard lifts. Reopen only on a uniform finite original-law core construction (h_A <= 2m and mu_A <= C d/m on near-one power-stable endpoints) or an input-dependent non-solvable tuple paying all finite-place radii and exceptional infinite places. |
 
+<a id="three-spectra"></a>
+## Prescribing three small spectra
+
+On 28 December 2026 UTC I retained the pause after testing [integral matrices with prescribed spectra](../claims/Yin_C_G0952_v1.md#input).
+Even with all finite places controlled, an irreducible pair with two nontorsion spectra forces [commutator expansion on a positive proportion of embeddings](../claims/Yin_C_G0952_v1.md#density) as the three absolute heights tend to zero.
+With more generators the [test on short words](../claims/Yin_C_G0952_v1.md#words) still needs an independent upper bound tied to shrinking total measure.
+Prescribing small spectra for pairs and their products leaves those additional words uncontrolled.
+
+## Allocation and earlier obstructions
+
 **Current allocation.** This route and [S7](Yin_S_G0007.md#route) are paused and available for selection under the [current G0001 decision](../tasks/Yin_T_G0001_v1.md#current-decision).
 Under the [Task's strategy discretion](../tasks/Yin_T_G0001_v1.md#strategy-discretion) and [adaptive allocation](Yin_S_G0001.md#adaptive-allocation), the original-law affine-growth question is an independently selectable proof alternative whose priority and effort may be reassessed without a fixed ordering behind counterexample work.
 The adopted [critical-mean scaling theorem](../claims/Yin_C_G0856_v1.md#decision-whole-independent-review-2026-11-04) excludes a mean cap over all algebraic units, even at one fixed positive rate and Mahler measure.

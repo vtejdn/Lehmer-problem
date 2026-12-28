@@ -23,6 +23,15 @@ author: Yin
 | --- | --- | --- |
 | predecessor | [Macro-strategic rebalancing in S1](Yin_S_G0001.md#adaptive-allocation) | Opened on 2026-12-28 UTC after C345v1016--v1017, C948v5, C933v178 and C147v284 isolated the shared missing-upper-construction barrier and showed that fixed-positive-measure binomial controls already attain the leading return-degree lower bounds. |
 
+<a id="separated-sums"></a>
+## Integer divisors on large alternating blocks
+
+On 28 December 2026 UTC I checked a possible source of modular information from sums of products of many conjugates.
+The [upper estimate](../claims/Yin_C_G0953_v1.md#bound) distinguishes shrinking records from [fixed positive controls](../claims/Yin_C_G0953_v1.md#control) at exponents as large as the degree.
+For separated binary sums with a subexponential term count, substantial divisibility at two is [equivalent](../claims/Yin_C_G0953_v1.md#equivalence) to a local condition on almost every label of the chosen block at every place above two.
+The condition is already costly by [the pair estimate](../claims/Yin_C_G0953_v1.md#local).
+The route remains paused pending an independent source of arithmetic constraints on the actual inputs.
+
 <a id="mechanisms"></a>
 ## Breakthrough Target and Mechanism
 

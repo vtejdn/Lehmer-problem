@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Bre11](Bre11/readme.md#overview) | Unaudited discovery overview of gaps in normalized matrix height and eigenvalue heights of short words. |
+| [Gol04](Gol04/readme.md#overview) | Unaudited discovery overview of trace coordinates for pairs and triples, with [two checks of signs](Gol04/Yin_U001.md#signs). |
 | [Aud14](Aud14/readme.md#overview) | Unaudited discovery overview of singular value perturbations and the trace norm case. |
 | [LS14](LS14/readme.md#overview) | Unaudited discovery overview of finite-dimensional unitary dilations. |
 | [BE22](BE22/readme.md#overview) | Unaudited discovery overview of matching distances and duality for finite measures. |
