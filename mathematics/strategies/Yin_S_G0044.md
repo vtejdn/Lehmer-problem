@@ -1,0 +1,43 @@
+---
+author: Yin
+---
+
+# Integer powers and positive forms controlled by a small polynomial
+
+## Task associations
+
+| Task | Scope |
+| --- | --- |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Obtain a uniform gap by constructing a rational power or a positive integral form at bounded logarithmic cost for every putative small input. |
+
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Test whether a construction using the total measure can control a single integral square after allowing a denominator of bounded measure. |
+| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="powers"></a>
+## The weaker inequality and the cost of a denominator
+
+On 28 December 2026 UTC I separated the following question from the [choice of a seed in a reciprocal sum](Yin_S_G0042.md#supply).
+For an irreducible reciprocal input \(P\) of small positive total logarithmic measure, try to find nonzero integer Laurent polynomials \(A,B\) with
+\[
+          2m(B)+\int\log^+\frac{|A/B|^2}{|P|}\,d\sigma=O(1)
+\]
+for probability arclength \(d\sigma\).
+The [selection of orders modulo two](../claims/Yin_C_G0147_v289.md#powers) and [denominator estimate](../claims/Yin_C_G0147_v289.md#denominators) would then give a uniform lower bound on \(m(P)\).
+There is no coprimality condition, even if the denominator or numerator has many factors in common with the given input.
+[Projection in an integral positive semidefinite form](../claims/Yin_C_G0147_v289.md#gram) reduces a more flexible representation to a single row.
+
+An [exact integral decomposition](../claims/Yin_C_G0962_v1.md#cost) can require large multipliers even when a dominated square is immediate.
+There are also [strictly positive symbols](../claims/Yin_C_G0962_v2.md#statement) with monic irreducible reciprocal polynomials for which even one integer square needs a large scalar, regardless of its degree.
+The latter examples have growing logarithmic measure.
+Both tests caution against using strict positivity or the existence of a rational Gram representation alone.
+A real sign change of the symbol at a simple circle root also precludes such a positive representation of that symbol.
+The displayed integral permits those roots.
+
+I will test constructions of the numerator and denominator together using the smallness of the measure, including corrections by cyclotomic factors.
+The next decision is whether this extra freedom makes the cost controllable for a full class of potential shrinking inputs, or whether the proposed correction has a separate arithmetic obstruction.
+The lower bound for the cost alone leaves the original question open.

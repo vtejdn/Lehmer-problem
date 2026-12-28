@@ -5,6 +5,11 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [LN06](LN06/readme.md#overview) | Unaudited discovery overview and the homoclinic coupling requirement for denoising. |
+| [NZ20](NZ20/readme.md#overview) | Unaudited discovery overview and the Gaussian overlap criterion. |
+| [AW10](AW10/readme.md#overview) | Unaudited discovery overview and the causal and noncausal Poisson information formulas. |
+| [DTU17](DTU17/readme.md#overview) | Unaudited discovery overview and the de la Vallée Poussin kernel. |
+| [AP09](AP09/readme.md#overview) | Unaudited discovery overview and the attribution of the Motzkin sextic. |
 | [Sel10](Sel10/readme.md#overview) | Unaudited discovery overview and the formula for a fractional delay. |
 | [Yu26](Yu26/readme.md#overview) | Unaudited discovery overview and the uniform radial error estimate. |
 | [vLM78](vLM78/readme.md#overview) | Unaudited discovery overview and the square root bound for a quadratic residue code. |

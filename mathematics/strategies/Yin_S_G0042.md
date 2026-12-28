@@ -14,9 +14,27 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the cost of the circle crossings and visible poles for integral inverses with freely chosen padding. |
+| disposition | paused |
+| priority | Resume with control of the exceptional seed or a construction moving many coefficients together at bounded signed cost. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="selection"></a>
+## The remaining choice of coefficients
+
+On 28 December 2026 UTC I paused the reciprocal seed construction at the choice of padding and coefficients.
+The [disjoint arc bound](../claims/Yin_C_G0961_v6.md#statement) tests the concentration of all poles which require correction.
+[Pairing sign changes](../claims/Yin_C_G0961_v8.md#list) counts transitions into and out of a whole run of simple poles of one sign.
+[Omissions](../claims/Yin_C_G0961_v9.md#result) allow small principal parts to be discarded at a cost controlled by an average logarithm.
+For the regular grid from \(z^{2m}-1\), however, [the cost of following the signs](../claims/Yin_C_G0961_v7.md#signed) already grows when only sufficiently deep samples are retained.
+Neither of the two padded choices then supplies a bounded test.
+
+For a fixed output, [two different numerators of small cost](../claims/Yin_C_G0961_v10.md#distance) must differ in many positions and by a large coefficient sum.
+With one free central integer [at most one choice](../claims/Yin_C_G0961_v10.md#central) avoids the stronger obstruction.
+On a shrinking Salem sequence the other choices need [large residues of both signs in many intervals](../claims/Yin_C_G0961_v10.md#spread).
+This includes at least one of the two standard choices.
+It gives no upper estimate on the exceptional choice.
+I would resume with an arithmetic construction controlling that choice, or a method for varying many coefficients together that bounds the actual signed cost after cancellations.
+The separate [test by one rational power](Yin_S_G0044.md#powers) continues without requiring a reciprocal sum.
 
 <a id="supply"></a>
 ## Which integer seeds have controlled angular cost?

@@ -15,10 +15,21 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek controlled integer seeds or an obstruction to the necessary concentration in reciprocal sums. |
+| priority | Test uncertainty of observed torus orbits and the construction of rational functions with a controlled square. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T11:29 UTC.
+I paused [S42](Yin_S_G0042.md#selection) after testing both the signs for regular padding and the freedom in the central coefficients.
+I selected two independent tests of the [common contract](../tasks/Yin_T_G0002_v1.md#contract) under [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns).
+In [S43](Yin_S_G0043.md#threshold) the task is to recover a lower bound for posterior uncertainty from the recurrence despite the information rate forced by shrinking measure.
+The strategy delegate supplied the two-sided test.
+I assigned the investigation of alternative trajectories and of the fixed-input limit to a separate delegate.
+In [S44](Yin_S_G0044.md#powers) the task is to construct a rational function whose square has controlled size relative to the input.
+The delegate's examples distinguish an exact decomposition, one dominated square and the small-measure regime.
+I will compare the scale of the conditional error with the entropy of expanding directions and test whether a small-measure denominator yields a construction.
+The two tests can succeed separately and both currently lack the required reverse bound.
 
 2026-12-28T10:46 UTC.
 I retain [S42](Yin_S_G0042.md#supply) for a direct arithmetic test.

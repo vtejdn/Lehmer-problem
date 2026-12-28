@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R2495 v1](Yin_R_G2495_v1.md#finding) Checks simultaneous selection by multiplicities and the estimates for integer powers and rational forms in C147 v289.
+- [R2494 v1](Yin_R_G2494_v1.md#finding) Checks separation of integral coefficient choices and the two signs of large residues in C961 v10.
+- [R2493 v1](Yin_R_G2493_v1.md#finding) Checks the construction excluding even one dominated integer square of arbitrary span in C962 v2.
+- [R2492 v1](Yin_R_G2492_v1.md#finding) Checks prediction of Haar orbits from two-sided exclusions, including mixed widths and missing sites in C933 v199.
+- [R2491 v1](Yin_R_G2491_v1.md#finding) Checks the single-square implication and the obstruction to exact integral decompositions in C962 v1.
+- [R2490 v1](Yin_R_G2490_v1.md#finding) Checks the paired changes of sign and the average cost of omitting boundary poles in C961 v8–9.
+- [R2489 v1](Yin_R_G2489_v1.md#finding) Checks disjoint arcs with arbitrary interior poles, long runs of small values and the sign test after removal of shallow grid samples.
 - [R2488 v1](Yin_R_G2488_v1.md#finding) Checks the common cyclotomic multiple using a single flag, sparse rational functions and the double exponential bound on pole mass.
 - [R2487 v1](Yin_R_G2487_v1.md#finding) Checks the short character proof for two equations, the degree and height inputs and the treatment of dimension one.
 - [R2486 v1](Yin_R_G2486_v1.md#finding) Checks the exact orders of a real multiplier giving a positive circle measure and the examples with one exceptional point.
