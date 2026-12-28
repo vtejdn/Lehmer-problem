@@ -15,10 +15,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the relative width bound leads to a construction on many short directions or a conditional comparison supplied by every shrinking record. |
+| priority | Test strict minimality against integral operators and correlated one-variable constructions against the logarithmic quotient obstruction. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T06:29 UTC.
+I pause [S38](Yin_S_G0038.md#joint) under the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common contract](../tasks/Yin_T_G0002_v1.md#contract).
+The [edge sum](../claims/Yin_C_G0954_v4.md#sublattice) and [one width bound](../claims/Yin_C_G0955_v1.md#statement) impose simultaneous constraints even if no individual edge has appreciable relative width.
+The [partial orbit test](../claims/Yin_C_G0955_v2.md#measure) shows where an attempted transfer loses this gain on dense one-variable supports.
+The remaining proposals using translations have no supply of the extra arithmetic or archimedean savings.
+The current comparison of other routes yielded no new input meeting their restart conditions.
+
+I assign two bounded searches directly on the original degree.
+One delegate tests how the [strict degree minimum](../claims/Yin_C_G0933_v35.md#records) constrains other integral operators without first supplying a smaller polynomial.
+The other seeks a positive measure tending to zero through correlated phases in one variable, testing the whole integral against the [bounded quotient obstruction](../claims/Yin_C_G0147_v198.md#gap).
+I will check whether the first test has actual admissible operators and whether the second can escape that obstruction while retaining control of all roots.
+Neither a new necessary condition on special supports nor an operation that only reformulates the existence of a smaller target will suffice to keep a route active.
 
 2026-12-28T05:55 UTC.
 Under the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common contract](../tasks/Yin_T_G0002_v1.md#contract), I select [S38](Yin_S_G0038.md#mechanism) for a bounded comparison in both directions.

@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test small positive integral measures through conditional integrals, retaining the requirement of a return to one variable. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer conditional integrals until an estimate for a surviving construction or a new one-variable input is available. The joint tests below explain the remaining requirement. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test how several short edges can share the same small total measure, and whether an actual one-variable input can force the conditional comparison without assuming a smaller target. |
+| disposition | paused |
+| priority | Resume with an upper estimate for a surviving construction or a one-variable comparison using additional arithmetic or joint archimedean savings. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="mechanism"></a>
@@ -58,3 +58,23 @@ On a hypothetical shrinking sequence with increasing term count, the dimension l
 [Local determination](../claims/Yin_C_G0954_v3.md#local) applies in every interval of the stated size when at least two dimensions remain.
 The [rank-one case](../claims/Yin_C_G0954_v3.md#limits) includes dense supports, so further reductions of the dimension alone cannot decide the problem.
 I retain the comparison of simultaneous losses, testing whether a bound using one directional width can avoid dependence on all the other partial degrees.
+
+<a id="joint"></a>
+## What joint estimates add
+
+On 28 December 2026 UTC I tested both allocations with research delegates.
+The [sum over nonparallel edges](../claims/Yin_C_G0954_v4.md#sum) uses disjoint frequencies in a single conditional energy.
+It excludes a [concentration in a sublattice](../claims/Yin_C_G0954_v4.md#sublattice) even for a family where every individual edge has vanishing relative width.
+The [first differing coefficient](../claims/Yin_C_G0954_v4.md#first-difference) provides a further test if the actual fiber measures have a controlled exponential moment.
+Their small first moment alone leaves this question open.
+
+The [discriminant of all prime order translates](../claims/Yin_C_G0955_v1.md#statement) gives a sharper bound from one positive width without controlling the other degrees.
+The [literature comparison](../ledger/Yin_L_G0502_v1.md#question) distinguishes earlier minimum and maximum degree bounds.
+The discriminant loses its gain in rank one.
+The [scaling estimate](../claims/Yin_C_G0955_v1.md#rank-one) accounts for arbitrary algebraic multipliers when the cross charges use just their projective distances.
+With mixed conjugates and partial twists, even the [full volume at each base](../claims/Yin_C_G0955_v2.md#test) gives no improvement over appropriate untwisted minors at the [same trial measure](../claims/Yin_C_G0955_v2.md#measure) under coefficientwise finite estimates.
+
+I pause this route.
+There is no general supply of a conditional comparison from a one-variable input or a positive upper construction among the surviving polygons.
+Resume on a construction with an estimate of the full integral beyond these tests, or on a one-variable mechanism supplying additional divisibility between terms, savings between bases or the required conditional bound.
+The [next comparison](Yin_S_G0001.md#adaptive-allocation) works directly with one-variable records and correlated values.

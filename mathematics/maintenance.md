@@ -1,3 +1,10 @@
+## Originals for the comparison of directional degrees
+
+Obtain the complete copies used for Yin's [comparison of width bounds](ledger/Yin_L_G0502_v1.md#question) and check the page correspondences in the edition notes.
+The [2008 accepted manuscript](audits/literature/Amo08/readme.md#edition) and [2003 manuscript](audits/literature/AD03/readme.md#edition) at Turin returned HTTP 403, and the separate author copy of the latter timed out at the gateway.
+The [2000 journal paper](audits/literature/AD00b/readme.md#edition) was also unavailable for download from the two listed sites.
+The inspected passages suffice for the limited comparison.
+
 ## Bibliography page 282 of Recurrence Sequences
 
 Obtain printed p. 282 of the 2003 AMS edition to complete Yin's copy of the bibliography.

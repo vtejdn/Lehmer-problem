@@ -5,6 +5,10 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Amo08](Amo08/readme.md#overview) | Unaudited discovery overview of the maximum partial degree and the codimension of the stabilizer in a Mahler height estimate. |
+| [AZ00](AZ00/readme.md#overview) | Unaudited discovery overview of a lower bound using the minimum partial degree and relative heights. |
+| [AD00b](AD00b/readme.md#overview) | Unaudited discovery overview of hypersurface height, projective degree and torsion projections. |
+| [AD03](AD03/readme.md#overview) | Unaudited discovery overview of obstruction indices and essential minima on tori. |
 | [Bre11](Bre11/readme.md#overview) | Unaudited discovery overview of gaps in normalized matrix height and eigenvalue heights of short words. |
 | [Gol04](Gol04/readme.md#overview) | Unaudited discovery overview of trace coordinates for pairs and triples, with [two checks of signs](Gol04/Yin_U001.md#signs). |
 | [Aud14](Aud14/readme.md#overview) | Unaudited discovery overview of singular value perturbations and the trace norm case. |
