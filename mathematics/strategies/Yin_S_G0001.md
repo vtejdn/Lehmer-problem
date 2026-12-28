@@ -8,32 +8,34 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and refutation alternatives under anti-inertia premise gating. Prioritize the upper-bound separation search in S37 while gating S19 on finite Salem-versus-binomial reachability and S4 on quantitative bidegree-decay versus Siegel-embedding exponents. Reconsider S34 or S22 only when an arithmetic upper estimate arrives. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate both unrestricted alternatives and direct the search for an arithmetic upper bound using the full radial information to S37. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Enforce the upper-bound premise gate across active routes: pursue upper-bound invariants separating shrinking reciprocal units from fixed-measure binomial and Salem controls in S37, run the bounded Salem-versus-binomial reachability test in S19 before any further return-degree lower bounds, and run the quantitative bidegree-decay versus auxiliary-embedding comparison in S4 while halting fixed-complexity extensions. |
+| priority | Prioritize S37 after the finite return comparison in S19 and the bidegree comparison in S4. Require a construction on dense inputs before resuming further exclusions of fixed auxiliary shapes. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
-2026-12-28T03:26 UTC.
-I rebalanced all thirty-seven routes for the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) and the [common contract](../tasks/Yin_T_G0002_v1.md#contract) against the shared global barrier.
-Across the recent proof campaign, every completed deduction has strengthened the lower-bound or structural-exclusion side: five-term and two-direction parent factor gaps ([C901v625](../claims/Yin_C_G0901_v625.md#statement), [C901v628](../claims/Yin_C_G0901_v628.md#statement)), simultaneous two-interval affine constraints ([C901v634](../claims/Yin_C_G0901_v634.md#statement)), prime-decoupled two-row modular ceilings ([C948v5](../claims/Yin_C_G0948_v5.md#statement)), and multi-target rational return-degree lower bounds ([C345v1016](../claims/Yin_C_G0345_v1016.md#statement), [C345v1017](../claims/Yin_C_G0345_v1017.md#statement)).
-Crucially, the leading \(d/4\) average return-degree floor in [C345v1017](../claims/Yin_C_G0345_v1017.md#sharp) is already attained by fixed-positive-measure non-unit binomials \(Z^D-2\), while no route yet supplies a sparse or two-direction parent or a low-cost return on arbitrary dense shrinking strict records.
-Continuing one-sided lower-bound refinements around near-equality cofactors ([L496](../ledger/Yin_L_G0496_v1.md#slack), [L497](../ledger/Yin_L_G0497_v1.md#return)) or fixed-complexity extensions beyond five terms, two directions, and two short intervals would enter diminishing returns without moving the missing upper-bound construction.
+2026-12-28T04:31 UTC.
+For the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common contract](../tasks/Yin_T_G0002_v1.md#contract), the two bounded comparisons selected at 03:26 UTC are complete.
+[S19](Yin_S_G0019.md#pullbacks) is paused after [J219](../computations/programs/Yin_J_G0219/readme.md#results).
+The finite table includes adjusted equality at one input but supplies no construction on shrinking sequences.
+[S4](Yin_S_G0004.md#arithmetic-resultant-route) and its children are paused after the [new upper estimate](../claims/Yin_C_G0944_v27.md#statement) and [comparison with an unrestricted rectangle](../ledger/Yin_L_G0498_v1.md#decision).
+The latter tests sufficient estimates in the two-direction method, leaving the optimal gap undecided.
 
-I therefore apply three coordinated allocation changes:
-1. **Open [S37](Yin_S_G0037.md#upper-bound-separation) as the primary upper-bound and `agent-S` discovery front:** target an explicit arithmetic upper bound that uses unit reciprocity, uniform archimedean trace confinement at \(q\asymp 1/\mu\), and \(\mathbb Z[z]\)-integrality together to separate shrinking strict records from both \(Z^D-2\) and fixed-measure Salem controls, testing prime-decoupled two-row modular collisions against [C948v5](../claims/Yin_C_G0948_v5.md#statement), Chebyshev trace-subfield compression, and a bounded `agent-S` three-hypothesis separation search.
-2. **Gate [S19](Yin_S_G0019.md#pullbacks) on a low-cost Salem-versus-binomial reachability test and halt fixed-degree cofactor drift:** suspend unbridged fixed-\(R\) cofactor exclusions beyond [L496](../ledger/Yin_L_G0496_v1.md#slack)--[L497](../ledger/Yin_L_G0497_v1.md#return) until known small-measure primitive Salem polynomials are compared directly against \(Z^D-2\) on the multi-target return-degree sum of [C345v1017](../claims/Yin_C_G0345_v1017.md#statement) and the two-row modular product of [C948v5](../claims/Yin_C_G0948_v5.md#statement);
-   pause S19 immediately if genuine small-measure Salem records remain far from both thresholds.
-3. **Gate [S4](Yin_S_G0004.md#arithmetic-resultant-route) on quantitative growing-bidegree Witt decay versus Siegel auxiliary embedding:** curtail qualitative extensions of [C901v625](../claims/Yin_C_G0901_v625.md#statement)--[C901v634](../claims/Yin_C_G0901_v634.md#statement) to six terms, three directions, or three intervals, and test instead whether the explicit asymptotic decay of \(\kappa_{b,1}\) in [C901v628](../claims/Yin_C_G0901_v628.md#statement) as partial degree \(b\to\infty\) can beat or is strictly outpaced by the bidegree and height required to embed a dense degree-\(d\) record into a two-direction auxiliary polynomial, pausing the Witt auxiliary-parent branch if an exponent gap is confirmed.
-
-All thirty-three non-active routes (`S2`--`S3`, `S5`--`S18`, `S20`--`S36`) were rechecked under Task-level rebalancing;
-none has received the missing upper input required by its recorded restart condition, and [S34](Yin_S_G0034.md#volumes) remains the designated consumer if [S37](Yin_S_G0037.md#mechanisms) yields a real trace-prediction upper bound.
+[S37](Yin_S_G0037.md#mechanisms) remains the primary investigation.
+The [same reciprocal controls](../claims/Yin_C_G0948_v6.md#statement) admit unusually cheap recovery of a trace and almost maximal mean degree for recovery of the original powers.
+They also obstruct the proposed modular supply from trace magnitudes alone.
+I retain the intermediate conclusions after independent review of the [reciprocal examples](../audits/reviews/Yin_R_G2425_v1.md#finding) and the [upper estimate](../audits/reviews/Yin_R_G2426_v1.md#finding).
+The open issue is an arithmetic upper estimate on dense records from the full radial sum or strict minimality.
+Compare the integral trace form with the phase Gram matrix at the joint lengths and test whether a contraction of all traces can retain a noncyclotomic integral factor.
+In parallel seek a family of integral counterexamples with an upper bound accounting for every conjugate.
+The preceding review of the other thirty-three routes supplied no new restart input.
+[S34](Yin_S_G0034.md#volumes) remains available for a prediction upper bound and [S22](Yin_S_G0022.md#mechanism-and-duality) for an integral short multiple.
 
 2026-12-27T23:32 UTC.
 The [new average degree test](../claims/Yin_C_G0345_v1017.md#records) applies at every \(q\ge2\) to every hypothetical shrinking strict record of degree \(d\).

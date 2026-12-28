@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Run the premise-first reachability comparison on known small-measure primitive Salem polynomials versus fixed-measure binomial controls for the C345v1017 multi-target return-degree sum and the C948v5 two-row modular product before any further near-equality cofactor or return-degree lower-bound work. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test genuine integer constructions and the reachability of low return degrees or large modular products on shrinking records. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Halt unbridged fixed-cofactor-degree extensions beyond L496--L497. Compare actual multi-target minimal return degrees and two-row modular collision products on small-measure primitive Salem polynomials against equal-scale binomial controls Z^D - 2; pause S19 immediately if genuine small-measure Salem records remain separated from the binomial floor and modular ceiling, pending an upper-bound supply from S37. |
+| disposition | paused |
+| priority | Resume with an arithmetic supply of low return degrees or large modular products on shrinking records, or a new integer family escaping the two-value trace exception. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 <a id="split-lineage"></a>
@@ -44,14 +44,15 @@ Divergence does not by itself challenge [Dimitrov–Habegger Conjecture 1.5](../
 <a id="pullbacks"></a>
 ## Complete outputs of a varying rational substitution
 
-2026-12-28T03:26 UTC.
-Under the [anti-inertia premise gate](Yin_S_G0001.md#adaptive-allocation), I suspend unbridged one-sided lower-bound expansions around [C345v1016](../claims/Yin_C_G0345_v1016.md#statement)--[C345v1017](../claims/Yin_C_G0345_v1017.md#statement) and fixed-cofactor-degree progressions \(R=1,2,\ldots\) beyond the exploratory calculations in [L496](../ledger/Yin_L_G0496_v1.md#slack) and [L497](../ledger/Yin_L_G0497_v1.md#return).
-Because the leading \(D/4\) average return-degree lower bound in [C345v1017](../claims/Yin_C_G0345_v1017.md#sharp) is attained at fixed positive measure \(\log 2\) by non-unit binomials \(Z^D-2\), sharpening near-equality exclusions at small defect \(\Delta=q\sum_{i=1}^{q-1}e_i-t(t+1)d\) cannot move the unrestricted [Task](../tasks/Yin_T_G0001_v1.md#contract) unless small positive Mahler measure actually pulls reciprocal integer units toward the \(\Delta=o(d)\) or \(Q\asymp l\) boundary.
-
-Before any further proof investment in S19, execute one bounded **reachability and separation probe**:
-1. On known small-measure primitive Salem polynomials (starting from Lehmer's degree-ten polynomial and higher-degree small-measure Salem records) alongside comparable-degree binomial controls \(Z^D-2\), compute or bound at small odd \(q\ge 3\) (such as \(q=3,5,7\)) the exact vector of minimal rational return degrees \((n_1,\ldots,n_{q-1})\) from \(x=\alpha^q\) to \(\alpha^j\) and the adjusted defect \(\Delta\) in [C345v1017](../claims/Yin_C_G0345_v1017.md#statement).
-2. On the same small-measure Salem inputs, test the maximum two-row modular prime-power collision product \(Q=\prod p^b\) and gcd fraction \(\Delta_p\) on \(S_l=\{iq,iq+j:0\le i\le l\}\) against the \(l^{1+o(1)}\) ceiling of [C948v5](../claims/Yin_C_G0948_v5.md#statement).
-3. **Decision gate:** if genuine small-measure Salem polynomials sit far above the \(d/4\) binomial return-degree baseline (with \(\Delta\) proportional to \(d\) rather than near zero) and exhibit no growth of \(Q\) toward \(l\), **pause S19 immediately** at the missing-upper-construction barrier, transferring active upper-bound discovery to [S37](Yin_S_G0037.md#upper-bound-separation) and reopening S19 only when S37 forces shrinking records into the sub-\(d/4\) or super-linear-\(Q\) regime or when a new genuine-\(\mathbb Z[z]\) counterexample family escapes the two-value trace exception of [C345v991](../claims/Yin_C_G0345_v991.md#scope).
+2026-12-28T04:20 UTC.
+The [bounded comparison](../computations/programs/Yin_J_G0219/readme.md#results) tests every target at \(q=3,5,7\) on 72 primitive Salem inputs and comparable binomials.
+An adjusted equality at rank 14 for \(q=3\) and slack \(d/5\) at rank 28 for \(q=5\) rule out claiming uniform separation from the adjusted floor.
+Nevertheless, each of the 540 Salem tests at degrees at least 20 gives full modulus one, and the unbounded cases in smaller degrees already have rational dependence.
+None of this supplies the requisite growing family of upper bounds.
+I pause S19 as a whole at that missing input, including the fixed cofactor progression beyond [L496](../ledger/Yin_L_G0496_v1.md#slack) and [L497](../ledger/Yin_L_G0497_v1.md#return).
+There are no child routes here.
+Resume for a construction on shrinking records reaching the [degree](../claims/Yin_C_G0345_v1017.md#records) or [modulus](../claims/Yin_C_G0948_v5.md#statement) thresholds with the required independence, or a new integer family escaping the [two-value trace exception](../claims/Yin_C_G0345_v991.md#scope).
+[S37](Yin_S_G0037.md#mechanisms) retains the upper-bound search.
 
 2026-12-27T23:38 UTC.
 The [bounded cofactor calculation](../ledger/Yin_L_G0497_v1.md#evaluation) uses a truncation of the integral power sums in a logarithmic derivative.

@@ -16,3 +16,4 @@ Follow the [draft and retirement rules](../../framework/rules/ledger.md#working-
 | [Yin_D_G0008](Yin_D_G0008.md) | Total Mahler control inside the actual primitive global-eight sign family |
 | [Yin_D_G0009](Yin_D_G0009.md) | Actual reciprocal log-harmonic payment and the remaining block-entropy gap |
 | [Yin_D_G0010](Yin_D_G0010.md) | Corrected local-phase development |
+| [Yin_D_G0035](Yin_D_G0035.md) | Total logarithmic radii, trace matrices and the finite prediction determinant |

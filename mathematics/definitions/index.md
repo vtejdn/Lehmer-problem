@@ -7,6 +7,7 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept group | Contents |
 | --- | --- |
+| [Local bounds for algebraic power series](../audits/literature/BB13/Yin_U001.md#conventions) | Separability in the dependent variable, normalization at zero, placewise coefficient norms and effective divisors for the Eisenstein estimate. |
 | [The sharp one-frequency transition](../claims/Yin_C_G0933_v136.md#statement) | [Common time progressions](../claims/Yin_C_G0933_v134.md#statement), [backward differences](../claims/Yin_C_G0933_v135.md#operators), [past samples](../claims/Yin_C_G0933_v132.md#samples), [one-step prediction](../claims/Yin_C_G0933_v133.md#statement) and [the ordering of observations](../claims/Yin_C_G0933_v136.md#order). |
 | [Laws on periodic solution groups](../claims/Yin_C_G0933_v138.md#pressure) | [The entropy after mixing the conditional laws](../claims/Yin_C_G0933_v138.md#branches) and [the resulting bound on the cosine average](../claims/Yin_C_G0933_v138.md#bound). |
 | [Moving sine quotients](../claims/Yin_C_G0933_v137.md#statement) | [Unit inverses in the trace quotient](../claims/Yin_C_G0933_v137.md#basis) and [energy before and after the integral correction](../claims/Yin_C_G0933_v137.md#correction). |
