@@ -15,10 +15,24 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test strict minimality against integral operators and correlated one-variable constructions against the logarithmic quotient obstruction. |
+| priority | Seek integral characteristic polynomials with an exterior root after strict decrease on the original degree. Test the choice of a completed grid separately. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T06:51 UTC.
+I select the [rational isometries of S39](Yin_S_G0039.md#mechanism) for the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common problem](../tasks/Yin_T_G0002_v1.md#contract).
+The [strict decrease](../claims/Yin_C_G0957_v1.md#large) uses the entire Galois orbit at the original degree and applies to all sufficiently large strict records.
+An integral characteristic polynomial of positive measure for a single noncommuting choice would contradict that record.
+The [sixth degree example](../claims/Yin_C_G0957_v1.md#example) supplies both conditions away from the small measure range.
+The [common lattice result](../claims/Yin_C_G0957_v2.md#statement) removes the skew-adjoint perturbation on the original order in the totally real trace case.
+I now separate rational choices for the two trace signatures and test the original lattice separately.
+
+The competing construction on a single grid gives a [sign obstruction](../claims/Yin_C_G0956_v1.md#limits) even for negative values occupying nearly the entire grid.
+I curtail the attempt based on a few negative samples, since the same bound would control the forbidden logarithmic quotient.
+I assign one test of whether a [cyclotomic completion of the input](../claims/Yin_C_G0956_v1.md#records) can force sufficiently few changes of sign.
+The test requires the signs of the completed polynomial on its own grid.
+The earlier paused routes still lack the inputs identified at their last comparisons.
 
 2026-12-28T06:29 UTC.
 I pause [S38](Yin_S_G0038.md#joint) under the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common contract](../tasks/Yin_T_G0002_v1.md#contract).

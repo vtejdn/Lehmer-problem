@@ -1,5 +1,29 @@
 # Reviews Index
 
+- [R2446 v1](Yin_R_G2446_v1.md#finding) Checks the Krylov obstruction for arbitrary spectral weights, the cross determinant bound and deletion of nodes.
+- [R2445 v1](Yin_R_G2445_v1.md#finding) Checks the linear isometry group for totally real trace, both integral compressions, the converse and the decomposition for odd constant term.
+- [R2444 v1](Yin_R_G2444_v1.md#finding) Checks strict decrease under rational isometries, the two Galois alternatives, determinant tests and the example of a rational rotation.
+- [R2443 v1](Yin_R_G2443_v1.md#finding) Checks negative samples, sign changes, interpolation on separated groups, projection and the consequences for completed records.
+- [R2442 v1](Yin_R_G2442_v1.md#finding) Checks partial torsion orbits, products of overlapping minors and the implication at a fixed trial measure.
+- [R2441 v1](Yin_R_G2441_v1.md#finding) Checks the discriminant of the translated product, the rate from one width and the cost of scalings.
+- [R2440 v1](Yin_R_G2440_v1.md#finding) Checks the addition of edge energies, the finite quotient test and the first coefficient difference.
+- [R2439 v1](Yin_R_G2439_v1.md#finding) Checks the dimension and local span bounds after passage to the quotient by short relations.
+- [R2438 v1](Yin_R_G2438_v1.md#finding) Checks averages over independent phases, vertex preservation and the width of a selected factor.
+- [R2437 v1](Yin_R_G2437_v1.md#finding) Checks the conditional comparison, choice of radii, face bound and specialization conditions.
+- [R2436 v1](Yin_R_G2436_v1.md#finding) Checks the local and global divisibility conditions for separated sums of products of conjugate units.
+- [R2435 v1](Yin_R_G2435_v1.md#finding) Checks the positive proportion of expanding commutators and the classification of short words.
+- [R2434 v1](Yin_R_G2434_v1.md#finding) Checks endpoint exclusions for the two rotations, complete twisted products and the individual root test.
+- [R2433 v1](Yin_R_G2433_v1.md#finding) Checks the five trace values, their inverse disks and the alternative for the quotient map.
+- [R2432 v1](Yin_R_G2432_v1.md#finding) Checks both implications of the comparison by orthogonal compression with cyclotomic factors.
+- [R2431 v1](Yin_R_G2431_v1.md#finding) Checks integral kernels for a single nonzero trace, cyclotomic orbits and the small displacement asymptotic.
+- [R2430 v1](Yin_R_G2430_v1.md#finding) Checks the lower bound on the number of roots omitted from an integral factor after finite free addition.
+- [R2429 v1](Yin_R_G2429_v1.md#finding) Checks the one-trace kernel, its integral output criterion and the comparison with the Salem question.
+- [R2428 v1](Yin_R_G2428_v1.md#finding) Checks separation by polar spectra and singular expansion, including the treatment of singular matrices.
+- [R2427 v1](Yin_R_G2427_v1.md#finding) Checks reciprocal lifts under finite free addition and the integrality restriction on the whole output.
+- [R2426 v1](Yin_R_G2426_v1.md#finding) Independently checks uniformity in the partial degree and the upper bound for the scaled slope.
+- [R2425 v1](Yin_R_G2425_v1.md#finding) Independently checks the reciprocal family, trace recovery, prime powers and the full comparison.
+- [R2424 v1](Yin_R_G2424_v1.md#finding) Self-review of upper slopes with variable bidegree, the chosen divisor and the range of the saving.
+- [R2423 v1](Yin_R_G2423_v1.md#finding) Self-review of reciprocal controls for trace recovery, modular estimates and two rows of powers.
 - [R2422 v1](Yin_R_G2422_v1.md#finding) Checks all three degree sums, the two classes of residues in the odd case, truncation, equality examples and the average on strict records.
 - [R2421 v1](Yin_R_G2421_v1.md#finding) Checks the sharp count, signed integer lifts, equality classification and the original degree in the two applications.
 - [R2420 v1](Yin_R_G2420_v1.md#finding) Checks exact divisors of the minimizing return, the common power in cross multiplication, doubling and the cost at all other multiples.
