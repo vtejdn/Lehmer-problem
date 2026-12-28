@@ -1,3 +1,9 @@
+## English translation of the article on Whitney's theorems
+
+Obtain the complete English PDF of [Kel'mans 1988](audits/literature/Kel88/readme.md#edition), pp. 239–241.
+MathNet and IOP both returned HTTP 403 on download.
+The inspected passage in §3 suffices for attribution of the vertex star argument.
+
 ## Originals for the comparison of directional degrees
 
 Obtain the complete copies used for Yin's [comparison of width bounds](ledger/Yin_L_G0502_v1.md#question) and check the page correspondences in the edition notes.

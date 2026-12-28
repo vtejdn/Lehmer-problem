@@ -406,6 +406,34 @@ Neither the quartic nor the graph inequalities settle the existence of the requi
 | review | [Whole independent review](../audits/reviews/Yin_R_G1491_v1.md#finding) | All estimates, examples and dependencies, with the original source caveat superseded by the recheck. |
 | review | [Source recheck](../audits/reviews/Yin_R_G1491_v1.md#source-recheck) | Grayson, Lemma 1.15, finite-to-one assignment in the printed scan and use of saturation. |
 
+### Decision current-lattice-argument
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-28T08:18 |
+| status | proved |
+| reason | I accept the current text on the full independent check in R2462. The earlier candidate fingerprint in R1491 differs from the one obtained for the present text before assessment. I do not infer a mathematical change from that difference or rely on an identification of the two texts. The graph volume saving remains a sufficient condition. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| statement | [Slope bound](#statement) | Equations (1)–(2) with the stated signs and normalizations. The all-power, all-lattice and all-normal-metric example. Rational maps, local identification and the bound (5). Existence of congruence lifts and a sufficient saving for the full problem. The determinant bounds and the exact rank-one formula. Both rank restrictions and growth at the smaller power. |
+| argument | [Canonical filtration](#filtration) | Primitive minima, submodularity, slopes, quotients and duals. |
+| argument | [All cuts](#crossings) | Two flags, the integral rank-one component, the orthogonal splitting and its norm. |
+| argument | [Quartic](#quartic) | Relative quadratic, both embedding planes, covolumes in every proper rank. |
+| argument | [Graph](#graph) | Index, invariance, exclusion of the two summands and the middle ordinate. |
+| argument | [Powers](#powers) | Companion identification, degree-preserving reduction and quantifiers of the test. |
+| argument | [Transversality](#transverse) | Two graph volumes, Vandermonde and Cauchy determinants. |
+| argument | [Ranks](#ranks) | Orbit volume, shortest vectors in both lattices, cube and discriminant bounds. |
+| dependency | [Power comparison](Yin_C_G0911_v1.md#digits) | Reduction to reciprocal endpoints and full congruence. |
+| dependency | [Discriminant bound](Yin_C_G0219_v10.md#bound) | Both powered minima at the smaller scale only. |
+| dependency | [Volume argument](Yin_C_G0147_v205.md#application) | Unit cube after lattice normalization, strict volume. |
+| support | [Gra84](../audits/literature/Gra84/Yin_U001.md#gra84-u001) | Conventions and comparison with the filtration argument proved here. |
+| support | [Finite fibres](../audits/literature/Gra84/Yin_U001.md#finite-fibres) | Lemma 1.15 for arbitrary subgroups. |
+| support | [Tay92](../literature/pdf/Tay92--april2021.pdf#page=36) | Common basis property for two flags. |
+| support | [Kra99](../audits/literature/Kra99/readme.md#cauchy) | Comparison with the double alternant in (2.7). |
+| support | [MV226](../audits/literature/MV226/Yin_U001.md#mv226-kronecker-algorithm) | Kronecker's theorem for a nontorsion algebraic unit. |
+| review | [R2462](../audits/reviews/Yin_R_G2462_v1.md#finding) | Isolated independent check of the full current argument, dependencies and source evidence. |
+
 ## Current assessment
 
-[Selected decision](#decision-simultaneous-slope-bound)
+[Selected decision](#decision-current-lattice-argument)

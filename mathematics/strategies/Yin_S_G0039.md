@@ -14,9 +14,24 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the mixed action on inverse pairs at roots of unity without bounds on the finite denominators. |
+| disposition | paused |
+| priority | Resume with control of the remaining multiplier regimes or an integral output giving a strict positive decrease. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="endpoints"></a>
+## What the samples do not decide
+
+On 28 December 2026 UTC I paused the mixed test after checking the low ranks and the samples independently of the size of the denominators.
+The [adjoint identity](../claims/Yin_C_G0957_v9.md#statement) rules out a correction of rank one even before the integrality test and forces a reflection in ranks two and three.
+There is an [additional reversal in rank two](../claims/Yin_C_G0957_v9.md#boundary).
+For an integral output polynomial in the shrinking regime of [the sampling theorem](../claims/Yin_C_G0957_v10.md#statement), the multiplier moduli must lie near zero or one and the [height of the multiplier](../claims/Yin_C_G0957_v10.md#denominator) must grow.
+If all moduli are small, [the output has measure zero](../claims/Yin_C_G0957_v10.md#inversion).
+
+The [case near one and the mixed case](../claims/Yin_C_G0957_v10.md#scope) remain open.
+The latter requires a large Jordan block, but its existence is not decided by the normal comparison.
+The [finite place test](../claims/Yin_C_G0957_v8.md#limits) still allows cancellation at tied maxima.
+Resume with a way to control either of the remaining regimes without an assumed bound on denominators, or an integral output of positive measure satisfying the decrease test.
+The earlier conditions for the original order continue to apply.
 
 <a id="original-order"></a>
 ## What can still change the spectrum?

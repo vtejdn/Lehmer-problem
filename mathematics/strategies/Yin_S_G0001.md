@@ -15,10 +15,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek positive measure from two integral forms differing by a square and test the size of the minors required of their column decompositions. |
+| priority | Test whether fixed integral involutions constrain the spectrum and seek a construction with a certificate of positive measure. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T08:26 UTC.
+For [the common problem](../tasks/Yin_T_G0002_v1.md#contract) under [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns), the priority is still to produce small positive total measure.
+The [new restrictions on the two forms](Yin_S_G0040.md#large-minors) force large determinants even when the column lists are unrelated, with a precise qualification for factors.
+I assign a test of integral pairs with complementary fixed lattices, allowing arbitrarily large determinants.
+It should decide whether the choice of lattices or the approximation of the cost imposes a condition on the possible spectra.
+For a separate test I will examine the denominators needed when one changes an involution to preserve the second form exactly.
+A bound for a prescribed low denominator alone would still leave the main difficulty.
+
+I pause [the mixed decrease test](Yin_S_G0039.md#endpoints).
+I have reconsidered the other suspended tests against their return conditions and found no new input settling their stated obstructions.
+I commissioned a separate search for a construction with a certificate of positive measure before estimating its size.
+I will compare its test with the remaining freedom in the two forms before committing to either one.
 
 2026-12-28T07:47 UTC.
 For [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common problem](../tasks/Yin_T_G0002_v1.md#contract), I give priority to constructing counterexamples through [two integral forms](Yin_S_G0040.md#mechanism).

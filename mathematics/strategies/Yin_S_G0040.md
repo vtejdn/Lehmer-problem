@@ -15,8 +15,29 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an exterior eigenvalue when the relative cost of one additional square tends to zero. Test the arithmetic of two different column decompositions. |
+| priority | Test fixed integral pairs with unrestricted minors and the denominators of nearby isometries. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="large-minors"></a>
+## Which restrictions survive a change of columns?
+
+On 28 December 2026 UTC I ended the first tests with common or separate short columns.
+[Changing disjoint groups of four columns](../claims/Yin_C_G0958_v2.md#tree) can break a common permutation action at arbitrarily small cost.
+The product in that construction is unipotent and [changing the second involution alone](../claims/Yin_C_G0958_v2.md#limit) cannot give the required eigenvalue at small cost.
+For [graph incidences](../claims/Yin_C_G0958_v4.md#statement) positive measure requires \(h>2^{1/4}-1\).
+The [completion theorem](../claims/Yin_C_G0958_v5.md#statement) permits an [orbit length bound](../claims/Yin_C_G0958_v6.md#statement) for all unimodular augmented lists, giving \(h>2^{1/5}-1\).
+Here \(h=v^\top H^{-1}v\).
+These are lower bounds on the cost of the presentation.
+
+A [determinant estimate allowing power degree drops](../claims/Yin_C_G0933_v197.md#statement) and [the exterior norm comparison](../claims/Yin_C_G0958_v3.md#forms) also apply to either form separately, with positive weights and no permutation requirement.
+If an irreducible factor of degree \(d\) has logarithmic measure \(\mu\to0^+\) and the cost stays bounded, the largest minor after restriction to its simple rational subspace has logarithm at least a constant times \(d\log(1/\mu)\).
+For a reducible input one must account for [the lattice of the subspace](../claims/Yin_C_G0958_v3.md#subspace) or [a polynomial isolating the factor](../claims/Yin_C_G0958_v3.md#filter) before applying this to the original list.
+
+The next test allows arbitrarily large minors.
+Choose the two involutions first and vary the forms on the fixed lattice.
+Start with complementary integral fixed spaces and check whether preserving the integral pair obstructs approximation to the spectral lower bound.
+A second question is how much arithmetic information a rational isometry close to the product must retain.
+Do not optimize the graph or unimodular constants without a way to pass to the unrestricted case.
 
 <a id="mechanism"></a>
 ## Constructing the integer polynomial from the forms

@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Sey80](Sey80/readme.md#overview) | Unaudited discovery overview and [the small separation alternative](Sey80/Yin_U001.md#decomposition) in the proof of the regular matroid decomposition theorem. |
+| [Kel88](Kel88/readme.md#overview) | Unaudited discovery overview and the three-connected case of Whitney's theorem in the English translation. |
+| [SW10](SW10/readme.md#overview) | Unaudited discovery overview and a comparison with recognition of integral cut lattices of regular matroids. |
 | [FPR96](FPR96/readme.md#overview) | Unaudited discovery overview and the attribution of measure preservation for an inner function fixing zero. |
 | [Amo08](Amo08/readme.md#overview) | Unaudited discovery overview of the maximum partial degree and the codimension of the stabilizer in a Mahler height estimate. |
 | [AZ00](AZ00/readme.md#overview) | Unaudited discovery overview of a lower bound using the minimum partial degree and relative heights. |
