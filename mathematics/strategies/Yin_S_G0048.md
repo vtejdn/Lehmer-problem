@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Compare a positive logarithmic measure with the least cost of a polynomial partner of arbitrary degree. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer further tests of joint height pending a way to control a partner or a prescribed pole on the original records. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test selection from two unrelated equations at powers of one root and seek quantitative bounds for an individual factor. |
+| disposition | paused |
+| priority | Resume with a construction of low cost rows on the actual records or control of their measures after substitution. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="sumsets"></a>
@@ -75,3 +75,19 @@ Counting how many roots in each finite rotation orbit can participate should con
 I assigned the test of the two equations to the delegate who proposed it and a separate investigation of whether one can instead isolate an individual factor quantitatively.
 I will test the strength of the selection method for rational maps taking a power to smaller powers, allowing the degrees of the maps to be arbitrarily large.
 A sufficient construction must supply the small costs for the actual inputs while keeping track of degree loss.
+
+<a id="selection-result"></a>
+## Costs after allowing additional factors
+
+On 28 December 2026 UTC I paused the whole route at the construction step.
+The [two power test](../claims/Yin_C_G0147_v296.md#records) allows an arbitrary extra factor in either equation and tracks the degree at the least common multiple.
+It needs two inexpensive rows with sufficiently separated reduced exponents.
+A different comparison [classifies all rational maps](../claims/Yin_C_G0147_v297.md#statement) at a height cutoff as soon as one reduced exponent has large denominator.
+The [attainment example](../claims/Yin_C_G0147_v297.md#example) forces the distinction between a real root approaching one and a minimum of small total measure.
+
+The [individual factor estimate](../claims/Yin_C_G0944_v28.md#statement) gives a quantitative result even when a single additional equation is unavailable.
+For an actual pole of a rational quotient a cost of smaller order than the [iterated logarithm](../claims/Yin_C_G0944_v28.md#applications) would now suffice on a subsequence of every shrinking record sequence.
+That argument retains the [arithmetic and geometric evidence limits](../audits/reviews/Yin_R_G2532_v1.md#finding) of its sources.
+No such presentation is known here.
+Resume with a mechanism supplying one of these costs on the records or an arithmetic way to control the full final measure of the selected images.
+I transferred the search for examples with large multiplicity to [S49](Yin_S_G0049.md#poles).

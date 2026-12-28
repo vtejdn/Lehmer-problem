@@ -15,10 +15,18 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare the costs of integral partners at two powers when other factors are uncontrolled. |
+| priority | Test whether a rational function with cyclotomic poles can have a nontorsion zero of high order at small cost. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T15:15 UTC.
+I paused [S48](Yin_S_G0048.md#selection-result) after the conditional tests with two powers and with a specified factor in one equation.
+They narrow the required construction but do not produce it.
+The other deferred lower bound routes still lack upper estimates on actual inputs or the indicated new mechanisms for such estimates.
+I assigned separate searches for a construction in the reverse direction and an upper estimate on records.
+I selected the [torsion poles in S49](Yin_S_G0049.md#poles) for a direct test of the reverse direction.
+It can use highly repeated factors without first choosing a minimum, and the number and degrees of the cyclotomic factors clearing the denominators can grow.
 
 2026-12-28T14:52 UTC.
 The [selection argument](Yin_S_G0048.md#comparison) reaches logarithmic growth of the cost even at unrestricted degrees.

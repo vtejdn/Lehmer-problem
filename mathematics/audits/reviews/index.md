@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R2532 v1](Yin_R_G2532_v1.md#finding) Checks individual factors in an exponent box with varying dimension and radius, the ramification estimate and the degree comparison on the covers.
+- [R2531 v1](Yin_R_G2531_v1.md#finding) Checks the current argument for separation from signed cyclotomic products, the logarithmic second moment and the grid consequences.
+- [R2530 v1](Yin_R_G2530_v1.md#finding) Checks the exact interval of rational maps, sharp reciprocal count and separate cost comparison on shrinking records.
+- [R2529 v1](Yin_R_G2529_v1.md#finding) Checks both rotation fibers, the losses under specialization, the exponent count, the examples and the conditional test.
 - [R2528 v1](Yin_R_G2528_v1.md#finding) Checks the bound after estimating the order of differentiation, integral moments and their concentration, two indices and hyperbolic displacements.
 - [R2527 v1](Yin_R_G2527_v1.md#finding) Checks homogeneous cyclotomic forms, two isolated final coefficients and nonzero images of the entire denominator.
 - [R2526 v1](Yin_R_G2526_v1.md#finding) Checks the shifted Toeplitz minimum, its projection and the distinction between squared and logarithmic costs.
