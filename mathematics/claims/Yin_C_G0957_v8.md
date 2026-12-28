@@ -511,7 +511,7 @@ The argument by truncation requires either control of these denominators or a wa
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Scope](#origin) | Normal form with nonzero multiplier term, integral output and the indicated shrinking or bounded measure assumptions. |
+| statement | [Scope](#origin) | Normal form with nonzero multiplier term, integral output and the indicated shrinking or bounded measure assumptions. Restrictions on multiple maxima and arbitrary mixing retained. |
 | argument | [Low degree functions](#value) | Height comparison over a number field for (1). |
 | argument | [Differential identity](#rank) | Injectivity of the coefficient map and the uniform local error bound. |
 | argument | [Single maximum](#separation) | Local determinant on a subset of classes in the absence of the mixed term. |
@@ -520,7 +520,7 @@ The argument by truncation requires either control of these denominators or a wa
 | argument | [Mixed rank one](#mixed-one) | Corresponding exclusion for a mixed main term. |
 | argument | [Ties](#ties) | Estimate for the indicated sets at maximal modulus, including the arithmetic restriction on cancellation. |
 | argument | [Weighted cycles](#cycles) | Restrictions on the extreme degrees and prime divisors for a weighted permutation. |
-| statement | [Limits](#limits) | Restrictions on multiple maxima and arbitrary mixing retained. |
+| support | [Limits](#limits) | Restrictions on multiple maxima and arbitrary mixing retained. |
 | dependency | [C957 v4](Yin_C_G0957_v4.md#statement) | Normal form, fields, projection and quantitative assumptions. |
 | dependency | [C957 v4](Yin_C_G0957_v4.md#estimates) | Class coefficient bound (3). |
 | dependency | [C957 v4](Yin_C_G0957_v4.md#denominators) | Reciprocal class identity and full determinant formula. |

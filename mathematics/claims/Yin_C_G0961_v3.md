@@ -387,10 +387,11 @@ The constructions leave open whether the same phenomenon can occur with bounded 
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Rational seed](#pade) | Exact loss and the order of contact. |
+| statement | [Rational seed](#pade) | Exact loss and the order of contact. Simultaneous losses for the two seeds, parameters and heights. |
+| argument | [Rational seed](#pade) | Lagrange interpolation, the order at one and the rational loss. |
 | argument | [Unit constant](#rational-unit) | All-circle return and the altered exterior mass. |
 | argument | [Splitting](#splitting) | Rational perturbations giving simple nontorsion circle roots. |
-| statement | [Integral examples](#integer) | Simultaneous losses for the two seeds, parameters and heights. |
+| support | [Integral examples](#integer) | Simultaneous losses for the two seeds, parameters and heights. |
 | argument | [Spacing](#circle) | Separation of the simple roots and a uniform minimum modulus estimate. |
 | argument | [Perturbation](#perturbation) | Two-sided logarithmic measure control near the degenerate polynomial. |
 | argument | [Construction](#construction) | Independent modular conditions, root counts, errors and heights. |

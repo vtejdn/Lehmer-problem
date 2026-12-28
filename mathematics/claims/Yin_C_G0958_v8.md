@@ -376,13 +376,13 @@ These references identify the standard inequalities and identity used in the dir
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Denominator growth](#statement) | Arbitrary extra factors, the general trace norm hypothesis, the polar comparison and radial spectra. |
+| statement | [Denominator growth](#statement) | Arbitrary extra factors, the general trace norm hypothesis, the polar comparison and radial spectra. Both determinant signs and the two involutions with any additional factors. |
+| argument | [Denominator growth](#statement) | Reduction to normal operators for the radial spectrum comparison. |
 | argument | [Analytic test](#test) | Crossing index, signed grids and concentration with one measure. |
 | argument | [Cofactors](#factor) | A trace norm decomposition and the multiplier from dyadic scales. |
 | argument | [Polar factor](#polar) | Rank independent bound for a Hermitian perturbation of the identity times a unitary. |
 | argument | [Normal case](#normal) | Alternative diagonal multiplier for radial changes. |
 | argument | [Quotient](#quotient) | Integral unbounded sequence, derivative and common controlling measure. |
-| statement | [Rank one](#rankone) | Both determinant signs and the two involutions with any additional factors. |
 | argument | [Alignment](#rankone) | Polar direction of the changed line, the orthogonal shear and its singular values. |
 | dependency | [C917 v224](Yin_C_G0917_v224.md#proof) | Integer moment argument being adapted. |
 | dependency | [C917 v224](Yin_C_G0917_v224.md#kernel) | Triangular coefficient tests and the kernel. |

@@ -225,10 +225,9 @@ It leaves open how to realize an exterior eigenvalue while keeping that cost sma
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Column comparison](#minima) | Recovering columns up to signs and labels from a unimodular side with the stated count modulo two. |
+| statement | [Column comparison](#minima) | Recovering columns up to signs and labels from a unimodular side with the stated count modulo two. Integral lists at arbitrarily small cost without any common presentation and with zero logarithmic measure. |
 | argument | [Minima](#minima) | Integral rounding and the Fourier calculation, including zero residues and rank loss after deletion. |
 | argument | [Common list](#consequences) | Consequences for isometries of a unimodular presentation and for two lists with matching label counts. |
-| statement | [Switched lists](#tree) | Integral lists at arbitrarily small cost without any common presentation and with zero logarithmic measure. |
 | argument | [Construction](#tree) | Necessary cycle length, local four-column switch and the binary tree assignment. |
 | argument | [One fixed direction](#limit) | Bound on the first coordinate in a split integral basis, with arbitrary second involution. |
 | dependency | [C958 v1](Yin_C_G0958_v1.md#test) | Two lists, integrality and the orthogonal switch. |

@@ -230,11 +230,11 @@ The estimates still allow numerous alternating signs or many interior poles.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Paired list](#list) | Cyclic signs, arbitrary orders and omitted simple poles. |
-| statement | [Estimate](#bound) | Local sampling cost, pair count and deletions. |
+| statement | [Paired list](#list) | Cyclic signs, arbitrary orders and omitted simple poles. Local sampling cost, pair count and deletions. Integer series, reciprocal inverses and standard seeds. |
+| support | [Estimate](#bound) | Local sampling cost, pair count and deletions. |
 | argument | [Replacement](#replacement) | Total radial cost and the signed multiplier. |
 | argument | [Transfer](#transfer) | Fourier terms, principal parts and logarithmic mean. |
-| statement | [Arithmetic applications](#arithmetic) | Integer series, reciprocal inverses and standard seeds, with proofs. |
+| argument | [Arithmetic applications](#arithmetic) | Integer series, reciprocal inverses and standard seeds, with proofs. |
 | support | [Origin](#origin) | Motivation and comparison of tests. |
 | support | [C961 v7](Yin_C_G0961_v7.md#signed) | Earlier signed test for grid samples. |
 | dependency | [C961 v6](Yin_C_G0961_v6.md#statement) | Occupancy sum for disjoint arcs. |

@@ -329,13 +329,12 @@ This tests the candidate residues directly but does not force such a chain for a
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Cutwidth](#statement) | All integer weights, with a bound in terms of the cut size and the degree or size of a largest entry. |
+| statement | [Cutwidth](#statement) | All integer weights, with a bound in terms of the cut size and the degree or size of a largest entry. Rational subspace and residue gaps with no cutwidth hypothesis. |
 | argument | [Rows](#rank) | Compressing selected columns and counting the positive signs. |
 | argument | [Negative signs](#negative) | A separated pair of rows and the obstruction modulo four. |
 | argument | [Determinant](#determinant) | Replacing a possibly nonconsecutive principal set and estimating the Schur complement. |
 | argument | [Congruences](#congruences) | The integral extension, support and upper bound for the determinant after scaling out the largest entry. |
 | argument | [Comparison](#comparison) | The same Lorentz form and rank distance to a finite order matrix. |
-| statement | [Approximate congruences](#short) | Rational subspace and residue gaps with no cutwidth hypothesis. |
 | argument | [Moment correction](#short) | Projected signs, adjustment at one, quantitative bound and summation of a chain. |
 | dependency | [C959 v1](Yin_C_G0959_v1.md#construction) | Border equations and the energy estimate. |
 | dependency | [C959 v1](Yin_C_G0959_v1.md#poles) | Single exterior root and its simplicity. |

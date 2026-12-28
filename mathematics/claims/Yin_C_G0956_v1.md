@@ -294,15 +294,13 @@ A counterexample based on this mechanism would have to escape (1), (3), (4) and 
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Grid](#grid) | Number of negative samples, open disk roots and the two bounds in (1). |
+| statement | [Grid](#grid) | Number of negative samples, open disk roots and the two bounds in (1). Forced divergence and clustering for normalized integral pairs with shrinking positive measure. Degree-ten example and the sign constraints for every admissible completion. |
 | argument | [Grid](#grid) | Root velocities, the circle boundary and the degree drop. |
 | argument | [Signed weights](#signs) | Boundary real part, removal of simple poles and (2). |
 | argument | [Product](#weight) | Explicit antiperiodic factors and their logarithmic cost. |
 | argument | [Separated groups](#local) | Grouping, interpolation of sign changes and the bound in (4). |
 | argument | [Argument variation](#bounded) | Matching on arcs, radial projection and the discrepancy bound (7). |
-| statement | [Limits](#limits) | Forced divergence and clustering for normalized integral pairs with shrinking positive measure. |
 | argument | [Limits](#limits) | Application of the logarithmic quotient theorem and grouping on every possible choice of change angles. |
-| statement | [Records](#records) | Degree-ten example and the sign constraints for every admissible completion. |
 | argument | [Records](#records) | Exclusion of equality below degree ten and correction of the sign of a cyclotomic completion. |
 | dependency | [Hay59](../audits/literature/Hay59/Yin_U001.md#hay59-u001) | Jensen with boundary zeros. |
 | dependency | [C934 v15](Yin_C_G0934_v15.md#phase) | Slope, jump and radial limits of individual logarithms. |

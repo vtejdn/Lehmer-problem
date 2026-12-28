@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R2508 v1](Yin_R_G2508_v1.md#finding) Checks exact realization under the unweighted quadratic condition and the slower growth test of C909 v16.
+- [R2507 v1](Yin_R_G2507_v1.md#finding) Checks the single-cutoff estimate, the finite extraction restrictions and the parameter cover of C917 v245.
+- [R2506 v1](Yin_R_G2506_v1.md#finding) Checks the fixed-list rank bound, energy criterion and sharpness for arbitrary sequences in C909 v15.
+- [R2505 v1](Yin_R_G2505_v1.md#finding) Checks the Gram comparison and reflected power sums for nonreciprocal real polynomials in C933 v207.
+- [R2504 v1](Yin_R_G2504_v1.md#finding) Checks finite extraction, positivity, both directions of the gap criterion and eventual exact recovery in C909 v14.
 - [R2503 v1](Yin_R_G2503_v1.md#finding) Checks the return counts, existence below threshold and restricted divergence for displacements in C933 v206.
 - [R2502 v1](Yin_R_G2502_v1.md#finding) Checks the pressure bound independent of exterior count and the two-sided consequences of C933 v205.
 - [R2501 v1](Yin_R_G2501_v1.md#finding) Checks the information and posterior estimates from the real expanding space in C933 v204.

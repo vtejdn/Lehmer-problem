@@ -182,13 +182,10 @@ The reverse problem for several nonzero traces remains open here.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Equivalence](#equivalence) | The two sequence criteria with their parameters, reflection and (1). |
+| statement | [Equivalence](#equivalence) | The two sequence criteria with their parameters, reflection and (1). Exact range at a given exceptional trace including the boundary and the sufficient size for the fixed degree. Simultaneous rationality, simple roots and strict endpoint margins. Necessary growth of the exceptional trace. |
 | argument | [Equivalence](#equivalence) | Logarithmic derivative, strict interval, bounded degree and the quadratic lift. |
-| statement | [Threshold](#threshold) | Exact range at a given exceptional trace including the boundary and the sufficient size for the fixed degree. |
 | argument | [Threshold](#threshold) | Harmonic mean, endpoint multiplicities, crossing and Salem sequence. |
-| statement | [Rational refinement](#rational) | Simultaneous rationality, simple roots and strict endpoint margins. |
 | argument | [Rational refinement](#rational) | Spacing, interpolation, splitting and inversion on polynomials of bounded degree. |
-| statement | [Growth](#growth) | Necessary growth of the exceptional trace. |
 | argument | [Growth](#growth) | Empty arc and total height. |
 | dependency | [C949 v1](Yin_C_G0949_v1.md#test) | Lift and convolution convention. |
 | dependency | [C949 v1](Yin_C_G0949_v1.md#real) | One positive change of entry. |

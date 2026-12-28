@@ -388,12 +388,12 @@ In particular this leaves open the choice of a very long prefix \(g\gg H\) and c
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Counts](#statement) | All cyclotomic degrees and locations of the changes on each tested scale. |
+| statement | [Counts](#statement) | All cyclotomic degrees and locations of the changes on each tested scale. Degree of the reduced correction, bound (15) and two applicable ranges of completions. |
 | argument | [Matching](#matching) | Signs, disjoint intervals and positive masses. |
 | argument | [Crossing](#energy) | Terminal energy and uniform control of the truncated divisor transform. |
 | argument | [Divisors](#divisors) | Weighted norms on a restricted set of indices and the integer split. |
 | argument | [Partitions](#bins) | Fejér comparison, absorption of the positive mass and passage to the requested mesh. |
-| statement | [Records](#records) | Degree of the reduced correction, bound (15) and two applicable ranges of completions. |
+| argument | [Records](#records) | Degree of the reduced correction, bound (15) and two applicable ranges of completions. |
 | argument | [Parity](#defect) | Both bounds in (16) and the uniform consequence (17). |
 | argument | [Example](#example) | Unique minimum, many changes and the fixed positive measure range. |
 | argument | [Limits](#limits) | The additional upper bound still needed. |

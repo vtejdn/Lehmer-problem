@@ -406,14 +406,12 @@ Further work on this route should isolate an arithmetic source of integral deter
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Selection](#selection) | Alternative for an integral characteristic polynomial at a minimum of the second moment. |
+| statement | [Selection](#selection) | Alternative for an integral characteristic polynomial at a minimum of the second moment. Strict decrease on every sufficiently large strict record, even for rational output. Positive measure with totally real traces in every degree and nonidentity trace operator. |
 | argument | [Classes](#proof) | Exterior norms, the equality case and products with repeated conjugates. |
-| statement | [Large degree](#large) | Strict decrease on every sufficiently large strict record, even for rational output. |
 | argument | [Large degree](#large) | Two inclusions of generalized eigenspaces and the Galois orbit of a left eigenvector support. |
 | argument | [Degeneracy](#degeneracy) | Norms, automorphisms, the trace-linear case and the nonreal trace restriction. |
 | argument | [Reflections](#reflection) | Rank-one formula and the absolute resultant threshold for either sign. |
 | argument | [Normal form](#real) | Trace lines, weighted orthogonality and the multiplier ratio. |
-| statement | [Strict decrease](#strict) | Positive measure with totally real traces in every degree and nonidentity trace operator. |
 | argument | [Strict decrease](#strict) | Negative index and the unique maximizing exterior line. |
 | argument | [Test](#test) | Block elimination, endpoints, integrality, and the criterion with one trace above two. |
 | argument | [Example](#example) | Rational rotation and integral output after a nonintegral compression. |

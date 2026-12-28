@@ -206,11 +206,11 @@ The obstruction concerns the proposed exact decomposition for general positive i
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Question and test](#question) | Single integer square, necessity for exact decompositions and the lower bound with proof. |
-| statement | [Family](#example) | Construction, irreducibility, positivity, measure and a dominated square. |
+| statement | [Question and test](#question) | Single integer square, necessity for exact decompositions and the lower bound with proof. Construction, irreducibility, positivity, measure and a dominated square. Constant and variable multipliers, including common denominators. |
+| argument | [Family](#example) | Construction, irreducibility, positivity, measure and a dominated square. |
 | argument | [Lifting](#lifting) | Returning a short integer identity to independent variables. |
 | argument | [Singularity](#singularity) | Local obstruction and forced vanishing of the multiplier. |
-| statement | [Cost](#cost) | Constant and variable multipliers, including common denominators, with proofs. |
+| argument | [Cost](#cost) | Constant and variable multipliers, including common denominators, with proofs. |
 | argument | [One block](#contrast) | Explicit integral decomposition after multiplication. |
 | dependency | [C147 v288](Yin_C_G0147_v288.md#poles) | Bound with integral Taylor coefficients. |
 | support | [C868 v6](Yin_C_G0868_v6.md#doubled-quartic-minimum-rank) | Earlier quartic comparison. |

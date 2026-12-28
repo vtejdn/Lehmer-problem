@@ -276,8 +276,8 @@ The entries of \(D\) may grow, and the result by itself neither constructs small
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Tests](#test) | Fixed projection or at most four powers, with one or two copies. |
-| statement | [Dimension](#size) | One conjugacy class for each test, linear dimension in the double construction. |
+| statement | [Tests](#test) | Fixed projection or at most four powers, with one or two copies. One conjugacy class for each test, linear dimension in the double construction. |
+| support | [Dimension](#size) | One conjugacy class for each test, linear dimension in the double construction. |
 | argument | [Upper bound](#upper) | The count with multiplicities, projection and integral difference. |
 | argument | [Integral realization](#graph) | Graph action, primitive fixed lifts and removal of the excess negative directions. |
 | argument | [Paired spaces](#real) | Real negative unit lists with labels for the two choices. |

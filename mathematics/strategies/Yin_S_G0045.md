@@ -14,9 +14,21 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Compare the size of the finite errors needed for extraction with examples and with necessary costs on every possible input. |
+| disposition | paused |
+| priority | Resume with arithmetic control of the long interval after the first large power sums for shrinking lists. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="threshold"></a>
+## What the criteria decide
+
+On 28 December 2026 UTC I paused this route in full.
+[One finite block](../claims/Yin_C_G0909_v14.md#test) suffices for extraction under quantitative bounds, and a [fixed exterior list](../claims/Yin_C_G0909_v16.md#statement) admits exact realization precisely when the squared distances are summable.
+The latter uses [linear rank control](../claims/Yin_C_G0909_v15.md#linear) and [estimates beyond the approximation interval](../claims/Yin_C_G0933_v207.md#statement).
+Neither statement supplies the observations at arbitrarily small positive total expansion.
+A [necessary lower bound at one cutoff](../claims/Yin_C_G0917_v245.md#threshold) rules out stopping the finite test near the first large power sums.
+The remaining question concerns the long intervals after this threshold.
+Resume with a way of enforcing the integral exponent conditions there for shrinking lists, or with an obstruction valid across every such interval.
+The [count of possible outputs](Yin_S_G0046.md#prediction) is a separate test, since even a sparse family might suffice for existence.
 
 <a id="prefix"></a>
 ## Can a finite list of observations suffice for existence?

@@ -183,13 +183,10 @@ Neither of the two tests constructs such a factor or decides the unrestricted ga
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Averages](#means) | Balanced profiles, including reciprocal and permutation invariant formulas. |
+| statement | [Averages](#means) | Balanced profiles, including reciprocal and permutation invariant formulas. Preservation of every projected factor polytope under the second moment hypothesis. Width bound (2) for relevant factors and the vanishing retained fraction. Constant input factors after the test (3) and its concentrated displacement case. |
 | argument | [Averages](#means) | Integrability and convexity from Jensen along integral directions. |
-| statement | [Vertices](#vertices) | Preservation of every projected factor polytope under the second moment hypothesis. |
 | argument | [Vertices](#vertices) | Orthogonality, balanced Hölder bound and leading products. |
-| statement | [Extraction](#face) | Width bound (2) for relevant factors and the vanishing retained fraction. |
 | argument | [Extraction](#face) | Galois conjugacy, multiplicities and addition of exposed faces. |
-| statement | [Degree](#degree) | Constant input factors after the test (3) and its concentrated displacement case. |
 | argument | [Degree](#degree) | Horizontal components, arbitrary specializations with nonzero output and both signs of the displacement. |
 | argument | [Scope](#scope) | Constraints on the use of independent phases. |
 | dependency | [C933 v35](Yin_C_G0933_v35.md#records) | Application to reciprocal records. |

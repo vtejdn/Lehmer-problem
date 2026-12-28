@@ -15,10 +15,17 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare finite realization criteria for exterior points with the cost of constructing the required observations. |
+| priority | Test how a uniform count of polynomials of bounded measure restricts the families obtainable from one small input. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T12:47 UTC.
+I paused [S45](Yin_S_G0045.md#threshold) after obtaining a finite extraction test and an exact square summability criterion.
+The cost at the first large power sums leaves a long uncontrolled interval where integer exponents must fit.
+The other deferred routes still require arithmetic estimates on the actual inputs, including the [discriminant or modular restrictions in S37](Yin_S_G0037.md#mechanisms).
+I selected [S46](Yin_S_G0046.md#prediction) to test whether shared information in coefficient prefixes bounds the total number of possible outputs without paying separately for each exterior root.
+The comparison required for the gap is a lower count forced by a small input or an arithmetic restriction on the individual survivors.
 
 2026-12-28T12:14 UTC.
 I paused [S43](Yin_S_G0043.md#uniform) and [S44](Yin_S_G0044.md#denominator).

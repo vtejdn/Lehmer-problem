@@ -373,8 +373,7 @@ The argument supplies no construction of such a factor and no shrinking sequence
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Displacements and factors](#statement) | Bounds (A) to (D) for arbitrary monic integral factors. |
-| statement | [Ordered sums](#subsets) | Comparison (E) and total excess (F). |
+| statement | [Displacements and factors](#statement) | Bounds (A) to (D) for arbitrary monic integral factors. Comparison (E) and total excess (F). The maximal integral divisor and the irreducible case. |
 | argument | [Ordered sums](#subsets) | Crossing with multiplicity, clipping and restoration. |
 | argument | [Endpoint count](#density) | The squarefree product including torsion roots and the angular test for (B). |
 | argument | [Uniform moments](#interval) | The derivative bound and the relative error in (1). |
@@ -382,7 +381,7 @@ The argument supplies no construction of such a factor and no shrinking sequence
 | argument | [Integer matrix](#matrix) | Low rank, minors and the nullity argument for (4). |
 | argument | [Coefficients](#denominators) | Induction over the primes in the truncated exponential. |
 | argument | [Last coefficient](#small) | Contradictions in (A) and (D), also for the empty product. |
-| statement | [Limits](#limits) | The maximal integral divisor and the irreducible case. |
+| support | [Limits](#limits) | The maximal integral divisor and the irreducible case. |
 | dependency | [C949 v1](Yin_C_G0949_v1.md#test) | Contraction, lifting convention and radial costs. |
 | dependency | [C949 v1](Yin_C_G0949_v1.md#real) | Monotonicity and continuity of ordered real outputs. |
 | dependency | [C949 v1](Yin_C_G0949_v1.md#edge) | Line comparison and binary bound (7). |

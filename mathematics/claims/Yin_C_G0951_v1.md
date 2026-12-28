@@ -159,12 +159,11 @@ This equivalence imposes no obstruction on a more structured construction for th
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Criterion](#criterion) | Equivalence for equality and for divisibility with a suitable number of columns, including algebraic isometries. |
+| statement | [Criterion](#criterion) | Equivalence for equality and for divisibility with a suitable number of columns, including algebraic isometries. Integral factors supported on the specified powers for a strict record. |
 | argument | [Strict decrease](#strict) | Positive exterior contribution and injectivity after deleting an exterior coordinate. |
 | argument | [Assigning the roots](#allocation) | Rational proportions, substitution and eigenvalue indices. |
 | argument | [Triangular block](#block) | Positive matrix weights, the neutral phases and algebraicity. |
 | argument | [Complete diagonal](#assembly) | Rotations, multiplicities and the restriction on the recovered degree. |
-| statement | [Arithmetic limit](#assembly) | Integral factors supported on the specified powers for a strict record. |
 | dependency | [C901 v130](Yin_C_G0901_v130.md#critical) | Exterior powers of a compression of a diagonal matrix. |
 | dependency | [C933 v35](Yin_C_G0933_v35.md#records) | Degree minimum and leading coefficient. |
 | support | [C904 v122](Yin_C_G0904_v122.md#signatures) | Earlier compression on the trace variables. |

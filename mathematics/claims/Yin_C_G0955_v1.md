@@ -292,15 +292,14 @@ The question of a positive lower bound independent of the width remains open her
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Directional width](#statement) | Inequality (1) at every prime for a single positive width. |
+| statement | [Directional width](#statement) | Inequality (1) at every prime for a single positive width. Prime choice, fixed and varying rank and rational descent. Inequalities (7) and (8) for the stated projective charges only. |
 | argument | [Height](#height) | Single polynomial, normalization, extension and the difference lattice. |
 | argument | [Coprimality](#fibers) | Irreducibility after localization and distinctness of the translated factors. |
 | argument | [Finite places](#finite) | Discriminant identity, exact coefficient scale and cross divisibility. |
 | argument | [Infinite places](#infinite) | Vandermonde estimate and integration over the original variables. |
-| statement | [Rates](#rates) | Prime choice, fixed and varying rank and rational descent. |
 | argument | [Rates](#rates) | Control of losses and common support of the geometric factors. |
 | argument | [Example](#example) | Irreducibility and unbounded maximum degree in every basis. |
-| statement | [Scalings](#rank-one) | Inequalities (7) and (8) for the stated projective charges only. |
+| argument | [Scalings](#rank-one) | Inequalities (7) and (8) for the stated projective charges only. |
 | argument | [Local coordinates](#scalings) | Compatible primitive coordinates and the Vandermonde bound for the scalings. |
 | dependency | [BGH21](../audits/literature/BGH21/Yin_U001.md#normalization) | Finite absolute values and weights. |
 | dependency | [C904 v279](Yin_C_G0904_v279.md#statement) | Local weights of (1) alone. |

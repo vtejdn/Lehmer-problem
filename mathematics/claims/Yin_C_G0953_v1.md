@@ -295,17 +295,12 @@ These calculations give no corresponding supply on general records and settle ne
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Inputs](#inputs) | Oriented representatives permitting disjoint pure three-cycles. |
+| statement | [Inputs](#inputs) | Oriented representatives permitting disjoint pure three-cycles. Nonvanishing and (2) under the distance and alphabet conditions. Pair products (4) and quantitative estimate (5) with unused columns. Two scales of divisibility in a family of fixed limiting measure. Every prime power and the binary bound (7) for separated sums. Existence of substantial divisibility at two with subexponential term count. |
 | argument | [Inputs](#inputs) | Lifting cycles and excluding torsion on proper subsets. |
-| statement | [Divisibility](#bound) | Nonvanishing and (2) under the distance and alphabet conditions. |
 | argument | [Divisibility](#bound) | Successive eliminations with disjoint supports and a norm estimate for each surviving factor. |
-| statement | [Code sums](#binary) | Pair products (4) and quantitative estimate (5) with unused columns. |
 | argument | [Code sums](#binary) | Information positions, local classes, squaring and norm comparison. |
-| statement | [Control](#control) | Two scales of divisibility in a family of fixed limiting measure. |
 | argument | [Control](#control) | Linear forms, dyadic valuation and expansion by projection ranks. |
-| statement | [Local conditions](#local) | Every prime power and the binary bound (7) for separated sums. |
 | argument | [Local conditions](#local) | Greedy reassignment of triples and comparison of two positions. |
-| statement | [Equivalence](#equivalence) | Existence of substantial divisibility at two with subexponential term count. |
 | argument | [Equivalence](#equivalence) | Both implications, varying exceptional sets and construction of positive sums. |
 | argument | [Scope](#limits) | Additional arithmetic input needed on actual records. |
 | dependency | [Smy08](../audits/literature/Smy08/Yin_U001.md#smy08-height-normalization) | Normalized height and measure. |

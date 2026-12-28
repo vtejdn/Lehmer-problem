@@ -387,14 +387,12 @@ A deduction of vanishing from this estimate would require further information ab
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Bound](#statement) | Absolute height in arbitrary rank at least two with one positive integral width. |
+| statement | [Bound](#statement) | Absolute height in arbitrary rank at least two with one positive integral width. Orders, width fractions and the family of examples. Bounds (8) and (9) with the stated hypotheses on the edges and projection. |
 | argument | [Translations](#translation) | Pair estimates, integrability, finite corrections and the averaged energy (2). |
 | argument | [Edge lines](#edge) | Poisson test and smoothing on a single surviving frequency line. |
 | argument | [Nonparallel edges](#sum) | Selection of a path, disjoint lines and (6). |
-| statement | [Sublattices](#sublattice) | Orders, width fractions and the family of examples. |
 | argument | [Sublattices](#sublattice) | Character average, width estimates, lattice generation and irreducibility. |
 | argument | [Lattices](#lattice) | Geometric factors, rank and specialization limits. |
-| statement | [First difference](#first-difference) | Bounds (8) and (9) with the stated hypotheses on the edges and projection. |
 | argument | [First difference](#first-difference) | Conditional means, integrality, reflection and exponential error. |
 | dependency | [C904 v279](Yin_C_G0904_v279.md#statement) | Local weights in (1) only. |
 | dependency | [C904 v275](Yin_C_G0904_v275.md#layers) | Extension of local orders and embedding counts. |

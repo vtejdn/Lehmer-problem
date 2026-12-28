@@ -319,15 +319,11 @@ The two applications of Bilu use the previously inspected statements at their re
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Input](#input) | Three prescribed spectra, integral matrices for unit inputs and the trace test. |
+| statement | [Input](#input) | Three prescribed spectra, integral matrices for unit inputs and the trace test. The two lower limits in (2) for arbitrary joint orbits. Uniform finite list and lower bound (3). Common line or invariant unordered pair under (4). Signed word length 44 and the finite alternative. |
 | argument | [Input](#input) | All-place estimates on products, determinants and (1). |
-| statement | [Commutators](#density) | The two lower limits in (2) for arbitrary joint orbits. |
 | argument | [Commutators](#density) | Product formula, two marginal distributions and radial truncation. |
-| statement | [Positive words](#positive) | Uniform finite list and lower bound (3). |
 | argument | [Positive words](#positive) | Compactness, radial transfer and selection of one word at a time. |
-| statement | [Several generators](#words) | Common line or invariant unordered pair under (4). |
 | argument | [Several generators](#words) | Torsion translates, six identities and simultaneous preservation. |
-| statement | [Torsion spectra](#torsion) | Signed word length 44 and the finite alternative. |
 | argument | [Torsion spectra](#torsion) | Short irreducible pair, simultaneous compactness and uniform denominators. |
 | argument | [Examples](#examples) | The length-two failure and the pair of lines. |
 | argument | [Limits](#limits) | All-place height comparison and required additional control. |

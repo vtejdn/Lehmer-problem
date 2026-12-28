@@ -287,15 +287,11 @@ I checked these statements at the cited pages and retained direct proofs of both
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Polar factor](#polar) | Circle integrals (1) and the threshold (2). |
+| statement | [Polar factor](#polar) | Circle integrals (1) and the threshold (2). Matching and trace norm bounds (3) after any allowed unitary additions. The three inequalities in (4), including singular matrices. Trace distance in (5). Uniform bound (6) and its consequences. |
 | argument | [Polar factor](#polar) | The Cayley transform, mixed columns and determinant domination. |
-| statement | [Polar spectra](#distance) | Matching and trace norm bounds (3) after any allowed unitary additions. |
 | argument | [Polar spectra](#distance) | Square wave, coefficient identity and finite dilation. |
-| statement | [Folded matrices](#folding) | The three inequalities in (4), including singular matrices. |
 | argument | [Folded matrices](#folding) | Analytic denominators, trace comparison and return to the original matrices. |
-| statement | [Powers](#powers) | Trace distance in (5). |
 | argument | [Powers](#powers) | Coefficient divisibility and total expansion. |
-| statement | [Perturbations](#construction) | Uniform bound (6) and its consequences. |
 | argument | [Perturbations](#construction) | Signed eigenvalue increments and determinant restriction. |
 | dependency | [Hay59](../audits/literature/Hay59/Yin_U001.md#hay59-u001) | Jensen's formula with circle zeros. |
 | dependency | [C345 v615](Yin_C_G0345_v615.md#linear) | Separation of logarithmic moduli for the threshold (2). |

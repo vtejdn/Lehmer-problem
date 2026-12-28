@@ -225,8 +225,7 @@ Even an obstruction to every such bordered matrix would leave other signatures o
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Bordered pencil](#construction) | A positive symmetric part and one congruence with a positive quotient. |
-| statement | [Path gap](#path) | Unrestricted integral tridiagonal splittings of the path form. |
+| statement | [Bordered pencil](#construction) | A positive symmetric part and one congruence with a positive quotient. Unrestricted integral tridiagonal splittings of the path form. |
 | argument | [Real zero](#poles) | Schur complement, interlacing, both estimates and exact criterion. |
 | argument | [Costs](#costs) | Necessary determinant and mass restrictions with their different scopes. |
 | argument | [Path determinant](#path) | Matching lower bound with arbitrary ordinary edges. |

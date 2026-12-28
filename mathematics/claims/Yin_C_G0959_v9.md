@@ -301,13 +301,12 @@ This identifies the established result proved here by integration.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Distances and labels](#statement) | Two estimates including arbitrary multiplicity and the specified periodic exponents. |
+| statement | [Distances and labels](#statement) | Two estimates including arbitrary multiplicity and the specified periodic exponents. Logarithmic growth with arbitrary power degrees and superpolynomial entries at sufficiently few exterior roots. |
 | argument | [Cross pairings](#cycles) | Simple cyclic modules and the totally isotropic space from all short vectors. |
 | argument | [Packing](#packing) | Separation, projection and the distance in any standard basis. |
 | argument | [Labels](#labels) | Entropy of integral negative coordinates via the singular values. |
 | argument | [Collisions](#collision) | The necessary labels for each signed sum. |
 | argument | [Direct estimate](#comparison) | Volumes for the four groups of powers. |
-| statement | [Linear dimension](#application) | Logarithmic growth with arbitrary power degrees and superpolynomial entries at sufficiently few exterior roots. |
 | argument | [Choice of length](#application) | Volume bound, control of the two losses and consequences for each rule. |
 | dependency | [C959 v6](Yin_C_G0959_v6.md#bound) | Compression cost and exterior expansion. |
 | dependency | [C958 v3](Yin_C_G0958_v3.md#statement) | Orbit bound in an arbitrary metric. |

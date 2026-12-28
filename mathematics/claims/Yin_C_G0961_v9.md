@@ -134,10 +134,10 @@ The argument gives a necessary condition on both standard inverses and does not 
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Estimate](#result) | Average logarithm for arbitrary omitted mass, with a bound by its total. |
+| statement | [Estimate](#result) | Average logarithm for arbitrary omitted mass, with a bound by its total. Integers and two standard seeds. |
 | argument | [Positive factor](#mask) | Degree, smoothing and the weighted local bound. |
 | argument | [Assembly](#assembly) | Degree budget, sampling and the mean of the logarithm. |
-| statement | [Consequence](#consequence) | Integers and two standard seeds, with proofs. |
+| argument | [Consequence](#consequence) | Integers and two standard seeds, with proofs. |
 | support | [Origin](#origin) | Local estimate being refined. |
 | dependency | [C961 v8](Yin_C_G0961_v8.md#list) | Sign prescription, paired points and pole weights. |
 | support | [C961 v8](Yin_C_G0961_v8.md#bound) | Comparison with the maximum over arcs. |

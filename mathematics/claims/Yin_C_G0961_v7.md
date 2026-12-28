@@ -406,12 +406,13 @@ The \(N\)-point average estimate follows here from the two Fejér sums.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Local estimate](#local) | Bound between samples using the actual arguments and the alternative using Poisson mass. |
+| statement | [Local estimate](#local) | Bound between samples using the actual arguments and the alternative using Poisson mass. Tail integral and the cost of matching signs only at the retained poles. |
+| argument | [Local estimate](#local) | Bound between two samples by the locations of the roots and their Poisson mass. |
 | argument | [Runs](#grid) | Long runs on every rotated grid for small positive measure. |
 | argument | [Alternation](#alternation) | Exact count for both padded seeds, including multiple and common zeros. |
 | argument | [Energy](#energy) | Disjoint intervals and the discriminant deficit. |
 | argument | [Grid](#residues) | Both signs on sufficiently fine grids. |
-| statement | [Signed cost](#signed) | Tail integral and the cost of matching signs only at the retained poles, with proof. |
+| argument | [Signed cost](#signed) | Tail integral and the cost of matching signs only at the retained poles, with proof. |
 | argument | [Retained list](#retained) | Occupancy with shallow points removed. |
 | support | [Origin](#origin) | Grid proposal, comparison and provenance. |
 | support | [DTU17](../audits/literature/DTU17/readme.md#edition) | Name and reproduction property of the kernel. |

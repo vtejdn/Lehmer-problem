@@ -438,22 +438,17 @@ A construction using such collisions would need direct control of the full diago
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Trace](#trace) | Sharp constant (1) with arbitrary dependence among the remaining terms. |
+| statement | [Trace](#trace) | Sharp constant (1) with arbitrary dependence among the remaining terms. Inequality (2), allowing a subset of surviving components. Inequality (6) with an additional factor on the edge. Positive part estimate (7) for a coprime pair with parameters and consequence (8). Relative width (14) and path length (15). All proper faces of integral irreducibles with support dimension at least two. Explicit separation condition for a whole univariate specialization. |
 | argument | [Trace](#trace) | Two maxima on each fiber and the equality example. |
-| statement | [Binomial edge](#edge) | Inequality (2), allowing a subset of surviving components. |
+| support | [Binomial edge](#edge) | Inequality (2), allowing a subset of surviving components. |
 | argument | [Smoothing](#smoothing) | One-variable cost, arithmetic average and combined kernel. |
-| statement | [Divisor](#divisor) | Inequality (6) with an additional factor on the edge. |
 | argument | [Divisor](#divisor) | Reflected linear factors and their averages. |
 | argument | [Controls](#controls) | Trace cases, dense square, vanishing restrictions and comparisons. |
-| statement | [Comparison](#comparison) | Positive part estimate (7) for a coprime pair with parameters and consequence (8). |
 | argument | [Comparison](#comparison) | Nonzero resultant, leading factors and repeated roots. |
 | argument | [Radii](#radii) | Existence of the constrained minimizer, density bound and energy drop. |
 | argument | [Averages](#averages) | Reflection, both radial directions, integration of the resultant and constants. |
-| statement | [Projected edges](#width) | Relative width (14) and path length (15). |
 | argument | [Projected edges](#width) | Localization, change of coordinates, coprimality and the path argument. |
-| statement | [Faces](#face) | All proper faces of integral irreducibles with support dimension at least two. |
 | argument | [Faces](#face) | Two-dimensional projection using the image lattice and uniformity in (16). |
-| statement | [Transfer](#transfer) | Explicit separation condition for a whole univariate specialization. |
 | argument | [Transfer](#transfer) | Application of the finite estimate and the collision example. |
 | dependency | [Hay59](../audits/literature/Hay59/Yin_U001.md#hay59-u001) | Jensen with zeros on the circle. |
 | dependency | [C901 v78](Yin_C_G0901_v78.md#faces) | Leading coefficient estimate and symmetry test. |

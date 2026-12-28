@@ -191,12 +191,10 @@ The proof gives no bound on \(g/h\) and no realization with all roots of \(B\) s
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Cost](#criterion) | Exact infimum (2) with the two parameter classes and unrestricted multiplicities. |
+| statement | [Cost](#criterion) | Exact infimum (2) with the two parameter classes and unrestricted multiplicities. Order of growth in (4). The asymptotic infimum and the equivalence with a shrinking Salem sequence. |
 | argument | [Cost](#criterion) | Rationality, cyclotomic decomposition and the lower bound. |
 | argument | [Realization](#realization) | Simultaneous phase approximation, a rational simplex system and integral multiplicities. |
-| statement | [Orbit maximum](#cost) | Order of growth in (4). |
 | argument | [Orbit maximum](#cost) | Reduced residue sums and an orbit containing all small prime divisors. |
-| statement | [Scale](#scale) | The asymptotic infimum and the equivalence with a shrinking Salem sequence. |
 | argument | [Scale](#scale) | Pole count, uniform endpoint estimate and both directions for sequences. |
 | dependency | [C949 v2](Yin_C_G0949_v2.md#equivalence) | Single trace equation, scale and Salem lift. |
 | dependency | [Smy08 U001](../audits/literature/Smy08/Yin_U001.md#smy08-height-normalization) | Kronecker characterization allowing repeated factors. |

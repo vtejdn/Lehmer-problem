@@ -322,12 +322,12 @@ This procedure bounds the required index and supplies no upper bound for it in a
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Three matrix estimates](#statement) | Rational orthogonal and general rational matrices, exact cube images and sharpness examples. |
+| statement | [Three matrix estimates](#statement) | Rational orthogonal and general rational matrices, exact cube images and sharpness examples. Whole measure for the path symmetric part with unrestricted skew part. |
+| argument | [Three matrix estimates](#statement) | Block examples for the size of the estimates. |
 | argument | [Entropy](#entropy) | Concentration from the sum of changes at one vertex. |
 | argument | [Transfer](#transfer) | A shifted congruence, mean square error and the entropy of an independent row projection. |
 | argument | [Index](#index) | Labels for large singular values and the rational lattice index. |
 | argument | [Score](#score) | Tilted quadratic forms, second moment matrices and injectivity on the given subset. |
-| statement | [Pencils](#pencil) | Whole measure for the path symmetric part with unrestricted skew part. |
 | argument | [Orthogonal comparison](#pencil) | Exact intersection index and rank after adding a fixed line. |
 | dependency | [C959 v1](Yin_C_G0959_v1.md#construction) | Border hypotheses and cost variables. |
 | dependency | [C959 v1](Yin_C_G0959_v1.md#path) | Difference coordinates. |

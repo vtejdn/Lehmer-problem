@@ -292,14 +292,12 @@ It supplies no sequence of integral blocks of unbounded dimension with an exteri
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Fixed pair](#criterion) | Feasibility, infimum and common lists for the same two lattice involutions. |
+| statement | [Fixed pair](#criterion) | Feasibility, infimum and common lists for the same two lattice involutions. Simultaneously preserving the two congruences and the content of the functional. Block tests and realization of the unrestricted infimum. |
 | argument | [Necessity](#criterion) | The defect on eigenspaces and the generating end of each Jordan block. |
 | argument | [Splitting](#splitting) | Invariant splitting into a cyclic space and a finite group action. |
 | argument | [Orbit](#orbit) | Centering the list with the two signs at the self-inverse eigenvalues. |
-| statement | [Prescribed residues](#residues) | Simultaneously preserving the two congruences and the content of the functional. |
 | argument | [Cyclic summand](#residues) | Using the orbit of the given functional with an invariant complement. |
 | argument | [Cross term](#cross) | Symmetric tensor decomposition, positivity, approximation and content. |
-| statement | [Complementary lattices](#blocks) | Block tests and realization of the unrestricted infimum. |
 | argument | [Companion construction](#blocks) | Gram equations, invertibility at the endpoint and a cyclic integral basis. |
 | argument | [Changing signs](#signs) | Integral equivalence, the example and the limits of the sign choice. |
 | argument | [Reduction modulo two](#gluing) | Two rank restrictions on the noncyclotomic part. |

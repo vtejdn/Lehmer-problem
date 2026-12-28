@@ -166,11 +166,10 @@ A deformation mixing several characters within one column also requires a separa
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Removal](#test) | Comparison (1) with arbitrary positive trial weights for nonzero determinants. |
+| statement | [Removal](#test) | Comparison (1) with arbitrary positive trial weights for nonzero determinants. Exclusion at the same trial value by an untwisted minor in each surviving assignment. |
 | argument | [Removal](#test) | Expansion, volume of each group, product formula and the sum over surviving assignments. |
 | argument | [Products](#products) | Exact coefficient minima with shared variables and relative norms. |
 | argument | [Scalar orbits](#univariate) | Vandermonde reduction, singleton count and complete orbits. |
-| statement | [Total measure](#measure) | Exclusion at the same trial value by an untwisted minor in each surviving assignment. |
 | argument | [Total measure](#measure) | Local costs of monomials, row factors and the example of extra cancellation. |
 | dependency | [BGH21](../audits/literature/BGH21/Yin_U001.md#normalization) | Absolute values and local weights. |
 | support | [Kni14](../audits/literature/Kni14/readme.md#edition) | Cauchy–Binet and the use of the complex adjoint. |

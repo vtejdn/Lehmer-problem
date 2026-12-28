@@ -153,10 +153,9 @@ No claim is made for a product padded by arbitrary cyclotomic factors.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Count](#statement) | Short balanced relations, the explicit bounds (2) and (3), and the asymptotic regime. |
+| statement | [Count](#statement) | Short balanced relations, the explicit bounds (2) and (3), and the asymptotic regime. Gaps, local counts, affine determination and the lower bound on the span. |
 | argument | [Lift](#lift) | Univariate transfer and irreducibility of the full lift. |
 | argument | [Covering](#cover) | Conversion of face widths to a covering by translated polytopes. |
-| statement | [Local consequences](#local) | Gaps, local counts, affine determination and the lower bound on the span. |
 | argument | [Local consequences](#local) | Boundary levels, restricted volume, incident edges and the three-term relation. |
 | argument | [Rank one](#limits) | Full space of balanced relations and the remaining univariate regime. |
 | dependency | [C901 v78](Yin_C_G0901_v78.md#lift) | Saturated quotient by short relations. |

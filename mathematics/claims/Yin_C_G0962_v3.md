@@ -248,11 +248,12 @@ The estimates supply no rational power of the required cost on the original reco
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Denominators](#cost) | Short quotient bound and converse for squarefree integer Laurent polynomials, with proof. |
-| statement | [Support](#orders) | Two sets of order vectors over any permitted field, with proof. |
-| statement | [Reduction](#test) | Residue classes modulo any exponent after taking primitive parts, with proof. |
-| statement | [Cyclotomic inputs](#cyclotomic) | Unconditional measure-zero obstruction, conditional positive-measure examples and integral forms, with proofs. |
-| statement | [Records](#records) | Limits on the torsion test and the total cost of rational power corrections, with proof. |
+| statement | [Denominators](#cost) | Short quotient bound and converse for squarefree integer Laurent polynomials. Two sets of order vectors over any permitted field. Residue classes modulo any exponent after taking primitive parts. Unconditional measure-zero obstruction, conditional positive-measure examples and integral forms. Limits on the torsion test and the total cost of rational power corrections. |
+| argument | [Denominators](#cost) | Integral quotient, valuations and the converse construction in (1) and (2). |
+| argument | [Support](#orders) | Two sets of order vectors over any permitted field, with proof. |
+| argument | [Reduction](#test) | Residue classes modulo any exponent after taking primitive parts, with proof. |
+| argument | [Cyclotomic inputs](#cyclotomic) | Unconditional measure-zero obstruction, conditional positive-measure examples and integral forms, with proofs. |
+| argument | [Records](#records) | Limits on the torsion test and the total cost of rational power corrections, with proof. |
 | dependency | [Den09](../audits/literature/Den09/Yin_U001.md#mahler-measure) | Measure and integral normalization. |
 | support | [C147 v289](Yin_C_G0147_v289.md#denominators) | Denominator cost and the underlying pair height. |
 | dependency | [C147 v203](Yin_C_G0147_v203.md#estimate) | Short integer quotient. |

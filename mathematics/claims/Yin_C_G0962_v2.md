@@ -379,8 +379,8 @@ Thus (1) forces \(h(T)\gg\log m(P_0)\) along this family.
 
 | Relation | Target | Scope |
 | --- | --- | --- |
-| statement | [Supply](#statement) | Irreducible positive outputs defeating every integral Laurent row without a span bound. |
-| statement | [Sparse restrictions](#sparse) | Values and first derivatives under all triple partitions. |
+| statement | [Supply](#statement) | Irreducible positive outputs defeating every integral Laurent row without a span bound. Values and first derivatives under all triple partitions. Necessary growth of the multiplier cost. |
+| support | [Sparse restrictions](#sparse) | Values and first derivatives under all triple partitions. |
 | argument | [Collisions](#collision) | Uniform bound independent of the number of groups. |
 | argument | [Lines](#directions) | Interpolation, forests and entropy count. |
 | argument | [Character](#triangle) | Avoiding triangles and recovering the projected coefficient. |
@@ -391,7 +391,7 @@ Thus (1) forces \(h(T)\gg\log m(P_0)\) along this family.
 | argument | [Transfer](#transfer) | Compactness of coefficient lists and testing against polynomials. |
 | argument | [Arithmetic](#irreducibility) | Leading coefficient, shifted Eisenstein and strict positivity. |
 | argument | [Growth](#measure) | Two-sided bounds on the logarithmic measure. |
-| statement | [Multipliers](#multiplier) | Necessary growth of the multiplier cost, with proof. |
+| argument | [Multipliers](#multiplier) | Necessary growth of the multiplier cost, with proof. |
 | support | [C147 v288](Yin_C_G0147_v288.md#poles) | Motivation for the single-row test. |
 | dependency | [MT10](../audits/literature/MT10/readme.md#edition) | Entropy chain rule. |
 | dependency | [C345 v918](Yin_C_G0345_v918.md#matrix) | Circulant and its inverse. |
