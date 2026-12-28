@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Use the total logarithmic radii, integrality and reciprocity together. Test the integer trace form against the Gram matrix of the phases and seek an upper bound on the real prediction cost or a sufficiently cheap family of modular relations. |
+| disposition | paused |
+| priority | Resume with arithmetic control of the remaining discriminant deficit, enough modular relations or integral coefficients obtained from the input without a prescribed smaller target. |
 
 ## Feedback and lineage
 
@@ -25,6 +25,29 @@ author: Yin
 
 <a id="mechanisms"></a>
 ## Breakthrough Target and Mechanism
+
+2026-12-28T05:15 UTC.
+The [signed trace form](../ledger/Yin_L_G0499_v1.md#signed) controls a concave sum over its negative eigenvalues.
+Including the positive eigenvalues gives a [joint comparison](../ledger/Yin_L_G0499_v1.md#comparison) with the prediction costs at the required lengths.
+The removal of shallow radial pairs from the discriminant deficit can give no saving at all in the [one exterior pair case](../ledger/Yin_L_G0499_v1.md#limits).
+The common residue count there can vanish at all tested places on a growing family of fixed limiting positive measure.
+
+The [additive contraction](../claims/Yin_C_G0949_v1.md#test) gives strict decrease at every positive measure.
+Its [factor bound](../claims/Yin_C_G0949_v3.md#statement) forces a growing number of discarded traces even for arbitrarily small positive displacement with \(g(1-a)=O(1)\).
+The [degree allowance](../ledger/Yin_L_G0501_v1.md#degree) on selected records can absorb some growth in degree.
+But an [integer polynomial formula](../ledger/Yin_L_G0501_v1.md#universal) preserving zero measure for all independent phases has only multiples of the original measure in the relevant degree range.
+The reverse problem for one nonzero trace can realize any prescribed Salem trace polynomial with [simple roots of a rational kernel](../claims/Yin_C_G0949_v2.md#rational) or with [an integral kernel allowing repeated roots](../claims/Yin_C_G0949_v4.md#realization).
+Both constructions use the desired target as input.
+
+I also tested the construction direction with full complex matrices.
+The [polar comparison](../claims/Yin_C_G0950_v1.md#construction) excludes vanishing trace norm perturbations of a unitary with integral characteristic polynomial to a different integral spectrum.
+[Two completions of one block](../ledger/Yin_L_G0500_v1.md#completion) separate a large movement of the polar spectrum from an actual gain toward a prescribed integral spectrum.
+With unrestricted algebraic isometries the [compression criterion](../claims/Yin_C_G0951_v1.md#criterion) realizes exactly the prescribed targets of strictly smaller measure after the indicated substitutions.
+It offers no rule selecting their coefficients.
+
+I pause the route for the individual continuation of the [common problem](../tasks/Yin_T_G0002_v1.md#contract).
+All three tests still need an arithmetic input on the full sequence.
+The separate search for a way to impose integrality from several values of one polynomial family returns to [S1](Yin_S_G0001.md#adaptive-allocation).
 
 2026-12-28T04:31 UTC.
 For a [shrinking strict record](../claims/Yin_C_G0933_v35.md#records) of degree \(d=2g\) and logarithmic measure \(\mu\), every [power preserves degree](../claims/Yin_C_G0345_v1010.md#images).
@@ -58,14 +81,13 @@ A bound for a short initial interval alone leaves the long interval open.
 <a id="next-step"></a>
 ## Next Discriminating Step and Decision Conditions
 
-1. Compare the integral form with entries \(\operatorname{Tr}(\alpha^{i-j})\) to the positive Gram form obtained by replacing every root by its phase.
-   Test whether one can control the error on a full set of independent columns, including at the lengths needed by [S34](Yin_S_G0034.md#volumes).
-   If early moment accuracy loses the full dimension, seek a different integral or determinant test using the total radii.
-2. The separate search for a way to use strict minimality suggested averaging contractions of the traces over permutations of real translations.
-   Check whether the contracted polynomial can retain a monic integer factor with a root outside the real interval \([-2,2]\).
-   Test the integrality requirement even for contractions close to the identity and distinguish the whole polynomial from a single factor.
-3. Reopen the two-row construction when a mechanism using the stronger data forces local agreement above one half at enough primes, or a full modulus above \(l^{1+\varepsilon}\) with independent longer rows.
+1. Resume the determinant comparison when a mechanism bounds the [remaining deficit or the combined arithmetic and residue contributions](../ledger/Yin_L_G0499_v1.md#limits) at the joint lengths, including the case of one exterior pair.
    Transfer a genuine prediction upper bound to [S34](Yin_S_G0034.md#volumes).
+2. Resume contraction when one can use the input to force a positive integral factor after allowing the [necessary loss of degree](../claims/Yin_C_G0949_v3.md#limits).
+   A reverse construction needs a source of acceptable kernels without a prescribed target.
+   For compression one needs control of the [recovered integral coefficients](../claims/Yin_C_G0951_v1.md#assembly) from the starting spectrum.
+3. Reopen the two-row construction when a mechanism using the stronger data forces local agreement above one half at enough primes, or a full modulus above \(l^{1+\varepsilon}\) with independent longer rows.
+4. Return to polar motion with a construction completing the conjugate orbits at low cost and retaining the [required concentration](../ledger/Yin_L_G0500_v1.md#cost) for the actual comparison.
 
 <a id="evidence"></a>
 ## Evidence Pointers

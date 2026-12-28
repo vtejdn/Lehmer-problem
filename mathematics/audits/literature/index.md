@@ -5,6 +5,11 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Aud14](Aud14/readme.md#overview) | Unaudited discovery overview of singular value perturbations and the trace norm case. |
+| [LS14](LS14/readme.md#overview) | Unaudited discovery overview of finite-dimensional unitary dilations. |
+| [BE22](BE22/readme.md#overview) | Unaudited discovery overview of matching distances and duality for finite measures. |
+| [Str16](Str16/readme.md#overview) | Unaudited discovery overview of one-sided weak bounds for the circle Hilbert transform. |
+| [EL21](EL21/readme.md#overview) | Unaudited discovery overview of cotangent spectra and formulas for traces of powers. |
 | [BB13](BB13/readme.md#overview) | Unaudited discovery overview of quantitative Eisenstein bounds and [the local coefficient estimate](BB13/Yin_U001.md#regular) for algebraic series. |
 | [Che26c](Che26c/readme.md#overview) | Unaudited discovery overview of quantitative sparsity and [the modular determinant argument](Che26c/Yin_U001.md#che26c-u001). |
 | [Enc26](Enc26/readme.md#overview) | Unaudited discovery overview of Bernstein polynomials and the [uniform approximation statement](Enc26/readme.md#uniform). |

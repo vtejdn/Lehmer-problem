@@ -5,6 +5,9 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0501_v1](Yin_L_G0501_v1.md#question) | Degree allowances, universal formulas and bounded cofactors | Selected minima, torsion twists, the cost of a polynomial formula and a periodicity test. |
+| [Yin_L_G0500_v1](Yin_L_G0500_v1.md#question) | Changing a polar spectrum by nonnormal cyclotomic padding | Discrepancy on short arcs and two completions of the same block. |
+| [Yin_L_G0499_v1](Yin_L_G0499_v1.md#question) | Radial pairs and common residue classes of several powers | Signed trace matrices, a remaining discriminant deficit and joint arithmetic contributions. |
 | [Yin_L_G0498_v1](Yin_L_G0498_v1.md#question) | Bidegree of a dense auxiliary polynomial | The dimension cost, the range of the new upper estimate and two possible savings in the lower estimate. |
 | [Yin_L_G0497_v1](Yin_L_G0497_v1.md#question) | Bounding a cofactor | Proposed height bound at fixed cofactor degree using the first two occupied positions and a return cost comparison. |
 | [Yin_L_G0496_v1](Yin_L_G0496_v1.md#question) | Near equality at odd order | Exploratory comparison of the adjusted degree sum with the width and measure of a cofactor on two classes. |

@@ -8,17 +8,33 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate both unrestricted alternatives and direct the search for an arithmetic upper bound using the full radial information to S37. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives, testing proposed mechanisms against the full requirements on the input. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Prioritize S37 after the finite return comparison in S19 and the bidegree comparison in S4. Require a construction on dense inputs before resuming further exclusions of fixed auxiliary shapes. |
+| priority | Test whether the two low-cost values obtained from a shrinking record can be extended to a finite set forcing an exceptional rational map. Require an actual supply of values before further fixed-family exclusions. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T05:16 UTC.
+I pause [S37](Yin_S_G0037.md#mechanisms) after testing both directions of the [common contract](../tasks/Yin_T_G0002_v1.md#contract) under [the individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns).
+The joint determinant estimate leaves an [angular deficit](../ledger/Yin_L_G0499_v1.md#limits) even with only one exterior pair.
+The [contraction](../claims/Yin_C_G0949_v1.md#test) gives strict decrease but the [integral factor](../claims/Yin_C_G0949_v3.md#statement) must discard many traces near the identity.
+An [integral kernel](../claims/Yin_C_G0949_v4.md#scale) can realize a prescribed Salem polynomial, and [orthogonal compression](../claims/Yin_C_G0951_v1.md#assembly) can realize every prescribed smaller target with the indicated padding.
+Neither provides the desired polynomial from the input.
+The [polar separation](../claims/Yin_C_G0950_v1.md#construction) also prevents one construction by small perturbations.
+
+For the next comparison I asked a strategy delegate to seek a mechanism producing arithmetic information without specifying the smaller target.
+The [two rotations](../claims/Yin_C_G0345_v953.md#rotations) give two values of an integral pencil at small cost on every shrinking strict record.
+The [complete pullback theorem](../claims/Yin_C_G0345_v991.md#scope) needs many different values to exclude nonexceptional maps.
+Test whether a fixed set of values near a real interval suffices and whether the same pencil can supply those values on actual records.
+The second question determines whether to commit to this route.
+An exclusion for a further fixed family alone would leave the central problem unchanged.
+I retain the other dispositions and the separate search for a construction with all conjugates accounted for.
 
 2026-12-28T04:31 UTC.
 For the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common contract](../tasks/Yin_T_G0002_v1.md#contract), the two bounded comparisons selected at 03:26 UTC are complete.
