@@ -5,6 +5,11 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Yu26](Yu26/readme.md#overview) | Unaudited discovery overview and the uniform radial error estimate. |
+| [vLM78](vLM78/readme.md#overview) | Unaudited discovery overview and the square root bound for a quadratic residue code. |
+| [Bed23](Bed23/readme.md#overview) | Unaudited discovery overview and the report of Straus's bound on unique differences. |
+| [HN17](HN17/readme.md#overview) | Unaudited discovery overview and the inverse image lattice in Construction A. |
+| [DMS06](DMS06/readme.md#overview) | Unaudited discovery overview and the defining sets of a pair of duadic codes. |
 | [Kre33](Kre33/readme.md#overview) | Unaudited discovery overview and [the signature of a power sum matrix](Kre33/Yin_U001.md#powers) for roots symmetric across the circle. |
 | [Hig03](Hig03/readme.md#overview) | Unaudited discovery overview and [singular values from the hyperbolic CS decomposition](Hig03/Yin_U001.md#compression). |
 | [AN16](AN16/readme.md#overview) | Unaudited discovery overview and a comparison with near invariance of the hypercube. |

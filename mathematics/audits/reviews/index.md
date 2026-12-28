@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R2480 v1](Yin_R_G2480_v1.md#finding) Checks effective block counts, determinant growth and the bound for an affine skew perturbation.
+- [R2479 v1](Yin_R_G2479_v1.md#finding) Checks affine projections of strictly smaller positive measures, the common denominator and exceptions to the rank bound.
+- [R2478 v1](Yin_R_G2478_v1.md#finding) Checks the separation of two lattices for the same irreducible Salem polynomial, including the change at powers of three.
+- [R2477 v1](Yin_R_G2477_v1.md#finding) Checks entry growth in two prescribed lattices with one prime cyclotomic factor.
 - [R2476 v1](Yin_R_G2476_v1.md#finding) Checks the unitary comparison denominators with arbitrary extra factors and the multiplier argument for the polar factor.
 - [R2475 v1](Yin_R_G2475_v1.md#finding) Checks the distance and expansion estimates for sparse sums in every indicated standard lattice, including the linear dimension case.
 - [R2474 v1](Yin_R_G2474_v1.md#finding) Checks the projection index for a bordered pencil and the optimal error order for a fixed Salem number.

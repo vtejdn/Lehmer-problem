@@ -14,9 +14,26 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Attack the missing upper estimate in the standard lattice and the arithmetic feasibility of a direct construction. |
+| disposition | paused |
+| priority | Resume for a controlled choice of lattice from the spectrum or a coupled block construction meeting the determinant and cost conditions together. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="lattice-choice"></a>
+## Why the lattice must be selected from the spectrum
+
+On 28 December 2026 UTC I paused the route and its branches after both tests of the large entries.
+For a [fixed spectrum with an auxiliary prime cyclotomic factor](../claims/Yin_C_G0959_v10.md#statement), even polynomial bounds on the initial matrices permit distinct lattices with sharply different requirements on the entries in standard coordinates.
+The [irreducible comparison](../claims/Yin_C_G0959_v11.md#statement) does the same on the Salem lattice itself.
+A shift and one indefinite plane admit small coordinates, but a change of integral lattice at three forces large entries in every extension, even in arbitrarily high dimension.
+The numbers tend to seven.
+This rules out an upper estimate from the initial matrix bounds alone and leaves selection from the spectrum open.
+
+For the direct construction, one can [eliminate the kernel of the bordering covector](../claims/Yin_C_G0959_v12.md#proposal).
+When the exterior root approaches one there are [at most two effective blocks](../claims/Yin_C_G0959_v12.md#bound) eventually.
+Two effective blocks and vanishing cost would force unbounded logarithmic determinant per visible pole on at least one of them.
+A [single dominant affine skew entry](../claims/Yin_C_G0959_v12.md#slope) also has a uniform restriction.
+These tests leave arbitrary coupling in one large block.
+Resume for a method of choosing the lattice from a putative small spectrum with an upper estimate on the required entries, or for a construction controlling the integer border equation and the positive cost together in that remaining range.
 
 <a id="reverse"></a>
 ## Can the large coordinates be forced or used?

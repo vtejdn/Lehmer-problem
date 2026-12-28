@@ -15,10 +15,24 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek an upper bound on the required integral data or use large coefficients to construct a small positive spectrum. |
+| priority | Test angular concentration in reciprocal sums and the existence of an integral seed with small loss. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T10:07 UTC.
+I pause [S41 and its branches](Yin_S_G0041.md#lattice-choice).
+The size of the original integral data does not suffice to bound the required entries in the standard form, and the direct construction still needs a coupled block of growing complexity.
+The [comparison of two integral expansions](../ledger/Yin_L_G0503_v1.md#general) gives the same jump with reversed orientation.
+For a Salem trace, [every rational affine projection of deficient rank](../claims/Yin_C_G0910_v17.md#salem) accepts rational perturbations with smaller positive measure, using the same denominator for all maps.
+I set aside exclusion by single linear observations.
+This still leaves joint integrality, and for [general large records](../claims/Yin_C_G0910_v17.md#records) there may also be exceptional ranks.
+
+For [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [the joint problem](../tasks/Yin_T_G0002_v1.md#contract), I direct the next effort to [exterior concentrations in reciprocal sums](Yin_S_G0042.md#mechanism).
+I will test local estimates for the loss in logarithmic measure against the arithmetic freedom to choose the seed.
+I assign the inverse construction and the search for examples attaining large losses separately.
+The first decision is whether the analytic obstruction survives the actual integer coefficient conditions.
+No change to the other deferred routes follows from these tests.
 
 2026-12-28T09:37 UTC.
 For [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [the joint problem](../tasks/Yin_T_G0002_v1.md#contract), I direct the next tests at the uncontrolled size of the integers.

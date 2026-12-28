@@ -5,6 +5,7 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0503_v1](Yin_L_G0503_v1.md#question) | Why the two ends of a dyadic radical give the same jump | The constant term on both annuli and the cut contribution for a single exterior pair. |
 | [Yin_L_G0502_v1](Yin_L_G0502_v1.md#question) | Which partial degree enters a Mahler height bound? | Minimum and maximum coordinate degrees in earlier estimates and the rate from one directional width. |
 | [Yin_L_G0501_v1](Yin_L_G0501_v1.md#question) | Degree allowances, universal formulas and bounded cofactors | Selected minima, torsion twists, the cost of a polynomial formula and a periodicity test. |
 | [Yin_L_G0500_v1](Yin_L_G0500_v1.md#question) | Changing a polar spectrum by nonnormal cyclotomic padding | Discrepancy on short arcs and two completions of the same block. |
