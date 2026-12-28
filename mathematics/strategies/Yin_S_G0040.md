@@ -14,9 +14,24 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Compare rational isometries of small rank difference with the denominators in the bordered pencil. |
+| disposition | paused |
+| priority | Resume with control of the same denominator at low cost or a construction of varying positive spectra. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="denominators"></a>
+## What a rational comparison can exclude
+
+On 28 December 2026 UTC I paused the test of pairs of involutions.
+Changing one involution gives a [rational isometry of the second form](../claims/Yin_C_G0933_v198.md#involution) at a known rank one distance \(\sigma\).
+For a positive measure tending to zero with the cost, the product \(q\sigma\) must [tend to infinity](../claims/Yin_C_G0958_v8.md#rankone), where \(q\) clears the characteristic polynomial of this isometry.
+This holds with arbitrary extra factors and Jordan blocks.
+With control of the extra degree and factors, the [long interval determinant](../claims/Yin_C_G0933_v198.md#statement) gives a [quantitative comparison](../claims/Yin_C_G0933_v198.md#comparison) without requiring powers to preserve degree.
+The [polar factor test](../claims/Yin_C_G0958_v8.md#polar) is independent of the rank of the perturbation.
+
+I have no upper bound on the same denominator for a presentation that can attain the spectral cost.
+The [fixed pair construction](#fixed-spectra) still allows the arithmetic data to grow.
+Resume on a way to control that denominator at the required cost, or a mechanism producing a varying positive spectrum.
+The [standard lattice test](Yin_S_G0041.md#reverse) can continue without such an upper bound.
 
 <a id="fixed-spectra"></a>
 ## What can be learned with the spectrum fixed?

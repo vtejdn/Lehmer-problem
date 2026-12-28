@@ -15,10 +15,25 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a constraint on all expanding roots in a standard integral lattice that survives changes of coordinates. |
+| priority | Seek an upper bound on the required integral data or use large coefficients to construct a small positive spectrum. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T09:37 UTC.
+For [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [the joint problem](../tasks/Yin_T_G0002_v1.md#contract), I direct the next tests at the uncontrolled size of the integers.
+One can [retain two copies in standard coordinates](../claims/Yin_C_G0959_v7.md#size) in dimension linear in the degree with all other eigenvalues equal to \(1\) or \(-1\).
+The [expansion bound](../claims/Yin_C_G0959_v9.md#application) now applies to every such input of low cost.
+For a shrinking Salem sequence the largest matrix entry would have to grow faster than every power of the degree.
+The [unitary comparison](Yin_S_G0040.md#denominators) likewise imposes a large denominator while allowing it to grow.
+I pause S40.
+
+I assign the [reverse estimate and direct construction](Yin_S_G0041.md#reverse) separately.
+The first must obtain a useful upper bound on the same integral data.
+The second should use the freedom of large coefficients to construct the spectrum without assuming it.
+I also ask a strategy delegate to look for an independent source of control on actual inputs or a different way to force small positive measure.
+I will compare the proposals by the scope of the conclusion for the original problem and test the shared obstruction directly.
+New equivalent formulations or necessary growth conditions alone no longer justify expanding this line.
 
 2026-12-28T09:15 UTC.
 For [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [the joint problem](../tasks/Yin_T_G0002_v1.md#contract), I keep [the full expanding spectrum](Yin_S_G0041.md#full-cost) as the first priority.

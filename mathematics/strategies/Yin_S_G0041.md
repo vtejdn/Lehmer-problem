@@ -15,8 +15,28 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Retain every exterior root in standard integral coordinates and test for obstructions to arbitrarily small positive cost there. |
+| priority | Attack the missing upper estimate in the standard lattice and the arithmetic feasibility of a direct construction. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="reverse"></a>
+## Can the large coordinates be forced or used?
+
+On 28 December 2026 UTC I chose two tests of the remaining obstruction.
+The [standard integral form](../claims/Yin_C_G0959_v7.md#test) permits either projection away from the fixed space or up to four powers on each coordinate.
+The [size bound](../claims/Yin_C_G0959_v7.md#size) for two copies needs only scalar extra factors.
+For every such presentation at cost at most three times the logarithmic measure, the [sparse sums argument](../claims/Yin_C_G0959_v9.md#application) forces large Euclidean expansion as the measure tends to zero.
+Both the lattice estimate independent of the basis and the estimate using the given coordinate vectors are available.
+In particular, for a bounded number of exterior roots, a polynomial upper bound on entries in this model would contradict a shrinking sequence.
+I assign the search for an upper bound obtained from the input itself, allowing a first test with one exterior root.
+The integral changes of basis in the existence proof can have arbitrarily large entries.
+
+In the opposite direction I assign a direct search for a varying positive form and skew part under the [integer border equation](../claims/Yin_C_G0959_v1.md#construction).
+The desired construction must give the exterior root and small cost together.
+For a fixed Salem number of degree \(2g\), projecting onto the Salem orbit gives the [optimal error order](../claims/Yin_C_G0959_v8.md#statement) \(d^{-1/(g-1)}\) at bounded projected index with clearing divisor \(d=\det B\).
+One can make all additional poles disappear by [choosing the negative vector in the Salem space](../claims/Yin_C_G0959_v8.md#sharp).
+The construction starts with the number and its constants depend on the input.
+Merely achieving a smaller error on a fixed spectrum cannot produce the desired sequence.
+I defer further restrictions on the shape of the positive form without a reason the restriction should permit a construction or cover the original problem.
 
 <a id="full-cost"></a>
 ## The complete cost and the remaining construction

@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R2476 v1](Yin_R_G2476_v1.md#finding) Checks the unitary comparison denominators with arbitrary extra factors and the multiplier argument for the polar factor.
+- [R2475 v1](Yin_R_G2475_v1.md#finding) Checks the distance and expansion estimates for sparse sums in every indicated standard lattice, including the linear dimension case.
+- [R2474 v1](Yin_R_G2474_v1.md#finding) Checks the projection index for a bordered pencil and the optimal error order for a fixed Salem number.
+- [R2473 v1](Yin_R_G2473_v1.md#finding) Checks the standard integral orthogonal realizations, both rules for the coordinate vectors and the linear dimension with two copies.
+- [R2472 v1](Yin_R_G2472_v1.md#finding) Checks the long determinant bound with arbitrary power degrees and the resulting denominators of unitary comparisons.
 - [R2471 v1](Yin_R_G2471_v1.md#finding) Checks the four powers on the negative directions and the infimum of positive logarithmic measures.
 - [R2470 v1](Yin_R_G2470_v1.md#finding) Checks the realizations of least negative index for a reciprocal polynomial, including the three multiplicities and examples.
 - [R2469 v1](Yin_R_G2469_v1.md#finding) Checks the cutwidth estimate and the subspace for short approximate congruences on a bordered path.
