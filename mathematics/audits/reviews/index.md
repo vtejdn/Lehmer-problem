@@ -1,5 +1,8 @@
 # Reviews Index
 
+- [R2471 v1](Yin_R_G2471_v1.md#finding) Checks the four powers on the negative directions and the infimum of positive logarithmic measures.
+- [R2470 v1](Yin_R_G2470_v1.md#finding) Checks the realizations of least negative index for a reciprocal polynomial, including the three multiplicities and examples.
+- [R2469 v1](Yin_R_G2469_v1.md#finding) Checks the cutwidth estimate and the subspace for short approximate congruences on a bordered path.
 - [R2468 v1](Yin_R_G2468_v1.md#finding) Checks the realization of every Salem number by a bordered pencil and the sharp limiting cost.
 - [R2467 v1](Yin_R_G2467_v1.md#finding) Checks the rank estimates from a lattice index or cube images and the application to a path with arbitrary skew part.
 - [R2466 v1](Yin_R_G2466_v1.md#finding) Checks the Pfaffian expansion and the obstruction for an arbitrary weighted matching.

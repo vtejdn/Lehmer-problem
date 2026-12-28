@@ -15,10 +15,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the bordered pencil for a shrinking positive spectrum and determine how far it extends beyond Salem numbers. |
+| priority | Seek a constraint on all expanding roots in a standard integral lattice that survives changes of coordinates. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-28T09:15 UTC.
+For [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [the joint problem](../tasks/Yin_T_G0002_v1.md#contract), I keep [the full expanding spectrum](Yin_S_G0041.md#full-cost) as the first priority.
+The [four powers test](../claims/Yin_C_G0959_v6.md#statement) now attains the correct infimum for every number of exterior roots.
+It isolates two different tasks.
+One must make all the displacements small in total and must still certify the exterior spectrum.
+Even a sequence with strictly positive cost approaching zero can [fail the latter test](../claims/Yin_C_G0959_v6.md#scope).
+
+I will test whether one can always use the standard integral form with diagonal entries \(1,-1\), retaining the specified negative coordinate vectors and without increasing the negative index.
+I assign a separate attempt to exploit integrality in that model.
+A useful obstruction must survive the changes of coordinates used to attain the infimum, or apply to a presentation that can always be imposed.
+I end the separate cutwidth tests and retain the [denominator comparison](Yin_S_G0040.md#fixed-spectra) pending the test with arbitrary additional cyclotomic factors.
+Any lower bound on a freely growing denominator needs an independent upper bound or a way of forcing growth within a single finite input.
 
 2026-12-28T08:57 UTC.
 For [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [the joint problem](../tasks/Yin_T_G0002_v1.md#contract), I give priority to [bordered integral pencils](Yin_S_G0041.md#mechanism).

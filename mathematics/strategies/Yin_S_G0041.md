@@ -15,8 +15,30 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test how the determinant, rational comparison and negative directions constrain very small positive measure. Extend the realization test beyond a single exterior root. |
+| priority | Retain every exterior root in standard integral coordinates and test for obstructions to arbitrarily small positive cost there. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="full-cost"></a>
+## The complete cost and the remaining construction
+
+On 28 December 2026 UTC I accepted the [least negative index realization](../claims/Yin_C_G0959_v5.md#statement) and the [compression test](../claims/Yin_C_G0959_v6.md#statement).
+Every monic irreducible reciprocal input of positive measure can be retained once, together with a cyclotomic part.
+Its exterior roots use all the negative directions.
+The trace test counts these roots and the singular values of a smaller matrix bound their total logarithmic measure.
+One can approach equality on the fixed spectrum.
+The [determinant of the negative lattice](../claims/Yin_C_G0959_v6.md#bound) must grow in any family with cost tending to zero, including after saturation.
+The construction allows arbitrary changes of integral coordinates, so this growth alone does not exclude small positive spectra.
+
+I will try to remove the arbitrary positive form from this test by passing to a standard integral lattice with additional fixed directions.
+The aim is to use the coordinates of a negative plane relative to unit vectors.
+I assign the obstruction question in that setting separately from the realization.
+A constraint that can always be met by increasing the entries while preserving the original spectrum requires another ingredient before it affects the gap.
+
+I end the narrower test on a path.
+The [cutwidth estimate](../claims/Yin_C_G0959_v4.md#statement) gives a uniform gap for bounded cutwidth irrespective of coefficients.
+Even with arbitrary cutwidth, [short vectors with a small residue](../claims/Yin_C_G0959_v4.md#short) must all lie in a subspace of specified codimension.
+I have no reduction of all potential counterexamples to a path of bounded cutwidth.
+Resume the path test on finding a way to control those residues for unrestricted presentations, or a mechanism producing actual small positive outputs.
 
 <a id="mechanism"></a>
 ## Certifying positive measure

@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Kre33](Kre33/readme.md#overview) | Unaudited discovery overview and [the signature of a power sum matrix](Kre33/Yin_U001.md#powers) for roots symmetric across the circle. |
+| [Hig03](Hig03/readme.md#overview) | Unaudited discovery overview and [singular values from the hyperbolic CS decomposition](Hig03/Yin_U001.md#compression). |
 | [AN16](AN16/readme.md#overview) | Unaudited discovery overview and a comparison with near invariance of the hypercube. |
 | [BBLM05](BBLM05/readme.md#overview) | Unaudited discovery overview and entropy tensorization on independent coordinates. |
 | [CSS12](CSS12/readme.md#overview) | Unaudited discovery overview and the sign, square and congruence identities for Pfaffians. |
