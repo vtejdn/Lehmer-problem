@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test rank three for arbitrary rotations and control the extra roots of multiples at the first large degree in a tower. |
+| disposition | paused |
+| priority | Resume with a construction producing a restrictive tower, a nontrivial partition or a low-rank relation on general shrinking inputs. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="rotations"></a>
@@ -141,3 +141,36 @@ For the original padding its proposed concentration criterion would have an impo
 For general multiples the question is how much repeated mass must lie on extra nontorsion roots if three degrees are large.
 I will test the supply of directions from the actual roots using the restriction on every line of a pencil.
 The estimates still allow shrinking records with no such pencil.
+
+<a id="weights"></a>
+## Can the restrictions produce a relation on a single input?
+
+On 29 December 2026 UTC I tested arbitrary additional factors in a tower, first differences under rotations and partitions on the canonical sets of roots.
+The [weighted intersection bound](../claims/Yin_C_G0976_v11.md#overlap) works for all shrinking integral multiples \(F\) of a shrinking strict record \(P\).
+The [concentration estimate](../claims/Yin_C_G0976_v11.md#concentration) by itself lets a small number of extra roots absorb large multiplicities.
+The delegate who found this obstacle compared three groups of multiplicities with unrelated ratios.
+The quotients of [their conjugate products](../claims/Yin_C_G0976_v12.md#ratios) have few distinct zeros and poles, yet at least one must have large degree.
+Separating the terms of a determinant [by their orders of growth](../claims/Yin_C_G0976_v12.md#rank) excludes this case.
+The [product of the remaining degrees](../claims/Yin_C_G0976_v12.md#statement) after two omissions is therefore at most an absolute multiple of \(m(F)/m(P)\).
+The conditional example requiring both omissions already uses only a monomial as the extra factor.
+
+On a single unpadded record, [evaluation on one canonical set](../claims/Yin_C_G0977_v3.md#evaluation) turns linear combinations of cell differences into a test for collinearity of three individual factors.
+[An affine labeling](../claims/Yin_C_G0977_v4.md#statement) preserving lines would be impossible over fields of size at least three, and [cosets over the binary field](../claims/Yin_C_G0977_v4.md#characters) meeting the dual coverage and symmetry hypotheses would need many separate components.
+The [finite group tests](../claims/Yin_C_G0977_v5.md#partition) also apply to cells which are not cosets.
+They use a first moment, Fourier inversion of a weight on one line and projections for symplectic groups.
+For the incidence question the delegate suggested passing to rank at most three and testing each line by counting the directions in two cells.
+I checked the [point degree estimate of Kroeker and Lund](../audits/literature/KL26/readme.md#degree) and used the [ternary labeling](../claims/Yin_C_G0977_v6.md#code) to exclude the remaining configuration with all lines of size three.
+If the group is transitive on unordered pairs, the [resulting test](../claims/Yin_C_G0977_v6.md#statement) now forbids even one coordinate difference in a local space.
+For instance this conflicts with the [binary symplectic conclusion](../claims/Yin_C_G0977_v5.md#binary) under its hypotheses.
+It still permits large rank with no such difference.
+
+At rank three the [rotation obstruction](../claims/Yin_C_G0979_v4.md#axes) reduces to two coprime moduli with the support confined to two classes in the indicated union.
+The [phase estimate](../claims/Yin_C_G0979_v4.md#energy) couples the first two changes in the projections.
+It excludes a [third axis under the scale conditions](../claims/Yin_C_G0979_v4.md#third) and gives [three initial models](../claims/Yin_C_G0979_v4.md#statement) on the two axes.
+The [early change estimate](../claims/Yin_C_G0979_v5.md#statement) allows common factors and signed multiplicities.
+Even the [bound on all the first independent indices together](../claims/Yin_C_G0979_v5.md#pivots) does not exclude small indices and a late change from a model.
+
+I am pausing this strategy.
+Each conclusion about a tower, a nontrivial partition or a low-rank relation still requires one to exist for the given input.
+No such structure follows from the present tests.
+I asked for a separate strategy comparison of constructions with growing numbers of choices, including the possibility of producing small positive measures directly.

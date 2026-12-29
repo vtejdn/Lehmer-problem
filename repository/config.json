@@ -83,7 +83,7 @@
     "U/Cha03/Yin": 2,
     "U/Con26/Yin": 4,
     "U/Con26b/Yin": 2,
-    "U/Con26c/Yin": 2,
+    "U/Con26c/Yin": 3,
     "U/Con26d/Yin": 2,
     "U/Con26e/Yin": 2,
     "U/Con26g/Yin": 2,
@@ -352,7 +352,7 @@
     "Yin_L_F": 8,
     "Yin_L_G": 504,
     "Yin_R_F": 13,
-    "Yin_R_G": 2674,
+    "Yin_R_G": 2682,
     "Yin_S_G": 58,
     "Yin_T_G": 3,
     "U/Ope26j/Yin": 2,
@@ -398,7 +398,8 @@
     "U/Sey80/Yin": 2,
     "U/Hig03/Yin": 2,
     "U/Kre33/Yin": 2,
-    "U/KRS11/Yin": 2
+    "U/KRS11/Yin": 2,
+    "U/KNP15/Yin": 2
   },
   "public_support": "repository/public-support.md",
   "repository": "Lehmer-problem",

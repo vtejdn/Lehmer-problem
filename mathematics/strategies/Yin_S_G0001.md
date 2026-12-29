@@ -15,10 +15,20 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the new field obstruction on partitions of one input, with separate tests for rotation rank and nontorsion factors in a tower. |
+| priority | Compare constructions with growing numbers of choices and tests acting on a single input without an auxiliary relation. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I paused [S57](Yin_S_G0057.md#weights) for Sheng Yin after testing the supply of directions.
+For a shrinking record and an arbitrary shrinking multiple, [the tower bound](../claims/Yin_C_G0976_v12.md#statement) now allows only two omitted degrees before bounding the remaining product by a constant times the ratio of the two measures.
+The [incidence test](../claims/Yin_C_G0977_v6.md#statement) and [translated partitions](../claims/Yin_C_G0977_v5.md#partition) constrain the factors of a single record.
+The [two-axis reduction](../claims/Yin_C_G0979_v4.md#axes) and [first-change bound](../claims/Yin_C_G0979_v5.md#statement) give no reason why the rotations of a general small polynomial should span a space of low dimension.
+
+The common difficulty is to obtain a usable relation from one unrestricted polynomial.
+The [absolute three-line gap](../claims/Yin_C_G0345_v1036.md#statement) and [classification with many directions](../claims/Yin_C_G0976_v7.md#statement) test such relations once supplied.
+I commissioned a strategy comparison for the full question, emphasizing constructions with growing numbers of choices and the arithmetic cost of realizing them.
+I will compare mechanisms acting on the original integer coefficients and all conjugates independently of a relation.
 
 On 29 December 2026 UTC I continued [S57 over the field of roots of unity](Yin_S_G0057.md#relative) for Sheng Yin.
 The [new gap](../claims/Yin_C_G0978_v8.md#statement) allows arbitrary conductors and bounded relative degree for normalized integral inputs with small measure at every embedding.

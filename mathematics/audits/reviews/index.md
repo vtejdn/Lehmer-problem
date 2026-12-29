@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R2681 v1](Yin_R_G2681_v1.md#finding) checks early detection of signed multiplicity changes and bounds on the independent indices.
+- [R2680 v1](Yin_R_G2680_v1.md#finding) checks four rotations, logarithmic energy on the axes and restrictions on the first changes.
+- [R2679 v1](Yin_R_G2679_v1.md#finding) checks collinearity under transitivity on unordered pairs.
+- [R2678 v1](Yin_R_G2678_v1.md#finding) checks translated partitions, differences on a line and symplectic actions.
+- [R2677 v1](Yin_R_G2677_v1.md#finding) checks affine lines, nets, projections over the ternary field and binary cosets.
+- [R2676 v1](Yin_R_G2676_v1.md#finding) checks the test for collinearity by evaluating ratios on one set of roots.
+- [R2675 v1](Yin_R_G2675_v1.md#finding) checks the two weight classes and the bound after omitting two degrees.
+- [R2674 v1](Yin_R_G2674_v1.md#finding) checks weighted intersections and the loss of mass at extra roots.
 - [R2673 v1](Yin_R_G2673_v1.md#finding) checks the field obstruction and the two exceptional degrees in towers of padded records.
 - [R2672 v1](Yin_R_G2672_v1.md#finding) checks exact costs for independent polynomial and rational factors in three directions.
 - [R2671 v1](Yin_R_G2671_v1.md#finding) checks the three-line gap at bounded degree over the field of roots of unity.

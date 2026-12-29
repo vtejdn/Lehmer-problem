@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [KL26](KL26/readme.md#overview) | Line degrees, ordinary lines and matroid density. |
+| [KNP15](KNP15/readme.md#overview) | Nets and cross-ratios with a [check of the complex exclusion and source issues](KNP15/Yin_U001.md#knp15-u001). |
+| [DSW14](DSW14/readme.md#overview) | Design matrices and dimension bounds for complex point configurations. |
 | [LO94](LO94/readme.md#overview) | Unaudited discovery overview of the first and second moments of Rademacher sums. |
 | [GL78](GL78/readme.md#overview) | Unaudited discovery overview of multipoint Padé approximation and interpolation outside the convex hull. |
 | [Yat22](Yat22/readme.md#overview) | Unaudited discovery overview of Markov functions and the integral formula for the approximation error. |
@@ -279,7 +282,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Cha03](Cha03/readme.md) | [Prime valuations, multiplicative dimension and even moments](Cha03/Yin_U001.md#valuation-estimate) |
 | [Con26](Con26/readme.md) | [Yin_U001](Con26/Yin_U001.md), [Yin_U002](Con26/Yin_U002.md), [Yin_U003](Con26/Yin_U003.md) |
 | [Con26b](Con26b/readme.md) | [Yin_U001](Con26b/Yin_U001.md) |
-| [Con26c](Con26c/readme.md) | [Yin_U001](Con26c/Yin_U001.md) |
+| [Con26c](Con26c/readme.md) | [Yin_U001](Con26c/Yin_U001.md), [Yin_U002](Con26c/Yin_U002.md#reduction) |
 | [Con26d](Con26d/readme.md) | [Yin_U001](Con26d/Yin_U001.md) |
 | [Con26e](Con26e/readme.md) | [Yin_U001](Con26e/Yin_U001.md) |
 | [Con26g](Con26g/readme.md) | [Yin_U001](Con26g/Yin_U001.md#con26g-u001) |
