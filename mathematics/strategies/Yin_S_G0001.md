@@ -15,10 +15,20 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether large conjugate orbits of small lines are possible, and use reciprocity on four related lines. |
+| priority | Test how a complete inverse image can arise from one shrinking polynomial, and how the number of directions interacts with the Galois action. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I continued [S57](Yin_S_G0057.md#many) for Sheng Yin.
+The [inverse image estimate](../claims/Yin_C_G0975_v5.md#statement) for small targets gives control at bounded cost.
+For many distinct lines the [absolute classification](../claims/Yin_C_G0976_v7.md#statement) now applies without a bound on either the target heights or the field degree.
+Here the extra lines make the determinant small enough to use the [mixed factor criterion](../claims/Yin_C_G0904_v292.md#statement).
+This leaves [S27](Yin_S_G0027.md) paused since an individual factor gives no such control of the determinant.
+
+I assigned a test of partitions of strict records by a few lines under permutations with small support.
+I will examine compositions and the exact cost of the missing factors using the classification.
+I will also check the reduction by reflection for four small terms and the separate role of integrality in the depth estimate.
 
 2026-12-29T10:55 UTC.
 I opened [S57](Yin_S_G0057.md#rotations) to use three rotations of a single small polynomial.

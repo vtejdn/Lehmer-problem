@@ -1,5 +1,17 @@
 # Reviews Index
 
+- [R2654 v1](Yin_R_G2654_v1.md#finding) checks the absolute bound for the number of small directions and the cost in the exceptional pencils.
+- [R2653 v1](Yin_R_G2653_v1.md#finding) checks the binomial classification of small alternating determinants.
+- [R2652 v1](Yin_R_G2652_v1.md#finding) checks the bound for joint height in the coordinates of a small line.
+- [R2651 v1](Yin_R_G2651_v1.md#finding) checks the averaged energies and the uniform bound after a fixed fraction of deletions.
+- [R2650 v1](Yin_R_G2650_v1.md#finding) checks the estimate of the alternating determinant from many fibers.
+- [R2649 v1](Yin_R_G2649_v1.md#finding) checks the gap for three algebraic lines with only the span defined over a field of bounded degree.
+- [R2648 v1](Yin_R_G2648_v1.md#finding) checks the error and the short presentation for arbitrary targets of small average height.
+- [R2647 v1](Yin_R_G2647_v1.md#finding) checks the radial comparison at an order of contact with unrelated targets.
+- [R2646 v1](Yin_R_G2646_v1.md#finding) checks the classification of many small lines over fields of bounded degree.
+- [R2645 v1](Yin_R_G2645_v1.md#finding) checks the sparse Taylor presentation over fields of arbitrary degree.
+- [R2644 v1](Yin_R_G2644_v1.md#finding) checks the finite losses and exact coefficient content at roots of unity.
+- [R2643 v1](Yin_R_G2643_v1.md#finding) checks the two product estimates over a relative orbit at all places.
 - [R2642 v1](Yin_R_G2642_v1.md#finding) checks the orbit multiplicities and the minimum cost of a multiple on two residue classes.
 - [R2641 v1](Yin_R_G2641_v1.md#finding) checks the gap for three polynomial lines over number fields of bounded degree.
 - [R2640 v1](Yin_R_G2640_v1.md#finding) checks the radial estimate and its limitations for four related polynomials.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test a lower bound for complete inverse images at large relative degree and the need for the height condition on the target. |
+| priority | Test partitions of a strict record over growing fields and the cost of each level in a composition of inverse images. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="rotations"></a>
@@ -60,3 +60,28 @@ I will test a positive lower bound for the sum of the root heights of a fiber wh
 Signed powers and their root of unity multiples already show a necessary exception.
 A further test is whether the absolute height condition can be dispensed with after a change of target coordinate.
 Even a classification for complete fibers would need a way to control the rest of the fiber when only one small factor is given.
+
+<a id="many"></a>
+## Many directions over any field
+
+On 29 December 2026 UTC I completed the two tests with complete inverse images.
+For targets of small average height the [approximation by complete fibers](../claims/Yin_C_G0975_v5.md#statement) recovers the joint height and a short presentation even when the targets are unrelated and the field degree grows.
+It uses [projective distances at every place](../claims/Yin_C_G0975_v1.md#statement) and [a short Taylor presentation](../claims/Yin_C_G0975_v3.md#statement).
+For torsion targets the [finite calculation](../claims/Yin_C_G0975_v2.md#integer) also gives the exact content over the integers.
+
+Without a target height assumption, the [absolute bound for many lines](../claims/Yin_C_G0976_v7.md#statement) leaves just the pencils spanned up to a common Laurent unit by
+\[
+                       1+\xi X^{2b},\qquad X^b .
+\]
+There is no restriction on the dimension or field degree.
+Here \(\xi\) may have small positive height.
+Independent changes of coordinates at each complex embedding in the [alternating determinant estimate](../claims/Yin_C_G0976_v3.md#invariant) make it possible to use the [mixed factor criterion](../claims/Yin_C_G0904_v292.md#statement).
+The proof needs many **distinct** directions.
+For a span over a field of bounded degree in one variable the [three-line form](../claims/Yin_C_G0976_v2.md#statement) already applies to any three directions of small total positive cost.
+In this form \(\xi\) is zero or a root of unity.
+
+The [complement inequality](../claims/Yin_C_G0976_v7.md#relative) charges the other factors and leaves one small preimage possible.
+Also [two directions suffice on every hypothetical shrinking record](../claims/Yin_C_G0976_v2.md#records).
+I asked a research delegate to check whether a partition of the roots of a strict record among a fixed number of directions in a single pencil can survive a permutation moving only a few roots.
+This tests the intermediate range of three or more but boundedly many directions when the field of the pencil grows.
+I will also test which towers of complete inverse images can arise from one shrinking polynomial, allowing arbitrary algebraic coefficients and arbitrary cyclotomic padding.
