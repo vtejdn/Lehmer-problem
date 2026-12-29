@@ -1,5 +1,19 @@
 # Reviews Index
 
+- [R2695 v1](Yin_R_G2695_v1.md#finding) checks the joint height of the disk factor and its reversal, including the fixed-measure family and the costs at other embeddings.
+- [R2694 v1](Yin_R_G2694_v1.md#finding) checks the necessary and sufficient trace condition on a fixed input and the density estimate for integral directions.
+- [R2693 v1](Yin_R_G2693_v1.md#finding) checks insertion of repeated circle roots and its application to simultaneous irreducibility.
+- [R2692 v1](Yin_R_G2692_v1.md#finding) checks descent of the maximizing direction, the classification through the quadratic threshold and the relative height bound.
+- [R2691 v1](Yin_R_G2691_v1.md#finding) checks simultaneous irreducibility and coefficient prescriptions after power substitution.
+- [R2690 v1](Yin_R_G2690_v1.md#finding) checks the maximum ratio for a circle interval, its scale and the sharp restriction on rational maximizers.
+- [R2689 v1](Yin_R_G2689_v1.md#finding) checks the sign-preserving construction, weighted logarithmic cost and trace estimates.
+- [R2688 v1](Yin_R_G2688_v1.md#finding) checks exponential rounding, the isolated pair and the transfer estimate for arbitrary auxiliary roots.
+- [R2687 v1](Yin_R_G2687_v1.md#finding) checks the logarithmic lower bound on disk zeros forced by a nonpositive integer prefix.
+- [R2686 v1](Yin_R_G2686_v1.md#finding) checks the corrected intervals, integer recurrence, example and limiting estimates.
+- [R2685 v1](Yin_R_G2685_v1.md#finding) identifies an erroneous trace interval in the derivative construction.
+- [R2684 v1](Yin_R_G2684_v1.md#finding) checks the full denominator comparison and the sharp bound for consecutive weights.
+- [R2683 v1](Yin_R_G2683_v1.md#finding) checks the minimum over reciprocal summands, rational prescriptions and delay tests.
+- [R2682 v1](Yin_R_G2682_v1.md#finding) checks the stable polynomial bound and tests of integrality for binomial products.
 - [R2681 v1](Yin_R_G2681_v1.md#finding) checks early detection of signed multiplicity changes and bounds on the independent indices.
 - [R2680 v1](Yin_R_G2680_v1.md#finding) checks four rotations, logarithmic energy on the axes and restrictions on the first changes.
 - [R2679 v1](Yin_R_G2679_v1.md#finding) checks collinearity under transitivity on unordered pairs.

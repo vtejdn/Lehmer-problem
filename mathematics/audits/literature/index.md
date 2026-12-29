@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [BF26](BF26/readme.md#overview) | Unaudited discovery overview of prescribed zeros and rounding, with a [finite support check](BF26/Yin_U001.md#bf26-u001). |
+| [Rue10](Rue10/readme.md#overview) | Unaudited discovery overview of Lee–Yang polynomials and a reversal on the unit circle. |
 | [KL26](KL26/readme.md#overview) | Line degrees, ordinary lines and matroid density. |
 | [KNP15](KNP15/readme.md#overview) | Nets and cross-ratios with a [check of the complex exclusion and source issues](KNP15/Yin_U001.md#knp15-u001). |
 | [DSW14](DSW14/readme.md#overview) | Design matrices and dimension bounds for complex point configurations. |

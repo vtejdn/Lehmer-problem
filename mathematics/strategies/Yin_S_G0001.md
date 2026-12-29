@@ -15,10 +15,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare constructions with growing numbers of choices and tests acting on a single input without an auxiliary relation. |
+| priority | Compare the joint height of growing selections of conjugate factors with an arithmetic upper bound on a single initial polynomial. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I paused [S58](Yin_S_G0058.md#intervals) for Sheng Yin after testing stable summands, integer rounding and intervals of parameters giving only circle roots.
+The [least summand measure](../claims/Yin_C_G0980_v2.md#minimum) and [maximum endpoint ratio](../claims/Yin_C_G0980_v9.md#interval) are exact functions of the target measure.
+[Exact attainment](../claims/Yin_C_G0980_v11.md#statement) imposes an arithmetic restriction which [approximation](../claims/Yin_C_G0980_v12.md#statement) escapes.
+[The trace obstruction](../claims/Yin_C_G0980_v13.md#statement) to requiring irreducibility on the original input can disappear after a power substitution.
+[The disk count](../claims/Yin_C_G0980_v6.md#statement) excludes long nonpositive integer prefixes of controlled growth in the one-pair case, but [the construction with larger digits](../claims/Yin_C_G0980_v8.md#rounding) still leaves the total radial error uncontrolled.
+
+The strategy comparison suggested retaining all embeddings of a chosen product of conjugates.
+The [height of the disk factor and its reversal](../claims/Yin_C_G0980_v14.md#count) can stay bounded if only a few roots leave the circle.
+I opened [S59](Yin_S_G0059.md#selection) to test growing selections of inverse pairs independently of this count.
+I assigned the arithmetic construction and the possible loss for nearly constant orientations on a block.
+I will compare the distribution across embeddings with the proposed upper bounds, including on inputs with one exterior pair.
+The remaining strategies retain their earlier dispositions.
 
 On 29 December 2026 UTC I paused [S57](Yin_S_G0057.md#weights) for Sheng Yin after testing the supply of directions.
 For a shrinking record and an arbitrary shrinking multiple, [the tower bound](../claims/Yin_C_G0976_v12.md#statement) now allows only two omitted degrees before bounding the remaining product by a constant times the ratio of the two measures.
