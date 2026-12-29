@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Recover a nontorsion pole with a cost independent of the number of rotated copies, and test which shifts are needed for that recovery. |
+| priority | Recover more than two maximal poles in one fiber and test the cost of the rows selected by rank. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="sections"></a>
@@ -36,3 +36,31 @@ This leaves open both the estimate and the supply of inputs.
 I assigned the test on rotated poles and the cost of the [common set of shifts](../claims/Yin_C_G0147_v310.md#shifts) separately.
 The latter enters through the [bound for selected orders](../claims/Yin_C_G0147_v303.md#statement), which permits simultaneous equations without paying for the number of rows.
 I will test how much of the cost remains after changing the basis of the sections.
+
+<a id="many"></a>
+## Recovering several poles and testing the actual rows
+
+On 29 December 2026 UTC I separated two costs of the joint presentation for Sheng Yin.
+On substituting \(X^r\) a delegate's [count of active sections](../claims/Yin_C_G0986_v32.md#statement) retains the full gain for proper fractions.
+The [ratio of two determinants](../claims/Yin_C_G0986_v33.md#statement) extends the argument to two poles of highest order over a point.
+This includes the irreducible case after removing a common dyadic power from all exponents.
+For an unrestricted numerator a difficulty comes from sections which lose all their poles.
+The [fourth moment test](../claims/Yin_C_G0986_v35.md#statement) gives the full gain if these polynomials have bounded relative fourth moments at their first appearance.
+
+I obtained a [bound without that hypothesis](../claims/Yin_C_G0986_v34.md#statement).
+Let \(Y=F/T(X^r)\) retain a pole, with \(T\) having positive measure \(\mu\le1/2\), no torsion or zero roots and at most two distinct roots over any point under any dyadic power.
+With probability arclength \(\nu\), for integral Laurent \(F\) and a weight \(0<w\le1\) of mean logarithmic loss \(\delta\le1\),
+\[
+         \int w|Y|^2\,d\nu
+          \gg \frac1{\delta+\mu^{7/6}/\sqrt{\log(2+1/\mu)}}.
+\]
+At small energy times loss, a [rotation determinant](../claims/Yin_C_G0986_v34.md#rotations) allows the polynomial child of any binary split to be discarded without increasing energy or loss.
+This proves the bound for any number of copies, including for any positive power of a single irreducible denominator of the indicated measure.
+It leaves open the stronger loss dependence for arbitrary numerators.
+I will next test whether one can detect the individual poles even when more than two have the largest order in their fiber.
+
+For the rounding estimate I will stop looking for an improvement valid for arbitrary masses and arbitrary lists of rows.
+The [random walk construction](../claims/Yin_C_G0988_v1.md#statement) forces a quadratic cost in the mass parameter even for the relaxed logarithmic test.
+The [initial ranks and analytic example](../claims/Yin_C_G0988_v2.md#statement) show which restrictions this ignores.
+I assigned the study of the actual rows selected by rank at the scale fixed by the joint height.
+The question is whether long gaps in the degrees of rational approximations can force many additional generators of the set of shifts.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test partial translations of actual returns under the distribution carrying the second moment. |
+| priority | Count inverse choices after a second short shift under the weighted laws for actual returns. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="critical"></a>
@@ -47,3 +47,17 @@ I assigned a test of partial translations of actual returns.
 For a nonzero common step, shifting just one color adds its sum multiplied by a nonzero difference of powers of the root.
 The question is whether having this restriction at every step reduces the total weight of the pairs carrying [the change in the mean](../claims/Yin_C_G0987_v1.md#scope).
 We must estimate the loss under the distribution of returns itself, since excluding individual lists leaves the moments open.
+
+<a id="reverse"></a>
+## Can the inverse choices be counted after a second shift?
+
+On 29 December 2026 UTC I retained the [entropy estimates for the weighted laws](../claims/Yin_C_G0987_v3.md#statement) for Sheng Yin.
+With \(M\) the mean length of the longer return, independent shifts of its labelled terms by zero or the same nonzero step have inverse uncertainty \(o(M)\) given the shifted word.
+This uses the powers themselves.
+The [example with duplicated columns](../claims/Yin_C_G0987_v3.md#comparison) preserves the pressure while losing this property.
+When \(M\sim n\mu\) the information gain reaches \(M+o(M)\) for uniform shifts in a sufficiently long interval.
+
+The binary gain already consumes \(M\log 2+o(M)\) of the entropy deficit in this last regime.
+The word after one round need no longer be a return.
+I assigned a test of the inverse choices after a second short shift, including their dependence on the two colors.
+An obstruction would have to apply to the weighted laws themselves, since counting only the signings of a single return does not bound the moment.

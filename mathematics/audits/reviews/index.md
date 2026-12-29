@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R2758 v1](Yin_R_G2758_v1.md#finding) checks the two fourth moment criteria for the sections losing their poles.
+- [R2757 v1](Yin_R_G2757_v1.md#finding) checks deletion of polynomial sections by rotation determinants and the resulting uniform bound.
+- [R2756 v1](Yin_R_G2756_v1.md#finding) checks the recovery of two maximal poles from consecutive sections.
+- [R2755 v1](Yin_R_G2755_v1.md#finding) checks the weighted cost of a power substitution and the limits of separate section estimates.
+- [R2754 v1](Yin_R_G2754_v1.md#finding) checks the rank and mass bounds for rows retained in rounding an integral quotient.
+- [R2753 v1](Yin_R_G2753_v1.md#finding) checks the entropy of shifts of actual signed returns under the weighted laws.
+- [R2752 v1](Yin_R_G2752_v1.md#finding) checks the quadratic cost of shifts for arbitrary lists of rows.
 - [R2751 v1](Yin_R_G2751_v1.md#finding) checks the weighted moments from the leading Laurent coefficients in two sections.
 - [R2750 v1](Yin_R_G2750_v1.md#finding) checks the two peaks and loss of relations under one shift in the integer model.
 - [R2749 v1](Yin_R_G2749_v1.md#finding) checks the weighted pressure inequality, truncation and shorter lengths.

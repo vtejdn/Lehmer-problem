@@ -15,10 +15,17 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the power gain for weighted quotients can be met by an integral numerator on shrinking records. |
+| priority | Test integral representatives of projections against the required energy and logarithmic loss on strict records. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I retained [integral constructions in S62](Yin_S_G0062.md#weights) as the first priority for Sheng Yin.
+A delegate is testing joint choices of representatives of projected integral multiples against the loss and energy required on strict records.
+The [weighted estimate in S64](Yin_S_G0064.md#many) now tolerates an arbitrary power substitution and any number of polynomial sections at a reduced gain in the loss term.
+I will test the recovery of larger groups of poles, while a delegate tests the cost of the rows selected by rank.
+I retained the [weighted entropy test in S63](Yin_S_G0063.md#reverse) for a second short shift because the first shift alone fits the entropy available.
+The remaining strategies retain their previous dispositions.
 
 On 29 December 2026 UTC I continued [S62](Yin_S_G0062.md#weights) for Sheng Yin at the construction of a numerator of arbitrary span.
 The [weighted estimate](../claims/Yin_C_G0986_v30.md#statement) separates the logarithmic loss from the residual energy.
