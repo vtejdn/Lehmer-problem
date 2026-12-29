@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R2564 v1](Yin_R_G2564_v1.md#finding) checks the count at each exterior radius and the restrictions on signs and discriminants.
+- [R2563 v1](Yin_R_G2563_v1.md#finding) checks the exact cyclotomic part of the parent and its allocation in the selected lift.
+- [R2562 v1](Yin_R_G2562_v1.md#finding) checks the obstruction from dyadic resultants for every product length below half the field size in the stated range.
+- [R2561 v1](Yin_R_G2561_v1.md#finding) checks the periodic test at one, both programs and the resulting classes at six precisions.
+- [R2560 v1](Yin_R_G2560_v1.md#finding) checks the trace selection and its conditional measure bounds.
+- [R2559 v1](Yin_R_G2559_v1.md#finding) checks the number of rational factors over finite monomial extensions at a degree minimum.
+- [R2558 v1](Yin_R_G2558_v1.md#finding) checks both heights after replacing a power of the argument by a bounded divisor.
+- [R2557 v1](Yin_R_G2557_v1.md#finding) checks removal of the cyclotomic denominator with cost and degree control.
 - [R2556 v1](Yin_R_G2556_v1.md#finding) Checks exact preservation of nontorsion fibers, finite approximation with a prescribed denominator and the alternative for strict records.
 - [R2555 v1](Yin_R_G2555_v1.md#finding) Checks preservation of low degree orders and joint heights by the same bounded substitution.
 - [R2554 v1](Yin_R_G2554_v1.md#finding) Checks Gaussian level sets for the common shifts and the resulting presentation, variation and packing bounds.

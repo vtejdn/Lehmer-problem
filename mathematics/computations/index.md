@@ -1,5 +1,6 @@
 # Computations Index
 
+- [J220, the test at one](programs/Yin_J_G0220/readme.md#statement) determines periods and permitted residues at six precisions for the trace selection in S50.
 - [J219, two rows of powers](programs/Yin_J_G0219/readme.md#statement) compares return degrees, prime powers and partial common factors for 72 Salem inputs and binomials of comparable degree.
 - [J218, Witt declarations in the MIT solution export](programs/Yin_J_G0218/readme.md#statement) traces the configured targets and the axioms reached by three intermediate theorems.
 - [J217, ternary lifts of one residue](programs/Yin_J_G0217/readme.md#statement) verifies 17 and 31 distinct classes up to sign at two periods in the degree-eight and degree-ten orders.

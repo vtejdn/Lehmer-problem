@@ -15,10 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test denominator changes at low height and compare routes to a construction escaping the order constraints. |
+| priority | Compare possible small factors of moving reciprocal sums with mechanisms for a uniform bound on strict records. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T02:59 UTC.
+I paused [S48](Yin_S_G0048.md#fibers) after the cost comparisons and the irreducibility test for further covers.
+They leave open the missing upper construction on shrinking records.
+I selected the trace construction proposed in the separate strategy search and tested it in [S50](Yin_S_G0050.md#tests).
+The dyadic resultants eliminate the original selection throughout the small measure regime.
+I assigned the test of nonconsecutive indices and will check the restrictions on other factors of a parent with moving exponents.
+I also requested a separate search for a uniform lower bound that could bypass the common need for an auxiliary function of low cost.
+The other deferred alternatives still lack their stated inputs.
 
 2026-12-29T02:24 UTC.
 The [prescribed map in S48](Yin_S_G0048.md#fibers) now gives a comparison of all order classes and an approximation preserving the entire nontorsion denominator at nearly the original cost.

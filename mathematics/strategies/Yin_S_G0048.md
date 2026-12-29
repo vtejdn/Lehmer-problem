@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test how much removing cyclotomic factors or taking powers of the argument can change the least height with a prescribed denominator. |
+| disposition | paused |
+| priority | Resume with an upper construction for the prescribed denominator or a bound on further splitting upon substitution. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="sumsets"></a>
@@ -141,3 +141,13 @@ The [record inequality](../claims/Yin_C_G0147_v312.md#records) still requires an
 I will test the cost of removing the allowed cyclotomic part and whether taking powers in the argument of a prescribed denominator can reduce the joint height.
 The relevant comparison must keep positive measure after cancellation.
 I am deferring further refinements of the degree cutoff alone.
+
+On 29 December 2026 UTC I found that [removing the cyclotomic part](../claims/Yin_C_G0147_v313.md#statement) is possible at bounded cost for bounded joint height.
+The degree of the replacement grows at most linearly in the larger reduced degree at that height.
+For [powers of the argument](../claims/Yin_C_G0147_v314.md#costs) a bounded divisor of the exponent suffices up to any fixed loss, independently of the original degree.
+These comparisons still need a numerator of low cost for the given denominator.
+
+A [single occurrence of a degree minimum](../claims/Yin_C_G0147_v315.md#statement) also rules out rational splitting of its irreducible parent on arbitrary further monomial covers after the compatible partition.
+Splitting upon substitution remains open.
+I paused this route pending an upper construction on the actual records or a way of controlling that last kind of splitting.
+I moved the construction test to [S50](Yin_S_G0050.md#trace).
