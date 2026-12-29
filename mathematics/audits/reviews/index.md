@@ -1,5 +1,17 @@
 # Reviews Index
 
+- [R2673 v1](Yin_R_G2673_v1.md#finding) checks the field obstruction and the two exceptional degrees in towers of padded records.
+- [R2672 v1](Yin_R_G2672_v1.md#finding) checks exact costs for independent polynomial and rational factors in three directions.
+- [R2671 v1](Yin_R_G2671_v1.md#finding) checks the three-line gap at bounded degree over the field of roots of unity.
+- [R2670 v1](Yin_R_G2670_v1.md#finding) checks the later extraction, the three choices of center and the strict cone.
+- [R2669 v1](Yin_R_G2669_v1.md#finding) checks the rank and cost bounds for arbitrary finite sets of rotations.
+- [R2668 v1](Yin_R_G2668_v1.md#finding) checks the bounded index factorization for few classes at arbitrary moduli.
+- [R2667 v1](Yin_R_G2667_v1.md#finding) checks the first positive order, the primitive count and the second logarithm over varying fields.
+- [R2666 v1](Yin_R_G2666_v1.md#finding) checks the pointwise logarithm estimates and the product of the three leading coefficients.
+- [R2665 v1](Yin_R_G2665_v1.md#finding) checks the relative norm argument and the zero measures at all allowed phases.
+- [R2664 v1](Yin_R_G2664_v1.md#finding) checks rational reduction over group rings of cyclotomic integers.
+- [R2663 v1](Yin_R_G2663_v1.md#finding) checks the integral coefficient data at bounded relative degree and their countable extension.
+- [R2662 v1](Yin_R_G2662_v1.md#finding) checks the cyclotomic house bound, simultaneous specialization and exact reflection.
 - [R2661 v1](Yin_R_G2661_v1.md#finding) checks the common sum estimate, the condition on one real direction and the nearby signed phases.
 - [R2660 v1](Yin_R_G2660_v1.md#finding) checks the degree and length bounds on a tower of complete inverse images.
 - [R2659 v1](Yin_R_G2659_v1.md#finding) checks initial and final coefficients of conjugate partitions and the consequence of many roots on the circle.

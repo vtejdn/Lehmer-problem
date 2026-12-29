@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the three-line gap for cyclotomic coefficients with small measure at every embedding, including applications to partitions and rotations. |
+| priority | Test rank three for arbitrary rotations and control the extra roots of multiples at the first large degree in a tower. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="rotations"></a>
@@ -107,3 +107,37 @@ The test would apply when those fields are cyclotomic or contained in cyclotomic
 I asked one delegate to control cyclotomic coefficients whose conjugates can grow like the negative logarithm of another coefficient and a second to handle rational reduction with variable coefficients.
 I will check whether the logarithms still yield a finite set of generators and the required analytic functions at later discrepancies.
 A successful extension would still need a mechanism forcing three such directions on a general record.
+
+<a id="relative"></a>
+## Growing conductors and bounded relative degree
+
+On 29 December 2026 UTC I continued this strategy for Sheng Yin.
+The [gap for a triple](../claims/Yin_C_G0978_v8.md#statement) now applies over the field of all roots of unity and extensions of any fixed relative degree, for normalized integral inputs and the maximum of the sums of measures over embeddings.
+The threshold can depend on that degree.
+The [linear example with units](../claims/Yin_C_G0978_v8.md#scope) rules out dropping the degree restriction altogether.
+
+The two assigned steps yielded the [cyclotomic coefficient bound](../claims/Yin_C_G0978_v1.md#statement) and [rational reduction](../claims/Yin_C_G0978_v3.md#statement).
+I extended them by [trace recovery](../claims/Yin_C_G0978_v2.md#construction) and [taking a relative norm](../claims/Yin_C_G0978_v4.md#relative).
+For the analytic estimates the [three first discrepancies](../claims/Yin_C_G0978_v5.md#control) give one controlling integer even at embeddings where an individual discrepancy is very small.
+The first extraction needs [a second logarithm](../claims/Yin_C_G0978_v6.md#second) to restore integrality after division by the first scalar.
+For [the later extractions](../claims/Yin_C_G0978_v7.md#minima) I used three choices of center and averaged the logarithm of the resulting bound.
+This leaves the [rank contradiction](../claims/Yin_C_G0978_v8.md#increase) independent of any growth of the group used to represent coefficients.
+
+I assigned two applications while testing the gap.
+For [three rotations with independent factors](../claims/Yin_C_G0979_v3.md#rotations), the minimum additional cost on a shrinking record is eventually six times its measure for polynomial factors or three times if both zeros and poles are charged and division is allowed.
+Here the added factors are normalized and their joint degree over the field of roots of unity stays bounded.
+For common padding there is also a result independent of the three-line gap.
+[Reduction to a subgroup of bounded index](../claims/Yin_C_G0979_v1.md#statement) works for every modulus at a fixed number of occupied classes.
+By [grouping terms in a determinant](../claims/Yin_C_G0979_v2.md#minor), a bounded rank of rotations of a small integer polynomial therefore [bounds the number of rotations](../claims/Yin_C_G0979_v2.md#statement) in proportion to the order of the stabilizer of its nonzero nontorsion roots counted with multiplicity.
+
+For a shrinking record to a power with arbitrary cyclotomic and monomial padding, [at most two exceptional degrees](../claims/Yin_C_G0976_v10.md#statement) suffice when bounding the product of the other degrees in a tower.
+Whenever at least three directions remain at a composite of degree above two, [every line of the pencil](../claims/Yin_C_G0976_v10.md#one) must have growing degree even over the field of roots of unity.
+The key is to descend the common refinement of the conjugate pencils using just one rational function.
+For an unpadded record this rules out every nontrivial partition in a pencil containing a line of bounded relative degree.
+
+I assigned a test of the first case where the [component count](../claims/Yin_C_G0979_v2.md#rank) might lose strength, at rank three.
+I also asked for a version of the weighted intersection argument of D192 that allows extra nontorsion factors.
+For the original padding its proposed concentration criterion would have an impossible premise by the new tower bound.
+For general multiples the question is how much repeated mass must lie on extra nontorsion roots if three degrees are large.
+I will test the supply of directions from the actual roots using the restriction on every line of a pencil.
+The estimates still allow shrinking records with no such pencil.

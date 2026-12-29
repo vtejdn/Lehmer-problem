@@ -15,10 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the three-line gap over cyclotomic fields and extensions of bounded relative degree for applications to root partitions and rotations. |
+| priority | Test the new field obstruction on partitions of one input, with separate tests for rotation rank and nontorsion factors in a tower. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I continued [S57 over the field of roots of unity](Yin_S_G0057.md#relative) for Sheng Yin.
+The [new gap](../claims/Yin_C_G0978_v8.md#statement) allows arbitrary conductors and bounded relative degree for normalized integral inputs with small measure at every embedding.
+This gives [exact costs for three separate rotations](../claims/Yin_C_G0979_v3.md#rotations) and [two exceptional degrees in towers](../claims/Yin_C_G0976_v10.md#statement) on shrinking records with cyclotomic padding.
+A [separate bound on rotation rank](../claims/Yin_C_G0979_v2.md#statement) works for arbitrary finite sets and common padding.
+I assigned the first possible loss in that rank bound and a test of additional nontorsion factors in the tower.
+I will check whether [the field obstruction for each line](../claims/Yin_C_G0976_v10.md#one) also controls the possible partitions of the roots of a single input.
+A general supply of useful three-term relations is still missing.
+The remaining strategies retain their earlier dispositions.
 
 On 29 December 2026 UTC I continued the tests on [complete products in S57](Yin_S_G0057.md#cyclotomic) for Sheng Yin.
 The [tower bound](../claims/Yin_C_G0976_v9.md#statement) limits the length even for unlimited cyclotomic padding.
