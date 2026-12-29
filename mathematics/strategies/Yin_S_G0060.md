@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether all exponent vectors and the prime power resultant inequalities still permit angular clusters and one denominator prime. |
+| disposition | paused |
+| priority | Resume with an additional arithmetic test that can distinguish the single-prime examples and control shrinking integral records. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="tests"></a>
@@ -38,3 +38,25 @@ The first question is whether a single list can satisfy all the two-coordinate t
 For many coordinates I will test whether signed permutations, separation through a large finite range and logarithmic forms beyond it suffice for all exponents.
 A successful example would require information beyond these real norm inequalities to detect integrality, even with one exterior pair.
 The original integer problem also requires the cost of the denominator in the measure.
+
+<a id="denominator"></a>
+## What one denominator prime permits
+
+On 29 December 2026 UTC I tested these real inequalities on the same polynomial.
+A delegate supplied [the estimates for dependent samples in each cell](../claims/Yin_C_G0984_v1.md#statement).
+I constructed [a density with small individual Fourier coefficients](../claims/Yin_C_G0984_v2.md#statement) and [one clustered list](../claims/Yin_C_G0984_v3.md#statement) satisfying the power tests with a margin.
+With three or more occupied coordinates [the signed average](../claims/Yin_C_G0984_v4.md#statement) is asymptotic to the mean radial term, uniformly even when the number of coordinates grows.
+
+The resulting [irreducible rational polynomial](../claims/Yin_C_G0984_v5.md#statement) has full signed permutation group, one exterior root and a single denominator prime.
+Every nontrivial monomial satisfies the cyclotomic norm lower bounds at all orders.
+The complete discriminant and power resultant inequalities also hold.
+The logarithmic measure after monic normalization can tend to zero.
+Passing to the primitive integer polynomial adds \(d^9\log p\) to that measure.
+
+A delegate showed that [the loss for a signed logarithmic derivative](../claims/Yin_C_G0984_v6.md#statement) can occur on these very orbits.
+Keeping all those inequalities, the same denominator and the same weight pattern, [an auxiliary prime](../claims/Yin_C_G0984_v6.md#prescription) can determine how much of the logarithmic excess an algebraic scalar removes.
+The denominator cost remains in every case.
+
+I am pausing this strategy.
+The entire collection of lower bounds used here allows fractional norms on a single orbit.
+The missing input is an arithmetic restriction on the same orbit that excludes these examples and still gives a quantitative contradiction on shrinking integral records.

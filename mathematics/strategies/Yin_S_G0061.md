@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Determine when the trace is integral at a denominator prime and whether the available cancellations allow a small positive measure. |
+| disposition | paused |
+| priority | Resume with a way of arranging or bounding the cancellations before grouping by degree on general targets. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="cycle"></a>
@@ -36,3 +36,28 @@ The first test suggests that such congruences may force too many individual sums
 I will compare them with the conditions on the trace coefficients, especially when another matrix becomes singular at the same prime.
 In parallel I will test whether a constraint on separate sums still leaves room for small positive measures at composite lengths.
 A construction must make the whole trace integral and retain the interval bound for every exterior root.
+
+<a id="separate"></a>
+## How much cancellation must survive grouping?
+
+On 29 December 2026 UTC I tested the construction in both directions.
+For a [single denominator at a place](../claims/Yin_C_G0985_v2.md#local) the trace test can lose precision at each reflected pair.
+A delegate found [two lists of length five](../claims/Yin_C_G0985_v2.md#sharp) with integral traces and fractional sums for separate orbits.
+Thus the [reflection congruences](../claims/Yin_C_G0985_v1.md#reflection) omit possible cancellations.
+At a negative value at one [separately integral orbit sums](../claims/Yin_C_G0985_v3.md#statement) already prevent the exceptional parameter from approaching the endpoint, even at composite lengths.
+
+For a real reciprocal target the [exact range](../claims/Yin_C_G0985_v4.md#statement) of the exceptional parameter is determined by the total measure.
+Allowing one ordinary entry of absolute value one gives a [rational formulation of the full problem](../claims/Yin_C_G0985_v5.md#test).
+Here we can keep all parameters nonzero, even for prescribed exceptional parameter and prime length.
+I proved an [exponential denominator bound](../claims/Yin_C_G0985_v6.md#statement) at prime length, using only the two highest even levels separately and one symmetric sum per remaining high degree.
+The sign at one can be either positive or negative.
+
+For arbitrary lengths a delegate showed that [high degrees alone](../claims/Yin_C_G0985_v7.md#statement) impose an exponential cost in the squared mass of the list under the stated endpoint restrictions.
+I used [a second moment over all orbit sums](../claims/Yin_C_G0985_v8.md#statement) to bound the sum of absolute coefficients of the output even when that mass stays bounded.
+For an integral trace with nonzero value at one and at most one ordinary endpoint, the positive logarithmic measure is bounded below by an inverse power of twice the common denominator.
+This applies in particular to [the denominator of the two-point sums](../claims/Yin_C_G0985_v2.md#budget) in the two fields with the indicated coprimality.
+
+I am pausing this strategy.
+The rational representation gives no uniform control of the separate sums before grouping.
+The remaining construction would need to arrange the cancellations of those large denominators and retain the disk root count without starting with a target of small positive measure.
+I would resume for a mechanism achieving that combination or bounding the cancellations for general targets.

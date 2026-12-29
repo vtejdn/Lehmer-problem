@@ -15,10 +15,21 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test all monomials on a single orbit and local cancellation in the trace of a cyclic matrix product. |
+| priority | Test the number and length of integer solutions of the original recurrence at controlled size. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I paused [S60](Yin_S_G0060.md#denominator) and [S61](Yin_S_G0061.md#separate) for Sheng Yin.
+The [rational orbit with all monomial tests](../claims/Yin_C_G0984_v5.md#statement) separates the real inequalities from the cost of the denominator.
+Even the [cost of signed derivatives](../claims/Yin_C_G0984_v6.md#local) can change under an additional congruence without losing the inequalities.
+For cyclic products the [rational trace test](../claims/Yin_C_G0985_v5.md#test) reaches the full problem, but a [bounded common denominator before grouping](../claims/Yin_C_G0985_v8.md#statement) forces a gap, and the [prime length parameterization](../claims/Yin_C_G0985_v6.md#application) already requires exponential denominators there.
+
+I opened [S62](Yin_S_G0062.md#count) to use the exact integer recurrence of the output polynomial.
+A strategy delegate proposed counting all short solutions relative to the discriminant and testing the count on a family with a short block of coefficients at each end.
+I will compare the volume and the least slope of this lattice by shifting its solutions.
+I assigned a test on families with positive limiting measure and a test of arithmetic propagation for a single long solution.
+The other strategies retain their earlier dispositions.
 
 On 29 December 2026 UTC I paused [S59](Yin_S_G0059.md#comparison) for Sheng Yin.
 The [product estimate](../claims/Yin_C_G0981_v3.md#bounds) gives the square root scale on small selections and when the weights are balanced in each oriented block.
