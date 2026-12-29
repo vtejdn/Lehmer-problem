@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R2541 v1](Yin_R_G2541_v1.md#finding) Checks the restrictions on repeated factors at every pole component and the examples.
+- [R2540 v1](Yin_R_G2540_v1.md#finding) Checks the projection of all repeated powers and the uniform order bound for arbitrary frequencies.
+- [R2539 v1](Yin_R_G2539_v1.md#finding) Checks the independent short multiples of growing degree and the three restrictions on their cofactors.
+- [R2538 v1](Yin_R_G2538_v1.md#finding) Checks the progression estimate and the sharp threshold for a finite set of pole candidates.
 - [R2537 v1](Yin_R_G2537_v1.md#finding) Checks leading coefficients at independent points, the field alternatives and the count and threshold for integer bases.
 - [R2536 v1](Yin_R_G2536_v1.md#finding) Checks periodic digits, integral representatives, both norms and the bound using two expanding radii.
 - [R2535 v1](Yin_R_G2535_v1.md#finding) Checks the value at every pole and the Salem examples passing a fixed set of congruences.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test all pole conditions together and bound the degree of a repeated factor independently of a common translation and step. |
+| priority | Test whether a change of frequencies preserves nontorsion multiplicity and bounds the cost of the same selected factors. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="poles"></a>
@@ -50,3 +50,21 @@ I assigned a test of the [signed integers at all the poles](../claims/Yin_C_G096
 A separate obstruction could arise from the degree of a repeated factor even when the locations of the frequencies become arbitrarily large.
 Test whether one can eliminate their common translation and step while keeping the multiplicity in the degree estimate.
 The unbounded support and the rate at a varying nontorsion zero remain essential.
+
+<a id="compression"></a>
+## Which repeated zeros survive a change of frequencies?
+
+On 29 December 2026 UTC I accepted the [strict count of pole tests](../claims/Yin_C_G0963_v4.md#threshold).
+With all tests and the degree budget for fixed data of order at least two, [solvability for arbitrarily large moduli](../claims/Yin_C_G0963_v4.md#bridge) detects actual divisibility.
+At equality in the count, [a fixed support and signs](../claims/Yin_C_G0963_v4.md#support) can pass the selected tests and every modulus separately with varying false candidates.
+The [progression estimate](../claims/Yin_C_G0963_v4.md#progression) excludes the corresponding actual zeros.
+
+For arbitrary frequencies the [order bound](../claims/Yin_C_G0963_v5.md#statement) is cubic in the number of frequencies times the logarithmic coefficient cost.
+At order above half the number of frequencies plus one, it also controls the reduced frequencies.
+The [pole component tests](../claims/Yin_C_G0963_v6.md#regular) exclude repeated factors for some lifts but leave open whether such a factor of positive area ever occurs.
+The most important remaining case for this construction has many more summands than the required order.
+
+I selected the [projection estimate](../claims/Yin_C_G0963_v5.md#projection) to test whether a smaller substitution can preserve a large fraction of the multiplicity when it comes from a repeated factor on a two-dimensional lift.
+The first target is a bound on the new exponents in terms of the number and size of the generators even when many more frequencies occur.
+The stronger target is to control the measure of the selected factors under the same change.
+An independent test concerns the rank of the derivatives at points of finite order, where the height argument does not apply.

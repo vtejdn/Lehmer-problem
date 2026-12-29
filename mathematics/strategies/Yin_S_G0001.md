@@ -20,6 +20,14 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
+2026-12-29T01:14 UTC.
+I selected [smaller substitutions in S49](Yin_S_G0049.md#compression) after the simultaneous pole tests and the arbitrary frequency bound.
+The height projection works for general integral polynomials and can distinguish contact on specialization from a repeated factor already on a surface.
+I assigned the transfer of measure separately from the transfer of multiplicity.
+The [growing degree supply in S22](Yin_S_G0022.md#next-step) leaves the test family unavailable, so that proposal stays deferred.
+The other deferred alternatives still lack their stated inputs.
+I also assigned a new strategy search on strict records to compare with the current construction.
+
 2026-12-29T00:49 UTC.
 I narrowed [S49](Yin_S_G0049.md#separation) to the joint arithmetic conditions at the poles and the degree cost of repeated zeros on progressions.
 With variable conjugate weights the optimum recovers the Lehmer infimum but the upper construction assumes a prescribed factor.

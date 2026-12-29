@@ -58,6 +58,12 @@ Let \(P\in\mathbb Z[z]\) be a hypothetical sequence of strict Mahler-measure rec
 <a id="next-step"></a>
 ## Current tests and the order of the limits
 
+2026-12-29T01:14 UTC.
+I kept this route paused after the [growing degree comparison](../claims/Yin_C_G0147_v300.md#multiples).
+On selected shrinking records one can choose many independent short multiples whose cofactors have few positive factors relative to the prescribed multiplicity.
+The [three simultaneous bounds](../claims/Yin_C_G0147_v300.md#test) require a family of tests with enough divisibility after the degree and measure charges.
+The single prime congruences for the usual powers do not provide such a family.
+
 2026-12-26T02:57 UTC.
 I am pausing this branch at the [single multiple obstruction](../claims/Yin_C_G0147_v252.md#statement).
 On a subsequence of every shrinking record sequence it would suffice to find an integral multiple \(F^a\mid G\ne0\) with \((\deg G)\log\|G\|_1=o(a^2dj)\), using the notation below.
