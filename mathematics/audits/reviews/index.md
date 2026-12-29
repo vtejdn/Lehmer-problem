@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R2598 v1](Yin_R_G2598_v1.md#finding) checks the integral trace construction and the estimates on all successive minima.
+- [R2597 v1](Yin_R_G2597_v1.md#finding) checks the capacity bound for trace multipliers and the volume of weighted Taylor sections.
+- [R2596 v1](Yin_R_G2596_v1.md#finding) checks the linear degree bound at fixed cost and the two trace minima.
+- [R2595 v1](Yin_R_G2595_v1.md#finding) checks the cost of odd winding and the depth of distinct zeros and poles.
+- [R2594 v1](Yin_R_G2594_v1.md#finding) checks how ramification forces small heights among factors selected by additive subgroups.
+- [R2593 v1](Yin_R_G2593_v1.md#finding) checks the limiting zero measure and cost for powers of fixed trace multipliers.
+- [R2592 v1](Yin_R_G2592_v1.md#finding) checks the Wronskian and height bounds for the integral trace remainder.
 - [R2591 v1](Yin_R_G2591_v1.md#finding) checks the full classification, the even denominators in J222 and the consequences for changes of parity parts.
 - [R2590 v1](Yin_R_G2590_v1.md#finding) checks the classification of odd maps for the golden ratio and the original J222 run.
 - [R2589 v1](Yin_R_G2589_v1.md#finding) checks transfer by winding correction and rigidity at small covering radius.

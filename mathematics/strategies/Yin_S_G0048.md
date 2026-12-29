@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with an upper construction for the prescribed denominator or a bound on further splitting upon substitution. |
+| disposition | active |
+| priority | Test whether the order comparison for a substitution controls the degree of a rational function with three prescribed fibers, and whether such data can be obtained on general records. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="sumsets"></a>
@@ -151,3 +151,19 @@ A [single occurrence of a degree minimum](../claims/Yin_C_G0147_v315.md#statemen
 Splitting upon substitution remains open.
 I paused this route pending an upper construction on the actual records or a way of controlling that last kind of splitting.
 I moved the construction test to [S50](Yin_S_G0050.md#trace).
+
+<a id="third"></a>
+## Can a substitution hide most of the degree?
+
+On 29 December 2026 UTC I resumed the test for splitting under substitution.
+The [specialization back to one variable](../claims/Yin_C_G0147_v316.md#orders) in the ramification argument preserves a factor with all its orders once the factor occurs over an additional variable.
+Its [width estimate](../claims/Yin_C_G0147_v316.md#additional) also charges for a factor that genuinely depends on that variable.
+These statements use the [unique parent comparison](../claims/Yin_C_G0147_v308.md#statement) for the two maps from the same quotient.
+The height and coefficient bounds apply to all the integral linear combinations with a prescribed measure ceiling.
+
+I chose to test this on three different values of a rational function.
+The question is whether adding cyclotomic factors can raise its degree arbitrarily relative to the number of nontorsion points above those values, even if at least one such point is present.
+A positive factor depending on an additional variable could be detected by the new width estimate.
+If only torsion factors depend on it, the three values may force any dependence to disappear.
+I will test the resulting obstruction to constructing low-cost partners and whether the construction of the three fibers from a general record permits the required control of height.
+A restriction at bounded height alone would still require an arithmetic mechanism for the original input.

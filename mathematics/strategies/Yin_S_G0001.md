@@ -15,10 +15,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether polynomial parts for the second and fourth powers can supply a bounded remainder cost on unrestricted shrinking records. |
+| priority | Test how much of a substitution survives over three values, evaluate their supply on records and compare alternative mechanisms for the original problem. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T06:31 UTC.
+I paused [S53](Yin_S_G0053.md#comparison).
+The [integral construction and capacity lower bound](../claims/Yin_C_G0966_v6.md#statement) determine the scale of the cost on a hypothetical shrinking sequence of Salem records.
+The capacity contribution alone there would prevent the required low cost.
+The estimates still allow such records.
+I asked for a comparison of alternative mechanisms, including constructions against the gap.
+
+I resumed [S48](Yin_S_G0048.md#third) for a test of the new [control of factors across a substitution](../claims/Yin_C_G0147_v316.md#orders).
+It may rule out the use of arbitrarily many cyclotomic factors to conceal the degree above three values of a rational function.
+I will test the degree restriction and assigned separate investigations of the height and the arithmetic supply of such equations.
+Failure to supply or control the three values on general records would limit this approach.
+The other deferred routes have no new input meeting their restart conditions.
 
 2026-12-29T05:49 UTC.
 The [full classification at the golden ratio](../claims/Yin_C_G0965_v18.md#statement) closes the proportional case.

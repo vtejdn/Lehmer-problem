@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [FS09](FS09/readme.md#overview) | Unaudited discovery overview and Darboux's method for the coefficients of a smooth remainder. |
 | [ASJQ22](ASJQ22/readme.md#overview) | Unaudited discovery overview and the classical two-term formula of Machin. |
 | [Arl11](Arl11/readme.md#overview) | Unaudited discovery overview and the Schur class correspondence for triangular Toeplitz matrices. |
 | [ABS17](ABS17/readme.md#overview) | Unaudited discovery overview and Wiener's coefficient estimate for analytic disk maps. |
