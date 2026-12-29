@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R2587 v1](Yin_R_G2587_v1.md#finding) checks the uniform quadratic gap and finite enumeration on a small irreducible trace.
+- [R2586 v1](Yin_R_G2586_v1.md#finding) checks the parameter test and the calculation of integral coefficients and uniqueness in J221.
+- [R2585 v1](Yin_R_G2585_v1.md#finding) checks both theta quotients, nonrationality and the coefficient comparison at first disagreement.
+- [R2584 v1](Yin_R_G2584_v1.md#finding) checks the two generators for small pencils, the denominator thresholds and the finite obstruction.
+- [R2583 v1](Yin_R_G2583_v1.md#finding) checks the strict derivative bound in two ranges with four real punctures.
 - [R2582 v1](Yin_R_G2582_v1.md#finding) checks finite contractions, integral Taylor series and the uniqueness range for small pencils.
 - [R2581 v1](Yin_R_G2581_v1.md#finding) checks the uniform gap for proportional changes, including common factors.
 - [R2580 v1](Yin_R_G2580_v1.md#finding) checks the derivative estimate at six real omissions in the smallest reverse change.

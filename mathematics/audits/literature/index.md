@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [ASJQ22](ASJQ22/readme.md#overview) | Unaudited discovery overview and the classical two-term formula of Machin. |
 | [Arl11](Arl11/readme.md#overview) | Unaudited discovery overview and the Schur class correspondence for triangular Toeplitz matrices. |
 | [ABS17](ABS17/readme.md#overview) | Unaudited discovery overview and Wiener's coefficient estimate for analytic disk maps. |
 | [KRS11](KRS11/readme.md#overview) | Unaudited discovery overview and [Yin U001](KRS11/Yin_U001.md#cover) on the ideal triangle and Hempel's estimate. |

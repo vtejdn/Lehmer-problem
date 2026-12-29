@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the quadratic form of an input can itself have arbitrarily small measure, and determine what kind of isolated change could evade the restrictions. |
+| priority | Test whether the last proportional form can occur on positive records using both generators for the exponents and the comparison at first disagreement. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="competitors"></a>
@@ -65,3 +65,19 @@ I will test the original input, including the case of circle roots, using finite
 I assigned the derivative bound on the smaller parameter sets and a separate test of the range of the integral series argument.
 This could remove the infinite supply even for comparisons allowing many positive factors.
 I will also look for a use of the resulting one-variable restriction on more general inputs.
+
+<a id="golden"></a>
+## The last proportional form
+
+The [input gap and finiteness theorem](../claims/Yin_C_G0965_v14.md#statement) now applies even when the output measure is unrestricted and the input has circle roots.
+It uses a [derivative bound for the smaller parameter sets](../claims/Yin_C_G0965_v10.md#statement) and a [finite test with a proof of uniqueness](../claims/Yin_C_G0965_v12.md#statement).
+In the two remaining cases the [theta quotients](../claims/Yin_C_G0965_v13.md#statement) realize the integral series, but comparison at the first differing coefficient excludes small measures.
+
+The only dependent change left on a sufficiently small irreducible trace has weight four and output measure at least \(\log 2\).
+It occurs at measure zero.
+The two real roots of \(x^2-x-1\) and their negatives give four fixed samples.
+The [two generators for the early exponents](../claims/Yin_C_G0965_v11.md#statement) offer a way to handle the larger covering radius for these samples.
+I chose to test the possible integral maps by lifting the omitted values further and by compressing the coefficient matrices along both generators.
+I assigned the comparison with the rational model at a late disagreement, and a separate test of whether such comparisons can be made without estimating the height of the model.
+A full exclusion here would leave only changes with independent parts.
+We still have no construction of an improving change on unrestricted strict records.

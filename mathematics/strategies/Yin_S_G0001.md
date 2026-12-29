@@ -15,10 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the new integral series restrictions on the original trace and reassess the scope for a competing polynomial on strict records. |
+| priority | Resolve the last proportional case if the two-generator and coefficient comparisons suffice, then reconsider the supply of competitors on unrestricted records. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T05:18 UTC.
+The [input gap](../claims/Yin_C_G0965_v14.md#statement) rules out the infinite supply on every sufficiently small irreducible trace.
+All proportional changes there reduce to a single possible weight with a large output.
+I kept [S52](Yin_S_G0052.md#golden) active because the [new two-generator criterion](../claims/Yin_C_G0965_v11.md#statement) and the [comparison with a fixed model](../claims/Yin_C_G0965_v13.md#transfer) may also decide whether this last weight is possible on positive records.
+The second test may apply to other rational substitutions.
+A solution of that special case alone would leave the independent changes and the need for an arithmetic construction on unrestricted records.
+I will reassess that need before extending the search to other fixed marks.
+The earlier conditions for returning to prime ideals, trace projections and low-height partners remain unmet.
 
 2026-12-29T04:47 UTC.
 The [gap for proportional changes](../claims/Yin_C_G0965_v8.md#statement) excludes simultaneous small measures throughout the infinite families, even with common factors.
