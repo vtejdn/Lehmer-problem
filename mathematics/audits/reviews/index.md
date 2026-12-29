@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R2627 v1](Yin_R_G2627_v1.md#finding) checks the integral congruence obstruction and the three possible limits of the shifted transform.
+- [R2626 v1](Yin_R_G2626_v1.md#finding) checks the two projections of complete power products through the first crossing and both cutoff estimates.
+- [R2625 v1](Yin_R_G2625_v1.md#finding) checks the rank and counting costs of forcing polynomial identities by divisibility.
+- [R2624 v1](Yin_R_G2624_v1.md#finding) checks the sharp angular bound and the prescribed lengths for complete lists of powers.
+- [R2623 v1](Yin_R_G2623_v1.md#finding) checks the classification and height comparisons for polynomial changes in a type IV equation.
+- [R2622 v1](Yin_R_G2622_v1.md#finding) checks the rational trace construction, its three residues, the signed discrepancies, the delay bounds and the arithmetic example.
+- [R2621 v1](Yin_R_G2621_v1.md#finding) checks cyclotomic relations for Salem numbers, the cofactor at index 630 and the combinations of an interlacing pair.
+- [R2620 v1](Yin_R_G2620_v1.md#finding) checks the coefficient bound after discarding squares, its dyadic application and the residue tests.
 - [R2619 v1](Yin_R_G2619_v1.md#finding) checks the gap for three rational directions and both initial cases of the rank argument.
 - [R2618 v1](Yin_R_G2618_v1.md#finding) checks both weighted extractions, including bounded first orders and arbitrary earlier lattices.
 - [R2617 v1](Yin_R_G2617_v1.md#finding) checks the weighted cone with a regular value or a cusp and the case of rank zero.

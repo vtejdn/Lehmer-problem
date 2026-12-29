@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [GL78](GL78/readme.md#overview) | Unaudited discovery overview of multipoint Padé approximation and interpolation outside the convex hull. |
+| [Yat22](Yat22/readme.md#overview) | Unaudited discovery overview of Markov functions and the integral formula for the approximation error. |
 | [BB99](BB99/readme.md#overview) | Unaudited discovery overview of cyclotomic relations and polylogarithm ladders. |
 | [Ebe17](Ebe17/readme.md#overview) | Unaudited discovery overview and the Mason–Stothers inequality for three polynomials. |
 | [FS09](FS09/readme.md#overview) | Unaudited discovery overview and Darboux's method for the coefficients of a smooth remainder. |

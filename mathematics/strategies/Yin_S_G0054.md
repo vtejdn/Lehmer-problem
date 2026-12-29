@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Check whether cyclotomic relations or interlacing equations supply the third small polynomial. |
+| disposition | paused |
+| priority | Resume with a mechanism forcing three small directions or a comparable relation from one shrinking polynomial. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="scales"></a>
@@ -72,3 +72,18 @@ The remaining question is whether any one of the arithmetic constructions suppli
 I will check precisely which factors are controlled in examples from [cyclotomic relations](../audits/literature/BB99/readme.md#edition) and in interlacing equations for Salem polynomials.
 If an uncontrolled factor persists, further generality in the scalar coefficients cannot remove it.
 I moved the independent test of odd orders and large first differences to [S55](Yin_S_G0055.md#odd).
+
+<a id="pause"></a>
+## Which inputs would produce a third line?
+
+The [cyclotomic tests](../claims/Yin_C_G0968_v1.md#powers) give positive and negative families even within the same Salem fields.
+The negative test uses the [equal-field estimate](../claims/Yin_C_G0933_v2.md#statement) for large powers and does not apply to a general shrinking input.
+In the [index 630 identity](../claims/Yin_C_G0968_v1.md#example) the complementary factor alone costs more than \(\log(10/9)\).
+For [type IV interlacing](../claims/Yin_C_G0968_v1.md#interlacing) only the output line has bounded measure on a shrinking sequence.
+Changing the two inputs by polynomial factors of vanishing measure leaves [one possible new identity](../claims/Yin_C_G0968_v2.md#statement), with a growing content and a shift by one.
+Its [congruence obstruction](../claims/Yin_C_G0968_v3.md#congruence) and [three possible limits](../claims/Yin_C_G0968_v3.md#statement) constrain any such witness.
+Even the existence of this identity would still require an argument producing the missing three small directions.
+
+On 29 December 2026 UTC I paused these constructions.
+Their coverage fails before one can use the gap for triples.
+A further classification within the shifted case would require an explanation of how it helps produce or exclude small inputs in the first place.

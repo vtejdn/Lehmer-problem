@@ -1,3 +1,10 @@
+<a id="multipoint-pade-approximation"></a>
+## Multipoint Padé approximation
+
+Obtain the complete English edition of [Gonchar and López Lagomasino](audits/literature/GL78/readme.md#edition) and check the correspondence of §2 on pp. 450–451.
+The web reader supplied the passages needed for attribution.
+MathNet and IOP returned HTTP 403 on direct download.
+
 ## Hyperplane tessellations
 
 Obtain the complete [Hug and Schneider article](audits/literature/HS07/readme.md#edition) and check the correspondence of Section 3 and the relation between the two sampling laws.

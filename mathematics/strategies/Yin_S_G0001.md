@@ -15,10 +15,24 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test odd orders in differences of powers and check how far actual constructions supply three small rational directions. |
+| priority | Test the sign and relative norm restrictions on a change of variable that splits a strict record into several factors. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T09:32 UTC.
+The [two interlacing tests](Yin_S_G0054.md#pause) leave the supply of three small directions open.
+The [square construction](Yin_S_G0055.md#pause) reaches all three trace congruences for the specified real inputs but loses the large coefficient needed for a contradiction.
+I paused both routes.
+A strategy delegate also tested imposing identities for many substitutions on one coefficient array.
+The [rank cost of divisibility](../claims/Yin_C_G0969_v1.md#test) and the [positive margin example](../claims/Yin_C_G0969_v1.md#range) leave enough freedom for nonzero arrays.
+I kept [S51](Yin_S_G0051.md#pause) paused because this gives no savings specific to the selected array.
+
+I commissioned a separate strategy test using the strict minimum through the original degree, independently of any auxiliary relation.
+The proposed test uses a matrix of rational functions in one variable that is unitary on the circle.
+It asks whether the resulting polynomial can split into enough positive factors to give a smaller measure.
+I will check whether the sign of the logarithm at every embedding already prevents such a decrease and whether the same argument applies when the degrees are unrestricted.
+If this prevents descent, a new test must account for the field of each factor and for the cost of changing signs.
 
 2026-12-29T08:46 UTC.
 I accepted the [absolute gap with rational coefficients](../claims/Yin_C_G0345_v1036.md#statement).
