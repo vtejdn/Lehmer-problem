@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test how the exponent set controls the proportions at each radius and the local obstruction to descent. |
+| disposition | paused |
+| priority | Resume for evidence of descent beyond the tested congruences or a uniform obstruction at large common divisors. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="trace"></a>
@@ -55,3 +55,20 @@ A proportion of \(1/q\) at every radius is compatible with a measure tending to 
 I am testing which other exponent sets can admit such a small proportion in every group and how much of the local obstruction survives without consecutive indices.
 The first question concerns all integer factors, while the second keeps the trace selection and changes the parent.
 I will stop refining the single test at one for the original parent.
+
+<a id="joint"></a>
+## Which tests survive changing the exponents?
+
+For a parent of sufficiently large degree, the [common proportion theorem](../claims/Yin_C_G0964_v6.md#statement) forces each integral factor to take a fraction with denominator dividing the greatest common divisor of the group degrees.
+For groups \(X^{h_i}-2\), the [measure comparison](../claims/Yin_C_G0964_v6.md#consequences) requires this divisor to grow faster than the number of groups if a positive measure is to tend to zero.
+The powers of two in the trace construction leave this possibility open.
+
+The [modified index sets](../claims/Yin_C_G0964_v7.md#statement) meet simultaneous congruences at one and at every listed dyadic resultant.
+The [joint test](../claims/Yin_C_G0964_v8.md#statement) still excludes every one of these sets.
+It combines three levels before taking the valuation and [cancels the quadratic terms](../claims/Yin_C_G0964_v8.md#cancellation) which obscure the first contribution at a single level.
+The individual congruences do not justify integer descent.
+
+On 29 December 2026 UTC I paused this search.
+Changing the precision in the tests already passed gives no reason for a compatible factor to descend.
+I would resume for a mechanism giving integer factors at large common divisors, a different selection with evidence of descent beyond local congruences, or an obstruction controlling unrestricted exponent sets at large common divisors.
+Neither the trace tests nor the proportion theorem exclude arbitrary small factors in this last range.

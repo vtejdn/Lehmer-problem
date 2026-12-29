@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R2569 v1](Yin_R_G2569_v1.md#finding) checks the cost of symmetries and the distance supplied by short Walsh equations.
+- [R2568 v1](Yin_R_G2568_v1.md#finding) checks signed separation on the trace grid and the bounds on vertex constraints.
+- [R2567 v1](Yin_R_G2567_v1.md#finding) checks the joint valuation preventing descent of every corrected selection.
+- [R2566 v1](Yin_R_G2566_v1.md#finding) checks the simultaneous congruences for the corrected trace selections.
+- [R2565 v1](Yin_R_G2565_v1.md#finding) checks the common proportion taken at every group of exterior roots and the factor count.
 - [R2564 v1](Yin_R_G2564_v1.md#finding) checks the count at each exterior radius and the restrictions on signs and discriminants.
 - [R2563 v1](Yin_R_G2563_v1.md#finding) checks the exact cyclotomic part of the parent and its allocation in the selected lift.
 - [R2562 v1](Yin_R_G2562_v1.md#finding) checks the obstruction from dyadic resultants for every product length below half the field size in the stated range.

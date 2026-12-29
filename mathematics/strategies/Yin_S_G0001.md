@@ -15,10 +15,20 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare possible small factors of moving reciprocal sums with mechanisms for a uniform bound on strict records. |
+| priority | Seek a source of simultaneous gains at two and at infinity on the trace grid and reconsider the competing routes in light of each obstruction. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T03:35 UTC.
+I paused [S50](Yin_S_G0050.md#joint) after the [common proportion bound](../claims/Yin_C_G0964_v6.md#statement) and the [failure of descent](../claims/Yin_C_G0964_v8.md#application) for the modified trace selections.
+The large common divisor needed for a small positive measure is possible, but the successful congruences were insufficient even for the new examples.
+
+I selected [S51](Yin_S_G0051.md#distance) because the [new separation bound](../claims/Yin_C_G0933_v215.md#separation) applies to any fixed number of distinct labels on the trace grid.
+The first consequence for [equations on the Walsh support](../claims/Yin_C_G0933_v216.md#distance) rules out one simple source of the required gain.
+I assigned [separate tests](Yin_S_G0051.md#exceptional) of more general projections and actual cancellation at two.
+I will use the results to decide whether there is a way to produce a single exceptional array or retain more information from the archimedean conjugates.
+The paused prime ideal and integral partner questions have no new supply estimate.
 
 2026-12-29T02:59 UTC.
 I paused [S48](Yin_S_G0048.md#fibers) after the cost comparisons and the irreducibility test for further covers.
