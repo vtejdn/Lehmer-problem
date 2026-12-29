@@ -15,10 +15,18 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether three small measures force a cyclotomic identity at the last scale of approximation, and seek a mechanism producing a relation from a general record. |
+| priority | Test whether the gap for three polynomials extends to arbitrary scalar coefficients and whether such relations are forced on individual records. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T08:14 UTC.
+I accepted an [absolute gap for the sum of three logarithmic measures](../claims/Yin_C_G0345_v1031.md#statement) for coprime polynomials with zero signed sum.
+This rules out cancellation between arbitrary cyclotomic products as a source of positive total measure approaching zero.
+The open question in [S54](Yin_S_G0054.md#supply) is whether one small polynomial forces an identity with small reduced terms.
+I assigned the test on Salem constructions and a strategy comparison for unrestricted inputs, including alternatives to the use of triples.
+I am also testing unrestricted scalar coefficients because normalization by the content of a difference changes its cost.
+None of the deferred routes yet has the arithmetic input needed for a restart.
 
 2026-12-29T07:35 UTC.
 I paused the [degree test in S48](Yin_S_G0048.md#degree).

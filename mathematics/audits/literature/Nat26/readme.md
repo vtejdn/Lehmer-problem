@@ -4,6 +4,25 @@ author: Yin
 
 # Nat26: supplemental source inspection
 
+<a id="overview"></a>
+## Unaudited discovery overview
+
+The NIST Digital Library of Mathematical Functions is an online reference covering special functions, their defining series, transformations and applications.
+Selected [original pages](#retained-selected-pages) locate the earlier uses in orthogonal polynomials and theta functions.
+The following inspection concerns the elliptic modular lambda function at a cusp.
+
+<a id="modular-lambda"></a>
+### The first term in the elliptic nome
+
+On 29 December 2026 UTC I checked the indicated formulas in [DLMF release 1.2.9](https://dlmf.nist.gov/), dated 15 December 2026, for Yin.
+With \(q=e^{\pi i\tau}\), \(\Im\tau>0\), [§23.15(i) and (23.15.6)](../../../literature/pdf/Nat26/section-23-15-20261229.html#E6) give the nome convention and the fourth power of the ratio of two theta constants.
+The series in [(23.17.4)](../../../literature/pdf/Nat26/section-23-17-20261229.html#E4) starts with \(16q\).
+The [theta series (20.2.2)–(20.2.3)](../../../literature/pdf/Nat26/section-20-2-20261229.html#E2) and the [identities (20.7.12) and (20.7.14)](../../../literature/pdf/Nat26/section-20-7-20261229.html#E12) relate the values at \(q\) and \(q^2\).
+The [normalization check in R2610](../../reviews/Yin_R_G2610_v1.md#finding) uses these formulas for attribution.
+The [covering argument in C345 v1027](../../claims/Yin_C_G0345_v1027.md#cover) derives the coefficient independently.
+I checked the formulas and retained the four HTML sections with embedded mathematical markup.
+The inspection did not extend to the underlying references or to offline rendering of the site.
+
 The fixed U001 retains its original scope.
 [U001](Yin_U001.md#nat26-u001) retains the original2026-10-07 finite-grid Hahn weight, norm and leading-coefficient normalization at statement/formula depth.
 

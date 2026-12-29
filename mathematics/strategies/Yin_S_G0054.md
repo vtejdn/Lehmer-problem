@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Recover the terms on every scale of a rational function omitting three values in the limit, then test what forces an identity on general records. |
+| priority | Test rational coefficients in the gap for triples and look for identities forced by one small polynomial. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="scales"></a>
@@ -39,3 +39,20 @@ I will check whether each further disagreement must increase the number of indep
 Exact agreement and a sequence of later discrepancies both have to be treated.
 I will also look for a forced identity or an obstruction to producing one, allowing auxiliary products and simultaneous changes of variable.
 A failure of the exponent bound or a gap confined to triples with no supply mechanism would require reassessment.
+
+<a id="supply"></a>
+## From the gap for triples to a test on one polynomial
+
+The [gap for a sum and its two summands](../claims/Yin_C_G0345_v1031.md#statement) now applies in arbitrary degree after cancellation.
+The argument starts with [a finite number of directions](../claims/Yin_C_G0345_v1027.md#lattice).
+Each [later disagreement](../claims/Yin_C_G0345_v1028.md#statement) adds a direction, and a [bound in the earlier variables](../claims/Yin_C_G0345_v1029.md#cone) makes the resulting series valid on the original sequence.
+The [short presentation before reduction](../claims/Yin_C_G0345_v1030.md#statement) limits the total number of independent directions.
+Exact agreement forces the reduced triple to have zero logarithmic measure.
+
+On 29 December 2026 UTC I moved the test to the supply of triples.
+The common factor example in the [scope of the gap](../claims/Yin_C_G0345_v1031.md#scope) explains why an arbitrary identity involving the input is insufficient.
+I will test the effect of discarding scalar content when taking the three measures.
+If the proof extends, any rational line of polynomial combinations through a small input and a coprime partner could contain very few directions of small measure.
+The intended use is to allow differences divided by a prime and other relations whose scalar coefficients need not be small.
+I assigned a test on representations of Salem polynomials and a separate search for a way to force relations on general records.
+A restriction that still requires unavailable partners will prompt comparison with other routes.
