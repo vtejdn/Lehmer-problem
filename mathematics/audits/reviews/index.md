@@ -1,5 +1,16 @@
 # Reviews Index
 
+- [R2738 v1](Yin_R_G2738_v1.md#finding) checks the restrictions on exceptional cyclotomic orders and both growth examples.
+- [R2737 v1](Yin_R_G2737_v1.md#finding) checks the test for polynomial bounds using truncated distances at roots of unity.
+- [R2736 v1](Yin_R_G2736_v1.md#finding) checks reduction to the first block of shifts and its application to short relations.
+- [R2735 v1](Yin_R_G2735_v1.md#finding) checks the interpolation bound for a basis of multiples and the finite criterion.
+- [R2734 v1](Yin_R_G2734_v1.md#finding) checks the criterion using short multiples and the ideal of maximal minors.
+- [R2733 v1](Yin_R_G2733_v1.md#finding) checks the cluster conditions on the number of generators and the rational example.
+- [R2732 v1](Yin_R_G2732_v1.md#finding) checks rounding on consecutive pairs of generators and the two choices of norm.
+- [R2731 v1](Yin_R_G2731_v1.md#finding) checks the real linear right inverse for shifts of bounded integral solutions.
+- [R2730 v1](Yin_R_G2730_v1.md#finding) checks the count of small determinants with prime exclusions and coprimality.
+- [R2729 v1](Yin_R_G2729_v1.md#finding) checks the trace unit classes, endpoint inequalities and fixed-polynomial estimates.
+- [R2728 v1](Yin_R_G2728_v1.md#finding) checks subset representations by solutions with nearly maximal determinants.
 - [R2727 v1](Yin_R_G2727_v1.md#finding) checks polynomial sampling on the full integer recurrence after residue exclusions.
 - [R2726 v1](Yin_R_G2726_v1.md#finding) checks elimination of pairs of numerators and recovery from signed minors.
 - [R2725 v1](Yin_R_G2725_v1.md#finding) checks covering, prime exclusions and the distribution of Hankel determinants.

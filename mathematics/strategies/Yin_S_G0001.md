@@ -15,10 +15,16 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Use the length criterion and test generation of the full integer recurrence lattice. |
+| priority | Test whether the lift of a small modular solution can obstruct a long recurrence. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I continued [S62](Yin_S_G0062.md#lifts) for Sheng Yin after testing integral generation.
+[Several small multiples](../claims/Yin_C_G0986_v16.md#statement) give an exact criterion for a bounded list with polynomial bounds on the shifts and coefficients.
+The [finite test](../claims/Yin_C_G0986_v17.md#finite) and [cyclotomic test at polynomial length](../claims/Yin_C_G0986_v19.md#statement) locate a possible obstruction, but neither proves the required upper bound on the length of one bounded solution.
+I am testing whether lifting a small solution modulo one on the entire orbit removes the truncation in the cyclotomic test.
+The other strategies retain their earlier dispositions.
 
 On 29 December 2026 UTC I continued [S62](Yin_S_G0062.md#generators) for Sheng Yin.
 The [least slope comparison](../claims/Yin_C_G0986_v2.md#statement) explains the extra geometric requirement in the proposed count.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether bounded solutions with coprime determinants can generate the recurrence lattice at controlled cost. |
+| priority | Compare small lifts modulo one on finite intervals and the whole orbit. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="count"></a>
@@ -67,3 +67,28 @@ This suggests using several sets of translates to generate the full lattice.
 I will investigate generation with bounds on the coefficients and the effect of prescribing a sum of the generators.
 I assigned separate tests of the availability of small coprime determinants and of a single determinant of absolute value one.
 For further work the relevant distinction is between equations in the actual recurrence lattice and bounds that hold on all real solutions.
+
+<a id="lifts"></a>
+## Which small solutions modulo one lift to real solutions?
+
+On 29 December 2026 UTC I retained the [criterion for one long bounded integer solution](../claims/Yin_C_G0986_v5.md#statement) for Sheng Yin.
+At the lengths supplied by a putative shrinking sequence the integral lattice has [pairs with small coprime determinants](../claims/Yin_C_G0986_v12.md#statement).
+A [list of optimal order for subset sums](../claims/Yin_C_G0986_v10.md#statement) can instead consist of solutions with nearly maximal determinants.
+Even [determinant one](../claims/Yin_C_G0986_v11.md#salem) leaves the freedom to choose a unit of the trace order in the Salem case.
+
+I will stop using the number of generators alone as an obstruction.
+For the first \(d\) shifts a [real linear right inverse](../claims/Yin_C_G0986_v13.md#statement) uses at most \(\lceil N/d\rceil+4\) bounded integer solutions.
+[Root clusters](../claims/Yin_C_G0986_v15.md#statement) may obstruct a shorter list.
+[Rounding](../claims/Yin_C_G0986_v14.md#bounded) controls the values of the multipliers at every root, but ordinary coefficients still incur a factor \(\|P\|_1\).
+A [family of small multiples](../claims/Yin_C_G0986_v16.md#statement) whose cofactors have no common factor gives polynomial coefficient bounds.
+[Reducing the shifts](../claims/Yin_C_G0986_v18.md#statement) then works when the multiples fit the original length.
+
+The [finite interpolation criterion](../claims/Yin_C_G0986_v17.md#finite) measures this cost using only the irreducible factors of one cofactor of degree below \(d\).
+At polynomial lengths it reduces to [truncated logarithms on primitive cyclotomic orbits](../claims/Yin_C_G0986_v19.md#statement).
+[Bounding the order](../claims/Yin_C_G0986_v20.md#statement) leaves the small orders open.
+Even polynomial bounds do not give the degree and logarithmic coefficient costs needed by the [power comparison](Yin_S_G0022.md#next-step).
+
+A strategy delegate suggested testing the corresponding threshold for a small solution modulo one to be an actual real solution.
+The [sliding interval test](../claims/Yin_C_G0933_v166.md#statement) concerns periodic points.
+I will compare the finite interval with the entire two-sided recurrence, separating exact periodic errors from the real solution space.
+The question for the gap is whether a small total measure forces any such error at a scale excluded by the arithmetic of the recurrence.

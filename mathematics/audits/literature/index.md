@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Yam24](Yam24/readme.md#overview) | Unaudited discovery overview of block matrix inequalities and [attribution of the scalar determinant inequality](Yam24/readme.md#oppenheim). |
+| [ZKDRW18](ZKDRW18/readme.md#overview) | Unaudited discovery overview of periodic Fourier concentration and a [square block comparison](ZKDRW18/readme.md#comparison). |
+| [RS24](RS24/readme.md#overview) | Unaudited discovery overview of the reverse Minkowski theorem and [the Gaussian mass bound](RS24/Yin_U001.md#mass). |
 | [BF26](BF26/readme.md#overview) | Unaudited discovery overview of prescribed zeros and rounding, with a [finite support check](BF26/Yin_U001.md#bf26-u001). |
 | [Rue10](Rue10/readme.md#overview) | Unaudited discovery overview of Lee–Yang polynomials and a reversal on the unit circle. |
 | [KL26](KL26/readme.md#overview) | Line degrees, ordinary lines and matroid density. |
