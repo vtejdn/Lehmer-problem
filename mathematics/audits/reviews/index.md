@@ -1,5 +1,16 @@
 # Reviews Index
 
+- [R2609 v1](Yin_R_G2609_v1.md#finding) checks rationality and absolute length for a series with finite first discrepancies.
+- [R2608 v1](Yin_R_G2608_v1.md#finding) checks the count from a divisor and its use on independent power substitutions.
+- [R2607 v1](Yin_R_G2607_v1.md#finding) checks finite-radius matching with individual distances and both logarithmic weights.
+- [R2606 v1](Yin_R_G2606_v1.md#finding) rechecks the current two-row comparison of C917 v64 in full.
+- [R2605 v1](Yin_R_G2605_v1.md#finding) checks a family with large joint height and sparse nonintegral coefficients.
+- [R2604 v1](Yin_R_G2604_v1.md#finding) checks short local presentations and counts of Taylor prefixes and reduced functions.
+- [R2603 v1](Yin_R_G2603_v1.md#finding) checks contact with a theta series for any three of six linear forms.
+- [R2602 v1](Yin_R_G2602_v1.md#finding) checks the required cyclotomic support in a relation at a reciprocal unit.
+- [R2601 v1](Yin_R_G2601_v1.md#finding) checks torsion orders and degree in terms of the number of nontorsion points.
+- [R2600 v1](Yin_R_G2600_v1.md#finding) checks simultaneous shortening of several fibers with all nontorsion multiplicities.
+- [R2599 v1](Yin_R_G2599_v1.md#finding) checks the degree and selected heights above three values of an integral pair.
 - [R2598 v1](Yin_R_G2598_v1.md#finding) checks the integral trace construction and the estimates on all successive minima.
 - [R2597 v1](Yin_R_G2597_v1.md#finding) checks the capacity bound for trace multipliers and the volume of weighted Taylor sections.
 - [R2596 v1](Yin_R_G2596_v1.md#finding) checks the linear degree bound at fixed cost and the two trace minima.

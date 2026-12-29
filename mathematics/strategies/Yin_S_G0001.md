@@ -15,10 +15,22 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test how much of a substitution survives over three values, evaluate their supply on records and compare alternative mechanisms for the original problem. |
+| priority | Test whether three small measures force a cyclotomic identity at the last scale of approximation, and seek a mechanism producing a relation from a general record. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T07:35 UTC.
+I paused the [degree test in S48](Yin_S_G0048.md#degree).
+The [count from one divisor](../claims/Yin_C_G0147_v321.md#statement) restricts the supply of partners on arbitrary products but does not force a partner on a single record.
+The alternative suggested by a strategy delegate involving congruences for periodic point counts and Hankel determinants still lacks a source of simultaneous rank losses modulo primes for the same recurrence.
+I am giving it no current allocation.
+
+I opened [S54](Yin_S_G0054.md#scales) to decide whether three separate small measures force a cyclotomic identity.
+The [new rationality criterion](../claims/Yin_C_G0345_v1026.md#statement) makes it possible to test this at successive orders of approximation.
+I assigned the first scale, the transition to new exponents and the extension of a rational presentation to these exponents.
+I will check whether the transitions must end and whether a single unrestricted record could force such an identity.
+The remaining deferred routes have no new input meeting their restart conditions.
 
 2026-12-29T06:31 UTC.
 I paused [S53](Yin_S_G0053.md#comparison).

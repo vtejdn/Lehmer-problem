@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether the order comparison for a substitution controls the degree of a rational function with three prescribed fibers, and whether such data can be obtained on general records. |
+| disposition | paused |
+| priority | Resume with arithmetic input supplying partners on individual records or forcing relations on independent power products. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="sumsets"></a>
@@ -167,3 +167,16 @@ A positive factor depending on an additional variable could be detected by the n
 If only torsion factors depend on it, the three values may force any dependence to disappear.
 I will test the resulting obstruction to constructing low-cost partners and whether the construction of the three fibers from a general record permits the required control of height.
 A restriction at bounded height alone would still require an arithmetic mechanism for the original input.
+
+<a id="degree"></a>
+## What a degree bound can exclude
+
+The [degree of the map above three values](../claims/Yin_C_G0147_v317.md#statement) is at most a constant times the number of distinct nontorsion points above them if at least one exists and the joint height and three measures are bounded.
+The [simultaneous substitution](../claims/Yin_C_G0147_v318.md#statement) also keeps prescribed nontorsion multiplicities on several fibers.
+With separate bounds only, the [order and degree estimates](../claims/Yin_C_G0933_v221.md#statement) still give polynomial control for the sum of two coprime polynomials and its two summands.
+Even a [cyclotomic relation at a reciprocal unit](../claims/Yin_C_G0933_v222.md#statement) requires large total degree in distinct cyclotomic factors.
+
+The [prefix count](../claims/Yin_C_G0147_v319.md#statement) and [matching at a finite radius](../claims/Yin_C_G0147_v320.md#statement) constrain constructions on [independent power products](../claims/Yin_C_G0147_v321.md#records) without requiring an upper bound on the auxiliary degrees.
+An identity for an individual record could still be composed with any common power.
+I paused this degree and supply test on 29 December 2026 UTC, pending an arithmetic construction on single records or a way of forcing relations on independent products from the existence of those records.
+The separately allocated [successive scale test](Yin_S_G0054.md#scales) remains active.
