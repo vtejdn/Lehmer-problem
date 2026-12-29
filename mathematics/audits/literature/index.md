@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [BCPS18](BCPS18/readme.md#overview) | Unaudited discovery overview of finite grids and [the generalized Schwartz–Zippel lemma](BCPS18/readme.md#grid). |
 | [Yam24](Yam24/readme.md#overview) | Unaudited discovery overview of block matrix inequalities and [attribution of the scalar determinant inequality](Yam24/readme.md#oppenheim). |
 | [ZKDRW18](ZKDRW18/readme.md#overview) | Unaudited discovery overview of periodic Fourier concentration and a [square block comparison](ZKDRW18/readme.md#comparison). |
 | [RS24](RS24/readme.md#overview) | Unaudited discovery overview of the reverse Minkowski theorem and [the Gaussian mass bound](RS24/Yin_U001.md#mass). |

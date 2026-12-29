@@ -1,5 +1,18 @@
 # Reviews Index
 
+- [R2751 v1](Yin_R_G2751_v1.md#finding) checks the weighted moments from the leading Laurent coefficients in two sections.
+- [R2750 v1](Yin_R_G2750_v1.md#finding) checks the two peaks and loss of relations under one shift in the integer model.
+- [R2749 v1](Yin_R_G2749_v1.md#finding) checks the weighted pressure inequality, truncation and shorter lengths.
+- [R2748 v1](Yin_R_G2748_v1.md#finding) checks the restricted second moments and signing laws at the transition.
+- [R2747 v1](Yin_R_G2747_v1.md#finding) checks the complex projection weights, changes of length and example with fixed numerator.
+- [R2746 v1](Yin_R_G2746_v1.md#finding) checks the inverse Gram lower bound after cancellation for general factors.
+- [R2745 v1](Yin_R_G2745_v1.md#finding) checks integral division and sparse quotient recovery at small cost.
+- [R2744 v1](Yin_R_G2744_v1.md#finding) checks the finite field rank test and the single sparse list.
+- [R2743 v1](Yin_R_G2743_v1.md#finding) checks the selection of forced factors and the basis for finite errors.
+- [R2742 v1](Yin_R_G2742_v1.md#finding) checks the inverse Gram and periodic tests after adjoining cyclotomic factors.
+- [R2741 v1](Yin_R_G2741_v1.md#finding) checks the separation of lifting thresholds at growing measure.
+- [R2740 v1](Yin_R_G2740_v1.md#finding) checks the cycle length, least period and frequencies of small lifts.
+- [R2739 v1](Yin_R_G2739_v1.md#finding) checks the thresholds for lifting a power of a recurrence on finite and infinite intervals.
 - [R2738 v1](Yin_R_G2738_v1.md#finding) checks the restrictions on exceptional cyclotomic orders and both growth examples.
 - [R2737 v1](Yin_R_G2737_v1.md#finding) checks the test for polynomial bounds using truncated distances at roots of unity.
 - [R2736 v1](Yin_R_G2736_v1.md#finding) checks reduction to the first block of shifts and its application to short relations.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare small lifts modulo one on finite intervals and the whole orbit. |
+| priority | Seek a numerator with small truncated energy and small mean logarithmic loss on strict records. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="count"></a>
@@ -92,3 +92,34 @@ A strategy delegate suggested testing the corresponding threshold for a small so
 The [sliding interval test](../claims/Yin_C_G0933_v166.md#statement) concerns periodic points.
 I will compare the finite interval with the entire two-sided recurrence, separating exact periodic errors from the real solution space.
 The question for the gap is whether a small total measure forces any such error at a scale excluded by the arithmetic of the recurrence.
+
+<a id="weights"></a>
+## Can the energy be small after suppressing the peaks?
+
+On 29 December 2026 UTC I separated the two costs of lifting for Sheng Yin.
+On the whole line [the threshold up to polynomial factors](../claims/Yin_C_G0986_v21.md#statement) depends on ordinary cyclotomic resultants.
+For a fixed polynomial this also gives the exponential rate for long intervals as the multiplicity grows.
+A [separation at growing measure](../claims/Yin_C_G0986_v23.md#statement) limits a transfer back to finite intervals.
+For periodic lifts one must distinguish the [largest possible least period](../claims/Yin_C_G0986_v22.md#periods) from the length of a cycle with repetitions.
+I will stop using the first failure of real lifting by itself.
+The small errors can have only the [cyclotomic components forced by short multiples](../claims/Yin_C_G0986_v25.md#errors).
+
+For the energy test the [cyclotomic extension](../claims/Yin_C_G0986_v24.md#statement) and [integral quotient bound](../claims/Yin_C_G0986_v27.md#statement) permit a [finite search for one sparse list](../claims/Yin_C_G0986_v26.md#statement).
+Recording the real solution permits [arbitrary integral factors](../claims/Yin_C_G0986_v28.md#statement).
+A [comparison of two lengths](../claims/Yin_C_G0986_v29.md#statement) retains a cyclotomic part even for complex factors.
+Its example explains why simply discarding all the factors for a fixed numerator may fail outside the shrinking regime.
+
+The [Gaussian observation](../claims/Yin_C_G0986_v30.md#statement) now allows any measurable weight at sufficiently small mean logarithmic loss.
+It also gives [shorter intervals](../claims/Yin_C_G0986_v30.md#length).
+On strict records a delegate's [two sections](../claims/Yin_C_G0986_v31.md#statement) give an explicit power gain.
+Take \(P\) of total logarithmic measure \(\mu\to0\) on such a sequence and \(F\) any integral Laurent nonmultiple.
+The new target for a contradiction is a choice with
+\[
+  \mu\int\min(|F/P|^2,A)=O(1),\qquad
+  \int\log^+(|F/P|^2/A)=o\big(\mu^{5/6}\sqrt{\log(1/\mu)}\big)
+\]
+for some \(A>0\), on a subsequence of every hypothetical shrinking record sequence.
+Both means use probability arclength.
+By [optimal truncation](../claims/Yin_C_G0986_v30.md#threshold) the weight may first be chosen for convenience.
+I will test constructions from integral multiples whose normalized projections are small, keeping the condition \(P\nmid F\) throughout.
+I have allocated the separate question of extracting the pole orders from many components at once to [S64](Yin_S_G0064.md#sections).

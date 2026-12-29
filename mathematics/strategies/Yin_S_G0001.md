@@ -15,10 +15,17 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the lift of a small modular solution can obstruct a long recurrence. |
+| priority | Test whether the power gain for weighted quotients can be met by an integral numerator on shrinking records. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I continued [S62](Yin_S_G0062.md#weights) for Sheng Yin at the construction of a numerator of arbitrary span.
+The [weighted estimate](../claims/Yin_C_G0986_v30.md#statement) separates the logarithmic loss from the residual energy.
+The [two sections of a quotient](../claims/Yin_C_G0986_v31.md#records) give a power gain on strict records.
+I opened [S64](Yin_S_G0064.md#sections) to test whether a joint presentation of many sections retains useful control when the poles coalesce under powering.
+The independent test of the [change in mean length](Yin_S_G0063.md#critical) is now focused on the [translations of actual returns](Yin_S_G0063.md#translation), since a [model without that closure](../claims/Yin_C_G0987_v2.md#comparison) meets the other tests.
+The remaining strategies retain their earlier dispositions.
 
 On 29 December 2026 UTC I continued [S62](Yin_S_G0062.md#lifts) for Sheng Yin after testing integral generation.
 [Several small multiples](../claims/Yin_C_G0986_v16.md#statement) give an exact criterion for a bounded list with polynomial bounds on the shifts and coefficients.
