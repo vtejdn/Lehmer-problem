@@ -15,10 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a rational function with cyclotomic poles can have a nontorsion zero of high order at small cost. |
+| priority | Test whether short relations account for a prescribed substitution's loss of measure and new intersections. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T01:39 UTC.
+I paused [the direct construction in S49](Yin_S_G0049.md#transfer) at the cost for growing support.
+I restarted [the substitution test in S48](Yin_S_G0048.md#transfer) because the full class measures can now be controlled after cancellation.
+The bounded degree models give a necessary lower bound on variation without providing the required representations.
+I chose to test a prescribed map and the effect of its shortest relations on the full list of equations.
+The separate strategy search proposes comparing the two integral parts of a relative unit in a shared class modulo two.
+I am checking whether that test can address the unresolved count across classes.
+The other deferred alternatives still lack their stated inputs.
 
 2026-12-29T01:14 UTC.
 I selected [smaller substitutions in S49](Yin_S_G0049.md#compression) after the simultaneous pole tests and the arbitrary frequency bound.

@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer further tests of joint height pending a way to control a partner or a prescribed pole on the original records. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test whether controlling selected factors under substitution can prevent small positive pole mass. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with a construction of low cost rows on the actual records or control of their measures after substitution. |
+| disposition | active |
+| priority | Preserve the selected poles on a bounded degree range and determine when a given substitution retains the same order classes. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="sumsets"></a>
@@ -103,3 +103,25 @@ Even with arbitrary periods and representatives, the [count of possible bases](.
 At [the threshold](../claims/Yin_C_G0147_v299.md#sharp) infinitely many bases are possible.
 The count for a fixed input supplies no low cost base as the input varies.
 Resume this test with a way of choosing such a base and controlling the logarithmic cost of the same representative or of excluding every remaining choice at the required scale.
+
+<a id="transfer"></a>
+## Preserving the measure of a whole class
+
+On 29 December 2026 UTC I restarted the substitution part of this route after the [change of frequencies in S49](Yin_S_G0049.md#compression).
+The [comparison for a divisor of a multiple](../claims/Yin_C_G0147_v302.md#statement) permits an integral resultant in two variables to control the small values on a curve.
+Together with the [surviving nontorsion roots](../claims/Yin_C_G0147_v301.md#strip) and the [exclusion of new intersections](../claims/Yin_C_G0147_v303.md#contact), it gives a [common substitution](../claims/Yin_C_G0147_v303.md#statement) preserving the measure of each realized class up to any prescribed relative error.
+This supplies the arithmetic comparison missing for selection by orders.
+The choice of a partner on a sequence of strict records remains open.
+
+I chose two tests of its scope.
+First use the [presentation of the poles](../claims/Yin_C_G0147_v293.md#sharp) to determine the cost of preserving the same pole orders on an explicit degree range.
+Second, test a given map on the exponents instead of choosing a favorable substitute.
+The question is whether short relations already account for the complete loss of measure and the additional intersections at low cost, even for many variables.
+Such a result could lift a shrinking example to a parent of positive support dimension where the [directional estimate](../claims/Yin_C_G0955_v1.md#statement) is stronger.
+The test with periodic digits remains deferred.
+
+The [model for the poles](../claims/Yin_C_G0147_v304.md#models) bounds the degree needed to retain every class measure to prescribed relative error.
+For [integral moments](../claims/Yin_C_G0147_v304.md#moments) this gives a lower bound with exponent twelve in the total variation.
+A proof of the gap by this test would still need representations with sufficiently little variation on actual shrinking inputs.
+I assigned the two extensions with independent torus coordinates, one for measures of divisors and the other for multiplicities and intersections.
+The next comparison is on the character lattice of a prescribed substitution.

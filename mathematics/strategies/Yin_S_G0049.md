@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Seek an integer construction with logarithmic measure negligible relative to the multiplicity of a nontorsion factor. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer the construction of high order at a nontorsion point pending control with a growing number of generators. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether a change of frequencies preserves nontorsion multiplicity and bounds the cost of the same selected factors. |
+| disposition | paused |
+| priority | Resume with an integral construction for growing support or an order bound in terms of the logarithmic cost alone. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="poles"></a>
@@ -68,3 +68,16 @@ I selected the [projection estimate](../claims/Yin_C_G0963_v5.md#projection) to 
 The first target is a bound on the new exponents in terms of the number and size of the generators even when many more frequencies occur.
 The stronger target is to control the measure of the selected factors under the same change.
 An independent test concerns the rank of the derivatives at points of finite order, where the height argument does not apply.
+
+<a id="transfer"></a>
+## Transfer to order classes
+
+On 29 December 2026 UTC I paused the direct construction and its frequency and pole tests.
+The [short substitutions](../claims/Yin_C_G0147_v301.md#application) now exclude low cost with few bounded generators even when the number of frequencies exceeds the order.
+The [comparison of order classes](../claims/Yin_C_G0147_v303.md#statement) also retains the measure after cancellation.
+I transferred its application to [S48](Yin_S_G0048.md#transfer).
+
+Even with arbitrary complex weights, contact at a [nontorsion point](../claims/Yin_C_G0963_v7.md#statement) has order at most a polynomial in the support size.
+The [separate bound on the unit circle](../claims/Yin_C_G0963_v8.md#jets) allows poles and additional exponential functions but depends on the reduced frequencies.
+Neither bound excludes the support sizes still available to the low cost construction, and the pole tests have not supplied an actual example.
+Resume this branch with an integral construction on a growing set of generators or an arithmetic constraint relating its full coefficient cost to the order independently of the size of that set.

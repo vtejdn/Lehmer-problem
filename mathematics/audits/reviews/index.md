@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R2547 v1](Yin_R_G2547_v1.md#finding) Checks the bounded degree pole models, the twelfth power bound and the packing and isometry consequences.
+- [R2546 v1](Yin_R_G2546_v1.md#finding) Checks Laurent coefficient ranks at boundary phases and the associated determinant bounds.
+- [R2545 v1](Yin_R_G2545_v1.md#finding) Checks the order of contact bound for arbitrary complex coefficients and frequencies.
+- [R2544 v1](Yin_R_G2544_v1.md#finding) Checks a common substitution preserving all order classes and their measures up to a prescribed relative error.
+- [R2543 v1](Yin_R_G2543_v1.md#finding) Checks the cyclic measure comparison for all integral divisors of one multiple.
+- [R2542 v1](Yin_R_G2542_v1.md#finding) Checks shorter substitutions preserving an arbitrarily large fraction of a nontorsion multiplicity.
 - [R2541 v1](Yin_R_G2541_v1.md#finding) Checks the restrictions on repeated factors at every pole component and the examples.
 - [R2540 v1](Yin_R_G2540_v1.md#finding) Checks the projection of all repeated powers and the uniform order bound for arbitrary frequencies.
 - [R2539 v1](Yin_R_G2539_v1.md#finding) Checks the independent short multiples of growing degree and the three restrictions on their cofactors.
