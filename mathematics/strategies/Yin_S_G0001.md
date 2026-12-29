@@ -15,10 +15,18 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether short relations account for a prescribed substitution's loss of measure and new intersections. |
+| priority | Test denominator changes at low height and compare routes to a construction escaping the order constraints. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T02:24 UTC.
+The [prescribed map in S48](Yin_S_G0048.md#fibers) now gives a comparison of all order classes and an approximation preserving the entire nontorsion denominator at nearly the original cost.
+I assigned the removal of the cyclotomic part and will test whether passing to a power of the argument can change this cost.
+The [two shortest representatives](../claims/Yin_C_G0926_v59.md#classes) in a linked residue class recover the relative norm under the stated cutoffs, but [the count over classes](../claims/Yin_C_G0926_v59.md#control) remains unresolved even for Salem numbers.
+I am deferring that test until there is control across classes, without reopening the other lattice problems.
+The need to produce low cost partners persists through the changes of presentation.
+I requested a separate search for a construction of small positive individual factors, with particular attention to splits invisible to the auxiliary equations.
 
 2026-12-29T01:39 UTC.
 I paused [the direct construction in S49](Yin_S_G0049.md#transfer) at the cost for growing support.

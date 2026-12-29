@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Preserve the selected poles on a bounded degree range and determine when a given substitution retains the same order classes. |
+| priority | Test how much removing cyclotomic factors or taking powers of the argument can change the least height with a prescribed denominator. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="sumsets"></a>
@@ -125,3 +125,19 @@ For [integral moments](../claims/Yin_C_G0147_v304.md#moments) this gives a lower
 A proof of the gap by this test would still need representations with sufficiently little variation on actual shrinking inputs.
 I assigned the two extensions with independent torus coordinates, one for measures of divisors and the other for multiplicities and intersections.
 The next comparison is on the character lattice of a prescribed substitution.
+
+<a id="fibers"></a>
+## Can a denominator be retained while the height stays small?
+
+On 29 December 2026 UTC I obtained a [comparison for the prescribed map](../claims/Yin_C_G0147_v307.md#statement) using the separate results on [cyclic measures](../claims/Yin_C_G0147_v305.md#statement) and [excess intersections](../claims/Yin_C_G0147_v306.md#orders).
+The [finite test](../claims/Yin_C_G0147_v308.md#statement) accounts for all short relations in the original coordinates.
+A [compatible finite cover](../claims/Yin_C_G0147_v309.md#statement) detects additional splitting.
+If a shrinking record in the range of [the individual test](../claims/Yin_C_G0147_v309.md#records) has measure much smaller than its group, the other factors in that group must have identical orders in every allowed auxiliary equation.
+A construction by splitting would have to survive these tests.
+
+The [Gaussian choice of shifts](../claims/Yin_C_G0147_v310.md#rounding) reduces the cost of the presentation.
+Preserving [short differences and joint height](../claims/Yin_C_G0147_v311.md#statement) together gives a [finite approximation](../claims/Yin_C_G0147_v312.md#optimization) to the infimum with an arbitrary cyclotomic part of the denominator.
+The [record inequality](../claims/Yin_C_G0147_v312.md#records) still requires an upper construction on the actual inputs.
+I will test the cost of removing the allowed cyclotomic part and whether taking powers in the argument of a prescribed denominator can reduce the joint height.
+The relevant comparison must keep positive measure after cancellation.
+I am deferring further refinements of the degree cutoff alone.
