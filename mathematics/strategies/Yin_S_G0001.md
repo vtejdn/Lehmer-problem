@@ -15,10 +15,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the supply and analytic restrictions for four terms alongside an independent search for a property of the strict minima themselves. |
+| priority | Test whether large conjugate orbits of small lines are possible, and use reciprocity on four related lines. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T10:55 UTC.
+I opened [S57](Yin_S_G0057.md#rotations) to use three rotations of a single small polynomial.
+The [gap for three related lines](../claims/Yin_C_G0972_v7.md#statement) now applies over every field of bounded degree with a uniform constant for each degree bound.
+The [least cost for two occupied classes](../claims/Yin_C_G0972_v8.md#statement) rules out a supply from small records by cyclotomic padding at all effective orders above two.
+I am testing a different supply of related lines by taking [the full set of conjugate fibers](Yin_S_G0057.md#fibers) of a rational function.
+The test includes the loss from passing to a single irreducible factor.
+
+The [lattice endomorphism proposal](../claims/Yin_C_G0973_v1.md#decision) gives a variational description of the same size as the earlier joint height cost.
+Without a new upper estimate on the actual records I am setting it aside.
+The [four-term estimate](../claims/Yin_C_G0974_v1.md#test) gives control on smaller disks in the separated cases.
+I assigned the use of reciprocity to reduce the [case of two pairs with late cancellation](../claims/Yin_C_G0974_v1.md#loss).
+This test remains secondary until we can obtain a usable relation for one shrinking input.
 
 2026-12-29T10:06 UTC.
 The [relative norm and projection tests](Yin_S_G0056.md#pause) exclude a decrease by mixing earlier and later inputs, even with arbitrary rational powers.

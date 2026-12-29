@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R2642 v1](Yin_R_G2642_v1.md#finding) checks the orbit multiplicities and the minimum cost of a multiple on two residue classes.
+- [R2641 v1](Yin_R_G2641_v1.md#finding) checks the gap for three polynomial lines over number fields of bounded degree.
+- [R2640 v1](Yin_R_G2640_v1.md#finding) checks the radial estimate and its limitations for four related polynomials.
+- [R2639 v1](Yin_R_G2639_v1.md#finding) checks the new directions and strict cone at later discrepancies.
+- [R2638 v1](Yin_R_G2638_v1.md#finding) checks the first positive order and the omitted values over fields of bounded degree.
+- [R2637 v1](Yin_R_G2637_v1.md#finding) checks the length bound for rational presentations and the descent of the denominators.
+- [R2636 v1](Yin_R_G2636_v1.md#finding) checks the comparison between integral endomorphisms and joint height, including the Gaussian estimate.
+- [R2635 v1](Yin_R_G2635_v1.md#finding) checks the trace construction of sparse Taylor presentations over changing fields.
+- [R2634 v1](Yin_R_G2634_v1.md#finding) checks the comparison on disks across embeddings for three algebraic polynomials.
+- [R2633 v1](Yin_R_G2633_v1.md#finding) checks the count of logarithmic coefficients over a number field and the finite sets at each scale.
 - [R2632 v1](Yin_R_G2632_v1.md#finding) checks the product of degree costs for all active records, uniformity and attainment.
 - [R2631 v1](Yin_R_G2631_v1.md#finding) checks the independent record actions, conditional laws and height inequalities over a surviving base.
 - [R2630 v1](Yin_R_G2630_v1.md#finding) checks the relative norm and the height of products with smaller-measure units.

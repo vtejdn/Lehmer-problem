@@ -1,0 +1,62 @@
+---
+author: Yin
+---
+
+# Small polynomials related by rotations over number fields
+
+## Task associations
+
+| Task | Scope |
+| --- | --- |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test whether a small multiple of one shrinking input can have a short relation among its rotations. |
+
+## Route
+
+| Field | Value |
+| --- | --- |
+| disposition | active |
+| priority | Test a lower bound for complete inverse images at large relative degree and the need for the height condition on the target. |
+| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+
+<a id="rotations"></a>
+## Using rotations to obtain the missing relation
+
+On 29 December 2026 UTC I chose this test for Sheng Yin under [the individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [Lehmer's problem](../tasks/Yin_T_G0002_v1.md#contract).
+One can obtain several small polynomials from a single input by replacing the variable with a root of unity times the variable.
+The difficulty is to make the resulting polynomials linearly dependent with a small number of terms.
+This depends on the exponents present in the input or in a multiple of small measure.
+The [rational relation in S54](../claims/Yin_C_G0345_v1036.md#statement) does not by itself control a relation with nonreal coefficients.
+
+In the case of two occupied classes the [large order estimate](../claims/Yin_C_G0345_v903.md#statement) leaves bounded orders.
+The [five rotation test](../claims/Yin_C_G0345_v910.md#statement) and related bounds focus attention on orders three and four.
+At order four compare the squares of the two opposite sums with the product of the other two.
+At order three use the relation directly over the field of cube roots of unity.
+The [integral Euler expansion](../claims/Yin_C_G0345_v1027.md#euler) is a difficulty even for this one field.
+I will test an alternative using the indices of a logarithm that have no earlier occupied divisor.
+I assigned a test of short rational presentations over varying fields using traces and the first coefficient at which embeddings differ.
+
+The first decision is whether the argument gives one bound for all coefficient fields of bounded degree.
+The next is whether a small multiple supported on the required classes can actually be produced on a shrinking sequence.
+I will check this against the [cost of reducing the support](../claims/Yin_C_G0345_v356.md#statement).
+If these tests only impose support restrictions and do not supply a multiple, a further application must explain what forces a relation on the original input.
+
+<a id="fibers"></a>
+## Complete inverse images over changing fields
+
+The [three-line gap over fields of bounded degree](../claims/Yin_C_G0972_v7.md#statement) resolves the first test.
+For the [two remaining orders](../claims/Yin_C_G0972_v8.md#rotations), all nonzero nontorsion roots in a sufficiently small input must occur in complete orbits.
+For sufficiently small strict records this excludes cyclotomic padding into these supports.
+The [cost of any padding](../claims/Yin_C_G0972_v8.md#cost) is exact when the product of the modulus with the input measure is sufficiently small.
+Effective order two includes every late record at modulus two.
+
+To increase the number of directions, take all conjugates of one line in a pencil over the field of the two generators.
+All their root height sums agree.
+The [field dependence](../claims/Yin_C_G0972_v7.md#scope) obstructs a direct use of three lines when their coefficients generate fields of unbounded degree.
+The [rational height approximation](../claims/Yin_C_G0345_v995.md#statement) treats a moving rational map and a target of small absolute height that is an algebraic unit.
+The [arbitrary integral source test](../claims/Yin_C_G0345_v991.md#statement) has different conditions on the generators.
+I assigned the finite place calculation for torsion targets, the loss from all but a small number of the closest conjugates at each place for general targets and the removal of the integral normalizations.
+
+I will test a positive lower bound for the sum of the root heights of a fiber when the field of the map has bounded degree, the target has large relative degree and its absolute height is small.
+Signed powers and their root of unity multiples already show a necessary exception.
+A further test is whether the absolute height condition can be dispensed with after a change of target coordinate.
+Even a classification for complete fibers would need a way to control the rest of the fiber when only one small factor is given.
