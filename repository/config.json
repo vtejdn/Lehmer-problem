@@ -352,7 +352,7 @@
     "Yin_L_F": 8,
     "Yin_L_G": 504,
     "Yin_R_F": 13,
-    "Yin_R_G": 2759,
+    "Yin_R_G": 2767,
     "Yin_S_G": 65,
     "Yin_T_G": 3,
     "U/Ope26j/Yin": 2,
@@ -400,7 +400,9 @@
     "U/Kre33/Yin": 2,
     "U/KRS11/Yin": 2,
     "U/KNP15/Yin": 2,
-    "U/RS24/Yin": 2
+    "U/RS24/Yin": 2,
+    "U/Tao05/Yin": 2,
+    "U/OSW12/Yin": 2
   },
   "public_support": "repository/public-support.md",
   "repository": "Lehmer-problem",

@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [OSW12](OSW12/readme.md#overview) | Unaudited discovery overview of universal sampling and [Yin’s check of the prime power criterion and zero sets](OSW12/Yin_U001.md#osw12-u001). |
 | [Naz97](Naz97/readme.md#overview) | Unaudited discovery overview of the coefficient problem and [the one sign argument](Naz97/readme.md#signs). |
 | [BCPS18](BCPS18/readme.md#overview) | Unaudited discovery overview of finite grids and [the generalized Schwartz–Zippel lemma](BCPS18/readme.md#grid). |
 | [Yam24](Yam24/readme.md#overview) | Unaudited discovery overview of block matrix inequalities and [attribution of the scalar determinant inequality](Yam24/readme.md#oppenheim). |
@@ -188,7 +189,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Fuk19](Fuk19/readme.md#overview) | Unaudited discovery overview and [selected statements](Fuk19/readme.md#edition) on lattice points, reduced bases and sums of four squares. |
 | [Kla22](Kla22/readme.md#edition) | Log-concavity of projections of uniform measures on convex bodies. |
 | [Mes06](Mes06/readme.md) | [Support of the finite Fourier transform](Mes06/Yin_U001.md#mes06-u001) for arbitrary finite abelian groups. |
-| [Tao05](Tao05/readme.md#edition) | Prime cyclic case of the finite Fourier inequality and its normalization. |
+| [Tao05](Tao05/readme.md#edition) | Prime cyclic case of the finite Fourier inequality and its normalization, with [Yin’s check of the minors](Tao05/Yin_U001.md#tao05-u001). |
 | [Sto10](Sto10/readme.md) | [Source unit](Sto10/Yin_U001.md#sto10-u001) · Individual fibered knots realizing normalized monic Alexander polynomials. |
 | [Tur01](Tur01/readme.md) | [Source unit](Tur01/Yin_U001.md#tur01-u001) · Solid-torus filling and the Alexander deletion formula. |
 | [Sim05](Sim05/readme.md#edition) | Positive circle measures and the Carathéodory integral on the disk. |

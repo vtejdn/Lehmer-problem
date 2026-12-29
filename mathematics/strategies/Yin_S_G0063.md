@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Count inverse choices after a second short shift under the weighted laws for actual returns. |
+| priority | Test the common target for three shifts on dispersed returns with few valid signings. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="critical"></a>
@@ -61,3 +61,20 @@ The binary gain already consumes \(M\log 2+o(M)\) of the entropy deficit in this
 The word after one round need no longer be a return.
 I assigned a test of the inverse choices after a second short shift, including their dependence on the two colors.
 An obstruction would have to apply to the weighted laws themselves, since counting only the signings of a single return does not bound the moment.
+
+<a id="localization"></a>
+## Which returns account for the second equation?
+
+On 29 December 2026 UTC I asked for a comparison at the actual length of a critical return.
+A delegate's [test with several independent words](../claims/Yin_C_G0987_v4.md#statement) can approach the full entropy of a sum of their shifts.
+For repeated shifts on one word the [even coefficients](../claims/Yin_C_G0987_v5.md#statement) give an exact exponential rate.
+At even length \(k\sim a=n\mu\) the mean probability that a second equation holds is \(2^{-k}e^{o(k)}\) under the stated size and atom conditions.
+
+[Returns on half the positions](../claims/Yin_C_G0987_v5.md#positions) can already account for this rate and can pass all interval counts.
+Their [signing counts](../claims/Yin_C_G0987_v5.md#inverse) are typically exponentially large, unlike the long word at the two intensities used for the pressure test.
+Imposing its low signing count [excludes the contribution](../claims/Yin_C_G0987_v5.md#signs) of all but a negligible part of the second equation weight on a prescribed family of \(\exp(o(a))\) supports each of size at most \(\rho n\) for any fixed \(\rho<3/(2e)\).
+
+I will hold further estimates of unrestricted averages.
+The missing step is a restriction on inverse choices for the actual long word with few signings, including when its positions are widely dispersed.
+I assigned the test of grouping three shifts by the common value that determines the three separate sums under both equations.
+An improvement in an average alone would still need to contradict the entropy available to that same word.

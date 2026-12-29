@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R2766 v1](Yin_R_G2766_v1.md#finding) checks the exact length comparison, spatial localization, signing cutoff and inverse uncertainty in C987 v5.
+- [R2765 v1](Yin_R_G2765_v1.md#finding) checks separation of sums of sections and the rank and frequency estimates in C986 v40.
+- [R2764 v1](Yin_R_G2764_v1.md#finding) checks the stopping argument and the bounds for arbitrary denominators in C986 v39.
+- [R2763 v1](Yin_R_G2763_v1.md#finding) checks the reduced denominator, dyadic sampling and weighted section estimates in C986 v38.
+- [R2762 v1](Yin_R_G2762_v1.md#finding) checks the example for the rows selected by rank at the actual height in C988 v3.
+- [R2761 v1](Yin_R_G2761_v1.md#finding) checks the recovery of several poles by integral span tests in C986 v36.
+- [R2760 v1](Yin_R_G2760_v1.md#finding) checks the count of projected classes and the test by sums of shifts in C986 v37.
+- [R2759 v1](Yin_R_G2759_v1.md#finding) checks the entropy comparison with independent returns and several shifted sums in C987 v4.
 - [R2758 v1](Yin_R_G2758_v1.md#finding) checks the two fourth moment criteria for the sections losing their poles.
 - [R2757 v1](Yin_R_G2757_v1.md#finding) checks deletion of polynomial sections by rotation determinants and the resulting uniform bound.
 - [R2756 v1](Yin_R_G2756_v1.md#finding) checks the recovery of two maximal poles from consecutive sections.

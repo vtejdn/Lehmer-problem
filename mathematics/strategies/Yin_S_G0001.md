@@ -15,10 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test integral representatives of projections against the required energy and logarithmic loss on strict records. |
+| priority | Test one periodic numerator on the original poles and the added grid, and compare alternative sources of a gap. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I reviewed the competing routes for Sheng Yin.
+I paused [joint recovery in S64](Yin_S_G0064.md#arbitrary) after obtaining a weighted lower bound with arbitrary integral denominators and any number of poles of maximal order in a fiber.
+The scale now makes it possible to test additional cyclotomic factors.
+I gave first priority to the [periodic construction in S62](Yin_S_G0062.md#residues), which must supply the same numerator at the original poles and the added ones.
+For the [shift test in S63](Yin_S_G0063.md#localization) I restricted the investigation to the few signings that matter in the critical distribution.
+Both lines still need an arithmetic step on actual shrinking records.
+I also requested a separate strategy comparison looking for a way around both requirements.
+The other routes retain their previous dispositions.
 
 On 29 December 2026 UTC I retained [integral constructions in S62](Yin_S_G0062.md#weights) as the first priority for Sheng Yin.
 A delegate is testing joint choices of representatives of projected integral multiples against the loss and energy required on strict records.

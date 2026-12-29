@@ -8,4 +8,9 @@ The [journal article](https://doi.org/10.4310/MRL.2005.v12.n1.a11) appeared in 2
 The inspection on 12 December 2026 checked the preprint's Fourier convention and Theorem 1.1 on [p. 2](../../../literature/pdf/Tao05--arxiv-v6.pdf#page=2), including its displayed support inequality.
 For a nonzero complex function on the cyclic group of prime order \(p\), the two support sizes sum to at least \(p+1\).
 The factor \(1/p\) and reversal of the Fourier sign relative to [Meshulam's convention](../Mes06/Yin_U001.md#mes06-u001) do not change these sizes.
-This is the attribution for the prime case, not an application of the prime case to groups of composite order or a review of the proof.
+The 12 December check concerned attribution for the prime case and did not review the proof.
+The [inspection of Fourier minors](Yin_U001.md#tao05-u001) on 29 December 2026 covers Lemmas 1.2 and 1.3, including the sign in the differentiation.
+On the latter date I also checked the general support product inequality (1) on [pp. 1–2](../../../literature/pdf/Tao05--arxiv-v6.pdf#page=1).
+For a nonzero complex function on a finite abelian group, the product of its support size and the support size of its Fourier transform is at least the group order.
+This identifies the inequality proved directly for cyclic groups in [the pole count](../../../claims/Yin_C_G0986_v38.md#denominator).
+Normalization by the group order does not change either support.

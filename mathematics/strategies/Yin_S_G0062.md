@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a numerator with small truncated energy and small mean logarithmic loss on strict records. |
+| priority | Seek one integral numerator that controls the residues at the original poles and the added roots of unity on the same grid. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="count"></a>
@@ -123,3 +123,18 @@ Both means use probability arclength.
 By [optimal truncation](../claims/Yin_C_G0986_v30.md#threshold) the weight may first be chosen for convenience.
 I will test constructions from integral multiples whose normalized projections are small, keeping the condition \(P\nmid F\) throughout.
 I have allocated the separate question of extracting the pole orders from many components at once to [S64](Yin_S_G0064.md#sections).
+
+<a id="residues"></a>
+## Can one small representative be chosen on a periodic grid?
+
+On 29 December 2026 UTC I asked for a count that applies to actual representatives of projections of integral lists.
+The [exceptional classes](../claims/Yin_C_G0986_v37.md#statement) have a strictly smaller exponential rate when a positive fraction of the coefficients can be bounded and the weighted energy is small at the indicated scale.
+This still allows a single exception.
+The [separation of sums of sections](../claims/Yin_C_G0986_v40.md#statement) places restrictions even on a single approximation.
+On shrinking strict records an approximation of weighted squared error \(O(1/\mu)\) and loss at most \(\mu\) by a sum of exponentials of polynomially bounded total amplitude in \(1/\mu\) needs at least order \(\mu^{-1/6}\sqrt{\log(1/\mu)}\) frequencies in [that test](../claims/Yin_C_G0986_v40.md#scales).
+The [grid estimate](../claims/Yin_C_G0986_v40.md#grid) leaves a larger error term.
+
+I will stop using typical projected classes as a source of examples.
+I assigned the test of adding \(1-z^n\) to the denominator and choosing a numerator that keeps both sets of residues small, including when \(n\) is arbitrarily large.
+A choice for the poles of \(P\) must work with a single integral correction on the same grid of roots of unity.
+The [rounding of prescribed principal parts](../claims/Yin_C_G0147_v227.md#statement) for large multiplicities leaves an error depending on the input at multiplicity one.

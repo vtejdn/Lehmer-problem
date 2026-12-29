@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Recover more than two maximal poles in one fiber and test the cost of the rows selected by rank. |
+| disposition | paused |
+| priority | Resume with a quotient construction or a reduction of the presentation cost that could contradict an upper estimate on the same input. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="sections"></a>
@@ -64,3 +64,26 @@ The [random walk construction](../claims/Yin_C_G0988_v1.md#statement) forces a q
 The [initial ranks and analytic example](../claims/Yin_C_G0988_v2.md#statement) show which restrictions this ignores.
 I assigned the study of the actual rows selected by rank at the scale fixed by the joint height.
 The question is whether long gaps in the degrees of rational approximations can force many additional generators of the set of shifts.
+
+<a id="arbitrary"></a>
+## Passing from a pole to an arbitrary integral denominator
+
+On 29 December 2026 UTC I extended the [test by orders](../claims/Yin_C_G0986_v36.md#statement) to any number of poles of highest order.
+The proof first pays for the full power used to group them.
+A delegate's [count of mergers](../claims/Yin_C_G0986_v38.md#count) controls the part of that power needed for the test by the number of active sections and the density of maximal poles.
+The [resulting estimate](../claims/Yin_C_G0986_v38.md#statement) works at every dyadic power with weights that can vary from one section to another.
+
+I used this to obtain the [bound for any integral denominator](../claims/Yin_C_G0986_v39.md#statement).
+Let \(Y=F/T\) for integral Laurent polynomials with \(0<\mu=m(T)\le1/2\), and suppose at least one pole of infinite multiplicative order remains.
+For \(0<w\le1\) of logarithmic loss \(\delta\le1\) and a complex Laurent correction \(C\) of at most \(1/(100(\mu+\delta))\) terms,
+\[
+      \int w|Y-C|^2\,d\nu
+         \gg \frac1{\delta+\mu^{7/6}/\sqrt{\log(2+1/\mu)}}.
+\]
+At loss \(O(\mu)\), a proper fraction regular at zero and free of poles at roots of unity has uncorrected cost at least of order \(\mu^{-1-1/42}\sqrt{\log(1/\mu)}\) as \(\mu\to0\).
+The [row example at the actual height](../claims/Yin_C_G0988_v3.md#statement) also forces a cost of at least order \(D\log D\) in the box parameter of the rounding argument.
+It leaves the range up to the quadratic upper bound open.
+
+I am pausing this route.
+Recovering several poles no longer requires a bound on the number of rotated copies, and the outstanding problem is to supply a quotient with both costs small.
+A further reduction of the presentation cost would matter here if it could reach a known upper bound on the same input.
