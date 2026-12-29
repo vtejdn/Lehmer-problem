@@ -15,10 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test one periodic numerator on the original poles and the added grid, and compare alternative sources of a gap. |
+| priority | Test recovery of actual shifts and the measure cost of joining short blocks to long ones. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I compared the active tests for Sheng Yin.
+I paused [the periodic construction in S62](Yin_S_G0062.md#threshold) after the reduction to bounded periods for each fixed polynomial below its grid threshold.
+For [S63](Yin_S_G0063.md#posterior) the exponential improvement for typical long words now reaches the collision entropy of the shifted sum.
+I assigned the test of recovering the actual shifts.
+A separate strategy exploration led to [signed integer paths in S65](Yin_S_G0065.md#mixtures).
+Joining long alternating blocks forces large total measure even though the traces stay inside the disk of radius two.
+I will test the mixed lengths while the entropy investigation continues.
+The other routes retain their previous dispositions.
 
 On 29 December 2026 UTC I reviewed the competing routes for Sheng Yin.
 I paused [joint recovery in S64](Yin_S_G0064.md#arbitrary) after obtaining a weighted lower bound with arbitrary integral denominators and any number of poles of maximal order in a fiber.

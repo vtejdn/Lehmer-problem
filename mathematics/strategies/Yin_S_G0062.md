@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Seek one integral numerator that controls the residues at the original poles and the added roots of unity on the same grid. |
+| disposition | paused |
+| priority | Resume with a simultaneous upper bound for both residue costs as the polynomial varies. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="count"></a>
@@ -138,3 +138,15 @@ I will stop using typical projected classes as a source of examples.
 I assigned the test of adding \(1-z^n\) to the denominator and choosing a numerator that keeps both sets of residues small, including when \(n\) is arbitrarily large.
 A choice for the poles of \(P\) must work with a single integral correction on the same grid of roots of unity.
 The [rounding of prescribed principal parts](../claims/Yin_C_G0147_v227.md#statement) for large multiplicities leaves an error depending on the input at multiplicity one.
+
+<a id="threshold"></a>
+## Can a very long period lower the residue cost?
+
+On 29 December 2026 UTC I assessed the [period reduction for the grid](../claims/Yin_C_G0986_v41.md#statement).
+For fixed \(P\), every grid budget strictly below the infimum of \(\int |Q/P|\) over integral numerators not divisible by \(P\) allows a bounded period, preserving the original residues.
+If the original residues tend to zero, the limiting lower bound on grid cost is exactly that infimum, with divergence when \(P\) has a root on the unit circle.
+The combined cost has a uniform lower bound of order \(\mu^{-1/12}\log^{1/4}(2+1/\mu)\) for \(0<\mu=m(P)\le1/2\).
+
+I paused this construction.
+The period bound depends on \(P\), and passing to longer periods for fixed \(P\) gives no mechanism to lower both costs along shrinking records.
+I would resume with an explicit choice of numerators for varying \(P\) or an upper bound on the grid cost compatible with small original residues.

@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R2774 v1](Yin_R_G2774_v1.md#finding) checks the mean cost per join and the exact inner circle count for long blocks.
+- [R2773 v1](Yin_R_G2773_v1.md#finding) checks the signed path tests, the alternating block and the three examples.
+- [R2772 v1](Yin_R_G2772_v1.md#finding) checks the spectral bound for every join of alternating blocks.
+- [R2771 v1](Yin_R_G2771_v1.md#finding) checks collision entropy for both the forward and fresh inverse sums.
+- [R2770 v1](Yin_R_G2770_v1.md#finding) checks the probability of a second return using three distinct multipliers.
+- [R2769 v1](Yin_R_G2769_v1.md#finding) checks localization of the positions of sums in sets of small doubling.
+- [R2768 v1](Yin_R_G2768_v1.md#finding) checks the common targets and their energy for three colors.
+- [R2767 v1](Yin_R_G2767_v1.md#finding) checks the period reduction below the integral threshold and the two residue costs.
 - [R2766 v1](Yin_R_G2766_v1.md#finding) checks the exact length comparison, spatial localization, signing cutoff and inverse uncertainty in C987 v5.
 - [R2765 v1](Yin_R_G2765_v1.md#finding) checks separation of sums of sections and the rank and frequency estimates in C986 v40.
 - [R2764 v1](Yin_R_G2764_v1.md#finding) checks the stopping argument and the bounds for arbitrary denominators in C986 v39.

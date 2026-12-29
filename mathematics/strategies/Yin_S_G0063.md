@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the common target for three shifts on dispersed returns with few valid signings. |
+| priority | Estimate the uncertainty of the actual mask given the shifted long word. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="critical"></a>
@@ -78,3 +78,21 @@ I will hold further estimates of unrestricted averages.
 The missing step is a restriction on inverse choices for the actual long word with few signings, including when its positions are widely dispersed.
 I assigned the test of grouping three shifts by the common value that determines the three separate sums under both equations.
 An improvement in an average alone would still need to contradict the entropy available to that same word.
+
+<a id="posterior"></a>
+## Recovering the actual shifts
+
+On 29 December 2026 UTC I tested the positions used by the three colors.
+A collection attaining the two-equation rate forces [a large set of common targets](../claims/Yin_C_G0987_v6.md#statement).
+For sums reaching a set of small doubling at the maximal rate, [a single set of positions](../claims/Yin_C_G0987_v7.md#statement) controls the counts.
+Applying this to each color gives [an exponential improvement on typical long returns](../claims/Yin_C_G0987_v8.md#statement).
+The required three position counts cannot add up to the original counts.
+This also covers repeated positions.
+
+The [collision entropy bound](../claims/Yin_C_G0987_v9.md#statement) applies to any fixed margin below one half for the collision probability of the multiplier.
+For typical long returns, both the forward sum and the sum after fresh inverse choices have collision entropy exceeding \(K\log2\) by a positive multiple of \(K\).
+The three uniform shifts still give mean collision probability \(2^{-K}\exp(o(K))\) at even length \(K\sim a\).
+
+I assigned a test of the actual mask given the shifted word.
+The fresh inverse sum can have large entropy while leaving a larger probability at zero than the one needed for that test.
+Any improvement for the true mask must still be compared with the available information on the same long word.
