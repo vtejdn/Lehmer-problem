@@ -15,10 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the gap for three polynomials extends to arbitrary scalar coefficients and whether such relations are forced on individual records. |
+| priority | Test odd orders in differences of powers and check how far actual constructions supply three small rational directions. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T08:46 UTC.
+I accepted the [absolute gap with rational coefficients](../claims/Yin_C_G0345_v1036.md#statement).
+In a polynomial pencil with no common nonconstant factor, at most two rational lines can have sufficiently small logarithmic measure if one of those small measures is positive.
+There is still no way to force a third such line from a single shrinking record.
+I limited [S54](Yin_S_G0054.md#weights) to the actual reach of cyclotomic relations and Salem interlacing equations.
+I separated [S55](Yin_S_G0055.md#odd) to test whether retaining only the odd orders in a difference can make a pair of dyadic powers usable.
+I also commissioned a strategy comparison for general records that does not require the prior construction of a second polynomial of small measure.
+The earlier paused routes still lack their stated arithmetic inputs.
 
 2026-12-29T08:14 UTC.
 I accepted an [absolute gap for the sum of three logarithmic measures](../claims/Yin_C_G0345_v1031.md#statement) for coprime polynomials with zero signed sum.

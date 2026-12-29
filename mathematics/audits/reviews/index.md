@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R2619 v1](Yin_R_G2619_v1.md#finding) checks the gap for three rational directions and both initial cases of the rank argument.
+- [R2618 v1](Yin_R_G2618_v1.md#finding) checks both weighted extractions, including bounded first orders and arbitrary earlier lattices.
+- [R2617 v1](Yin_R_G2617_v1.md#finding) checks the weighted cone with a regular value or a cusp and the case of rank zero.
+- [R2616 v1](Yin_R_G2616_v1.md#finding) checks the absolute unscaled length, integral reduction and both types of weighted model.
+- [R2615 v1](Yin_R_G2615_v1.md#finding) checks the degree-independent coefficient bound and the count in a rational pencil.
 - [R2614 v1](Yin_R_G2614_v1.md#finding) checks the gap for a coprime polynomial sum, the strict increase of rank and the four input claims.
 - [R2613 v1](Yin_R_G2613_v1.md#finding) checks absolute length before cancellation and all three zero measures after reduction.
 - [R2612 v1](Yin_R_G2612_v1.md#finding) checks the estimates at both ends of each old variable and specialization of the two series.

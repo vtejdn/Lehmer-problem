@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [BB99](BB99/readme.md#overview) | Unaudited discovery overview of cyclotomic relations and polylogarithm ladders. |
 | [Ebe17](Ebe17/readme.md#overview) | Unaudited discovery overview and the Mason–Stothers inequality for three polynomials. |
 | [FS09](FS09/readme.md#overview) | Unaudited discovery overview and Darboux's method for the coefficients of a smooth remainder. |
 | [ASJQ22](ASJQ22/readme.md#overview) | Unaudited discovery overview and the classical two-term formula of Machin. |

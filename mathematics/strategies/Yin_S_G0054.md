@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test rational coefficients in the gap for triples and look for identities forced by one small polynomial. |
+| priority | Check whether cyclotomic relations or interlacing equations supply the third small polynomial. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="scales"></a>
@@ -56,3 +56,19 @@ If the proof extends, any rational line of polynomial combinations through a sma
 The intended use is to allow differences divided by a prime and other relations whose scalar coefficients need not be small.
 I assigned a test on representations of Salem polynomials and a separate search for a way to force relations on general records.
 A restriction that still requires unavailable partners will prompt comparison with other routes.
+
+<a id="weights"></a>
+## Three distinct rational directions
+
+The [bound on coefficients of a primitive relation](../claims/Yin_C_G0345_v1032.md#statement) reduces the gap question to fixed weights with no degree bound.
+Two issues change when the weights are introduced.
+The first term need not be a unit in the scaled numerator, and the three unscaled polynomials can all have constant term one.
+The [two extractions](../claims/Yin_C_G0345_v1035.md#statement) resolve the first issue and let us start the second case with the constant quotient on a lattice of rank zero.
+The [cone bound](../claims/Yin_C_G0345_v1034.md#statement) includes a regular center, and the [length bound](../claims/Yin_C_G0345_v1033.md#statement) applies to the unscaled quotient.
+Thus the [absolute gap](../claims/Yin_C_G0345_v1036.md#statement) survives division of individual terms by their contents and allows any three distinct rational lines in a pencil without a common polynomial factor.
+
+On 29 December 2026 UTC I ended work on varying the scalar weights.
+The remaining question is whether any one of the arithmetic constructions supplies the three lines.
+I will check precisely which factors are controlled in examples from [cyclotomic relations](../audits/literature/BB99/readme.md#edition) and in interlacing equations for Salem polynomials.
+If an uncontrolled factor persists, further generality in the scalar coefficients cannot remove it.
+I moved the independent test of odd orders and large first differences to [S55](Yin_S_G0055.md#odd).
