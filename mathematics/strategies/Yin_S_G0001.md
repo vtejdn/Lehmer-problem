@@ -15,10 +15,25 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare the joint height of growing selections of conjugate factors with an arithmetic upper bound on a single initial polynomial. |
+| priority | Test all monomials on a single orbit and local cancellation in the trace of a cyclic matrix product. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I paused [S59](Yin_S_G0059.md#comparison) for Sheng Yin.
+The [product estimate](../claims/Yin_C_G0981_v3.md#bounds) gives the square root scale on small selections and when the weights are balanced in each oriented block.
+The [three sharp thresholds](../claims/Yin_C_G0981_v5.md#statement) for small supports also apply at fixed positive measures.
+The [logarithmic derivative](../claims/Yin_C_G0983_v1.md#derivative) has much lower cost by introducing zeros of large degree.
+[Signed weights](../claims/Yin_C_G0983_v2.md#bounds) retain a logarithmic cost, and [the examples with clustered poles](../claims/Yin_C_G0983_v3.md#scope) leave open how much is forced by the complete orbit.
+
+I opened [S60](Yin_S_G0060.md#tests) to test whether arbitrarily many coordinates and the complete power resultants can together exclude small measures on a single list.
+I will compare the needed frequency estimates with [the construction allowing one denominator prime](../claims/Yin_C_G0910_v15.md#statement).
+I assigned the estimates for the sampling error on the circle.
+A separate strategy comparison suggested [cyclic matrix traces in S61](Yin_S_G0061.md#cycle).
+Their integrality would need to follow from the parameters used in the product.
+I assigned the local criterion for an integral trace and the test of stronger conditions at composite lengths.
+Both routes address the missing arithmetic distinction on the original input.
+The remaining strategies retain their earlier dispositions.
 
 On 29 December 2026 UTC I paused [S58](Yin_S_G0058.md#intervals) for Sheng Yin after testing stable summands, integer rounding and intervals of parameters giving only circle roots.
 The [least summand measure](../claims/Yin_C_G0980_v2.md#minimum) and [maximum endpoint ratio](../claims/Yin_C_G0980_v9.md#interval) are exact functions of the target measure.

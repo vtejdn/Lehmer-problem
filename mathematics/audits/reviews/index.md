@@ -1,5 +1,14 @@
 # Reviews Index
 
+- [R2704 v1](Yin_R_G2704_v1.md#finding) checks the model of clustered poles, its averaged comparisons and the sharp logarithmic loss.
+- [R2703 v1](Yin_R_G2703_v1.md#finding) checks the signed logarithmic derivative bounds with arbitrary algebraic scaling in the lower bound.
+- [R2702 v1](Yin_R_G2702_v1.md#finding) checks the conditional quantile for two zeros, its realization and the gap for a third factor.
+- [R2701 v1](Yin_R_G2701_v1.md#finding) checks the multiplicity bound for arbitrary rational powers and two sharp limits.
+- [R2700 v1](Yin_R_G2700_v1.md#finding) checks the weighted product estimates and the height of the disk quotient.
+- [R2699 v1](Yin_R_G2699_v1.md#finding) checks mixed differences, the critical points of partial products and finite content.
+- [R2698 v1](Yin_R_G2698_v1.md#finding) checks the reflection test, denominator bound and family with two imbalanced blocks.
+- [R2697 v1](Yin_R_G2697_v1.md#finding) checks the comparison with signed permutations of alternating blocks.
+- [R2696 v1](Yin_R_G2696_v1.md#finding) checks the two sharp bounds for independent angles and arbitrary weights.
 - [R2695 v1](Yin_R_G2695_v1.md#finding) checks the joint height of the disk factor and its reversal, including the fixed-measure family and the costs at other embeddings.
 - [R2694 v1](Yin_R_G2694_v1.md#finding) checks the necessary and sufficient trace condition on a fixed input and the density estimate for integral directions.
 - [R2693 v1](Yin_R_G2693_v1.md#finding) checks insertion of repeated circle roots and its application to simultaneous irreducibility.
