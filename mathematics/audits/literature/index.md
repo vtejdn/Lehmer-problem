@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [LO94](LO94/readme.md#overview) | Unaudited discovery overview of the first and second moments of Rademacher sums. |
 | [GL78](GL78/readme.md#overview) | Unaudited discovery overview of multipoint Padé approximation and interpolation outside the convex hull. |
 | [Yat22](Yat22/readme.md#overview) | Unaudited discovery overview of Markov functions and the integral formula for the approximation error. |
 | [BB99](BB99/readme.md#overview) | Unaudited discovery overview of cyclotomic relations and polylogarithm ladders. |

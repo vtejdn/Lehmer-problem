@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R2632 v1](Yin_R_G2632_v1.md#finding) checks the product of degree costs for all active records, uniformity and attainment.
+- [R2631 v1](Yin_R_G2631_v1.md#finding) checks the independent record actions, conditional laws and height inequalities over a surviving base.
+- [R2630 v1](Yin_R_G2630_v1.md#finding) checks the relative norm and the height of products with smaller-measure units.
+- [R2629 v1](Yin_R_G2629_v1.md#finding) checks the relative denominator and the cost of removing a record from a unit.
+- [R2628 v1](Yin_R_G2628_v1.md#finding) checks the selection of strict records and the degree and measure restrictions on matrix substitutions.
 - [R2627 v1](Yin_R_G2627_v1.md#finding) checks the integral congruence obstruction and the three possible limits of the shifted transform.
 - [R2626 v1](Yin_R_G2626_v1.md#finding) checks the two projections of complete power products through the first crossing and both cutoff estimates.
 - [R2625 v1](Yin_R_G2625_v1.md#finding) checks the rank and counting costs of forcing polynomial identities by divisibility.

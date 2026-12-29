@@ -1,3 +1,9 @@
+<a id="khinchin-kahane-inequality"></a>
+## Khinchin–Kahane inequality
+
+Obtain the complete [Latała and Oleszkiewicz article](audits/literature/LO94/readme.md#edition) and compare p. 101 with the adjacent scan used for attribution.
+Both the publisher's link to sm10918.pdf and the adjacent scan returned HTTP 403 on direct download.
+
 <a id="multipoint-pade-approximation"></a>
 ## Multipoint Padé approximation
 

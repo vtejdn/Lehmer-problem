@@ -15,10 +15,21 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the sign and relative norm restrictions on a change of variable that splits a strict record into several factors. |
+| priority | Test the supply and analytic restrictions for four terms alongside an independent search for a property of the strict minima themselves. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T10:06 UTC.
+The [relative norm and projection tests](Yin_S_G0056.md#pause) exclude a decrease by mixing earlier and later inputs, even with arbitrary rational powers.
+The degree costs multiply to first order in the logarithm.
+I paused S56 since this still leaves units in new fields unconstrained.
+I asked a strategy delegate to look for an operation using the strict minima themselves that needs neither an auxiliary relation nor a bound on the number of exterior roots.
+
+I also assigned a local analytic test for a relation among four polynomials in a space of dimension three.
+The [three-line result](../claims/Yin_C_G0345_v1036.md#statement) does not apply to a minimal relation of this kind.
+I will check whether the fourth term allows a genuine supply of relations, and whether a late discrepancy between two pairs can survive an integral first coefficient after cancellation.
+A proof restricted to a prescribed, bounded list of exponents would need a further argument to apply to unrestricted inputs.
 
 2026-12-29T09:32 UTC.
 The [two interlacing tests](Yin_S_G0054.md#pause) leave the supply of three small directions open.
