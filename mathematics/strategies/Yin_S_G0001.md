@@ -15,10 +15,20 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Resolve the last proportional case if the two-generator and coefficient comparisons suffice, then reconsider the supply of competitors on unrestricted records. |
+| priority | Test whether polynomial parts for the second and fourth powers can supply a bounded remainder cost on unrestricted shrinking records. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T05:49 UTC.
+The [full classification at the golden ratio](../claims/Yin_C_G0965_v18.md#statement) closes the proportional case.
+The [comparison for varying models](../claims/Yin_C_G0965_v16.md#statement) can also be used independently of parity.
+I paused [S52](Yin_S_G0052.md#residual) because none of the remaining restrictions provides a change for an unrestricted shrinking record.
+After comparing the existing routes I chose a strategy delegate's proposal to use [the two prescribed power traces](Yin_S_G0053.md#remainder).
+The first question is whether the error after taking the polynomial part can be made small enough to contradict the known height bound, including the cost of the multiplier.
+I assigned the necessary inequality and a separate test of proposed multipliers.
+A lower bound on its own would still leave the original obstruction.
+The earlier conditions for returning to prime ideals, trace projections and low-height partners remain unmet.
 
 2026-12-29T05:18 UTC.
 The [input gap](../claims/Yin_C_G0965_v14.md#statement) rules out the infinite supply on every sufficiently small irreducible trace.

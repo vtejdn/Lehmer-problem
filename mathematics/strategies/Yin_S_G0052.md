@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Produce smaller positive factors by changing the integral trace polynomial without increasing its degree. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer descent by changes of parity parts pending a mechanism for independent changes or a gap from their constraints. Test prescribed powers in [S53](Yin_S_G0053.md#remainder). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether the last proportional form can occur on positive records using both generators for the exponents and the comparison at first disagreement. |
+| disposition | paused |
+| priority | Resume for a supply of independent changes or a way to turn their restrictions into a gap on general records. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="competitors"></a>
@@ -81,3 +81,15 @@ I chose to test the possible integral maps by lifting the omitted values further
 I assigned the comparison with the rational model at a late disagreement, and a separate test of whether such comparisons can be made without estimating the height of the model.
 A full exclusion here would leave only changes with independent parts.
 We still have no construction of an improving change on unrestricted strict records.
+
+<a id="residual"></a>
+## Only independent changes remain
+
+The [classification for the golden ratio](../claims/Yin_C_G0965_v18.md#statement) rules out the last proportional case on every irreducible trace of sufficiently small positive measure.
+It uses the [odd map test](../claims/Yin_C_G0965_v17.md#statement) and [comparison at first disagreement](../claims/Yin_C_G0965_v15.md#statement), with additional tests to remove the parity assumption.
+The [general coefficient transfer](../claims/Yin_C_G0965_v16.md#statement) also allows a varying model for any fixed set of punctures.
+
+I paused this route on 29 December 2026 UTC, including its tests with auxiliary factors.
+The [necessary factorization](../claims/Yin_C_G0965_v6.md#statement) does not give a construction of independent changes on general records or a bound on the measure of the output acceptable for descent.
+Resume for a mechanism giving such changes on unrestricted shrinking records, or evidence that these constraints imply a gap without producing a competitor.
+The next effort goes to [a prescribed pair of powers](Yin_S_G0053.md#remainder).

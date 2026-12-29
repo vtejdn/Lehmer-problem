@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J222, the four golden ratio punctures](programs/Yin_J_G0222/readme.md#statement) checks both generators and all possible first differences from the rational model.
+
 - [J221, four real punctures](programs/Yin_J_G0221/readme.md#statement) tests the first twenty integral coefficients for 291 quadratic parameter pairs and bounds later differences.
 
 - [J220, the test at one](programs/Yin_J_G0220/readme.md#statement) determines periods and permitted residues at six precisions for the trace selection in S50.
