@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R2727 v1](Yin_R_G2727_v1.md#finding) checks polynomial sampling on the full integer recurrence after residue exclusions.
+- [R2726 v1](Yin_R_G2726_v1.md#finding) checks elimination of pairs of numerators and recovery from signed minors.
+- [R2725 v1](Yin_R_G2725_v1.md#finding) checks covering, prime exclusions and the distribution of Hankel determinants.
+- [R2724 v1](Yin_R_G2724_v1.md#finding) checks the limits of shared samples and congruence restrictions.
+- [R2723 v1](Yin_R_G2723_v1.md#finding) checks the single-solution and short numerator criteria for the gap.
+- [R2722 v1](Yin_R_G2722_v1.md#finding) checks the length threshold for prime power comparisons of sampled determinants.
+- [R2721 v1](Yin_R_G2721_v1.md#finding) checks the geometric characterization of collapse of the normalized volume.
+- [R2720 v1](Yin_R_G2720_v1.md#finding) checks the equivalence between the recurrence count and two volume conditions.
 - [R2719 v1](Yin_R_G2719_v1.md#finding) checks short integral solutions of a recurrence and the count on a Salem family.
 - [R2718 v1](Yin_R_G2718_v1.md#finding) checks the length and measure bounds from a common denominator of orbit sums.
 - [R2717 v1](Yin_R_G2717_v1.md#finding) checks the denominator bound for either sign at one and arbitrary lengths.

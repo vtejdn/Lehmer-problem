@@ -15,10 +15,18 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the number and length of integer solutions of the original recurrence at controlled size. |
+| priority | Use the length criterion and test generation of the full integer recurrence lattice. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I continued [S62](Yin_S_G0062.md#generators) for Sheng Yin.
+The [least slope comparison](../claims/Yin_C_G0986_v2.md#statement) explains the extra geometric requirement in the proposed count.
+I chose the [length bound for a single integer solution](../claims/Yin_C_G0986_v5.md#statement) as the test for the full gap.
+[Prime power divisibility](../claims/Yin_C_G0986_v4.md#threshold) falls short, and [pairwise elimination](../claims/Yin_C_G0986_v8.md#obstruction) can lose the denominator.
+The [distribution of small Hankel determinants](../claims/Yin_C_G0986_v7.md#lower-tail) and [sampling after prime exclusions](../claims/Yin_C_G0986_v9.md#statement) instead suggest using solutions whose translates generate the entire recurrence lattice.
+I will test the cost of such generation, with separate work on small coprime determinants and determinant one.
+The other strategies retain their earlier dispositions.
 
 On 29 December 2026 UTC I paused [S60](Yin_S_G0060.md#denominator) and [S61](Yin_S_G0061.md#separate) for Sheng Yin.
 The [rational orbit with all monomial tests](../claims/Yin_C_G0984_v5.md#statement) separates the real inequalities from the cost of the denominator.
