@@ -15,10 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a source of simultaneous gains at two and at infinity on the trace grid and reconsider the competing routes in light of each obstruction. |
+| priority | Test whether a change of the parity parts can supply positive factors at the cost required by strict minimality, and reconsider other routes on the evidence. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T04:16 UTC.
+I paused [S51](Yin_S_G0051.md#pause).
+The local support tests and the two typical cancellation estimates still leave the need to select an exceptional array.
+Among the current proposals I chose [S52](Yin_S_G0052.md#competitors) for a direct use of strict minimality at the original degree.
+The first obstructions cover both small examples and a universal formula with fixed auxiliary factors.
+The [classification of unbounded families](../claims/Yin_C_G0965_v2.md#statement) suggests a way to decide whether even these families have outputs at small measure.
+I divided [the next tests](Yin_S_G0052.md#families) between the analytic comparison and the algebra of the remaining isolated changes.
+There is still no new supply estimate for the older integral partner and prime ideal tests.
 
 2026-12-29T03:35 UTC.
 I paused [S50](Yin_S_G0050.md#joint) after the [common proportion bound](../claims/Yin_C_G0964_v6.md#statement) and the [failure of descent](../claims/Yin_C_G0964_v8.md#application) for the modified trace selections.

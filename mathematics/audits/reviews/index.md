@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R2576 v1](Yin_R_G2576_v1.md#finding) checks opposite roots, residual degrees, linear factors and the exclusion of a universal rational rule.
+- [R2575 v1](Yin_R_G2575_v1.md#finding) checks the height of each weight and the classification of infinite families.
+- [R2574 v1](Yin_R_G2574_v1.md#finding) checks changes of parity parts and the two real node examples.
+- [R2573 v1](Yin_R_G2573_v1.md#finding) checks the logarithmic estimates for conjugate sums and the typical odd part of the norm.
+- [R2572 v1](Yin_R_G2572_v1.md#finding) checks the reduction of overlapping restrictions and the resulting subcubes.
+- [R2571 v1](Yin_R_G2571_v1.md#finding) checks the cost of missing Walsh patterns on disjoint coordinate blocks.
+- [R2570 v1](Yin_R_G2570_v1.md#finding) checks the frequency of large local orders on prescribed coefficient sets.
 - [R2569 v1](Yin_R_G2569_v1.md#finding) checks the cost of symmetries and the distance supplied by short Walsh equations.
 - [R2568 v1](Yin_R_G2568_v1.md#finding) checks signed separation on the trace grid and the bounds on vertex constraints.
 - [R2567 v1](Yin_R_G2567_v1.md#finding) checks the joint valuation preventing descent of every corrected selection.

@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test nonlinear projection restrictions and the distribution of local orders, then assess exceptional arrays and the cost of averaging conjugate sums. |
+| disposition | paused |
+| priority | Require a mechanism linking strict minimality to exceptional Walsh supports or conjugate sums before further distribution estimates. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="distance"></a>
@@ -50,3 +50,16 @@ The first allows equations of arbitrary form on small blocks.
 The second must account even for a few very high orders, which could affect the average with no positive density of improved places.
 The [volume estimate](../claims/Yin_C_G0933_v38.md#common) also makes a common lattice of high orders a poor starting point for finding an exceptional array by volume.
 I will compare the room left for such an array with the possible loss in passing from individual conjugate sums to a weighted square sum.
+
+<a id="pause"></a>
+## Exceptional choices still needed
+
+On 29 December 2026 UTC I paused this search.
+The [cost of disjoint missing patterns](../claims/Yin_C_G0933_v218.md#consequences) and the [subcubes for overlapping restrictions](../claims/Yin_C_G0933_v219.md#statement) limit what a small number of coordinates at a time can explain.
+The subcubes belong to the allowed set and need not lie in the actual support.
+The large ternary family gives [typical local orders](../claims/Yin_C_G0933_v217.md#scope) with no improvement on the required scale.
+At infinity, [logs of conjugate sums](../claims/Yin_C_G0933_v220.md#norm) leave a typical odd part whose normalized logarithm tends to six times the positive measure for each fixed record.
+
+A single exceptional array could suffice.
+I see no step from strict minimality to such an array.
+I would resume for a construction using the record polynomial to impose a distant support even after filling in all its small projections, or for a way to force an atypical gain in the norm from below or above.
