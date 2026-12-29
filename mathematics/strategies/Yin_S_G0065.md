@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Check the remaining roots in exceptional paths with high cyclotomic multiplicities. |
+| disposition | paused |
+| priority | Resume with a construction controlling the other roots or a bound covering individual exceptional paths outside the tested regimes. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="inertia"></a>
@@ -69,3 +69,18 @@ When the mean block length is bounded, [the restrictions on signs](../claims/Yin
 The counting estimates leave exceptional paths open.
 I assigned the test of constructions with multiplicity proportional to the number of vertices over the complex numbers.
 Such an example still needs a bound on the contribution of the other roots.
+
+<a id="folds"></a>
+## Can a repeated factor take the full cost?
+
+On 29 December 2026 UTC I assessed a [construction by reflection](../claims/Yin_C_G0989_v7.md#construction).
+For \(N=2^k\) and \(k\ge2\) it gives paths of length \(16N-1\) on blocks of lengths two and three with positive joins, with [exactly \(N\) copies each of two cyclotomic factors](../claims/Yin_C_G0989_v7.md#statement).
+Thus a bound excluding proportional multiplicities on all such paths would be false.
+
+The same folds on a general seed leave a factor with [many distinct nonreal trace roots](../claims/Yin_C_G0989_v7.md#nonreal).
+Its logarithmic measure grows at least linearly in the full length as the number of folds tends to infinity if the seed has bounded mean block length.
+For a fixed seed the [limiting contribution](../claims/Yin_C_G0989_v7.md#limit) is strictly positive per vertex, uniformly in the choices of folding signs.
+
+I am pausing this strategy.
+Beyond this construction the second moment and the counting estimates still allow individual paths with exceptional length and sign patterns.
+A new construction would have to control the remaining roots as well as the repeated factors.

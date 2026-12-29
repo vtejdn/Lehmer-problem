@@ -15,10 +15,18 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test concentration forced by the powers, and examine exceptional paths with high multiplicities. |
+| priority | Test the arithmetic cost and availability of small corrections at the degree denominator. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I changed the allocation for Sheng Yin after testing where the latest estimates can give a contradiction.
+I paused [S63](Yin_S_G0063.md#rates) because even the sharp rate for wide intervals of shifts is compatible with the available targets.
+I also paused [S65](Yin_S_G0065.md#folds) after finding that reflection can produce proportional multiplicities while leaving a factor of large measure.
+I opened [S66](Yin_S_G0066.md#support) to examine the number of roots of unity needed to correct the divided traces.
+The estimate at primes of squarefree reduction leaves two questions for separate work.
+I assigned the local analysis at primes of repeated reduction and the search for small corrections from the record hypothesis.
+I will compare the costs across primes and assess whether this test reaches all possible shrinking records.
 
 On 29 December 2026 UTC I reassessed both active routes for Sheng Yin.
 The [entropy and second equation bounds in S63](Yin_S_G0063.md#prescribed) now reach the actual mask and any prescribed target.

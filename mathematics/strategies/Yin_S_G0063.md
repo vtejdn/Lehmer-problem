@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether the power columns can force the shifted sum into a small prescribed set of targets. |
+| disposition | paused |
+| priority | Resume with an arithmetic restriction on targets or a bound on the weighted count at the transition. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="critical"></a>
@@ -114,3 +114,19 @@ The prescribed target estimate already holds for arbitrary integer columns satis
 The next question is whether the power columns can force a return probability or a small set of possible targets incompatible with that bound.
 I will require an argument using multiplication by the root and accounting for the cost of the available choices on the same long word.
 Further improvements of the information gain alone leave the [weighted tests](../claims/Yin_C_G0987_v1.md#scope) open.
+
+<a id="rates"></a>
+## How much does a long list of shifts cost?
+
+On 29 December 2026 UTC I assessed the [simultaneous count of sums](../claims/Yin_C_G0987_v15.md#statement) and extended it to [any growing number of additions](../claims/Yin_C_G0987_v17.md#statement).
+On the long windows of shrinking records the latter gives [the exact exponential rate](../claims/Yin_C_G0987_v17.md#sharpness) of the largest conditional probability for a growing interval of scalar multipliers under the size hypothesis there.
+A [family of matrix examples](../claims/Yin_C_G0987_v20.md#statement) shows that the pressure transition and even an unbounded number of equally likely multipliers with nonsingular differences allow a larger probability at zero.
+
+For shifts by powers, [two signings of the same list](../claims/Yin_C_G0987_v16.md#statement) give substantial probability at zero for three widely separated shifts.
+For [pairs of choices on short residue classes](../claims/Yin_C_G0987_v18.md#statement) only a subexponential number of choices can typically give a prescribed sum.
+The remaining [bounds for three shifts](../claims/Yin_C_G0987_v18.md#colors) leave room for balanced use of the three colors.
+
+For a uniform interval of \(Q\) consecutive shifts with \(Q\mu\to\infty\), the [two bounds on the largest atom](../claims/Yin_C_G0987_v19.md#statement) apply in both directions.
+At critical lengths \(k\sim n\mu\) with \(Q=o(n)\) the [count of possible targets](../claims/Yin_C_G0987_v19.md#sharpness) matches the exponential rate \(\exp(-k+o(k))\) on the stated long windows.
+I am pausing this strategy.
+A contradiction would need an excess probability at identified targets or a new arithmetic restriction in the [weighted tests](../claims/Yin_C_G0987_v1.md#scope).

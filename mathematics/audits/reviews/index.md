@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R2790 v1](Yin_R_G2790_v1.md#finding) checks the simultaneous estimate for primitive orders and the support of corrections to divided traces.
+- [R2789 v1](Yin_R_G2789_v1.md#finding) checks a family with large probability at zero for many matrix multipliers.
+- [R2788 v1](Yin_R_G2788_v1.md#finding) checks the sharp conditional probabilities for wide intervals of shifts in both directions.
+- [R2787 v1](Yin_R_G2787_v1.md#finding) checks the count for pairs of displacements on short residue classes and its consequences for three shifts.
+- [R2786 v1](Yin_R_G2786_v1.md#finding) checks the extension to arbitrarily slowly growing numbers of additions and the largest atom for scalar multipliers.
+- [R2785 v1](Yin_R_G2785_v1.md#finding) checks the construction from two signings for widely spaced shifts.
+- [R2784 v1](Yin_R_G2784_v1.md#finding) checks simultaneous counts of sums and restrictions on multipliers.
+- [R2783 v1](Yin_R_G2783_v1.md#finding) checks the repeated cyclotomic factors under reflection and the surviving nonreal roots.
 - [R2782 v1](Yin_R_G2782_v1.md#finding) checks the gain for a prescribed target and its application to inverse shifts.
 - [R2781 v1](Yin_R_G2781_v1.md#finding) checks the separate restrictions on the lengths and the two sets of signs.
 - [R2780 v1](Yin_R_G2780_v1.md#finding) checks the two translations and concentration of positions and multipliers.
