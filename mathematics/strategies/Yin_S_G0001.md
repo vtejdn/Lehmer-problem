@@ -15,10 +15,23 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test how a complete inverse image can arise from one shrinking polynomial, and how the number of directions interacts with the Galois action. |
+| priority | Test the three-line gap over cyclotomic fields and extensions of bounded relative degree for applications to root partitions and rotations. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I continued the tests on [complete products in S57](Yin_S_G0057.md#cyclotomic) for Sheng Yin.
+The [tower bound](../claims/Yin_C_G0976_v9.md#statement) limits the length even for unlimited cyclotomic padding.
+In a [partition of the record itself](../claims/Yin_C_G0977_v1.md#statement), the remaining nontrivial case needs a growing field and a bounded number of equally large groups.
+I will test the three-line argument in cyclotomic fields and then at bounded degree over them.
+I assigned the coefficient estimates and the rational reduction separately.
+The key issue is whether the analytic argument can use the additional phases while retaining exact identities on the original sequence.
+
+For four terms [reversal](../claims/Yin_C_G0974_v2.md#reversal) forces a common center in the small positive case.
+With two pairs cancelling up to a late order, an [example over the rationals](../claims/Yin_C_G0974_v3.md#statement) shows that the integral prefix alone cannot control an individual pair.
+The [common sum](../claims/Yin_C_G0974_v4.md#statement) gives a growth bound even for arbitrarily deep zeros if there is just one irreducible factor of positive measure.
+For unbounded height the [nearby points](../claims/Yin_C_G0974_v4.md#neighbors) still allow many configurations.
+I set this calculation aside pending a restriction on such configurations or a way of forcing the relation from a single input.
 
 On 29 December 2026 UTC I continued [S57](Yin_S_G0057.md#many) for Sheng Yin.
 The [inverse image estimate](../claims/Yin_C_G0975_v5.md#statement) for small targets gives control at bounded cost.

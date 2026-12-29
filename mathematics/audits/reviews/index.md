@@ -1,5 +1,12 @@
 # Reviews Index
 
+- [R2661 v1](Yin_R_G2661_v1.md#finding) checks the common sum estimate, the condition on one real direction and the nearby signed phases.
+- [R2660 v1](Yin_R_G2660_v1.md#finding) checks the degree and length bounds on a tower of complete inverse images.
+- [R2659 v1](Yin_R_G2659_v1.md#finding) checks initial and final coefficients of conjugate partitions and the consequence of many roots on the circle.
+- [R2658 v1](Yin_R_G2658_v1.md#finding) checks the exact cost of completion under powers and twisted traces.
+- [R2657 v1](Yin_R_G2657_v1.md#finding) checks the restrictions on partitions of a strict record into complete fibers.
+- [R2656 v1](Yin_R_G2656_v1.md#finding) checks the real reciprocal pair with integral prefix and large radial height.
+- [R2655 v1](Yin_R_G2655_v1.md#finding) checks reversal, radial propagation and the two depth bounds for cancelling pairs.
 - [R2654 v1](Yin_R_G2654_v1.md#finding) checks the absolute bound for the number of small directions and the cost in the exceptional pencils.
 - [R2653 v1](Yin_R_G2653_v1.md#finding) checks the binomial classification of small alternating determinants.
 - [R2652 v1](Yin_R_G2652_v1.md#finding) checks the bound for joint height in the coordinates of a small line.

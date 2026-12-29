@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test partitions of a strict record over growing fields and the cost of each level in a composition of inverse images. |
+| priority | Test the three-line gap for cyclotomic coefficients with small measure at every embedding, including applications to partitions and rotations. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="rotations"></a>
@@ -85,3 +85,25 @@ Also [two directions suffice on every hypothetical shrinking record](../claims/Y
 I asked a research delegate to check whether a partition of the roots of a strict record among a fixed number of directions in a single pencil can survive a permutation moving only a few roots.
 This tests the intermediate range of three or more but boundedly many directions when the field of the pencil grows.
 I will also test which towers of complete inverse images can arise from one shrinking polynomial, allowing arbitrary algebraic coefficients and arbitrary cyclotomic padding.
+
+<a id="cyclotomic"></a>
+## Complete products and three lines over a cyclotomic field
+
+On 29 December 2026 UTC I found [the exact cost of completion](../claims/Yin_C_G0976_v8.md#statement) for powers and for the maps \(z^{-b}+\xi z^b\).
+For a reciprocal record of degree \(d\) and logarithmic measure \(\mu\), the latter cost is \(b l\mu\) when the parameter has order \(l\).
+For a nontorsion parameter it is at least \(d\log2\), and the admissible set can be empty.
+The [bound on a tower](../claims/Yin_C_G0976_v9.md#statement) gives an absolute limit on the number of stages of degree at least two on shrinking records with arbitrary cyclotomic padding.
+[Two of the degrees](../claims/Yin_C_G0976_v9.md#examples) can still grow arbitrarily.
+
+For the unpadded record the [partition calculation](../claims/Yin_C_G0977_v1.md#statement) leaves single roots, inverse pairs and a bounded number of unions of canonical sets.
+In all three cases [the rows have equal degrees](../claims/Yin_C_G0977_v1.md#degrees).
+For a nontrivial partition the [space spanned by the conjugate rows](../claims/Yin_C_G0977_v2.md#count) must grow in dimension.
+The [additional field constraint](../claims/Yin_C_G0977_v2.md#reflection) for a minimizing partition uses a lower bound on the number of roots on the circle.
+
+I will test the [three-line proof](../claims/Yin_C_G0972_v7.md#rank) over growing cyclotomic fields with a uniform small measure at each embedding.
+Rows of a partition have this measure bound since the conjugate rows again partition the roots of the same polynomial.
+Their coefficient fields need not be cyclotomic.
+The test would apply when those fields are cyclotomic or contained in cyclotomic fields, and to relations obtained by rotating a polynomial of small measure through rational multiples of a full turn.
+I asked one delegate to control cyclotomic coefficients whose conjugates can grow like the negative logarithm of another coefficient and a second to handle rational reduction with variable coefficients.
+I will check whether the logarithms still yield a finite set of generators and the required analytic functions at later discrepancies.
+A successful extension would still need a mechanism forcing three such directions on a general record.
