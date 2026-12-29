@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R2582 v1](Yin_R_G2582_v1.md#finding) checks finite contractions, integral Taylor series and the uniqueness range for small pencils.
+- [R2581 v1](Yin_R_G2581_v1.md#finding) checks the uniform gap for proportional changes, including common factors.
+- [R2580 v1](Yin_R_G2580_v1.md#finding) checks the derivative estimate at six real omissions in the smallest reverse change.
+- [R2579 v1](Yin_R_G2579_v1.md#finding) checks the common factor degree modulo a weight-dependent integer and the independent Taylor coefficients.
+- [R2578 v1](Yin_R_G2578_v1.md#finding) checks the leading coefficient bound for a general polynomial pencil.
+- [R2577 v1](Yin_R_G2577_v1.md#finding) checks the derivative bound for the omitted values of two quadratic forms.
 - [R2576 v1](Yin_R_G2576_v1.md#finding) checks opposite roots, residual degrees, linear factors and the exclusion of a universal rational rule.
 - [R2575 v1](Yin_R_G2575_v1.md#finding) checks the height of each weight and the classification of infinite families.
 - [R2574 v1](Yin_R_G2574_v1.md#finding) checks changes of parity parts and the two real node examples.

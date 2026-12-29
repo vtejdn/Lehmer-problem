@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test simultaneous small measure in the infinite families using omitted values and examine isolated changes by factoring the identity. |
+| priority | Test whether the quadratic form of an input can itself have arbitrarily small measure, and determine what kind of isolated change could evade the restrictions. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="competitors"></a>
@@ -48,3 +48,20 @@ Their linear factors suggest estimating a disk map with several omitted values, 
 I assigned the derivative bound on the disk and separately the study of the isolated changes by factoring the difference of squares.
 The latter test must use two moving ratios in general.
 An exclusion for the infinite families alone would still leave these isolated changes and outputs with many positive factors.
+
+<a id="input"></a>
+## Can the input itself have the quadratic form?
+
+On 29 December 2026 UTC I adopted a [uniform gap for proportional changes](../claims/Yin_C_G0965_v8.md#statement).
+It includes the original infinite families, reverse changes and changes made after adding an auxiliary factor.
+The proof transfers the [first coefficient](../claims/Yin_C_G0965_v5.md#statement) of a ratio to a disk map and uses [three or four omissions](../claims/Yin_C_G0965_v4.md#question) or, in one small case, [six real omissions](../claims/Yin_C_G0965_v7.md#question).
+An output with many positive factors can still have a large measure.
+For the remaining changes the [common factor degree modulo the weight sum](../claims/Yin_C_G0965_v6.md#statement) and [quantitative order restrictions](../claims/Yin_C_G0965_v6.md#scales) give necessary conditions.
+These conditions do not supply a nontrivial change.
+
+The [integral series test](../claims/Yin_C_G0965_v9.md#statement) now gives a way to ask whether a single quadratic form can occur as the input of a change at all.
+When the trace has the form in (3) of the classification, reflection gives four samples before any output is chosen.
+I will test the original input, including the case of circle roots, using finite coefficient bounds with controlled errors.
+I assigned the derivative bound on the smaller parameter sets and a separate test of the range of the integral series argument.
+This could remove the infinite supply even for comparisons allowing many positive factors.
+I will also look for a use of the resulting one-variable restriction on more general inputs.

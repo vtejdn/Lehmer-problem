@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Arl11](Arl11/readme.md#overview) | Unaudited discovery overview and the Schur class correspondence for triangular Toeplitz matrices. |
+| [ABS17](ABS17/readme.md#overview) | Unaudited discovery overview and Wiener's coefficient estimate for analytic disk maps. |
+| [KRS11](KRS11/readme.md#overview) | Unaudited discovery overview and [Yin U001](KRS11/Yin_U001.md#cover) on the ideal triangle and Hempel's estimate. |
 | [And11](And11/readme.md#overview) | Unaudited discovery overview and maximal slope for tensor products of multifiltered spaces. |
 | [Gru11](Gru11/readme.md#overview) | Unaudited discovery overview and independent sets in terms of vertex degrees. |
 | [ABPST13](ABPST13/readme.md#overview) | Unaudited discovery overview and the second moment bound for the running maximum. |

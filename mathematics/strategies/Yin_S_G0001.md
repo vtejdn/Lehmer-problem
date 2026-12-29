@@ -15,10 +15,18 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a change of the parity parts can supply positive factors at the cost required by strict minimality, and reconsider other routes on the evidence. |
+| priority | Test the new integral series restrictions on the original trace and reassess the scope for a competing polynomial on strict records. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+2026-12-29T04:47 UTC.
+The [gap for proportional changes](../claims/Yin_C_G0965_v8.md#statement) excludes simultaneous small measures throughout the infinite families, even with common factors.
+The [modular restriction for every change](../claims/Yin_C_G0965_v6.md#statement) requires a proper factor degree at all primes dividing the sum of the numerator and denominator of the weight.
+It gives no way to supply such a factorization on every small record.
+I chose [the input test in S52](Yin_S_G0052.md#input) because the new [integral germ criterion](../claims/Yin_C_G0965_v9.md#statement) can apply even without choosing an output.
+This is also relevant to the exceptional rational substitutions in S19.
+The other routes still lack the necessary arithmetic constructions.
 
 2026-12-29T04:16 UTC.
 I paused [S51](Yin_S_G0051.md#pause).
