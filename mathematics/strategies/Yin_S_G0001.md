@@ -20,6 +20,14 @@ author: Yin
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
 
+2026-12-29T00:49 UTC.
+I narrowed [S49](Yin_S_G0049.md#separation) to the joint arithmetic conditions at the poles and the degree cost of repeated zeros on progressions.
+With variable conjugate weights the optimum recovers the Lehmer infimum but the upper construction assumes a prescribed factor.
+The [integer base test](Yin_S_G0048.md#bases) gives restrictions on actual records without supplying the needed partner.
+S48 remains paused.
+The other deferred alternatives still lack their stated inputs.
+I assigned a separate search for a different source of information on strict records while checking whether the integer weight restrictions can decide the construction.
+
 2026-12-28T15:15 UTC.
 I paused [S48](Yin_S_G0048.md#selection-result) after the conditional tests with two powers and with a specified factor in one equation.
 They narrow the required construction but do not produce it.

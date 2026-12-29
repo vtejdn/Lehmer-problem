@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test sums of logarithmic derivatives at torsion points against a construction with more general residues. |
+| priority | Test all pole conditions together and bound the degree of a repeated factor independently of a common translation and step. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="poles"></a>
@@ -31,12 +31,22 @@ A strategy delegate proposed clearing the poles of a sum
 with finitely many nonzero integer weights.
 A nonzero point of infinite multiplicative order at which this has a zero of order \(k\) is the target.
 Test whether \(\log(2+\sum_n |b_n|)=o(k)\) is attainable as \(k\to\infty\).
-The estimate to check uses the integrability of the square root of the modulus of each summand to bound the measure after clearing the denominators.
-Only the weights would then contribute to the cost, regardless of the positions of the poles.
+The [half moment in C963 v1](../claims/Yin_C_G0963_v1.md#criterion) proves that such a sequence would refute a uniform gap.
+Only the weights contribute to this estimate, regardless of the positions of the poles.
 
-The delegate will test the distinction between high multiplicity at one and at a nontorsion point, including an explicit candidate with multiplicity two.
-I assigned a separate search for arithmetic restrictions when the coefficients are signs on a single interval of odd integers, using \(2W_{2n}-W_n\) for \(W_n=(z^n+1)/(z^n-1)\).
-I will compare this question with the cost for a prescribed factor when all residues on a torsion orbit, or only those with a chosen symmetry, are allowed.
-An upper bound that assumes a seed of vanishing measure does not give a new sequence.
-The comparison should identify whether a restricted construction can reach all possible input measures, or whether the restrictions already impose an additional cost.
-A substitution preserving only the zero at one is insufficient.
+<a id="separation"></a>
+## Which restrictions exclude a false candidate?
+
+On 29 December 2026 UTC I narrowed this test to actual integer divisibility.
+On [the same prime intervals](../claims/Yin_C_G0963_v1.md#band) the cost per copy can tend to zero at one and must grow at the fixed nontorsion quadratic input.
+If one allows [conjugate weights at the primitive poles](../claims/Yin_C_G0963_v2.md#statement), even with prescribed signed symmetry, the normalized cost has exactly the Lehmer infimum as its limit.
+The [construction in that comparison](../claims/Yin_C_G0963_v2.md#upper) starts with the factor.
+I set aside attempts to reach a vanishing rate by that construction alone.
+
+For the signs on odd indices use \(2W_{2n}-W_n\) for \(W_n=(z^n+1)/(z^n-1)\).
+One can meet the [unit conditions at the occupied indices](../claims/Yin_C_G0963_v3.md#construction), a strict degree budget and any preassigned finite set of congruences with an irreducible Salem polynomial.
+The candidate depends on the modulus and [fails at smaller poles](../claims/Yin_C_G0963_v3.md#separation).
+I assigned a test of the [signed integers at all the poles](../claims/Yin_C_G0963_v3.md#poles) together, with the support fixed before the modulus and the candidate allowed to vary.
+A separate obstruction could arise from the degree of a repeated factor even when the locations of the frequencies become arbitrarily large.
+Test whether one can eliminate their common translation and step while keeping the multiplicity in the degree estimate.
+The unbounded support and the rate at a varying nontorsion zero remain essential.

@@ -91,3 +91,15 @@ That argument retains the [arithmetic and geometric evidence limits](../audits/r
 No such presentation is known here.
 Resume with a mechanism supplying one of these costs on the records or an arithmetic way to control the full final measure of the selected images.
 I transferred the search for examples with large multiplicity to [S49](Yin_S_G0049.md#poles).
+
+<a id="bases"></a>
+## A test of the construction using periodic digits
+
+On 29 December 2026 UTC I kept this route paused after a test on the actual inputs.
+For an integral partner one can prescribe its value at a root by [evaluating at an integer base](../claims/Yin_C_G0147_v298.md#comparison).
+The [balanced representative](../claims/Yin_C_G0147_v298.md#digits) minimizes a weighted squared norm.
+Additional periods can increase that minimum without forcing growth of the required logarithmic cost.
+Even with arbitrary periods and representatives, the [count of possible bases](../claims/Yin_C_G0147_v299.md#bases) at bounded cost and controlled error is uniform below the golden ratio, including for Salem inputs.
+At [the threshold](../claims/Yin_C_G0147_v299.md#sharp) infinitely many bases are possible.
+The count for a fixed input supplies no low cost base as the input varies.
+Resume this test with a way of choosing such a base and controlling the logarithmic cost of the same representative or of excluding every remaining choice at the required scale.

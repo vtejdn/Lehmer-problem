@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R2537 v1](Yin_R_G2537_v1.md#finding) Checks leading coefficients at independent points, the field alternatives and the count and threshold for integer bases.
+- [R2536 v1](Yin_R_G2536_v1.md#finding) Checks periodic digits, integral representatives, both norms and the bound using two expanding radii.
+- [R2535 v1](Yin_R_G2535_v1.md#finding) Checks the value at every pole and the Salem examples passing a fixed set of congruences.
+- [R2534 v1](Yin_R_G2534_v1.md#finding) Checks the costs under symmetry on a primitive orbit, including the geometric mean and the limit over all inputs.
+- [R2533 v1](Yin_R_G2533_v1.md#finding) Checks the multiplicity criterion, costs on prime intervals, signed orders and divisibility at maximal indices.
 - [R2532 v1](Yin_R_G2532_v1.md#finding) Checks individual factors in an exponent box with varying dimension and radius, the ramification estimate and the degree comparison on the covers.
 - [R2531 v1](Yin_R_G2531_v1.md#finding) Checks the current argument for separation from signed cyclotomic products, the logarithmic second moment and the grid consequences.
 - [R2530 v1](Yin_R_G2530_v1.md#finding) Checks the exact interval of rational maps, sharp reciprocal count and separate cost comparison on shrinking records.
