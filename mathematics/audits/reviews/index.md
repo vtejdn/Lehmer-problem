@@ -1,5 +1,13 @@
 # Reviews Index
 
+- [R2782 v1](Yin_R_G2782_v1.md#finding) checks the gain for a prescribed target and its application to inverse shifts.
+- [R2781 v1](Yin_R_G2781_v1.md#finding) checks the separate restrictions on the lengths and the two sets of signs.
+- [R2780 v1](Yin_R_G2780_v1.md#finding) checks the two translations and concentration of positions and multipliers.
+- [R2779 v1](Yin_R_G2779_v1.md#finding) checks the transfer from selected words to a common set on the torus.
+- [R2778 v1](Yin_R_G2778_v1.md#finding) checks the multiplicity bound with periodic lengths and the exceptions for arbitrary ends.
+- [R2777 v1](Yin_R_G2777_v1.md#finding) checks the cost of long blocks separated by arbitrary fixed paths.
+- [R2776 v1](Yin_R_G2776_v1.md#finding) checks how much information the shifted word gives about the actual mask.
+- [R2775 v1](Yin_R_G2775_v1.md#finding) checks the maximum atom of two sums for dispersed multipliers.
 - [R2774 v1](Yin_R_G2774_v1.md#finding) checks the mean cost per join and the exact inner circle count for long blocks.
 - [R2773 v1](Yin_R_G2773_v1.md#finding) checks the signed path tests, the alternating block and the three examples.
 - [R2772 v1](Yin_R_G2772_v1.md#finding) checks the spectral bound for every join of alternating blocks.

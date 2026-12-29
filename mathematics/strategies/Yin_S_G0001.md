@@ -15,10 +15,18 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test recovery of actual shifts and the measure cost of joining short blocks to long ones. |
+| priority | Test concentration forced by the powers, and examine exceptional paths with high multiplicities. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 29 December 2026 UTC I reassessed both active routes for Sheng Yin.
+The [entropy and second equation bounds in S63](Yin_S_G0063.md#prescribed) now reach the actual mask and any prescribed target.
+I will test how far the power structure can force concentration in a small set of targets.
+For [S65](Yin_S_G0065.md#multiplicity), the estimates for mixtures exclude periodic patterns of bounded period and leave only an exponentially small fraction of the ordered length lists at a fixed total length.
+I restricted the construction test to exceptional paths with high multiplicities.
+I also requested a separate comparison of mechanisms that could act directly on individual shrinking records.
+The other routes retain their previous dispositions.
 
 On 29 December 2026 UTC I compared the active tests for Sheng Yin.
 I paused [the periodic construction in S62](Yin_S_G0062.md#threshold) after the reduction to bounded periods for each fixed polynomial below its grid threshold.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Estimate the uncertainty of the actual mask given the shifted long word. |
+| priority | Test whether the power columns can force the shifted sum into a small prescribed set of targets. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="critical"></a>
@@ -96,3 +96,21 @@ The three uniform shifts still give mean collision probability \(2^{-K}\exp(o(K)
 I assigned a test of the actual mask given the shifted word.
 The fresh inverse sum can have large entropy while leaving a larger probability at zero than the one needed for that test.
 Any improvement for the true mask must still be compared with the available information on the same long word.
+
+<a id="prescribed"></a>
+## Can the powers force a second equation?
+
+On 29 December 2026 UTC I assessed the [true mask estimate](../claims/Yin_C_G0987_v10.md#statement) for the shifted word.
+If the sum of the squared displacement probabilities stays below one half by a fixed amount, the information gain per term exceeds one bit by a fixed positive amount on the stated long word laws.
+Disclosing a small fraction of the displacements still permits the two-equation estimate.
+If that estimate gave the full gain, further translations would cost too little in view of [the maximum atom estimate for sufficiently dispersed laws](../claims/Yin_C_G0987_v11.md#statement).
+
+For a target fixed before drawing the word I obtained [an exponential improvement for the second equation](../claims/Yin_C_G0987_v14.md#statement) whenever the largest multiplier probability stays below one half by a fixed amount.
+The [transfer from a selected collection of returns](../claims/Yin_C_G0987_v13.md#statement) allows a test of the positions and multipliers after locating a region of high pressure on the product torus.
+[Two translations preserving different projections](../claims/Yin_C_G0987_v12.md#translations) supply one such test.
+The resulting [inverse estimate](../claims/Yin_C_G0987_v14.md#inverse) permits arbitrary displacement spans even for inverse sums outside the original window.
+
+The prescribed target estimate already holds for arbitrary integer columns satisfying the pressure hypothesis and for matrix multipliers with nonsingular pairwise differences.
+The next question is whether the power columns can force a return probability or a small set of possible targets incompatible with that bound.
+I will require an argument using multiplication by the root and accounting for the cost of the available choices on the same long word.
+Further improvements of the information gain alone leave the [weighted tests](../claims/Yin_C_G0987_v1.md#scope) open.

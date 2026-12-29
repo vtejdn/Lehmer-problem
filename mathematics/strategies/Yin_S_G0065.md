@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test mixtures of short and long blocks through the limiting determinants and low traces. |
+| priority | Check the remaining roots in exceptional paths with high cyclotomic multiplicities. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="inertia"></a>
@@ -50,3 +50,22 @@ If all lengths are at least 256 we also have an exact count of the roots of modu
 I will test the effect of inserting several short blocks between long ones.
 The determinants at these joins and the contribution of cyclotomic factors to low traces give separate ways to check the remaining mixtures.
 A lower bound for this family would leave other diagonal choices open.
+
+<a id="multiplicity"></a>
+## Which exceptional paths still need a test?
+
+On 29 December 2026 UTC I separated the ends of two long blocks with [a fixed path between them](../claims/Yin_C_G0989_v4.md#parts).
+The resulting polynomial [fails to be reciprocal](../claims/Yin_C_G0989_v4.md#reversal) by a parity obstruction.
+A count near each of its roots inside the disk [transfers the cost to the full path](../claims/Yin_C_G0989_v4.md#transfer).
+Consequently if the positive logarithmic measure tends to zero, the number of blocks must diverge and the fraction of blocks above a fixed length cutoff can be made arbitrarily small by increasing the cutoff.
+A small number of blocks can still account for most of the vertices.
+
+I asked how cyclotomic multiplicities affect the second moment.
+The [three blocks of lengths four, two and four](../claims/Yin_C_G0989_v5.md#examples) can have an entirely cyclotomic lift.
+The [multiplicity bound for periodic lengths](../claims/Yin_C_G0989_v5.md#periodic) gives a positive gap for a bounded period, with no restriction on the signs.
+For arbitrary lengths with \(d\) vertices in total, [only an exponentially small fraction of ordered lists](../claims/Yin_C_G0989_v6.md#statement) admit any choice of signs with total logarithmic measure at most \(c d\) for an absolute \(c>0\).
+When the mean block length is bounded, [the restrictions on signs](../claims/Yin_C_G0989_v6.md#signs) also apply to each individual list.
+
+The counting estimates leave exceptional paths open.
+I assigned the test of constructions with multiplicity proportional to the number of vertices over the complex numbers.
+Such an example still needs a bound on the contribution of the other roots.
