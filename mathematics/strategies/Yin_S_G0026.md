@@ -112,4 +112,4 @@ The [dual determinant](../claims/Yin_C_G0904_v283.md#statement) accounts for the
 The [half-degree test](../claims/Yin_C_G0904_v283.md#cost) excludes closing the argument at those degrees by the previous estimate even if the space of multiples is recovered.
 No forced input in the effective range emerged.
 Pause this comparison pending an actual expression in that range, a bound on the scalar orders at the measured depths, or an arithmetic lower bound surviving the two projections.
-The use of a free variable in a polynomial over the conjugate field continues in [S27](Yin_S_G0027.md#mechanism).
+The use of a free variable in a polynomial over the conjugate field is tracked separately in paused [S27](Yin_S_G0027.md#mechanism).

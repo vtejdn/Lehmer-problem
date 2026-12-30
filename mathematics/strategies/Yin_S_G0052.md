@@ -100,4 +100,4 @@ The [general coefficient transfer](../claims/Yin_C_G0965_v16.md#statement) also 
 I paused this route on 29 December 2026 UTC, including its tests with auxiliary factors.
 The [necessary factorization](../claims/Yin_C_G0965_v6.md#statement) does not give a construction of independent changes on general records or a bound on the measure of the output acceptable for descent.
 Resume for a mechanism giving such changes on unrestricted shrinking records, or evidence that these constraints imply a gap without producing a competitor.
-The next effort goes to [a prescribed pair of powers](Yin_S_G0053.md#remainder).
+The subsequent [square-remainder test for a prescribed pair of powers](Yin_S_G0053.md#remainder) hit super-polynomial capacity growth on shrinking Salem sequences ([C966v5](../claims/Yin_C_G0966_v5.md#statement), [C966v6](../claims/Yin_C_G0966_v6.md#statement)) and is now absorbed into this paused record.

@@ -2,7 +2,7 @@
 author: Yin
 ---
 
-# Bordered integral pencils with a prescribed negative index
+# Small-measure counterexample constructions and bordered integral pencils
 
 ## Task associations
 

@@ -15,8 +15,8 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused after the degree-ten Lehmer exception refuted independent-prime threshold transfers (C933v16), zero-signature ideal models made distinct-prime weights arbitrarily small (C933v33), and Walsh-layer volume and pair-relation bounds stalled uniform cube selections (C933v38--v39); word-coloring Jacobian and involution tests continue in S23. Reopen only on an arithmetic lower bound for actual polynomial prime-ideal norms compatible with the degree-ten exception. |
-| parent | [Arithmetic heights and resultants](Yin_S_G0004.md#arithmetic-resultant-route) |
+| priority | Paused after the degree-ten Lehmer exception refuted independent-prime threshold transfers (C933v16), zero-signature ideal models made distinct-prime weights arbitrarily small (C933v33), and Walsh-layer volume and pair-relation bounds stalled uniform cube selections (C933v38--v39); word-coloring Jacobian and involution tests are tracked separately in paused S23. Reopen only on an arithmetic lower bound for actual polynomial prime-ideal norms compatible with the degree-ten exception. |
+| parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 <a id="pause-and-separation"></a>
 ## Pause of dyadic signature tower and separation of word-coloring route `S23`

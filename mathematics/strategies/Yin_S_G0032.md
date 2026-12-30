@@ -29,7 +29,7 @@ The other [trace expression](../claims/Yin_C_G0933_v170.md#trace) retains the ra
 The order alone does not control either quantity.
 The [uncorrected full trace](../claims/Yin_C_G0933_v168.md#trace) also has a large residual on shrinking records.
 Defer this scalar approach.
-The independent finite comparison continues in [S33](Yin_S_G0033.md#forcing).
+The independent finite comparison was transferred to [S33](Yin_S_G0033.md#forcing) (now absorbed into paused [S34](Yin_S_G0034.md#volumes)).
 
 <a id="mechanism"></a>
 ## Periodicity after addition
@@ -46,7 +46,7 @@ The [full trace](../claims/Yin_C_G0933_v168.md#trace) gives an explicit point wi
 The [moving quotients](../claims/Yin_C_G0933_v168.md#moving) also require substantial corrections in the indicated ranges.
 Test a scalar computed from the norm at the selected pairs and keep the cost of the missing primary components visible.
 The [local test on a cycle](../claims/Yin_C_G0933_v167.md#statement) allows the same short window even when the period is arbitrarily large.
-The independent search for a suitable integral polynomial on the line continues in [S33](Yin_S_G0033.md#forcing).
+The independent search for a suitable integral polynomial on the line was transferred to [S33](Yin_S_G0033.md#forcing) (now absorbed into paused [S34](Yin_S_G0034.md#volumes)).
 
 2026-12-27T09:15 UTC.
 I separated this construction from the [initial projection test](Yin_S_G0001.md#adaptive-allocation) when the possibility of combining intervals called for a separate choice of lengths, inputs and coefficients.

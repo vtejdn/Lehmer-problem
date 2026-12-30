@@ -187,4 +187,4 @@ Even a [cyclotomic relation at a reciprocal unit](../claims/Yin_C_G0933_v222.md#
 The [prefix count](../claims/Yin_C_G0147_v319.md#statement) and [matching at a finite radius](../claims/Yin_C_G0147_v320.md#statement) constrain constructions on [independent power products](../claims/Yin_C_G0147_v321.md#records) without requiring an upper bound on the auxiliary degrees.
 An identity for an individual record could still be composed with any common power.
 I paused this degree and supply test on 29 December 2026 UTC, pending an arithmetic construction on single records or a way of forcing relations on independent products from the existence of those records.
-The separately allocated [successive scale test](Yin_S_G0054.md#scales) remains active.
+The separately allocated [successive scale test](Yin_S_G0054.md#scales) proved the rational three-line gap and was absorbed into paused [S57](Yin_S_G0057.md#relative), with single-record third-line supply staged in proposed [S68](Yin_S_G0068.md#route).

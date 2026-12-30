@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused together with all active/paused subroutes under Yin's Task pause; upon explicit Task resumption prioritize proposed [S68](Yin_S_G0068.md#route) to test whether genuine Z[X] arithmetic generates a third small-measure pencil line feeding the proved three-line gap theorems C345v1036 and C978v8. |
+| priority | Paused together with all non-superseded subroutes under Yin's Task pause; upon explicit Task resumption prioritize proposed [S68](Yin_S_G0068.md#route) to test whether genuine Z[X] arithmetic generates a third small-measure pencil line feeding the proved three-line gap theorems C345v1036 and C978v8. |
 
 ## Breakthrough Target and Subroute Architecture
 

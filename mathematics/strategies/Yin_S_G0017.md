@@ -18,6 +18,13 @@ author: Yin
 | priority | Paused after both two-coordinate Bombieri--Stepanov masked Taylor packets (C928v25) and two-mark exterior shift chains (C928v26) failed the signed placewise height-sum threshold on a single integral lift. Reopen only on a concrete full-reciprocal characteristic-zero identity over Q(i) achieving a uniform negative placewise height sum and bounded-variable Witt-jet recovery on the same lift. |
 | parent | [Arithmetic tensor geometry and Witt-jet route](Yin_S_G0012.md#route) |
 
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| predecessor | [Placewise adelic tensor choice and multi-prime Frobenius quotient gluing](Yin_S_G0014.md#placewise-adelic-gluing) | Merged on 2026-12-15 UTC together with the placewise height-sum and rank-at-least-d/2 denominator-observation conditions (C910v16, C928v2 to v15). |
+| predecessor | [Dual-weight Witt-vector Frobenius jets and auxiliary residue-field decoding](Yin_S_G0015.md#witt-jet-decoding) | Merged on 2026-12-15 UTC together with the bounded-variable (f = O(1/mu)) mod-p_cert Witt-jet equalizer and target-count obstructions (C928v5 to v24). |
+
 <a id="pause-decision"></a>
 ## Pause after single-lift height-versus-recovery deficits
 

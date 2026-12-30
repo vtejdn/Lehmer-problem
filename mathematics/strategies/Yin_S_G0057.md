@@ -145,7 +145,7 @@ The key is to descend the common refinement of the conjugate pencils using just 
 For an unpadded record this rules out every nontrivial partition in a pencil containing a line of bounded relative degree.
 
 I assigned a test of the first case where the [component count](../claims/Yin_C_G0979_v2.md#rank) might lose strength, at rank three.
-I also asked for a version of the weighted intersection argument of D192 that allows extra nontorsion factors.
+I also asked for a version of the weighted intersection argument from the earlier working draft (subsequently fixed in [C976v11](../claims/Yin_C_G0976_v11.md#overlap)) that allows extra nontorsion factors.
 For the original padding its proposed concentration criterion would have an impossible premise by the new tower bound.
 For general multiples the question is how much repeated mass must lie on extra nontorsion roots if three degrees are large.
 I will test the supply of directions from the actual roots using the restriction on every line of a pencil.

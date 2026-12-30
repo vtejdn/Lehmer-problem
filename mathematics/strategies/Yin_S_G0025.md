@@ -28,7 +28,7 @@ For hypothetical records even the [constant coefficient alone](../claims/Yin_C_G
 The [converse](../claims/Yin_C_G0345_v990.md#converse) for nonnegative weights concerns that coefficient alone.
 A [Salem example](../claims/Yin_C_G0345_v990.md#salem) distinguishes a nonnegative weight from a strictly positive one.
 Keep the bounded integral approximation test deferred.
-The [finite form on the line](Yin_S_G0033.md#forcing) can use a growing measure budget and is assessed separately.
+The [finite form on the line](Yin_S_G0033.md#forcing) can use a growing measure budget and is assessed separately in paused [S34](Yin_S_G0034.md#volumes) (which absorbs S33).
 
 2026-12-27T09:15 UTC.
 The [positive Toeplitz system](../claims/Yin_C_G0345_v989.md#statement) for the square gives an automatic rational approximant at every width.
