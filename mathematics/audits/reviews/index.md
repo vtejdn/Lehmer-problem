@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R2824 v1](Yin_R_G2824_v1.md#finding) checks the averaged cost in C979 v6, the rational and integral examples and the finite calculation of J223.
+- [R2823 v1](Yin_R_G2823_v1.md#finding) checks all four parts of C991 v1, including the attained denominator bound and obstructions for integral reflections.
+- [R2822 v1](Yin_R_G2822_v1.md#finding) checks the exceptional set for arbitrary rotated ternary partners in C990 v14, including the conditional Salem application.
+- [R2821 v1](Yin_R_G2821_v1.md#finding) checks the two-layer lower bound in C991 v2 and the conditional test for arbitrary coordinate sets.
+- [R2820 v1](Yin_R_G2820_v1.md#finding) checks the common sparse set of sign changes, the ideal indices and the matching of distinct words at many nonzero values in C990 v13.
+- [R2819 v1](Yin_R_G2819_v1.md#finding) checks parity, exact balance, composite moduli and the comparison of the finite counts with the existential bound on Salem records.
 - [R2818 v1](Yin_R_G2818_v1.md#finding) checks the discriminants and absolute residues of products of substitutions.
 - [R2817 v1](Yin_R_G2817_v1.md#finding) checks the discriminant estimate for irreducible units with arbitrary power degrees.
 - [R2816 v1](Yin_R_G2816_v1.md#finding) checks the layers of a power map and the finite determinant comparison.

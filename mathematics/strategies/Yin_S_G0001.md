@@ -9,26 +9,31 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Root trunk for algebraic-entropy, return-word collision, finite-window Fourier and disjoint power-sum mechanisms, plus top-level cross-trunk coordination across [S4](Yin_S_G0004.md#route), [S37](Yin_S_G0037.md#route) and [S41](Yin_S_G0041.md#route). All research is paused until Yin explicitly resumes the Task. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Root trunk for algebraic-entropy, return-word collision, finite-window Fourier and disjoint power-sum mechanisms, plus top-level cross-trunk coordination across [S4](Yin_S_G0004.md#route), [S37](Yin_S_G0037.md#route) and [S41](Yin_S_G0041.md#route). Compare the two new mechanisms on the same unrestricted objective. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | All research is paused at Yin's request under decision-pause-after-substitutions-and-counts; upon explicit Task resumption compare proposed near-full ternary multiple rigidity [S69](Yin_S_G0069.md#route) with single-record third-line pencil supply [S68](Yin_S_G0068.md#route) under [S4](Yin_S_G0004.md#route). |
+| disposition | active |
+| priority | Coordinate the remaining test of third-line supply in [S68](Yin_S_G0068.md#next-step) after the [comparison with nonzero values](Yin_S_G0069.md#obstruction). |
 
 <a id="adaptive-allocation"></a>
-## Portfolio Architecture and Paused Allocation
+## Portfolio and allocation
 
 <a id="pause-substitutions"></a>
-### Current pause decision and four-trunk organization
+### Resumption and the four main routes
 
-2026-12-30 UTC.
-Following Yin's [pause decision](../tasks/Yin_T_G0001_v1.md#decision-pause-after-substitutions-and-counts), all execution on [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) and the [joint contract](../tasks/Yin_T_G0002_v1.md#contract) remains paused with zero active strategies (`54` `paused`, `12` `superseded`, `1` `completed`, `2` `proposed` across `S1` to `S69`).
-To keep macro-strategic comparison shallow and readable, the strategy forest is organized into four main trunks plus paused specialty roots:
-1. **This trunk (`S1`)** coordinates algebraic-entropy, return-word collision, finite-window Fourier and disjoint power-sum mechanisms ([S5](Yin_S_G0005.md#route), [S6](Yin_S_G0006.md#route), [S23](Yin_S_G0023.md#route), [S26](Yin_S_G0026.md#route), completed [S29](Yin_S_G0029.md#route), [S30](Yin_S_G0030.md#route), [S35](Yin_S_G0035.md#route), [S43](Yin_S_G0043.md#route), [S46](Yin_S_G0046.md#route), [S47](Yin_S_G0047.md#route), [S63](Yin_S_G0063.md#route), [S67](Yin_S_G0067.md#route)), with proposed frontier candidate [S69](Yin_S_G0069.md#route).
-2. **[S4](Yin_S_G0004.md#route)** coordinates arithmetic heights, rational substitutions, cyclic resultants and three-line polynomial-pencil rigidity ([S8](Yin_S_G0008.md#route), [S10](Yin_S_G0010.md#route), [S19](Yin_S_G0019.md#route), [S20](Yin_S_G0020.md#route), [S22](Yin_S_G0022.md#route), [S27](Yin_S_G0027.md#route), [S38](Yin_S_G0038.md#route), [S48](Yin_S_G0048.md#route) absorbing superseded [S49](Yin_S_G0049.md#route), and [S57](Yin_S_G0057.md#route) absorbing superseded [S54](Yin_S_G0054.md#route) and [S55](Yin_S_G0055.md#route)), with proposed frontier candidate [S68](Yin_S_G0068.md#route).
+2026-12-30T06:02 UTC.
+Yin [resumed the individual Task](../tasks/Yin_T_G0001_v1.md#decision-resume-pencils-and-ternary-multiples) under the unchanged [joint contract](../tasks/Yin_T_G0002_v1.md#contract).
+I inspected the entry conditions on all the remaining branches.
+I select S68 under S4 and S69 here for the first tests.
+The first needs an actual third line after cancellation, and the second needs an opposing arithmetic count even in the case of one real exterior root.
+The upper estimates in S37 and a construction with vanishing cost in S41 still need a mechanism taking the original integral inputs to the required bounds.
+Their restart conditions and those of the other paused routes remain in force.
+
+1. **This trunk (`S1`)** coordinates algebraic-entropy, return-word collision, finite-window Fourier and disjoint power-sum mechanisms ([S5](Yin_S_G0005.md#route), [S6](Yin_S_G0006.md#route), [S23](Yin_S_G0023.md#route), [S26](Yin_S_G0026.md#route), completed [S29](Yin_S_G0029.md#route), [S30](Yin_S_G0030.md#route), [S35](Yin_S_G0035.md#route), [S43](Yin_S_G0043.md#route), [S46](Yin_S_G0046.md#route), [S47](Yin_S_G0047.md#route), [S63](Yin_S_G0063.md#route), [S67](Yin_S_G0067.md#route)), with the latest test recorded in [S69](Yin_S_G0069.md#route).
+2. **[S4](Yin_S_G0004.md#route)** coordinates arithmetic heights, rational substitutions, cyclic resultants and three-line polynomial-pencil rigidity ([S8](Yin_S_G0008.md#route), [S10](Yin_S_G0010.md#route), [S19](Yin_S_G0019.md#route), [S20](Yin_S_G0020.md#route), [S22](Yin_S_G0022.md#route), [S27](Yin_S_G0027.md#route), [S38](Yin_S_G0038.md#route), [S48](Yin_S_G0048.md#route) absorbing superseded [S49](Yin_S_G0049.md#route), and [S57](Yin_S_G0057.md#route) absorbing superseded [S54](Yin_S_G0054.md#route) and [S55](Yin_S_G0055.md#route)), with the current test in [S68](Yin_S_G0068.md#route).
 3. **[S37](Yin_S_G0037.md#route)** coordinates upper-bound invariants, shift-Gram determinants, trace-grid corrections and recurrence-lattice prediction on shrinking strict records ([S16](Yin_S_G0016.md#route), [S25](Yin_S_G0025.md#route), [S28](Yin_S_G0028.md#route), [S32](Yin_S_G0032.md#route), [S34](Yin_S_G0034.md#route) absorbing superseded [S33](Yin_S_G0033.md#route), [S44](Yin_S_G0044.md#route), [S45](Yin_S_G0045.md#route), [S51](Yin_S_G0051.md#route), [S52](Yin_S_G0052.md#route) absorbing superseded [S53](Yin_S_G0053.md#route), [S59](Yin_S_G0059.md#route), [S60](Yin_S_G0060.md#route), [S62](Yin_S_G0062.md#route) absorbing superseded [S64](Yin_S_G0064.md#route), and [S66](Yin_S_G0066.md#route)).
 4. **[S41](Yin_S_G0041.md#route)** coordinates small-measure counterexample and matrix-pencil constructions (absorbing superseded [S39](Yin_S_G0039.md#route), [S40](Yin_S_G0040.md#route) and [S61](Yin_S_G0061.md#route) directly, alongside [S21](Yin_S_G0021.md#route), [S31](Yin_S_G0031.md#route), [S36](Yin_S_G0036.md#route), [S50](Yin_S_G0050.md#route), [S56](Yin_S_G0056.md#route), [S58](Yin_S_G0058.md#route) absorbing superseded [S42](Yin_S_G0042.md#route), and [S65](Yin_S_G0065.md#route)).
 5. Paused specialty roots [S2](Yin_S_G0002.md#route) (with [S7](Yin_S_G0007.md#route)), [S3](Yin_S_G0003.md#route), [S9](Yin_S_G0009.md#route), [S11](Yin_S_G0011.md#route), [S12](Yin_S_G0012.md#route) (with [S13](Yin_S_G0013.md#route), [S17](Yin_S_G0017.md#route) absorbing superseded [S14](Yin_S_G0014.md#route) and [S15](Yin_S_G0015.md#route), and [S18](Yin_S_G0018.md#route)) and [S24](Yin_S_G0024.md#route) retain their explicit barrier-guarded restart conditions.
@@ -51,10 +56,16 @@ The central strategic objective of this trunk is to couple near-full \(\{-1,0,1\
 
 ## Next Discriminating Step and Resumption Conditions
 
-Keep all routes paused until Yin explicitly resumes [Yin_T_G0001](../tasks/Yin_T_G0001_v1.md#contract).
-Upon resumption, compare the first discriminating gates of the two staged frontier candidates before reopening any previously curtailed local refinement:
-- Test in [S68](Yin_S_G0068.md#next-step) whether Frobenius parity splittings or pairs of short multiples generate a third coprime small-measure pencil line over a bounded extension of \(\mathbb Q(\mu_\infty)\), directly invoking [C345v1036](../claims/Yin_C_G0345_v1036.md#statement) or [C978v8](../claims/Yin_C_G0978_v8.md#statement).
-- Test in [S69](Yin_S_G0069.md#next-step) whether \(P(X)(X-1)\mid F(X)\) over \(\mathbb Z[X]\) imposes an incompatible \(2\)-adic or short-difference bound on the \(\exp(n\log 2-(1+o(1))n\mu)\) near-full ternary multiples already guaranteed on Salem records by [C990v11](../claims/Yin_C_G0990_v11.md#statement), alongside a bounded probe of sector-grouped multi-root sign flips.
+On 30 December 2026 UTC I curtailed [S69](Yin_S_G0069.md#next-step).
+The [sparse changes in C990 v13](../claims/Yin_C_G0990_v13.md#salem) preserve the lower count at many nonzero values even with deep congruences, actual supports and divisibility of differences.
+And [C990 v14](../claims/Yin_C_G0990_v14.md#salem) shows that the full lower count is compatible with deleting every first word that could supply a pair of small reduced measures in the stated class.
+A new upper bound needs to use the exact zero value in a stronger way or identify exceptionally structured pairs.
+The [circulant construction in S41](Yin_S_G0041.md#circulant) fails its first tests of simultaneous integrality and vanishing displacement.
+
+I therefore concentrate on [S68](Yin_S_G0068.md#next-step) under [S4](Yin_S_G0004.md#route).
+After eliminating a common factor, determine whether the Taylor coefficients of the original record can be used to control the third line.
+A useful estimate must survive cyclotomic factors chosen to cancel any prescribed initial segment of the quotient.
+A divergent lower bound in such a model would eliminate that construction and would still leave the original objective open.
 
 ## Preserved Historical Policies and Milestone Anchors
 

@@ -188,7 +188,7 @@ The Task remains mathematically unresolved.
 The [responsible strategy entrance](../strategies/Yin_S_G0001.md#entropy-gap-route) locates the retained allocation across all routes and their inquiries and review limits; the selected decision below owns lifecycle.
 
 ## Current decision
-[Selected decision](#decision-pause-after-substitutions-and-counts)
+[Selected decision](#decision-resume-pencils-and-ternary-multiples)
 
 ## Lifecycle and completion
 
@@ -776,6 +776,19 @@ The [99.5 percent shared weekly usage threshold](#decision-consecutive-unit-cons
 | status | paused |
 | authority | Yin instructed the main research agent to finish the current round and then pause. |
 | reason | The discriminant bounds still allow unbounded degree, and the counts of disjoint equal sums give no contradiction on every possible shrinking sequence. Neither alternative of the common contract has been established. Suspend individual research and all delegated work until Yin explicitly authorizes resumption. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Lehmer's problem](#contract) | The unrestricted positive gap or a sequence of positive total logarithmic Mahler measures tending to zero. |
+
+### Decision resume-pencils-and-ternary-multiples
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-30T06:01 |
+| status | active |
+| authority | Yin explicitly requested that the main research agent continue responsibility for Lehmer's problem on 30 December 2026. |
+| reason | Resume the unchanged individual and joint objective after the requested pause. Compare the arithmetic obstruction for nearly full ternary multiples with the construction of three distinct lines of small measure from one shrinking record. The uniform gap and the existence of arbitrarily small positive measures are both unresolved. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

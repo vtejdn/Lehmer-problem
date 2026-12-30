@@ -8,7 +8,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinating root trunk for small-measure counterexample and matrix-pencil constructions: construct integral pencils, operator perturbations or reciprocal families with guaranteed positive exterior spectrum and arbitrarily small total expansion without starting from a supplied small-measure polynomial, or prove an unrestricted arithmetic obstruction; paused together with all child construction subroutes while Yin_T_G0001 is paused. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Seek integral pencils, operator perturbations or reciprocal families with guaranteed positive exterior spectrum and arbitrarily small total expansion without starting from a supplied small-measure polynomial, or prove an unrestricted arithmetic obstruction. |
 
 ## Route
 
@@ -24,6 +24,24 @@ author: Yin
 | predecessor | [Lowering the measure of a degree record by a rational isometry](Yin_S_G0039.md#endpoints) | Absorbed on 2026-12-30 UTC together with the rational-isometry Krylov-span, trace-coordinate rotation, and multiplier-modulus bounds in C957v1 to v10. |
 | predecessor | [Products of integral involutions for positive forms differing by a square](Yin_S_G0040.md#denominators) | Absorbed on 2026-12-30 UTC together with the rank-one form-pair involution realization and rational-isometry clearing-denominator lower bounds in C958v1 to v8 and C933v197 to v198. |
 | predecessor | [Clearing denominators in the trace of a cyclic matrix product](Yin_S_G0061.md#separate) | Absorbed on 2026-12-30 UTC together with the dihedral orbit-sum and second-moment denominator bounds for cyclic 2x2 matrix products in C985v1 to v8. |
+
+<a id="circulant"></a>
+## What an integral reflection must achieve
+
+On 30 December 2026 UTC I tested a proposed construction using an integral circulant form of negative index one, a reflection on a positive coordinate space and a cyclic shift.
+[The displacement estimate](../claims/Yin_C_G0991_v1.md#statement) controls the total expansion, and nonvanishing of the characteristic polynomial at one suffices for positive measure.
+The choice of the form precedes the choice of the spectrum.
+In the scalar family the [sharp denominator examples](../claims/Yin_C_G0991_v1.md#equality) attain shrinking displacement and positive measure, but the cost of clearing the polynomial is the logarithm of its growing denominator.
+
+With an integral reflection, boundedly many crossing positions for a shift moving the negative line are impossible along a shrinking sequence.
+[Nonpositive off-diagonal entries](../claims/Yin_C_G0991_v1.md#crossings) force such a shift on a component.
+For signed entries the graph of nonzero squares on two layers still fails by [the projection onto layer sums](../claims/Yin_C_G0991_v2.md#statement).
+This argument includes all the specified unbalanced graphs with a bounded common divisor of the two populations.
+The [general projection test](../claims/Yin_C_G0991_v2.md#general) needs a weight giving both integral moments and bounded mass.
+
+I keep the construction route paused.
+Reconsider it for a choice giving an integral characteristic polynomial, exterior spectrum and vanishing displacement together or for a uniform transfer of integrality to such a weight.
+Failure of the displacement test supplies no general lower bound on measure.
 
 <a id="lattice-choice"></a>
 ## Why the lattice must be selected from the spectrum

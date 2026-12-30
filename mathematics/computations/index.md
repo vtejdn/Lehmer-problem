@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J223, the normalized eighth-root difference](programs/Yin_J_G0223/readme.md#statement) checks the degree-ten input and ten root squarings for [C979 v6](../claims/Yin_C_G0979_v6.md#example).
+
 - [J222, the four golden ratio punctures](programs/Yin_J_G0222/readme.md#statement) checks both generators and all possible first differences from the rational model.
 
 - [J221, four real punctures](programs/Yin_J_G0221/readme.md#statement) tests the first twenty integral coefficients for 291 quadratic parameter pairs and bounds later differences.

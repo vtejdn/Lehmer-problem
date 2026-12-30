@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Candidate arithmetic supply mechanism (staged as proposed while Task Yin_T_G0001 remains paused) to generate a third non-proportional small-measure line in a coprime two-dimensional polynomial pencil from one hypothetical shrinking strict record, feeding the proved three-line Mahler-gap theorems C345v1036 and C978v8. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Candidate arithmetic supply mechanism to generate a third non-proportional small-measure line in a coprime two-dimensional polynomial pencil from one hypothetical shrinking strict record, feeding the proved three-line Mahler-gap theorems C345v1036 and C978v8. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | proposed |
-| priority | First-priority arithmetic supply candidate under S4 upon human resumption of Yin_T_G0001; activate only when Yin_T_G0001 is resumed. |
+| disposition | active |
+| priority | Test whether a construction using the integer coefficients can supply the missing upper bound after eliminating shared factors. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -28,10 +28,14 @@ author: Yin
 <a id="mechanism"></a>
 ## Breakthrough Target and Mechanism
 
-The [unrestricted rational three-line gap](../claims/Yin_C_G0345_v1036.md#statement) and its [extension over all roots of unity](../claims/Yin_C_G0978_v8.md#statement) prove that for every fixed relative degree \(D\ge 1\) there exists a positive threshold \(\epsilon_D>0\) such that no coprime two-dimensional polynomial pencil over a degree-\(D\) extension of \(\mathbb Q(\mu_\infty)\) can contain three pairwise non-proportional lines whose normalized logarithmic Mahler measures sum to less than \(\epsilon_D\) across embeddings, regardless of polynomial degrees or scalar contents.
+The [rational three-line gap](../claims/Yin_C_G0345_v1036.md#statement) uses primitive integer representatives.
+For its [extension over all roots of unity](../claims/Yin_C_G0978_v8.md#statement) take three pairwise nonproportional polynomials spanning a pencil with no common nonconstant divisor.
+They must have algebraic integer coefficients, first nonzero coefficient one and joint relative degree at most \(D\) over \(\mathbb Q(\mu_\infty)\).
+The maximum of the sums of their total logarithmic measures over embeddings is zero or at least \(\epsilon_D>0\).
+For instance \(1,X,1-X\) give the permitted zero case.
 On any hypothetical sequence of [shrinking strict records](../claims/Yin_C_G0933_v35.md#records) \(P\in\mathbb Z[X]\) with \(0<\mu=m(P)\to 0\), [two small-measure lines](../claims/Yin_C_G0976_v2.md#records) are always trivially available, such as \(P(X)\) and \(X^b\) or two rotations \(P(X)\) and \(P(\zeta X)\).
 The breakthrough target of this route is an algebraic or arithmetic operation using actual integer coefficients \(P\in\mathbb Z[X]\) that forces a **third** non-proportional small-measure line \(u A(X)+v B(X)\) of maximal embedding measure \(o(1)\) inside a coprime pencil \(\langle A,B\rangle\) derived from \(P\).
-Unlike pure root-location arguments, which apply equally to real-coefficient polynomials \(P_{\mathbb R}\in\mathbb R[X]\) with \(m(P_{\mathbb R})\to 0^+\) where no uniform gap holds, the construction must consume \(\mathbb Z[X]\) integrality so that the resulting triple \(A,B,uA+vB\) avoids a common polynomial factor absorbing all nontorsion roots.
+A successful construction must use an arithmetic property of \(P\) that fails for real perturbations and leave a nontorsion root after cancellation.
 
 <a id="obstruction"></a>
 ## Central Obstruction and Key Open Points
@@ -48,14 +52,53 @@ Unlike pure root-location arguments, which apply equally to real-coefficient pol
 <a id="next-step"></a>
 ## Next Discriminating Step and Decision Conditions
 
-1. **Frobenius and small-prime parity pencils.**
-   For fixed small primes \(p\in\{2,3\}\), test decompositions connected with the congruence \(P(X)^p\equiv P(X^p)\pmod p\), writing \(P(X)^p-P(X^p)=p R_p(X)\), and test phase splittings of short small-measure multiples \(F=QP\).
-   Determine on explicit low-measure Salem polynomials and synthetic shrinking models whether any linear combination in a bounded-degree extension of \(\mathbb Q(\mu_\infty)\) yields a third line of measure \(O(\mu)\) after dividing out \(\gcd\), or prove a general lower bound showing that \(m(R_p)\ge c_p>0\) uniformly along shrinking records.
-2. **Pencils spanned by two independent short small-measure multiples.**
-   Couple the [short bounded-coefficient recurrence lattice](Yin_S_G0062.md#generators) and [near-full ternary multiples](Yin_S_G0069.md#mechanism) to select two coprime cofactors \(Q_1,Q_2\) with \(m(Q_1 P)+m(Q_2 P)=o(1)\) whose difference or cyclotomic twist \(Q_1(X)P(X)-\zeta Q_2(X)P(X)=P(X)(Q_1(X)-\zeta Q_2(X))\) admits a nontrivial factorization or rational pullback where a reduced pencil retains three small lines; check directly whether dividing by \(P(X)\) collapses the reduced triple to cyclotomic measures without contradicting \(m(P)>0\).
-3. **Bounded `agent-S` falsification and search.**
-   Before multi-round analytical work on any candidate algebraic identity \((A(P),B(P),C(P))\), verify first that it fails on real perturbations \(P_{\mathbb R}\in\mathbb R[X]\) with \(m(P_{\mathbb R})\to 0^+\) precisely because integrality of \(P\) enters the measure bound on the third line.
-   Curtail and pause the candidate immediately if either \(\gcd(A,B)\) absorbs \(P\) leaving only cyclotomic quotients with no contradiction, or the required field degree over \(\mathbb Q(\mu_\infty)\) grows with \(\deg P\).
+2026-12-30T06:02 UTC.
+I start this test under [the renewed authority](../tasks/Yin_T_G0001_v1.md#decision-resume-pencils-and-ternary-multiples).
+The first test has a direct [pencil lower bound](../claims/Yin_C_G0345_v1036.md#scope).
+For a shrinking record and a prime \(p\), the polynomials \(P(X)^p\) and \(P(X^p)\) have no common root.
+Indeed a common root \(\alpha\) would make \(\alpha^p\) a conjugate of \(\alpha\), contradicting \(p h(\alpha)=h(\alpha)>0\) for the [absolute logarithmic height](../audits/literature/Smy08/Yin_U001.md#smy08-height-normalization).
+They are monic integral and have measures \(p\mu\) and \(\mu\) respectively, the latter by integrating over \(p\) periods.
+Reduction in characteristic \(p\) makes \(R_p=(P(X)^p-P(X^p))/p\) integral.
+If \((p+1)\mu<\epsilon\) for the rational three-line constant, then
+\[
+        m(R_p)\ \ge\ m(\operatorname{pp} R_p)\ \ge\
+                                                    \epsilon-(p+1)\mu .
+\]
+Here \(\operatorname{pp}\) removes the positive content.
+This settles the lower-bound alternative for the proposed small primes and even permits \(p\mu\to0\).
+In particular the division by \(p\) gives no upper estimate tending to zero.
+For polynomials \(P Q_1,P Q_2\), division of a common \(P\) in the pencil leaves the triple \(Q_1,Q_2,uQ_1+vQ_2\).
+A new construction using these inputs must still control the third polynomial and keep a nontorsion factor after all common factors are removed.
+
+The [exceptional set in C990 v14](../claims/Yin_C_G0990_v14.md#statement) is small enough that removing it from the actual [Salem multiples](../claims/Yin_C_G0990_v14.md#salem) leaves the lower count unchanged at its stated precision.
+For every remaining first word and every rotated ternary partner in that window, cancellation leaves positive measure bounded away from zero in the embedding average of the first polynomial, unless the two normalized trimmed entries coincide.
+I end selection by the size of that family alone.
+
+I now test the construction \(A=P Q_1,\ B=P(\zeta X)Q_2(\zeta X)\) for coprime cofactors of small measure and a nontrivial root of unity \(\zeta\).
+For a root of unity \(u\ne1\) require the normalized difference \((A-uB)/(1-u)\) to have integral coefficients in the cyclotomic field.
+The test must also retain a nontorsion root and control the maximum over embeddings after cancellation.
+In particular, allow the two cofactors to be built from the integer Euler exponents of \(P\) through a prescribed order at least its degree.
+Check whether the first discrepancy of the cofactor products controls the discrepancy of the original record under rotation and whether the cost of the third line remains bounded.
+A real or rational perturbation tests which part of the argument uses integrality.
+Close a construction if it erases the entire nontorsion input, needs unbounded relative field degree or provably cannot give the required small upper bound.
+
+<a id="product-order"></a>
+## Which order enters the estimate?
+
+For \(F=P Q_1,\ G=P Q_2\) and \(T_\zeta(X)=T(\zeta X)\), the two rows obtained by inverse rotation have determinant of order
+\[
+                    J=\operatorname{ord}_0(FF_\zeta-GG_\zeta).
+\]
+Write \(D=\deg F+\deg G\).
+By [C979 v6](../claims/Yin_C_G0979_v6.md#statement), bounded average measure of the reduced third entry requires
+\(\log^+(D/J)\gg\Psi(\log(1/\eta))\) for finite \(J\), where \(\eta=m(F)+m(G)\to0\) and \(\Psi(x)=x^{1/10}/(\log x)^3\).
+If the determinant vanishes identically, division leaves the two unpadded rotations.
+This closes the [eighth-root construction](../claims/Yin_C_G0979_v6.md#eighth) and its finite-order variants with \(J\) at least a fixed proportion of \(D\).
+The [perturbation with denominators at three](../claims/Yin_C_G0979_v6.md#real) keeps the averaged cost bounded, identifying the need for global integrality in the divergence argument.
+
+The determinant contains the common factor \(P P_\zeta\) with constant term one, so its order depends only on the cofactors.
+The outstanding test is to make that order small while prescribing a large order of agreement with a quotient of cyclotomic products.
+Any proposed upper estimate must be uniform in the degree used to prescribe this agreement.
 
 <a id="evidence"></a>
 ## Evidence Pointers

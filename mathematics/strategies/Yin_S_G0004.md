@@ -9,22 +9,23 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Coordinating root trunk for arithmetic height bounds, cyclic resultants, rational pullbacks, joint partner heights and three-line polynomial-pencil Mahler-gap mechanisms; paused together with all child routes while Yin_T_G0001 is paused, with proposed third-line supply staged in [S68](Yin_S_G0068.md#route). |
+| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Coordinating root trunk for arithmetic height bounds, cyclic resultants, rational pullbacks, joint partner heights and three-line polynomial-pencil Mahler-gap mechanisms. Test the supply of the third line in [S68](Yin_S_G0068.md#route). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Paused together with all non-superseded subroutes under Yin's Task pause; upon explicit Task resumption prioritize proposed [S68](Yin_S_G0068.md#route) to test whether genuine Z[X] arithmetic generates a third small-measure pencil line feeding the proved three-line gap theorems C345v1036 and C978v8. |
+| disposition | active |
+| priority | Seek a source of small measure for a third line that retains a nontorsion root after the common divisor is removed. |
 
 ## Breakthrough Target and Subroute Architecture
 
 This trunk seeks a uniform Mahler-measure gap by combining global height inequalities, resultant/discriminant valuations at finite primes, and rational or bivariate eliminations on degree-preserving [shrinking strict records](../claims/Yin_C_G0933_v35.md#records).
-During the December 2026 campaign, its three-line polynomial-pencil branch ([S57](Yin_S_G0057.md#relative), absorbing [S54](Yin_S_G0054.md#weights) and [S55](Yin_S_G0055.md#pause)) achieved a major unconditional structural theorem:
-- **Unrestricted Three-Line Mahler Gap ([C345v1036](../claims/Yin_C_G0345_v1036.md#statement), [C978v8](../claims/Yin_C_G0978_v8.md#statement))**: For every fixed relative degree \(D\ge 1\), there is an absolute threshold \(\epsilon_D>0\) such that no coprime two-dimensional polynomial pencil over a degree-\(D\) extension of \(\mathbb Q(\mu_\infty)\) contains three distinct lines whose normalized logarithmic Mahler measures sum below \(\epsilon_D\) across embeddings, without degree bounds and after dividing out scalar contents.
+The [three-line test](Yin_S_G0057.md#relative) uses [C345 v1036](../claims/Yin_C_G0345_v1036.md#statement) for primitive rational lines and [C978 v8](../claims/Yin_C_G0978_v8.md#statement) over extensions of the field of roots of unity.
+For three distinct lines in a pencil with no common nonconstant factor, the maximum over embeddings of their summed measures is either zero or at least \(\epsilon_D>0\), provided the representatives have algebraic integer coefficients with first nonzero coefficient one and generate relative degree at most \(D\).
+The zero case includes three cyclotomic lines and gives no contradiction.
 
-Alongside proposed third-line supply [S68](Yin_S_G0068.md#route) and [S57](Yin_S_G0057.md#route), this trunk coordinates:
+Alongside the test of third-line supply [S68](Yin_S_G0068.md#route) and [S57](Yin_S_G0057.md#route), this trunk coordinates:
 - Joint-height partner bounds, sumset/box presentations and three-fiber degree control: [S48](Yin_S_G0048.md#route) (absorbing [S49](Yin_S_G0049.md#route); [C147v290](../claims/Yin_C_G0147_v290.md#partners), [C147v317](../claims/Yin_C_G0147_v317.md#statement), [C944v28](../claims/Yin_C_G0944_v28.md#statement)).
 - Complete rational pullbacks, indecomposable record traces and variable-bidegree parent exclusions: [S19](Yin_S_G0019.md#pullbacks) ([C345v952](../claims/Yin_C_G0345_v952.md#records), [C345v953](../claims/Yin_C_G0345_v953.md#trace), [C944v27](../claims/Yin_C_G0944_v27.md#statement), [L498v1](../ledger/Yin_L_G0498_v1.md#rectangle)).
 - Annular resultant cofactor avoidance and twisted rational-power short multiples: [S22](Yin_S_G0022.md#mechanism-and-duality) ([C147v284](../claims/Yin_C_G0147_v284.md#comparison)) and dyadic cyclic-norm radical bounds [S8](Yin_S_G0008.md#signed-frobenius) ([C917v218](../claims/Yin_C_G0917_v218.md#shrinking)).
@@ -38,11 +39,17 @@ Alongside proposed third-line supply [S68](Yin_S_G0068.md#route) and [S57](Yin_S
 2. **Dimension-scale bidegree gap and missing low-height partners.**
    Variable-bidegree coordinate matching ([C944v27](../claims/Yin_C_G0944_v27.md#statement), [R2426](../audits/reviews/Yin_R_G2426_v1.md#finding)) reaches partial degrees up to a small fixed fractional power of \(d\) but leaves a gap to unrestricted dense rectangles ([L498v1](../ledger/Yin_L_G0498_v1.md#upper)), while single-exponential and iterated-logarithm partner height lower bounds ([C147v290](../claims/Yin_C_G0147_v290.md#poles), [C944v28](../claims/Yin_C_G0944_v28.md#applications)) have no opposing partner construction on general records.
 3. **Two-row prime-power ceiling.**
-   On two growing power rows, [C948v5](../claims/Yin_C_G0948_v5.md#statement) ([R2418](../audits/reviews/Yin_R_G2418_v1.md#finding), using [Che26c-U001](../audits/literature/Che26c/Yin_U001.md#columns)) caps the partial-gcd modulus at \(l^{1+o(1)}\), and two-interval affine partitions require simultaneous affine relations on both sides ([C901v634](../claims/Yin_C_G0901_v634.md#statement), [R2419](../audits/reviews/Yin_R_G2419_v1.md#finding)).
+   On the growing rows in [C948 v5](../claims/Yin_C_G0948_v5.md#statement), [R2418](../audits/reviews/Yin_R_G2418_v1.md#finding) checks the bound \(l^{1+o(1)}\) for full prime power detection.
+   For a fixed detected fraction \(\delta>1/2\), the product of primes instead has bound \(l^{1/(2\delta-1)+o(1)}\).
+   The separate [two-interval test](../claims/Yin_C_G0901_v634.md#statement) requires short affine relations on both occupied sides under its size and width hypotheses, as checked by [R2419](../audits/reviews/Yin_R_G2419_v1.md#finding).
 
 ## Next Discriminating Step and Resumption Conditions
 
-Upon Yin's explicit resumption of [Yin_T_G0001](../tasks/Yin_T_G0001_v1.md#contract), test the three-line supply candidates in proposed [S68](Yin_S_G0068.md#next-step) first (Frobenius parity splittings \(P(X)^p-P(X^p)=p R_p(X)\), pairs of independent short multiples from [S62](Yin_S_G0062.md#route)/[S69](Yin_S_G0069.md#route), and bounded `agent-S` search gated by failure on real-coefficient perturbations).
+2026-12-30T06:02 UTC.
+I resume the [single-record test](Yin_S_G0068.md#next-step) under the [new decision](../tasks/Yin_T_G0001_v1.md#decision-resume-pencils-and-ternary-multiples).
+A third line must have small normalized measure through an estimate using integrality, with a noncyclotomic term still present after division by the common polynomial.
+By [C990 v14](../claims/Yin_C_G0990_v14.md#limits), abundance in the same interval gives no selection of two such generators among the ternary multiples.
+The next test in [S68](Yin_S_G0068.md#next-step) uses the coefficients of the record to prescribe the cancellation between two rotations.
 Keep the bivariate-parent, partner-height and dyadic-radical subroutes paused until a mechanism either supplies low-height partners / dimension-scale bidegrees on shrinking records or forces residue cancellation on a common multiplier.
 
 ## Preserved Sub-Mechanisms and Historical Milestone Anchors
