@@ -1,5 +1,19 @@
 # Reviews Index
 
+- [R2967 v1](Yin_R_G2967_v1.md#finding) Checks the proof through the two nonscalar input gap, spectral separation and both directions of the finite description at zero.
+- [R2966 v1](Yin_R_G2966_v1.md#finding) Checks the two coefficient bounds and the exclusion of a growing exceptional count in finite free addition.
+- [R2965 v1](Yin_R_G2965_v1.md#finding) Checks bounded exceptional rank, the degree bound and a fifth coefficient obstruction.
+- [R2964 v1](Yin_R_G2964_v1.md#finding) Checks nonperiodic trace prefixes on selected records, the terminal correction and the separate Salem estimate.
+- [R2963 v1](Yin_R_G2963_v1.md#finding) Checks concentration at an integer and the two-input gap for integer means in finite free addition.
+- [R2962 v1](Yin_R_G2962_v1.md#finding) Checks the variance obstruction, one averaged edge and a rational family with a growing denominator.
+- [R2961 v1](Yin_R_G2961_v1.md#finding) Checks the exact determinant comparison for integral Taylor completions and the prescribed diagonals.
+- [R2960 v1](Yin_R_G2960_v1.md#finding) Checks the height of power interpolants and an integral family separating long lifts from remainders.
+- [R2959 v1](Yin_R_G2959_v1.md#finding) Checks the full integer contraction, integral lengths and loss at overlapping centers.
+- [R2958 v1](Yin_R_G2958_v1.md#finding) Checks simultaneous moduli with all layers away from the period and one at shared primes.
+- [R2957 v1](Yin_R_G2957_v1.md#finding) Checks the least trace period, signed cost, cyclic differences and trace columns.
+- [R2956 v1](Yin_R_G2956_v1.md#finding) Checks interior roots of sums of character lifts and the cost of the cofactor after extracting an earlier minimizer.
+- [R2955 v1](Yin_R_G2955_v1.md#finding) Checks the sharp evaluation count in the presence of a prime power in the period, including the clarified extension field.
+- [R2954 v1](Yin_R_G2954_v1.md#finding) Checks the linear dimension needed to realize changes of orders over the solvable base.
 - [R2953 v1](Yin_R_G2953_v1.md#finding) Checks changes of pole orders, the projective coefficient field and the leading degree estimate.
 - [R2952 v1](Yin_R_G2952_v1.md#finding) Checks the two reciprocal remainders, their contents and the three-line relation.
 - [R2951 v1](Yin_R_G2951_v1.md#finding) Checks recurrence intervals, the trace class and both estimates on the whole period.

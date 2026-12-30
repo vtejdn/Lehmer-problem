@@ -5,6 +5,8 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [AP16](AP16/readme.md#overview) | Unaudited discovery overview and [the inverse Cauchy transform](AP16/Yin_U001.md#transforms), with [the series indexing](AP16/Yin_U001.md#indexing). |
+| [Bel06](Bel06/readme.md#overview) | Unaudited discovery overview and [the transform identities](Bel06/Yin_U001.md#subordination) and [the continuous part of the free sum](Bel06/Yin_U001.md#continuous). |
 | [MV86](MV86/readme.md#overview) | Unaudited discovery overview and [the even central moment bound for reduced residues](MV86/readme.md#moments). |
 | [Als26b](Als26b/readme.md#overview) | Unaudited discovery overview and [the inverse Littlewood theorem for integer coefficients](Als26b/Yin_U001.md#inverse). |
 | [Als26](Als26/readme.md#overview) | Unaudited discovery overview and [inputs to the shorter inverse argument](Als26/Yin_U001.md#als26-u001). |

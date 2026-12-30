@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test whether controlling selected factors under substitution can prevent small positive pole mass. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer the supply of partners on selected factors and blocks after the dimension and completion tests until the integral upper estimate has a new source. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test [signed sums on subsets](#signed-subsets) outside the short span range and the cost on nearly complete halves. |
+| disposition | paused |
+| priority | Reconsider with control of the integral completion at its actual length or a new source of a partner on the record orbit. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -181,6 +181,13 @@ Full pairs in one block with the derivative as numerator attain the leading degr
 A large degree by itself need not require many independent coefficients.
 I select the dimension of their linear span over the same base as the next test at unrestricted numerator length.
 
+The [linear dimension bound](../claims/Yin_C_G0904_v341.md#statement) now gives a separate constraint at unbounded span.
+At bounded cost and with \(q=o(b)\) occupied inverse pairs, \(q\to\infty\), the numerator needs at least a constant times \((q\log^2(2q))^{1/3}\) linearly independent coefficients over the solvable base.
+The assertion allows arbitrary torsion poles.
+For the more general order test the variation is measured on the actual orbits of the perfect subgroup.
+It vanishes for orders constant on each of them.
+I end the dimension test here.
+
 <a id="coherent"></a>
 ## Corrections on an entire block
 
@@ -217,6 +224,18 @@ For the other choice \(\lambda_i=x_i^{\pm k}\), the [finite period for integrali
 The [power lower bound](../claims/Yin_C_G0904_v326.md#statement) applies on either selection for \(1\le k<b\), with no integrality assumption on the interpolant.
 It includes the case in which its degree equals \(k\).
 For a fixed record the exceptional exponents above this range still require a test that uses the finite period together with the actual coefficients.
+
+For the [prescribed powers on an oriented block](../claims/Yin_C_G0904_v342.md#statement), bounded joint height of the canonical lift requires \(k=O(d/\mu)\).
+The simultaneous denominator ideal must also be paid.
+In the [Gaussian family](../claims/Yin_C_G0904_v342.md#lift) an integral lift of bounded height has a canonical remainder costing at least a constant times \(b^2\).
+This holds for the same exponent.
+The input measure is bounded away from zero, so it only tests the effect of replacing a lift by its remainder.
+
+The [finite matrix test](../claims/Yin_C_G0904_v343.md#statement) leaves the initial diagonals freely integral and fixes the later ones by the remainder, including the signs and shift.
+For the monomial remainder, a uniform bound on the log determinant divided by the completion length along a subsequence of every shrinking record sequence would suffice.
+The [logical converse](../claims/Yin_C_G0904_v343.md#records) uses the absence of such sequences under a positive gap.
+The comparison itself produces no such upper estimate.
+On 30 December 2026 UTC I pause this route pending an integral construction controlling the later diagonals together with the initial choices, or a different supply of a low-cost quotient on the original orbit.
 
 <a id="planes"></a>
 ## Positive trace polynomials

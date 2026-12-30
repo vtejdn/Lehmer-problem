@@ -9,14 +9,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Coordinating root trunk for arithmetic height bounds, cyclic resultants, rational pullbacks, joint partner heights and three-line polynomial-pencil Mahler-gap mechanisms. Test the supply of the third line in [S68](Yin_S_G0068.md#route). |
+| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Coordinating root trunk for arithmetic height bounds, cyclic resultants, rational pullbacks, joint partner heights and three-line polynomial-pencil Mahler-gap mechanisms. Defer with the subroutes pending a new way to meet the integral upper bound or supply the third line after division. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the [occupied intervals of a long numerator](Yin_S_G0048.md#signed-subsets) and the remaining [noncentered periodic corrections](Yin_S_G0068.md#moduli). |
+| disposition | paused |
+| priority | Resume for an actual integral completion, simultaneous terminal correction or new three-line construction. |
 
 ## Breakthrough Target and Subroute Architecture
 
@@ -85,6 +85,14 @@ The [common-weight conclusion](Yin_S_G0048.md#weights) now applies even when the
 For an actual mean of individual logarithms, the [small subset estimate](Yin_S_G0048.md#signed-subsets) gives a sharp leading cost for a short numerator.
 I select the remaining questions on the occupied parts of a long numerator, including noncentered periodic representations.
 I close the centered choice of separate traces and the common scalar at [S68](Yin_S_G0068.md#moduli).
+
+On 30 December 2026 UTC I defer this route with its subroutes.
+The [linear dimension estimate](Yin_S_G0048.md#signed-subsets) permits arbitrary exponent gaps.
+The [short-period estimates](Yin_S_G0068.md#moduli) now constrain all primes of the integer contraction and isolate a possible loss at shared prime powers.
+Neither estimate supplies a small integral partner or a third direction.
+The [subsequent exclusion of two nonscalar inputs](Yin_S_G0070.md#decision) leaves this arithmetic question open.
+Resume the arithmetic construction for a new way to control an actual integral completion, a joint estimate on both parts of the nonperiodic correction, or a mechanism supplying the required three lines after division.
+The earlier conditions for other deferred subroutes remain in force.
 
 ## Preserved Sub-Mechanisms and Historical Milestone Anchors
 

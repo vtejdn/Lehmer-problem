@@ -9,14 +9,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Root trunk for algebraic-entropy, return-word collision, finite-window Fourier and disjoint power-sum mechanisms, plus top-level cross-trunk coordination across [S4](Yin_S_G0004.md#route), [S37](Yin_S_G0037.md#route) and [S41](Yin_S_G0041.md#route). Compare the two new mechanisms on the same unrestricted objective. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Root trunk for algebraic-entropy, return-word collision, finite-window Fourier and disjoint power-sum mechanisms, plus top-level cross-trunk coordination across [S4](Yin_S_G0004.md#route), [S37](Yin_S_G0037.md#route) and [S41](Yin_S_G0041.md#route). Defer after the common suffix test until a new way to improve the surviving direction is available. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the reciprocal remainders from the [trace order](#generation) and the cost of [signed sums](Yin_S_G0048.md#signed-subsets). |
+| disposition | paused |
+| priority | Resume for a surviving integral direction with a mechanism for strict improvement at lower degree. |
 
 <a id="adaptive-allocation"></a>
 ## Portfolio and allocation
@@ -189,6 +189,25 @@ The [remaining cofactor](../claims/Yin_C_G1001_v12.md#pencil) has no upper estim
 I return to the length of an integral representation in the full group.
 I select the test of choosing \(h\) with small order \(c_h\) and bounding the number of eligible summands needed for the same input.
 The existence of a short representation and the strict improvement in measure remain separate requirements.
+
+On 30 December 2026 UTC I end this length test at the [restriction from the common suffix](../claims/Yin_C_G1001_v13.md#statement).
+For a given sufficiently deep interior root the comparison in (5) there excludes both orientations of a preceding record with one interior root under the stated decrement, even with arbitrary cyclotomic padding.
+On the prescribed lists two eligible lifts can give an output divisible by an earlier minimizer evaluated at a signed power.
+For an exponent chosen from the given interior root under (7), the [remaining cofactor](../claims/Yin_C_G1001_v13.md#cofactor) has positive measure at least the preceding minimum.
+Removing the cofactor recovers a factor already supplied by the sequence.
+The argument gives no new smaller positive competitor.
+
+<a id="addition-allocation"></a>
+### Testing integrality after averaging
+
+I reconsidered the active and deferred roots and their siblings under the original contract.
+The same input and the all-place cost remain coupled in the return and pencil tests.
+None of the earlier deferred mechanisms has supplied the missing upper estimate or the target-free integral data under its restart condition.
+I pause this route and its subroutes, including the trace order construction, pending a way of obtaining a surviving lower-degree output with a strict positive improvement on the same integral data.
+I assigned the independent construction test to [S70](Yin_S_G0070.md#tests).
+Its [exclusion result](Yin_S_G0070.md#decision) also covers embedding a proposed shrinking trace factor with extra factors of vanishing total measure.
+I found no representation covering the original inputs at this cost.
+The [joint contract](../tasks/Yin_T_G0002_v1.md#contract) is unchanged.
 
 ## Preserved Historical Policies and Milestone Anchors
 

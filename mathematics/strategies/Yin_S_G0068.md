@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Candidate arithmetic supply mechanism to generate a third non-proportional small-measure line in a coprime two-dimensional polynomial pencil from one hypothetical shrinking strict record, feeding the proved three-line Mahler-gap theorems C345v1036 and C978v8. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Candidate arithmetic supply mechanism to generate a third non-proportional small-measure line in a coprime two-dimensional polynomial pencil from one hypothetical shrinking strict record, feeding the proved three-line Mahler-gap theorems C345v1036 and C978v8. Defer pending control of the two ends of the interval or a different supply mechanism. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test noncentered representatives after the [centered choice](#moduli), with the original input retained in the signed quotient. |
+| disposition | paused |
+| priority | Resume for a simultaneous cheap integral correction retaining the prescribed poles, or a new way of supplying the third line. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -257,6 +257,31 @@ If \(d^{o(1)}\) intervals of length \(d\) cover the numerator, the height of the
 The same bound for such a cover follows from \(b_a+V_E\le d^{o(1)}\) alone.
 These tests do not persist automatically when the clearing changes.
 I select the arithmetic of the surviving short periods, including the multiplicities and the cost of the signed quotient for the same representative.
+
+For \(p\ge d\) and a period prime to \(p\), [C992 v27](../claims/Yin_C_G0992_v27.md#statement) gives a lower bound for the signed cost using the least trace period, without a support assumption.
+The cyclic differences also give an upper estimate using a specific integer lift.
+For [periods divisible by the prime](../claims/Yin_C_G0992_v28.md#statement), if all reduced multiplicities are less than \(p-1\), one evaluation suffices at the least period modulo \(p^h\).
+For period valuation \(\ell\ge h\), linear recovery independent of the lift requires and permits \(p^{\ell-h}+1\) evaluations.
+
+Let \(A\) generate the contraction of the modulus ideal to the integers.
+Count its prime powers in full away from \(T\), and count each prime shared with \(T\) once.
+If [the resulting integer](../claims/Yin_C_G0992_v29.md#statement) is at least \(d\), then \(T\le d^{1+o(1)}\) forces the signed cost to diverge.
+The [full modulus estimate](../claims/Yin_C_G0992_v30.md#statement) gives this conclusion for \(A\ge d^{1+\delta}\) with fixed \(\delta>0\), even when all its primes divide \(T\).
+In the remaining case only the gcd with a controlled divisor of \(T\) enters the excess over the discriminant estimate in the second alternative of (2) there.
+
+<a id="prefix"></a>
+## If only the initial interval is lifted
+
+On the [selected records](../claims/Yin_C_G0992_v31.md#statement), for an integer modulus and interval length each comparable to \(d\), the cost of a full-support trace lift already grows at least as a constant times \(\log\log d\) under the depth condition in (5) there.
+No trace congruence beyond that interval is required.
+The exact [terminal correction](../claims/Yin_C_G0992_v31.md#tail) can restore integrality while canceling all original poles.
+To use the pole count one must have an integral corrected numerator and retain enough of the original orbit on the same choice.
+For [Salem inputs](../claims/Yin_C_G0992_v31.md#salem) the stronger test for changes at few roots uses the same fixed weights at all embeddings.
+It does not require the earlier-degree selection.
+
+On 30 December 2026 UTC I pause this route.
+Low cost is still unproved for the simultaneous prefix and terminal data, and the restrictions on small spans, short periods or deep roots give no general arithmetic source.
+Resume with a construction supplying both estimates and integrality with surviving poles, or a different operation on actual shrinking records producing three pairwise nonproportional lines with no common nonconstant factor and small positive total cost under the required normalization.
 
 <a id="surviving-factors"></a>
 ## Which conjugates can survive the common divisor?
