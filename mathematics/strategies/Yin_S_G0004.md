@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test [signed cancellation at the original poles](Yin_S_G0048.md#residue-sums) and [denominators at primes dividing a trace period](Yin_S_G0068.md#partial-primes). |
+| priority | Test the [occupied intervals of a long numerator](Yin_S_G0048.md#signed-subsets) and the remaining [noncentered periodic corrections](Yin_S_G0068.md#moduli). |
 
 ## Breakthrough Target and Subroute Architecture
 
@@ -74,6 +74,17 @@ I select the test of a lift with those denominators and the full integral invers
 For the [sum over all poles](Yin_S_G0048.md#residue-sums), an arbitrary squarefree unit denominator of small total measure now forces a large sum of absolute residues if the nontorsion fraction stays bounded below.
 The construction must allow for signed cancellation or include enough additional poles.
 A low-height partner on the record itself remains to be constructed.
+
+On 30 December 2026 UTC I close the test of adding an integral inverse to a full periodic lift as an independent obstruction to small circle cost.
+The [constant coefficient adjustment](Yin_S_G0068.md#one-coefficient) imposes this condition at bounded additional cost over finite extensions of unrestricted degree.
+Obtaining the initial lift is still necessary.
+For the Fourier estimate I select the [exceptional moduli](Yin_S_G0068.md#moduli) left by the two sampling tests.
+For the original poles I select the effect of a common weight across embeddings with different surviving roots.
+
+The [common-weight conclusion](Yin_S_G0048.md#weights) now applies even when the fraction of surviving roots tends to zero.
+For an actual mean of individual logarithms, the [small subset estimate](Yin_S_G0048.md#signed-subsets) gives a sharp leading cost for a short numerator.
+I select the remaining questions on the occupied parts of a long numerator, including noncentered periodic representations.
+I close the centered choice of separate traces and the common scalar at [S68](Yin_S_G0068.md#moduli).
 
 ## Preserved Sub-Mechanisms and Historical Milestone Anchors
 

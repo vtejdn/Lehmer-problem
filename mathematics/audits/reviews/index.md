@@ -1,5 +1,28 @@
 # Reviews Index
 
+- [R2953 v1](Yin_R_G2953_v1.md#finding) Checks changes of pole orders, the projective coefficient field and the leading degree estimate.
+- [R2952 v1](Yin_R_G2952_v1.md#finding) Checks the two reciprocal remainders, their contents and the three-line relation.
+- [R2951 v1](Yin_R_G2951_v1.md#finding) Checks recurrence intervals, the trace class and both estimates on the whole period.
+- [R2950 v1](Yin_R_G2950_v1.md#finding) Checks gap bounds, equal spacings and integral realization at a fixed period.
+- [R2949 v1](Yin_R_G2949_v1.md#finding) Checks separated numerator parts even with cancellations between them, the uniform variance comparison and the whole-record test.
+- [R2948 v1](Yin_R_G2948_v1.md#finding) Checks the final prediction polynomial, its relative entropy against the contact density, and short determinants of subsets.
+- [R2947 v1](Yin_R_G2947_v1.md#finding) Checks the primitive lag block, necessary depth matching between adjacent records, simultaneous norm bounds and the reciprocal remainders.
+- [R2946 v1](Yin_R_G2946_v1.md#finding) Checks the determinant on unions of occupied intervals with arbitrarily long gaps and the resulting restriction on covers.
+- [R2945 v1](Yin_R_G2945_v1.md#finding) Checks the sharp leading cost for short reduced numerators and small subsets of the original poles.
+- [R2944 v1](Yin_R_G2944_v1.md#finding) Checks both centered antiperiodic constructions and the different quantitative conclusions with separate traces or a common scalar.
+- [R2943 v1](Yin_R_G2943_v1.md#finding) Checks the leading Fourier energy from partial selections in the halves for arbitrary approximations at the embeddings.
+- [R2942 v1](Yin_R_G2942_v1.md#finding) Checks the uniform weighted bounds for all subsets and field containment after omitting a short interval, without a discriminant threshold.
+- [R2941 v1](Yin_R_G2941_v1.md#finding) Checks the simultaneous splitting of a circle majorant among all roots and both bounds from the reduced determinant and resultants.
+- [R2940 v1](Yin_R_G2940_v1.md#finding) Checks the estimate at almost all large integer moduli, the prime consequence and the exceptional sequence for a reciprocal quadratic.
+- [R2939 v1](Yin_R_G2939_v1.md#finding) Checks generation of the trace order by eligible short characters on a positive proportion of symmetric inputs.
+- [R2938 v1](Yin_R_G2938_v1.md#finding) Checks the product over surviving embeddings and the weighted approximation of the logarithmic derivative, including the original field condition.
+- [R2937 v1](Yin_R_G2937_v1.md#finding) Checks the field-independent sampling of signed relations and the lower bound on phase correlations, including the long-period application.
+- [R2936 v1](Yin_R_G2936_v1.md#finding) Checks the invariant choice of a rational subspace, its translated height and the signed column relation modulo one.
+- [R2935 v1](Yin_R_G2935_v1.md#finding) Checks the two fixed-input limits for the inverse identity and the role of distinct exceptional parameters.
+- [R2934 v1](Yin_R_G2934_v1.md#finding) Checks the single coefficient adjustment, joint attainment of the finite orders, two infimum comparisons and the effects of enlarging the period.
+- [R2933 v1](Yin_R_G2933_v1.md#finding) Checks complementary cyclic minors, large grid values at long periods and the two examples of integral inverses.
+- [R2932 v1](Yin_R_G2932_v1.md#finding) Checks simultaneous exclusion of primitive directions for the span of a prescribed subfamily, the entropy of actual lists and the earlier-record comparison.
+- [R2931 v1](Yin_R_G2931_v1.md#finding) Checks simultaneous attainment of finitely many coefficient ideals at one nontorsion unit of arbitrarily small absolute height.
 - [R2930 v1](Yin_R_G2930_v1.md#finding) Checks the radial coefficient for arbitrary squarefree unit products, including both normalizations and absolute residues.
 - [R2929 v1](Yin_R_G2929_v1.md#finding) Checks symmetric inputs from actual returns, the vanishing coordinate and the inverse image test.
 - [R2928 v1](Yin_R_G2928_v1.md#finding) Checks the necessary count of directions and exclusion over all pairs of prescribed lifts.

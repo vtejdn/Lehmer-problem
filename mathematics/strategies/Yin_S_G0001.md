@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the surviving trace coordinate on [symmetric returns](#ordered) and the cost of [signed residues](Yin_S_G0048.md#residue-sums). |
+| priority | Test the reciprocal remainders from the [trace order](#generation) and the cost of [signed sums](Yin_S_G0048.md#signed-subsets). |
 
 <a id="adaptive-allocation"></a>
 ## Portfolio and allocation
@@ -152,6 +152,43 @@ For \(r=o(d)\) satisfying (2) there, \(h\) has at most \(r\) nonconstant terms i
 Its values satisfy the [suffix equality](../claims/Yin_C_G1001_v8.md#suffix).
 Test the [inverse image of the remaining direction](../claims/Yin_C_G1001_v8.md#inverse) for a positive measure small enough to contradict the earlier degree minimum.
 The content bounds and vanishing of one coordinate leave the required upper estimate open.
+
+<a id="generation"></a>
+### Which directions can the full set of lifts reach?
+
+On 30 December 2026 UTC I separated generation in the trace order from a bound on the number of summands.
+By [C1001 v9](../claims/Yin_C_G1001_v9.md#statement) there is one prescribed subfamily of \(2^g\) lifts whose entire rational span misses all four kinds of small primitive output in (2) there, for all nonzero symmetric inputs in the stated range.
+The obstruction holds even when the combination can depend on the input.
+It leaves the choice of the subfamily relevant.
+
+With the initial power of two and all the qualifying shorter lengths, the [full set of eligible lifts](../claims/Yin_C_G1001_v10.md#statement) has at least \(2.13^g\) members on the shrinking sequence.
+On actual symmetric lists of probability at least \(3/14-o(1)\), those with the indicated small readings generate \(\mathbb Z[t]\) additively under the trace identification.
+The test uses the same lists in every embedding.
+Thus every rational direction occurs after multiplication by the nonzero \(h(t)\) and passage to the rational span.
+The least positive multiplier \(c_h\) for the preceding strict record is the additive order of its trace value in \(\mathbb Z[t]/h(t)\mathbb Z[t]\).
+
+I select the [two-lift test](../claims/Yin_C_G1001_v10.md#difference), including the exact cost (7) for a prescribed multiple.
+The remaining issue is to find an actual list with the three bounds in (5), or to exclude their simultaneous occurrence using the size of \(c_h\) and the two records.
+Even reaching that direction exactly gives the earlier minimum.
+A contradiction needs a positive measure strictly below that minimum in lower degree.
+
+For any two-lift representation the [primitive consecutive lag vector](../claims/Yin_C_G1001_v11.md#statement) is a block of \(d\) coefficients in the expansion of the ratio of the two records.
+Its Euclidean norm times \(c_h\) must be \(O(d^2)\).
+This forces [matching of the interior depths](../claims/Yin_C_G1001_v11.md#matching) away from a shrinking neighborhood of the circle.
+The test excludes adjacent Salem records under the [given decrement condition](../claims/Yin_C_G1001_v11.md#drop), without implying that this condition occurs on adjacent Salem records infinitely often.
+The [simultaneous norm comparison](../claims/Yin_C_G1001_v11.md#product) restricts several successful lists together, leaving one exceptional list possible.
+I select the two [reciprocal remainders](../claims/Yin_C_G1001_v11.md#reversal) for the degree comparison, with the endpoint and content tests applied to the primitive polynomials.
+Their trace identities give no upper bound for the measures.
+
+The [two primitive remainders](../claims/Yin_C_G1001_v12.md#statement) need exponentially close matching to an earlier interior root if either has small measure under the depth condition (3) there.
+For a preceding polynomial with just one interior root, the specified decrement excludes both signs under the same depth condition.
+The [joint constraint on the contents](../claims/Yin_C_G1001_v12.md#smith) also applies without the depth condition.
+Every prime dividing either content requires a common factor of degree \(d-o(d)\) in the two reductions.
+The [remaining cofactor](../claims/Yin_C_G1001_v12.md#pencil) has no upper estimate that would complete the comparison.
+
+I return to the length of an integral representation in the full group.
+I select the test of choosing \(h\) with small order \(c_h\) and bounding the number of eligible summands needed for the same input.
+The existence of a short representation and the strict improvement in measure remain separate requirements.
 
 ## Preserved Historical Policies and Milestone Anchors
 

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the denominators at primes dividing the period in [trace lifts](#partial-primes) and the new zeros of the [bordered determinant](#tensor). |
+| priority | Test noncentered representatives after the [centered choice](#moduli), with the original input retained in the signed quotient. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -204,6 +204,59 @@ An integral coefficient lift alone can have Fourier weights with negative valuat
 I select the test of these denominators in the integral inverse identity on the full grid.
 It must keep the actual congruences at all places over the modulus and the same archimedean mean.
 A choice that satisfies only one of the two conditions cannot provide the proposed low-height partner.
+
+<a id="one-coefficient"></a>
+## Imposing the inverse condition by changing one coefficient
+
+On 30 December 2026 UTC I separated the minimum at the finite places from the simultaneous size bound.
+For any finite list of nonzero polynomials over a ring of integers, [C992 v20](../claims/Yin_C_G0992_v20.md#statement) gives a single nontorsion unit of arbitrarily small absolute height after a finite extension such that every value generates the corresponding coefficient ideal.
+The field degree can grow, so this gives no estimate of small total measure.
+
+Apply this assertion to \(aZ+E(\xi^{-1})\) on the grid, with \(a\) coprime to \(T\).
+The [constant coefficient adjustment](../claims/Yin_C_G0992_v21.md#statement) \(E\mapsto E+a\theta\) gives full support and the integral cyclic inverse.
+Over arbitrary number fields, imposing these two conditions adds at most \(2\log2\) to the infimum of the circle cost and at most \(\log2\) to that for the Fourier norm in logarithmic form.
+After [enlarging the period](../claims/Yin_C_G0992_v21.md#period) sufficiently, both can be small compared with the double logarithm of the new period even when the cost of the initial lift is large.
+The new Fourier weights need not be integral.
+With the smaller initial period fixed, the [inverse limits](../claims/Yin_C_G0992_v22.md#inverse) contain the sum of the heights of the distinct values \(E(\xi^{-1})/a\).
+For a trace lift with \(0<r<T\) visible roots at a prime \(p\) this [cost is at least](../claims/Yin_C_G0992_v22.md#trace) \(\log p\) in both limits.
+A small absolute height of the unit alone gives no uniform rate as the input varies.
+
+At \(p\) comparable to the degree and \(T\ge(rp^2)^{1+\delta}\), [C992 v19](../claims/Yin_C_G0992_v19.md#statement) shows that small circle cost forces large grid values even after removing a small multiple of \(r\) fixed grid points or a small multiple of \(\sqrt r\) points chosen separately at each embedding.
+The [weighted estimate for shorter periods](../claims/Yin_C_G0992_v19.md#limits) remains conditional.
+I now test the original residue classes using matrices of sums of two sets of times.
+The [signed relation from graph volumes](../claims/Yin_C_G0939_v3.md#statement) allows arbitrary coefficient fields.
+The test must keep the original period classes even if the lift is defined on a larger period.
+
+<a id="moduli"></a>
+## Choosing a period and a modulus
+
+The [sampling result for rational phases](../claims/Yin_C_G0939_v4.md#statement) uses only the mean logarithm of the Fourier cost and permits arbitrary field degrees.
+Let \(T_0\) be the least trace period modulo \(p\) and \(r\) the number of visible roots.
+On the shrinking strict records, for \(p\ge cd\) and \(T_0\ge p^{(1/3+\epsilon)r}\) with fixed \(c,\epsilon>0\), [the cost in logarithmic form](../claims/Yin_C_G0939_v4.md#traces) satisfies \(V_E\gg_{c,\epsilon}\log\log d\) for every lift at every period.
+This result needs the hypothesis on the least period.
+It supplies no such prime by itself.
+
+Independently of the least period, [C992 v23](../claims/Yin_C_G0992_v23.md#statement) gives a growing lower bound at almost all integer moduli in every interval \([X,2X]\) with \(\log X\ge\exp(Cd^3)\).
+For one fixed reciprocal quadratic, the [exceptional moduli from its own traces](../claims/Yin_C_G0992_v23.md#exception) tend to infinity while the Fourier cost remains bounded even with the integral inverse imposed.
+This polynomial has fixed positive measure.
+I select the test of choosing an exceptional modulus from the original orbit in growing degree.
+It must retain enough original poles and account for the numerator after division and every conjugate at infinity.
+In particular, at one reciprocal pair test whether using its own trace in the modulus simply restores the same unnormalized derivative after cancellation.
+A lower bound for \(V_E\) alone leaves open a smaller integral of the signed sum.
+
+The [centered antiperiodic lift](../claims/Yin_C_G0992_v24.md#statement) gives the actual term \(-v_NK_i\) for pair \(i\) after division by its own trace.
+Choosing the periods separately does not keep the cost bounded on growing sets.
+Even allowing a common algebraic scalar for the sum and testing only the aggregate divisibility, the [reduced denominator test](../claims/Yin_C_G0992_v24.md#labels) excludes bounded cost on all growing selections, including unions of whole blocks.
+The uniform logarithmic growth in the number of selected labels for separate periods is stronger than what is proved for a common scalar on whole blocks.
+I end the centered construction test.
+For general representatives I now test noncentered trace intervals with the [support restriction from the signed quotient](Yin_S_G0048.md#signed-subsets), keeping the cost after the torsion denominator is cleared.
+
+For the given full period clearing, [C992 v25](../claims/Yin_C_G0992_v25.md#remainder) gives an integral test at fixed interval starts.
+The [recurrence estimates](../claims/Yin_C_G0992_v26.md#statement) bound every intervening gap when the trace class is nonzero.
+If \(d^{o(1)}\) intervals of length \(d\) cover the numerator, the height of the modulus is at most \(d^{o(1)}\) and the cost \(H\) after clearing the period is \(o(\log\log d)\), then \(T\le d^{1+o(1)}\).
+The same bound for such a cover follows from \(b_a+V_E\le d^{o(1)}\) alone.
+These tests do not persist automatically when the clearing changes.
+I select the arithmetic of the surviving short periods, including the multiplicities and the cost of the signed quotient for the same representative.
 
 <a id="surviving-factors"></a>
 ## Which conjugates can survive the common divisor?
