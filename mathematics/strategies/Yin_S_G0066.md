@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Compare local multiplicities and the derivative at primes dividing the denominator, and test the availability of small corrections on actual records. |
+| disposition | paused |
+| priority | Resume with a source of corrections and a conflicting residue distribution on shrinking records, or with a different way of exploiting the weighted local information. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="support"></a>
@@ -47,3 +47,42 @@ The [content estimate](../claims/Yin_C_G0904_v48.md#statement) strongly restrict
 I assigned the test of corresponding local restrictions when the measure can compensate at roots of repeated reduction.
 I will compare the remaining loss with the [lower bound on \(\Delta\)](../claims/Yin_C_G0147_v268.md#statement) and examine whether small corrections can be obtained from the input.
 An obstruction to corrections of linear size by itself allows all shrinking sequences for which such corrections are more expensive.
+
+<a id="denominator"></a>
+## Which primes can account for the degree?
+
+On 30 December 2026 UTC I assessed the two tests with \(N=d\).
+Write \(H=\log d\) and \(\mu=\log M(P)\).
+Suppose \(\mu\to0\) on records and the number of correcting atoms is at most \(Ad\) with \(A\) fixed.
+The [truncation in valuation balls](../claims/Yin_C_G0904_v303.md#balls) controls the part of the denominator left by the derivative.
+It gives [a bound on the discriminant deficit](../claims/Yin_C_G0904_v303.md#integration) of order at most \((\mu H^2)^{1/3}\).
+Combining this with the determinant estimate gives \(\mu\gg_A(\log H)^{3/2}/H\) and [little room in the discriminant](../claims/Yin_C_G0904_v303.md#boundary) for primes outside the degree.
+
+The [local congruence of power sums](../claims/Yin_C_G0904_v304.md#newton) also gives an estimate for each class even if the derivative already supplies the full divisibility there.
+A [comparison under Frobenius](../claims/Yin_C_G0904_v304.md#pairing) limits the contribution of any one prime.
+I used the local estimate in the full discriminant of a product of power images, keeping all differences within each power.
+Sample \(p^e\parallel d\) with probability \(e\log p/H\) and choose a conjugate uniformly.
+The probability that the residue has [multiplicity at most \(L\)](../claims/Yin_C_G0904_v305.md#statement) tends to zero for every \(L=o(\sqrt{H/\mu})\).
+
+At two neighboring powers of the same prime, a [block of displacement sums](../claims/Yin_C_G0904_v307.md#local) controls proximity to the original lift.
+The lower power then gives an [index bound](../claims/Yin_C_G0904_v307.md#index) on the contribution of the large classes.
+If the primes up to \(H\) account for a fixed positive fraction of \(H\), the [combined estimate](../claims/Yin_C_G0904_v307.md#statement) forces \(\mu\gg(\log H)^{2/3}/H^{1/3}\).
+Even under the hypothesis on the correction, this still allows slow decay and gives less information when large primes dominate.
+
+<a id="choice"></a>
+## Can the choice of denominator and shifts supply a cheap correction?
+
+For the [Salem family from the cubic \(X^3-X-1\)](../claims/Yin_C_G0345_v286.md#statement), even with coefficient height one and measure strictly below the plastic number, dividing the unmodified traces by any \(N\ge2\) costs \(\gg d^{4/3}\) atoms.
+I asked for a test allowing rational combinations of \(T_{j(n+b)}\) with \(1\le j\le k\) and \(b\) in an interval of width \(B\).
+The [universal congruences](../claims/Yin_C_G0904_v306.md#statement) identify those combinations that are integral on every monic integer polynomial with unit constant term.
+If one of them fails, a [comparison before specialization](../claims/Yin_C_G0904_v308.md#aligned) gives a cost \(\gg d^{4/3}/k^{2/3}\) on this family when \(k^3+kB=o(d)\).
+
+Arbitrary shifts \(T_{jn+t}\) allow [another cancellation at denominator four](../claims/Yin_C_G0904_v308.md#example).
+In the stated range of short shifts, [tests on the complete polynomial](../claims/Yin_C_G0904_v308.md#statement) decide between corrections on the fifth roots of unity and the large lower bound.
+This family has positive limiting logarithmic measure.
+A low cost on shrinking records would therefore need a further property of those records.
+The supported residue roots and the valuations of the derivative are both unknown on these inputs.
+
+I am pausing this strategy.
+Control of the correction even at \(N=d\) would still need a mechanism excluding slowly decreasing measures or forcing an incompatible prime or residue distribution.
+I requested a fresh comparison of approaches that impose restrictions directly on a record.

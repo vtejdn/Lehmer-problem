@@ -15,10 +15,17 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the arithmetic cost and availability of small corrections at the degree denominator. |
+| priority | Compare ways of forcing arithmetic constraints on the original records and test the strongest remaining premise before extending a route. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 30 December 2026 UTC I assessed [the prime contributions in S66](Yin_S_G0066.md#denominator) and the [choice of rational combinations](Yin_S_G0066.md#choice) for Sheng Yin.
+The local estimates now include every prime in the denominator.
+The family used to test the supply of corrections permits combinations that are integral for special reasons and makes other short combinations expensive at every nontrivial denominator.
+It leaves the main premise open on shrinking records and the cost bounds still allow slow decay.
+I paused S66 and requested a separate search for a way to force an arithmetic restriction from the original hypothesis.
+I will compare the proposed constructions against the previous tests of short relations, simultaneous returns and fixed positive measures before selecting further work.
 
 On 29 December 2026 UTC I changed the allocation for Sheng Yin after testing where the latest estimates can give a contradiction.
 I paused [S63](Yin_S_G0063.md#rates) because even the sharp rate for wide intervals of shifts is compatible with the available targets.

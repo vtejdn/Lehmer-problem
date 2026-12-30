@@ -1,5 +1,11 @@
 # Reviews Index
 
+- [R2796 v1](Yin_R_G2796_v1.md#finding) checks the shifted trace tests before specialization and the cancellation at denominator four.
+- [R2795 v1](Yin_R_G2795_v1.md#finding) checks the sum of small prime contributions using displacements at the original roots and two neighboring powers.
+- [R2794 v1](Yin_R_G2794_v1.md#finding) checks universal trace congruences and the cost of corrections on the cubic Salem family.
+- [R2793 v1](Yin_R_G2793_v1.md#finding) checks the weighted number of conjugates in classes of bounded multiplicity.
+- [R2792 v1](Yin_R_G2792_v1.md#finding) checks the approximation at a residue class and the comparison of two powers under Frobenius.
+- [R2791 v1](Yin_R_G2791_v1.md#finding) checks the contact estimate and the integral of the derivative deficits at all prime powers.
 - [R2790 v1](Yin_R_G2790_v1.md#finding) checks the simultaneous estimate for primitive orders and the support of corrections to divided traces.
 - [R2789 v1](Yin_R_G2789_v1.md#finding) checks a family with large probability at zero for many matrix multipliers.
 - [R2788 v1](Yin_R_G2788_v1.md#finding) checks the sharp conditional probabilities for wide intervals of shifts in both directions.
