@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the spectral upper estimate for periodic representatives allowing many common roots, and the remaining dense exponent sets for two rotations. |
+| priority | Test the spectral upper estimate using the trace recurrence, and seek actual identities on the surviving conjugates. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -103,8 +103,20 @@ For several exterior roots the [discriminant and matching tests](../claims/Yin_C
 [C979 v9](../claims/Yin_C_G0979_v9.md#limits) quantifies the degree required to cancel a later interval and leaves the interval starting at the input degree open.
 Moreover, [C979 v10](../claims/Yin_C_G0979_v10.md#statement) rules out bounded \(m(C)\) when the sum of the distinct placements is bounded by a fixed multiple of the largest.
 The [dense example](../claims/Yin_C_G0979_v10.md#family) has input measure bounded away from zero.
-Use it to test whether estimates on several grids at once can avoid the cost of the degree of the radical.
-Any extension to shrinking inputs must allow arbitrary translations respecting the divisibilities.
+The [test on several grids](../claims/Yin_C_G0979_v11.md#statement) forces growth on the [common odd dilation](../claims/Yin_C_G0979_v11.md#family) of the dense example after all cyclotomic factors are removed from the mean.
+The [translated example](../claims/Yin_C_G0979_v11.md#translation) evades that particular inequality, and [C979 v12](../claims/Yin_C_G0979_v12.md#statement) proves growth of order \((\log r)^2\) there by lifting the translation to an independent variable.
+For arbitrary offsets the [odd dilations in C996 v1](../claims/Yin_C_G0996_v1.md#statement) settle the supremum question in that lift, leaving the stated relative error in returning to one variable.
+
+For the actual placement exponents, the [grouped derivative bound](../claims/Yin_C_G0979_v13.md#statement) permits arbitrarily large gaps between a fixed number of intervals on which the ratio of the endpoints is at most a fixed power of twice the total multiplicity \(\lambda\).
+It bounds \(h-m(C)\) by a constant times \(\mu+\log(2\lambda)\).
+On a fixed number of intervals of bounded endpoint ratio [C996 v2](../claims/Yin_C_G0996_v2.md#statement) forces \(m(C)/\log\lambda\to\infty\) along every shrinking record sequence.
+This estimate uses interference between odd harmonics of different progressions in one variable, without a specialization error.
+
+I end tests confined to a bounded number of intervals of bounded ratio.
+A surviving choice with bounded \(m(C)\) must occupy unboundedly many dyadic intervals as well as many positions in one of them by [C979 v10, (7)](../claims/Yin_C_G0979_v10.md#statement).
+For the intermediate range \(M_*/\min M\le\lambda^K\) with \(K>0\) fixed, test the corresponding weighted sum of logarithms of tangents against a bound \(O_K(\log\lambda)\) when the number of occupied intervals grows.
+Excluding that bound would suffice by the grouped estimate.
+The original objective still requires a construction in a remaining case or a different supply of three small directions.
 
 <a id="trace-pencils"></a>
 ## Periodic representatives of the traces
@@ -127,10 +139,32 @@ This precludes covering the survivors by a bounded number of such grids.
 
 At [completely splitting primes](../claims/Yin_C_G0992_v4.md#split), even three nearby choices at the least period can remove an arbitrarily large fraction of the full grid.
 The [least period modulo five to the power of the degree](../claims/Yin_C_G0992_v4.md#statement) forces a full translate of size at least a constant times \(5^d/d^2\) and the [high levels](../claims/Yin_C_G0992_v4.md#levels) in the fastest trace components.
-Compare those compulsory points with the total number left by the same lift.
+At that least period [C992 v6](../claims/Yin_C_G0992_v6.md#statement) forces \(\gg 5^{d/3}/d^2\) negative weights for the three allowed lifts, with samples in that many distinct primary components.
+The [control without the recurrence](../claims/Yin_C_G0992_v6.md#model) has the numerical sparsity property and vanishing total expansion.
+It fails the trace congruences needed for integrality, so a lower bound for the number of exterior eigenvalues alone leaves the spectral problem open.
+Compare the compulsory points with the total number left by the same lift.
 In particular test whether a small total expansion is compatible with many primitive orders which share no grid of comparable size.
-The other remaining case is a large orbit of order \(m\) with \(m/\varphi(m)\) unbounded.
+[C992 v7](../claims/Yin_C_G0992_v7.md#statement) now excludes concentration on a single order \(q\), even when \(q/\varphi(q)\) is unbounded.
+At \(D=5^d\), writing \(x=\log(1/\mu)\), the bound \(m(B_+)=o(x)\) requires every active order to have \(\varphi(q)\ll N/x\) and hence requires \(\gg x\) distinct orders.
+Test how many different parts prime to five must occur in the same recurrence and what controls their contributions to the logarithmic mean.
+The [orbit argument](../claims/Yin_C_G0992_v7.md#covariance) uses high central moments of the number of reduced residues in one interval.
+An extension to arbitrary unions must address simultaneous fluctuations in the counts.
 A uniform divergent lower bound would exclude the prescription, while the required upper bound would address the original problem.
+
+<a id="surviving-factors"></a>
+## Which conjugates can survive the common divisor?
+
+For three products of the minors of four rows, [C994 v1](../claims/Yin_C_G0994_v1.md#statement) bounds the discrepancy between the prime valuations of their contents in terms of the measures after common division.
+For two paired levels of powers with a shifted column, \(4q^2\) divides the largest coefficient of the primitive relation, with an additional factor of two for even \(q\).
+The reduced measures have sum at least \(2\log q-O(\log\log(3q))\).
+The [four consecutive powers](../claims/Yin_C_G0994_v1.md#open) do not have this proved discrepancy.
+
+For coefficient fields of bounded degree over the field of roots of unity, [C995 v1](../claims/Yin_C_G0995_v1.md#statement) limits the nontorsion roots coming from radicals of products of conjugates.
+A bounded embedding average leaves only a root of unity times a rational power of one conjugate in this class.
+The broader statement about solvable extensions has a further exception involving the field of the blocks.
+Use the [cost of one line](../claims/Yin_C_G0995_v1.md#cost) to test whether actual additive identities of the remaining factors can survive after introducing arbitrary torsion factors in the third direction.
+An identity treating the conjugates as formal variables cannot decide all additive identities on the given algebraic roots.
+An obstruction depending only on the fixed record still needs a bound uniform in the degree for the original question.
 
 <a id="evidence"></a>
 ## Evidence Pointers

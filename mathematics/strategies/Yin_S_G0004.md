@@ -49,9 +49,13 @@ Alongside the test of third-line supply [S68](Yin_S_G0068.md#route) and [S57](Yi
 I resume the [single-record test](Yin_S_G0068.md#next-step) under the [new decision](../tasks/Yin_T_G0001_v1.md#decision-resume-pencils-and-ternary-multiples).
 A third line must have small normalized measure through an estimate using integrality, with a noncyclotomic term still present after division by the common polynomial.
 By [C990 v14](../claims/Yin_C_G0990_v14.md#limits), abundance in the same interval gives no selection of two such generators among the ternary multiples.
-The [test of two rotations](Yin_S_G0068.md#product-order) now requires control of many close auxiliary exponents together with the distribution of the exterior roots.
+The [test of two rotations](Yin_S_G0068.md#product-order) now requires simultaneous control of crowded dyadic intervals and an unbounded number of occupied scales.
 The [periodic trace pencil](Yin_S_G0068.md#trace-pencils) avoids a restriction on the number of exterior roots and turns the upper estimate into a question on the total logarithmic expansion of a cyclic shift with a changed row.
-Give the latter question priority and test separately whether the arithmetic of the dense exponent sets already rules out bounded measure.
+Test the actual distribution of surviving orders under the trace recurrence.
+The [negative Fourier samples](../claims/Yin_C_G0992_v6.md#statement) alone leave the sum of the exterior logarithms uncontrolled.
+For [products of conjugate roots](Yin_S_G0068.md#surviving-factors), the first tests now concern a common source of torsion factors and a surviving nontorsion root after normalization.
+I also assign a test of coefficientwise composition with real reciprocal kernels.
+Measure contraction would be useful only with simultaneous divisibility at every occupied coefficient and a nontrivial third direction.
 Keep the bivariate-parent, partner-height and dyadic-radical subroutes paused until a mechanism either supplies low-height partners / dimension-scale bidegrees on shrinking records or forces residue cancellation on a common multiplier.
 
 ## Preserved Sub-Mechanisms and Historical Milestone Anchors

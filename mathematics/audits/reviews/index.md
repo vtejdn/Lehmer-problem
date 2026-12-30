@@ -1,5 +1,18 @@
 # Reviews Index
 
+- [R2847 v1](Yin_R_G2847_v1.md#finding) Checks the uniform sampling estimate for an individual primitive orbit in the pencil of lifted power traces in C992 v7.
+- [R2846 v1](Yin_R_G2846_v1.md#finding) Checks the weighted sum on finitely many bands, the arithmetic mean and the attribution of the conjugate in Als26b for C996 v2.
+- [R2845 v1](Yin_R_G2845_v1.md#finding) Checks the height obstruction for coupled subsets, the scalar cases and the scope of the trace test in C998 v1.
+- [R2844 v1](Yin_R_G2844_v1.md#finding) Checks the necessary exterior roots for one cluster of moving angles and the real control in C997 v1.
+- [R2843 v1](Yin_R_G2843_v1.md#finding) Checks negative Fourier samples of the three trace lifts and the two examples in C992 v6.
+- [R2842 v1](Yin_R_G2842_v1.md#finding) Checks the Wronskian estimate for groups of orders and the interval-cover consequence in C979 v13.
+- [R2841 v1](Yin_R_G2841_v1.md#finding) Checks the integer inverse theorem inputs, reduced fractions and the application to a translated mean in C996 v1.
+- [R2840 v1](Yin_R_G2840_v1.md#finding) Checks the relative height bounds, exact minimum for mixed radicals and costs on individual lines in C995 v1.
+- [R2839 v1](Yin_R_G2839_v1.md#finding) Checks moment and equal-weight tests, the separating example and the sufficient real completion in C993 v3.
+- [R2838 v1](Yin_R_G2838_v1.md#finding) Checks common division, powered-row contents, primitive sections and field averages in C994 v1.
+- [R2837 v1](Yin_R_G2837_v1.md#finding) checks the Fourier lower bound, uniform specialization and translated exponents in C979 v12.
+- [R2836 v1](Yin_R_G2836_v1.md#finding) checks full cyclotomic removal in the resultant estimates, both dense examples and the loss under eight rotations in C979 v11.
+- [R2835 v1](Yin_R_G2835_v1.md#finding) checks the global height bound after cancellation and the common weighted averages at varying embeddings in C993 v2.
 - [R2834 v1](Yin_R_G2834_v1.md#finding) checks the change of grid, the two variance estimates and the consequences for all trace periods in C992 v5.
 - [R2833 v1](Yin_R_G2833_v1.md#finding) checks the split-prime construction and the surviving primitive orders at five in C992 v4.
 - [R2832 v1](Yin_R_G2832_v1.md#finding) checks the estimates for off-grid poles, the interval partition and the count of exceptional trace representatives in C992 v3.

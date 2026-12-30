@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [MV86](MV86/readme.md#overview) | Unaudited discovery overview and [the even central moment bound for reduced residues](MV86/readme.md#moments). |
+| [Als26b](Als26b/readme.md#overview) | Unaudited discovery overview and [the inverse Littlewood theorem for integer coefficients](Als26b/Yin_U001.md#inverse). |
+| [Als26](Als26/readme.md#overview) | Unaudited discovery overview and [inputs to the shorter inverse argument](Als26/Yin_U001.md#als26-u001). |
 | [Hal35](Hal35/readme.md#overview) | Unaudited discovery overview and [the finite matching criterion](Hal35/readme.md#representatives). |
 | [Lov25](Lov25/readme.md#overview) | Unaudited discovery overview of the PCMI exercises and [the intersecting example](Lov25/readme.md#example). |
 | [LSZ19](LSZ19/readme.md#overview) | Unaudited discovery overview of regularity and sunflowers and [the intersecting family](LSZ19/readme.md#rows). |

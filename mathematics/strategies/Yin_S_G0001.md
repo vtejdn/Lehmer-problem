@@ -63,7 +63,7 @@ A new upper bound needs to use the exact zero value in a stronger way or identif
 The [circulant construction in S41](Yin_S_G0041.md#circulant) fails its first tests of simultaneous integrality and vanishing displacement.
 
 The [Euler construction](Yin_S_G0068.md#product-order) attains arbitrarily high odd contact.
-On shrinking records the third measure diverges if there is just one exterior root or if the sum of the distinct placements is bounded by a fixed multiple of the largest.
+On shrinking records the third measure diverges if there is just one exterior root, if the sum of the distinct placements is bounded by a fixed multiple of the largest, or if the placements occupy [boundedly many dyadic intervals](../claims/Yin_C_G0996_v2.md#mean).
 The [periodic trace construction](Yin_S_G0068.md#trace-pencils) uses all conjugates and keeps the original roots under common division.
 I give priority to testing the required spectral upper bound for structured choices of representatives.
 The [central arithmetic obstruction](#central-obstruction-and-key-open-points) remains open under the [joint contract](../tasks/Yin_T_G0002_v1.md#contract).
@@ -74,8 +74,24 @@ In a separate test of a way to use the coefficients of the powers, [C993 v1](../
 Requiring the same polynomials and weights before and after squaring would force agreement with individual integral polynomials too far into the interval.
 Even exponentially small coefficient errors and negative mass cannot give such common weights.
 The [rational examples](../claims/Yin_C_G0993_v1.md#example) meet the two interval conditions at the first power and have a denominator at three.
-Test the necessary positivity on the unit circle before trying to obtain the common weights from arithmetic.
-In parallel, look for a direct identity among products of conjugates which would supply three surviving small directions.
+[C993 v3](../claims/Yin_C_G0993_v3.md#statement) resolves part of the test with real coefficients.
+A common law forces the Toeplitz matrix to be positive semidefinite and gives another inequality because inverse pairs have equal weights.
+The [separating example](../claims/Yin_C_G0993_v3.md#example) has positive measure bounded away from zero.
+A sufficient lower bound for the smallest eigenvalue gives one real polynomial matching the required coefficients.
+This construction does not control integrality.
+
+A different comparison now permits algebraic coefficients, arbitrary coefficient field degree and arbitrary common division.
+For \(G=d^{-1}\log D_{2d}(P)-2\mu\) in [C993 v2](../claims/Yin_C_G0993_v2.md#statement), agreement through a fixed positive fraction of the degree forces global polynomial height \(\gg G\) for any different polynomial of degree at most \(d\) with constant term one, on shrinking records.
+Thus a construction at cost \(o(G)\) on a subsequence of every shrinking sequence would suffice.
+The [single parameter weighting all subsets](../claims/Yin_C_G0998_v1.md#statement) instead costs at least a constant times \(d\) under its degree and height hypotheses, even after arbitrary rescaling of the difference.
+Test the [sum over the conjugates of the parameter](../claims/Yin_C_G0998_v1.md#trace), keeping the actual common content.
+Sublinear growth of its primitive coefficient height would still leave the smaller scale \(G\) to address.
+
+In the reverse direction, [C997 v1](../claims/Yin_C_G0997_v1.md#statement) tests the displacement of one cluster near one with bounded total angular displacement elsewhere.
+The [real example](../claims/Yin_C_G0997_v1.md#real) agrees with a cyclotomic polynomial on a growing initial interval and has vanishing total expansion.
+The integer condition forces many sufficiently deep exterior occurrences outside the moved cluster, violating the radial budget of that example.
+I leave [S41](Yin_S_G0041.md#circulant) paused pending an integral construction with controlled total expansion.
+In parallel with the trace sum I give priority to the [periodic pencil](Yin_S_G0068.md#trace-pencils) and to actual identities on the [surviving conjugates](Yin_S_G0068.md#surviving-factors).
 Neither comparison changes the requirement of one integral input or the scope of the objective.
 
 ## Preserved Historical Policies and Milestone Anchors
