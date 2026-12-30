@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the choice of exceptional [short inputs](#ordered) and the [arithmetic cost of signed residues](Yin_S_G0048.md#residue-sums). |
+| priority | Test the surviving trace coordinate on [symmetric returns](#ordered) and the cost of [signed residues](Yin_S_G0048.md#residue-sums). |
 
 <a id="adaptive-allocation"></a>
 ## Portfolio and allocation
@@ -139,10 +139,19 @@ The [test in the trace order](../claims/Yin_C_G1001_v6.md#statement) now gives t
 For any one subfamily of \(2^{d/2}\) lifts chosen in advance, at most \(10^{d/2}\exp(o(d))\) inputs give a nonzero primitive output of measure at most \(\tfrac14\log d-\log\log d\) in the two presentations before common division.
 Even after the indicated common divisions on the two coordinates, more than \(4^d\) actual small inputs survive with no such output.
 The character and the divisor can depend on the input.
-This leaves two separate requirements for a proof by these constructions.
-One needs either a way to select an exceptional input with a suitably small positive measure or a new estimate using information beyond the small squared readings.
-For the [opposite counting bound](../claims/Yin_C_G1001_v5.md#limits), a difference of two lifts would first have to meet the [necessary direction count](../claims/Yin_C_G1001_v6.md#pairs).
-I defer further common division on individual coordinates pending an arithmetic selection.
+The [new direction count](../claims/Yin_C_G1001_v7.md#statement) for success with probability bounded below now exceeds the number of ordered pairs in the prescribed family by an exponential factor.
+The necessary rate per degree for the relative norm is greater than \(\log 2+1/50\).
+Before common polynomial division, even allowing the pair and the output to depend on the input, the probability of a small nonzero primitive coordinate or norm tends to zero.
+The choice of family still precedes the input.
+This rules out an argument relying only on success at positive probability in that law.
+
+I now select [exceptional symmetric inputs](../claims/Yin_C_G1001_v8.md#statement) by resampling conditionally on the letters away from the paired positions and the differences within each pair.
+There are nonzero actual inputs satisfying the same averaged bound on squared readings.
+For every lift and every difference of two lifts in the prescribed family one trace coordinate vanishes and the other equals \(fh\bmod S\).
+For \(r=o(d)\) satisfying (2) there, \(h\) has at most \(r\) nonconstant terms in the trace basis and zero constant coordinate.
+Its values satisfy the [suffix equality](../claims/Yin_C_G1001_v8.md#suffix).
+Test the [inverse image of the remaining direction](../claims/Yin_C_G1001_v8.md#inverse) for a positive measure small enough to contradict the earlier degree minimum.
+The content bounds and vanishing of one coordinate leave the required upper estimate open.
 
 ## Preserved Historical Policies and Milestone Anchors
 

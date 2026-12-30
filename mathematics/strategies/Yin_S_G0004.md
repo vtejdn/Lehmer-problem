@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test [signed sums at the original poles](Yin_S_G0048.md#residue-sums) and [exceptional conjugates of trace representatives](Yin_S_G0068.md#partial-primes). |
+| priority | Test [signed cancellation at the original poles](Yin_S_G0048.md#residue-sums) and [denominators at primes dividing a trace period](Yin_S_G0068.md#partial-primes). |
 
 ## Breakthrough Target and Subroute Architecture
 
@@ -68,8 +68,12 @@ Keep the bivariate-parent and dyadic-radical subroutes paused until a mechanism 
 On 30 December 2026 UTC I select the signed sum test after the [degree bound at the original poles](Yin_S_G0048.md#residue-sums).
 The [determinant on the tensor square](Yin_S_G0068.md#tensor) supplies three normalized entries by cancelling the mixed factors.
 The simultaneous control of the remaining factors still needs an upper estimate.
-In the [periodic trace construction](Yin_S_G0068.md#partial-primes) a large number of frequencies can carry very small weights at typical embeddings.
-The size at the other embeddings and the cost of the same integral lift are both essential.
+In the [periodic trace construction](Yin_S_G0068.md#partial-primes) the determinant on the actual support absorbs the loss at primes dividing the modulus.
+This leaves the denominators at primes dividing the period.
+I select the test of a lift with those denominators and the full integral inverse identity.
+For the [sum over all poles](Yin_S_G0048.md#residue-sums), an arbitrary squarefree unit denominator of small total measure now forces a large sum of absolute residues if the nontorsion fraction stays bounded below.
+The construction must allow for signed cancellation or include enough additional poles.
+A low-height partner on the record itself remains to be constructed.
 
 ## Preserved Sub-Mechanisms and Historical Milestone Anchors
 

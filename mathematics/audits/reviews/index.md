@@ -1,5 +1,25 @@
 # Reviews Index
 
+- [R2930 v1](Yin_R_G2930_v1.md#finding) Checks the radial coefficient for arbitrary squarefree unit products, including both normalizations and absolute residues.
+- [R2929 v1](Yin_R_G2929_v1.md#finding) Checks symmetric inputs from actual returns, the vanishing coordinate and the inverse image test.
+- [R2928 v1](Yin_R_G2928_v1.md#finding) Checks the necessary count of directions and exclusion over all pairs of prescribed lifts.
+- [R2927 v1](Yin_R_G2927_v1.md#finding) Checks the radial tangent inequality for two degree parameters.
+- [R2926 v1](Yin_R_G2926_v1.md#finding) Checks that the loss at primes of the modulus is negligible relative to the actual determinant for periodic trace lifts.
+- [R2925 v1](Yin_R_G2925_v1.md#finding) Checks retention of the radial coefficient for all squarefree products of nontorsion units.
+- [R2924 v1](Yin_R_G2924_v1.md#finding) Checks selection of a fiber size boundary with a small log resultant.
+- [R2923 v1](Yin_R_G2923_v1.md#finding) Checks the discriminant and residue bound with arbitrary squarefree cyclotomic factors and changing nontorsion proportions.
+- [R2922 v1](Yin_R_G2922_v1.md#finding) Checks mixed Fourier sums over embeddings with unrestricted orders on one side.
+- [R2921 v1](Yin_R_G2921_v1.md#finding) Checks the unrestricted order estimate for squarefree products of nontorsion units.
+- [R2920 v1](Yin_R_G2920_v1.md#finding) Checks the reflected-root estimates and the endpoint and random coefficient tests for polynomial corrections.
+- [R2919 v1](Yin_R_G2919_v1.md#finding) Checks the comparison at all prime power levels and the surviving exceptional pairs.
+- [R2918 v1](Yin_R_G2918_v1.md#finding) Checks the variation estimates and incompatible drop conditions for two decreasing sequences.
+- [R2917 v1](Yin_R_G2917_v1.md#finding) Checks the localized comparison of unequal fibers and the layer endpoints.
+- [R2916 v1](Yin_R_G2916_v1.md#finding) Checks the criterion using the least occupied positions in prime coordinates.
+- [R2915 v1](Yin_R_G2915_v1.md#finding) Checks the comparison for centers of unequal prime fibers.
+- [R2914 v1](Yin_R_G2914_v1.md#finding) Checks the prime scale discriminant estimate with intersecting power images.
+- [R2913 v1](Yin_R_G2913_v1.md#finding) Checks the signed moments and overlapping groups at conjugate poles.
+- [R2912 v1](Yin_R_G2912_v1.md#finding) Checks the mean logarithmic Gram determinant at twice the torsion support size.
+- [R2911 v1](Yin_R_G2911_v1.md#finding) Checks the logarithmic discriminant and residue bound with arbitrary torsion factors.
 - [R2910 v1](Yin_R_G2910_v1.md#finding) Checks the excess at returning powers, the comparison for outside singletons, the layer entropy and the induction without a distinguished orbit.
 - [R2909 v1](Yin_R_G2909_v1.md#finding) Checks truncation, primitive angles, kernel overlap and the large exceptional contribution under the stated mean condition.
 - [R2908 v1](Yin_R_G2908_v1.md#finding) Checks all the layers, the distinguished factor, the scaled coefficient with an additive error and both applications.

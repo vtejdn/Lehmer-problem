@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the large conjugates required at [partial prime support](#partial-primes) and the new zeros of the [bordered determinant](#tensor). |
+| priority | Test the denominators at primes dividing the period in [trace lifts](#partial-primes) and the new zeros of the [bordered determinant](#tensor). |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -186,13 +186,24 @@ On the selection in [S48](Yin_S_G0048.md#selected-poles) a bound \(o(\log\log d)
 The [local modulus comparison](../claims/Yin_C_G0992_v14.md#statement) permits an algebraic integer denominator supported at any nonempty subset of the primes over a common rational prime comparable to or larger than the degree.
 When all the selected primes see exactly the same frequencies, the mean log modulus of the denominator is too small to keep the stated cost of the original orbit bounded.
 The same proof gives a [rectangular determinant comparison](../claims/Yin_C_G0992_v14.md#rectangle).
-A lower bound for that determinant at a fixed multiple of the number of frequencies remains open for arbitrary sets of roots of unity.
+The [mean log determinant at twice the support size](../claims/Yin_C_G0992_v16.md#statement) is at least \(c s\log\log s\) for \(s\) distinct roots of unity and \(s\) sufficiently large.
+The proof counts [ordered pairs retained under multiplication of their angles](../claims/Yin_C_G0992_v16.md#transport).
 
 The [truncated estimates](../claims/Yin_C_G0992_v15.md#statement) apply directly to the fraction on its actual support.
 For integral weights at \(s\) distinct poles with integrated positive logarithm \(o(\log s/\log\log(3s))\), almost every combination of index and embedding has modulus at most \(s^{-1+\epsilon}\) for each fixed \(\epsilon>0\).
 The same weights must have a mean positive log contribution of at least \((1-o(1))\log s\) from entries exceeding any fixed power of \(s\).
 The test concerns the coefficients in the fractions after normalization, so integrality of a numerator alone does not give the needed lower bound for their mean log modulus.
-I will test the rectangular estimate and the cost of concentrating the large entries in exceptional embeddings.
+In the notation of the [trace lift](../claims/Yin_C_G0992_v16.md#lifts), integrality of the weights before division by the modulus leaves a possible loss \(r_0b\) from the sum of log norms.
+The [mixed Fourier estimate](../claims/Yin_C_G0992_v17.md#statement) permits an indicator of the whole support against a vector on orders at most \(s^3\).
+Use a weighted average of the sets of visible frequencies over the primes dividing the modulus as the second vector.
+The [loss on every admissible support](../claims/Yin_C_G0992_v18.md#statement) is \(r_0b=o(\mathcal D_{2s}(S))\).
+In particular \(H_E\gg\log\log s\) when the Fourier weights are integral before division by the modulus.
+The comparison uses the determinant on the actual support, which may exceed the lower bound of order \(s\log\log s\).
+
+An integral coefficient lift alone can have Fourier weights with negative valuations at primes dividing \(T\).
+I select the test of these denominators in the integral inverse identity on the full grid.
+It must keep the actual congruences at all places over the modulus and the same archimedean mean.
+A choice that satisfies only one of the two conditions cannot provide the proposed low-height partner.
 
 <a id="surviving-factors"></a>
 ## Which conjugates can survive the common divisor?

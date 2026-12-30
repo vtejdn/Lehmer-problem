@@ -89,10 +89,42 @@ The [cyclotomic product comparison](../claims/Yin_C_G0933_v235.md#statement) pre
 If the total denominator is monic and squarefree, its degree is \(O(d)\) and its total measure tends to zero, [one orbit of preserved power degree](../claims/Yin_C_G0933_v236.md#statement) suffices for divergence with arbitrary remaining factors.
 For [arbitrary squarefree products of nontorsion units](../claims/Yin_C_G0933_v237.md#statement) the logarithm of the sum grows at least as a positive constant times the square root of the log inverse measure, up to a bounded loss.
 
-I select the test of grouping near poles in the signed sum while keeping all finite denominators.
-A contradiction would need to control the positive logarithm of the resulting function or force a small sum of absolute residues on a denominator meeting the proved hypotheses.
-For an improvement of the full product estimate, test the extra divisibility in the [completed products](../claims/Yin_C_G0933_v237.md#layers) at ramified primes and after several powers.
-Large auxiliary degrees and cancellation in the signed sum are still possible.
+The [logarithmic estimate](../claims/Yin_C_G0933_v238.md#statement) now applies even with arbitrary squarefree cyclotomic factors and arbitrary intersections under powering.
+For a monic squarefree unit denominator of positive measure \(\lambda\le1\) and nontorsion fraction \(\rho\), the logarithm of the sum of absolute residues at its roots is at least \(\rho\log(1/\lambda)/100-O(1)\).
+Here the numerator is integral and coprime to the denominator, and for algebraic integer coefficients one takes the embedding mean of this logarithm.
+This uses extra divisibility between [inertia images at one place](../claims/Yin_C_G0933_v238.md#inertia).
+
+Two sufficient conditions give the scale \(\rho u^{-1/3}\log(1/u)\) with \(u=\lambda/\rho\) and \(\rho/u^{1/3}\to\infty\) as \(u\to0\).
+The first counts [identifications at each prime](../claims/Yin_C_G0933_v239.md#statement) and allows arbitrary coincidences between the images at different powers.
+The second counts only [the least occupied positions](../claims/Yin_C_G0933_v242.md#statement) in each of the relevant prime coordinates.
+It uses [a center for each sufficiently symmetric incomplete fiber](../claims/Yin_C_G0933_v240.md#statement).
+The [all-depth estimate](../claims/Yin_C_G0933_v241.md#statement) for complete fibers leaves possible large resultants between neighboring levels.
+
+On 30 December 2026 UTC I removed the conditions on collisions for the order of growth.
+The [interval comparison](../claims/Yin_C_G0933_v243.md#statement) and [variation estimates for the layer data](../claims/Yin_C_G0933_v244.md#statement) give the lower bound \(c\lambda^{-1/3}\log(1/\lambda)-4\) for the log sum over [all poles of a unit denominator with no torsion roots](../claims/Yin_C_G0933_v245.md#statement) when the denominator is monic and squarefree.
+With an [arbitrary squarefree cyclotomic factor](../claims/Yin_C_G0933_v246.md#statement) the corresponding bound is \(c' s^{-1/3}\log^+(1/s)-4\) for \(s=\lambda/\rho^4\).
+The numerator is an algebraic integer Laurent polynomial coprime to this denominator, and the log sum at the roots of the denominator is averaged over embeddings.
+In particular making the whole sum bounded at small measure requires \(\rho\ll\lambda^{1/4}\).
+The [choice of a boundary among layer sizes](../claims/Yin_C_G0933_v247.md#statement) separates the singleton count from the large fibers up to a vanishing fraction, with controlled cross-resultant.
+The [full radial coefficient](../claims/Yin_C_G0933_v248.md#statement) survives for every squarefree product of nontorsion units.
+With [both degree counts in the tangent inequality](../claims/Yin_C_G0933_v249.md#statement) it also gives the [bound with arbitrary cyclotomic factors](../claims/Yin_C_G0933_v250.md#statement).
+For \(s\to0\) the lower bound is \(s^{-1/3}\log(1/s)(K(r)-o(1))\), with \(r\) taken on the whole denominator.
+The alternative normalization in (2) there has an additive error that can dominate the coefficient if \(\rho\to0\).
+This closes the comparison using absolute residues at this scale.
+I will test the signed integral on the original denominator and the effect of Fourier denominators at the additional torsion poles.
+A local congruence at a single prime or an upper estimate for absolute residues with unbounded dilution would still need to supply a low-height partner on the selected records.
+
+For the signed sum, the [overlapping group comparison](../claims/Yin_C_G0904_v331.md#statement) applies to any subset of the original orbit with algebraic integer numerator nonzero on that subset.
+Write \(k\sim(2/\mu)^{1/3}\) for the even integer there.
+If \(d/n\le k^{B+o(1)}\) with \(B\) fixed, the mean logarithm of the scale in (4) there is at least \((1/(2(1+B))-o(1))k\log k\).
+This restricts the proposed bound for a decomposition into groups at each embedding.
+The positive logarithm of the actual fraction still allows cancellation between groups and changes under addition of a polynomial.
+The [Taylor coefficient test](../claims/Yin_C_G0904_v331.md#masks) allows arbitrary masks of the inverse power series.
+For every shrinking sequence of strict records the [reflected values](../claims/Yin_C_G0904_v332.md#statement) already exclude low integral cost on all initial segments.
+Even for complex polynomial corrections the positive log integral is bounded below by a constant times \(\mu^{-1/3}\) when the numerator span is at most \(d\).
+Independent Bernoulli choices with probabilities bounded away from zero and one have the same order of lower bound in expectation, uniformly over the available length.
+To choose an exceptional long mask, test the small nonzero coefficients required at both ends against the decay from the reflected interior roots.
+The mean over random masks gives no control of the minimum.
 
 <a id="coherent"></a>
 ## Corrections on an entire block
