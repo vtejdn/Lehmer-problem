@@ -15,10 +15,15 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare ways of forcing arithmetic constraints on the original records and test the strongest remaining premise before extending a route. |
+| priority | Test disjointness for positive sums and compare its arithmetic content to alternative ways of obtaining an upper bound or a construction. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 30 December 2026 UTC I opened [S67](Yin_S_G0067.md#disjoint) for Sheng Yin and assessed the [signed and positive counts](Yin_S_G0067.md#comparison).
+I assigned separate tests of the constraint that the sets share no exponents and the possible improvements to the rank bound.
+The first counts leave open the effect of this constraint for three or more sums with positive coefficients.
+While that comparison continues, I requested an independent strategy search for an arithmetic upper bound on the actual records or a construction that does not take a target of small positive measure as input.
 
 On 30 December 2026 UTC I assessed [the prime contributions in S66](Yin_S_G0066.md#denominator) and the [choice of rational combinations](Yin_S_G0066.md#choice) for Sheng Yin.
 The local estimates now include every prime in the denominator.

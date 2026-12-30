@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Ope26ad](Ope26ad/readme.md#overview) | Unaudited discovery overview of the fixed-petal sunflower bound. |
 | [Wan26](Wan26/readme.md#overview) | Unaudited discovery overview of the nonreciprocal spectrum and sparse quotients. |
 | [OSW12](OSW12/readme.md#overview) | Unaudited discovery overview of universal sampling and [Yin’s check of the prime power criterion and zero sets](OSW12/Yin_U001.md#osw12-u001). |
 | [Naz97](Naz97/readme.md#overview) | Unaudited discovery overview of the coefficient problem and [the one sign argument](Naz97/readme.md#signs). |

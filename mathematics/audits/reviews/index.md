@@ -1,5 +1,8 @@
 # Reviews Index
 
+- [R2799 v1](Yin_R_G2799_v1.md#finding) checks the limit of the rank calculation with linear labels, including the example with increasing weights.
+- [R2798 v1](Yin_R_G2798_v1.md#finding) checks the directed counting argument for disjoint equal sums on masks and the lower bound from a positive real root.
+- [R2797 v1](Yin_R_G2797_v1.md#finding) checks the exponential rates for signed sums at prescribed even lengths and the threshold for common values at equal lengths.
 - [R2796 v1](Yin_R_G2796_v1.md#finding) checks the shifted trace tests before specialization and the cancellation at denominator four.
 - [R2795 v1](Yin_R_G2795_v1.md#finding) checks the sum of small prime contributions using displacements at the original roots and two neighboring powers.
 - [R2794 v1](Yin_R_G2794_v1.md#finding) checks universal trace congruences and the cost of corrections on the cubic Salem family.
