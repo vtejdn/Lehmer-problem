@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R2834 v1](Yin_R_G2834_v1.md#finding) checks the change of grid, the two variance estimates and the consequences for all trace periods in C992 v5.
+- [R2833 v1](Yin_R_G2833_v1.md#finding) checks the split-prime construction and the surviving primitive orders at five in C992 v4.
+- [R2832 v1](Yin_R_G2832_v1.md#finding) checks the estimates for off-grid poles, the interval partition and the count of exceptional trace representatives in C992 v3.
+- [R2831 v1](Yin_R_G2831_v1.md#finding) checks the separate and simultaneous cyclotomic averages, use of integral coefficients and both examples in C993 v1.
+- [R2830 v1](Yin_R_G2830_v1.md#finding) checks the grid products, Taylor conditions and uniform bound for the fraction of exceptional choices in C992 v2.
+- [R2829 v1](Yin_R_G2829_v1.md#finding) checks the construction, spectrum count, coefficient restrictions and examples for the periodic trace pencil in C992 v1.
+- [R2828 v1](Yin_R_G2828_v1.md#finding) checks the cancellation estimate, the fourth moment, the concentration of the placements and the dense example in C979 v10.
+- [R2827 v1](Yin_R_G2827_v1.md#finding) checks the odd Euler exponents on a moving interval, both degree comparisons and the late ranges of C979 v9.
+- [R2826 v1](Yin_R_G2826_v1.md#finding) checks the individual residues, discriminant cost, distinct opposite partners and the lower bounds of C979 v8.
+- [R2825 v1](Yin_R_G2825_v1.md#finding) checks the prescribed order, the bound for a fixed relative interval and the unresolved extension in C979 v7.
 - [R2824 v1](Yin_R_G2824_v1.md#finding) checks the averaged cost in C979 v6, the rational and integral examples and the finite calculation of J223.
 - [R2823 v1](Yin_R_G2823_v1.md#finding) checks all four parts of C991 v1, including the attained denominator bound and obstructions for integral reflections.
 - [R2822 v1](Yin_R_G2822_v1.md#finding) checks the exceptional set for arbitrary rotated ternary partners in C990 v14, including the conditional Salem application.

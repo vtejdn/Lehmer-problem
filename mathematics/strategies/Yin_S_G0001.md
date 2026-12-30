@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Coordinate the remaining test of third-line supply in [S68](Yin_S_G0068.md#next-step) after the [comparison with nonzero values](Yin_S_G0069.md#obstruction). |
+| priority | Test whether arithmetic relations across powers or a sparse choice of trace representatives can supply the missing upper bound in [S68](Yin_S_G0068.md#next-step). |
 
 <a id="adaptive-allocation"></a>
 ## Portfolio and allocation
@@ -62,10 +62,21 @@ And [C990 v14](../claims/Yin_C_G0990_v14.md#salem) shows that the full lower cou
 A new upper bound needs to use the exact zero value in a stronger way or identify exceptionally structured pairs.
 The [circulant construction in S41](Yin_S_G0041.md#circulant) fails its first tests of simultaneous integrality and vanishing displacement.
 
-I therefore concentrate on [S68](Yin_S_G0068.md#next-step) under [S4](Yin_S_G0004.md#route).
-After eliminating a common factor, determine whether the Taylor coefficients of the original record can be used to control the third line.
-A useful estimate must survive cyclotomic factors chosen to cancel any prescribed initial segment of the quotient.
-A divergent lower bound in such a model would eliminate that construction and would still leave the original objective open.
+The [Euler construction](Yin_S_G0068.md#product-order) attains arbitrarily high odd contact.
+On shrinking records the third measure diverges if there is just one exterior root or if the sum of the distinct placements is bounded by a fixed multiple of the largest.
+The [periodic trace construction](Yin_S_G0068.md#trace-pencils) uses all conjugates and keeps the original roots under common division.
+I give priority to testing the required spectral upper bound for structured choices of representatives.
+The [central arithmetic obstruction](#central-obstruction-and-key-open-points) remains open under the [joint contract](../tasks/Yin_T_G0002_v1.md#contract).
+
+I checked each remaining main strategy and its restart conditions again after the comparison with nonzero values.
+Every main strategy eligible for further investigation has already received an initial test.
+In a separate test of a way to use the coefficients of the powers, [C993 v1](../claims/Yin_C_G0993_v1.md#statement) gives positive averages of cyclotomic polynomials for each initial interval separately.
+Requiring the same polynomials and weights before and after squaring would force agreement with individual integral polynomials too far into the interval.
+Even exponentially small coefficient errors and negative mass cannot give such common weights.
+The [rational examples](../claims/Yin_C_G0993_v1.md#example) meet the two interval conditions at the first power and have a denominator at three.
+Test the necessary positivity on the unit circle before trying to obtain the common weights from arithmetic.
+In parallel, look for a direct identity among products of conjugates which would supply three surviving small directions.
+Neither comparison changes the requirement of one integral input or the scope of the objective.
 
 ## Preserved Historical Policies and Milestone Anchors
 

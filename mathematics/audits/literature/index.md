@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Hal35](Hal35/readme.md#overview) | Unaudited discovery overview and [the finite matching criterion](Hal35/readme.md#representatives). |
 | [Lov25](Lov25/readme.md#overview) | Unaudited discovery overview of the PCMI exercises and [the intersecting example](Lov25/readme.md#example). |
 | [LSZ19](LSZ19/readme.md#overview) | Unaudited discovery overview of regularity and sunflowers and [the intersecting family](LSZ19/readme.md#rows). |
 | [FG13](FG13/readme.md#overview) | Unaudited discovery overview of spectral functions and [the inequality for principal minors](FG13/readme.md#minors). |

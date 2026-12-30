@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a construction using the integer coefficients can supply the missing upper bound after eliminating shared factors. |
+| priority | Test the spectral upper estimate for periodic representatives allowing many common roots, and the remaining dense exponent sets for two rotations. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -74,11 +74,11 @@ The [exceptional set in C990 v14](../claims/Yin_C_G0990_v14.md#statement) is sma
 For every remaining first word and every rotated ternary partner in that window, cancellation leaves positive measure bounded away from zero in the embedding average of the first polynomial, unless the two normalized trimmed entries coincide.
 I end selection by the size of that family alone.
 
-I now test the construction \(A=P Q_1,\ B=P(\zeta X)Q_2(\zeta X)\) for coprime cofactors of small measure and a nontrivial root of unity \(\zeta\).
+I tested \(A=P Q_1,\ B=P(\zeta X)Q_2(\zeta X)\) for coprime cofactors of small measure and a nontrivial root of unity \(\zeta\).
 For a root of unity \(u\ne1\) require the normalized difference \((A-uB)/(1-u)\) to have integral coefficients in the cyclotomic field.
 The test must also retain a nontorsion root and control the maximum over embeddings after cancellation.
-In particular, allow the two cofactors to be built from the integer Euler exponents of \(P\) through a prescribed order at least its degree.
-Check whether the first discrepancy of the cofactor products controls the discrepancy of the original record under rotation and whether the cost of the third line remains bounded.
+The results below leave a test of dense sets of auxiliary exponents.
+I give priority to a second construction in which the cofactor arises from a period of the integer power traces.
 A real or rational perturbation tests which part of the argument uses integrality.
 Close a construction if it erases the entire nontorsion input, needs unbounded relative field degree or provably cannot give the required small upper bound.
 
@@ -97,8 +97,40 @@ This closes the [eighth-root construction](../claims/Yin_C_G0979_v6.md#eighth) a
 The [perturbation with denominators at three](../claims/Yin_C_G0979_v6.md#real) keeps the averaged cost bounded, identifying the need for global integrality in the divergence argument.
 
 The determinant contains the common factor \(P P_\zeta\) with constant term one, so its order depends only on the cofactors.
-The outstanding test is to make that order small while prescribing a large order of agreement with a quotient of cyclotomic products.
-Any proposed upper estimate must be uniform in the degree used to prescribe this agreement.
+[C979 v7](../claims/Yin_C_G0979_v7.md#orders) makes the order two while forcing agreement through order \(N-1\) in the odd part for any odd \(N\ge\max(5,d)\).
+For shrinking records with one exterior root, [C979 v8](../claims/Yin_C_G0979_v8.md#consequences) gives \(m(C)\gg e^{N\mu}/N\) for the arithmetic mean with every allowed choice of the auxiliary exponents.
+For several exterior roots the [discriminant and matching tests](../claims/Yin_C_G0979_v8.md#statement) exclude sufficiently late orders and force very close opposite pairs for sufficiently deep roots if \(m(C)\) stays bounded.
+[C979 v9](../claims/Yin_C_G0979_v9.md#limits) quantifies the degree required to cancel a later interval and leaves the interval starting at the input degree open.
+Moreover, [C979 v10](../claims/Yin_C_G0979_v10.md#statement) rules out bounded \(m(C)\) when the sum of the distinct placements is bounded by a fixed multiple of the largest.
+The [dense example](../claims/Yin_C_G0979_v10.md#family) has input measure bounded away from zero.
+Use it to test whether estimates on several grids at once can avoid the cost of the degree of the radical.
+Any extension to shrinking inputs must allow arbitrary translations respecting the divisibilities.
+
+<a id="trace-pencils"></a>
+## Periodic representatives of the traces
+
+In [C992 v1](../claims/Yin_C_G0992_v1.md#statement) the common divisor of \(A=P(1-X^T)\) and \(B_\pm=A\pm iL\) divides \(1-X^T\).
+The three directions are normalized over the Gaussian integers and both embeddings give the same cost.
+It would suffice to find trace representatives with the [small total expansion](../claims/Yin_C_G0992_v1.md#limits) there on a subsequence of every shrinking sequence of records.
+The positive gap theorem supplies a contradiction given that upper estimate.
+The nearest representatives at \(D=5^d\) fail the [initial coefficient condition](../claims/Yin_C_G0992_v1.md#growth).
+The [perturbation at three](../claims/Yin_C_G0992_v1.md#rational) satisfies the congruence and the analytic estimate while losing integrality.
+
+With at least two independent choices per symmetric orbit, [C992 v2](../claims/Yin_C_G0992_v2.md#statement) bounds the fraction of lifts with \(m(B_+)\le\log(1/\mu)/96\) by \(\exp(-cT\log(1/\mu)/\log T)\).
+At \(D=5^d\), [C992 v3](../claims/Yin_C_G0992_v3.md#statement) leaves at most \(\exp(o(T))\) choices with bounded third measure out of three options per orbit.
+Their surviving fraction tends to zero.
+[C992 v5](../claims/Yin_C_G0992_v5.md#statement) removes the restriction on the period from this count and permits an arbitrary fixed bound on the number of choices.
+It also tests every grid after common division.
+For \(D=5^d\), write \(N\) for the number of surviving points.
+If \(m(B_+)=o(\log(1/\mu))\), then for every fixed \(C>0\) each grid of order at most \(CN\) contains only \(o(N)\) survivors, uniformly in that order.
+This precludes covering the survivors by a bounded number of such grids.
+
+At [completely splitting primes](../claims/Yin_C_G0992_v4.md#split), even three nearby choices at the least period can remove an arbitrarily large fraction of the full grid.
+The [least period modulo five to the power of the degree](../claims/Yin_C_G0992_v4.md#statement) forces a full translate of size at least a constant times \(5^d/d^2\) and the [high levels](../claims/Yin_C_G0992_v4.md#levels) in the fastest trace components.
+Compare those compulsory points with the total number left by the same lift.
+In particular test whether a small total expansion is compatible with many primitive orders which share no grid of comparable size.
+The other remaining case is a large orbit of order \(m\) with \(m/\varphi(m)\) unbounded.
+A uniform divergent lower bound would exclude the prescription, while the required upper bound would address the original problem.
 
 <a id="evidence"></a>
 ## Evidence Pointers
