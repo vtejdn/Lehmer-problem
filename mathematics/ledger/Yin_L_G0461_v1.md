@@ -11,7 +11,6 @@ It complements the [integer finite free variants](Yin_L_G0460_v1.md#scope-and-so
 The coordinating AI agent checked the source statements, coefficient conversions and exact examples as ordinary checks within this exposition.
 No independent project review, new Claim assessment or unrestricted Lehmer resolution is asserted.
 
-<a id="sources-and-scope"></a>
 ## Sources and scope
 
 The normalized derivative and convolution estimate use Pri08, Igor E. Pritsker, Polynomial inequalities, Mahler's measure, and multipliers, in Number Theory and Polynomials (2008), printed pp. 255-276.

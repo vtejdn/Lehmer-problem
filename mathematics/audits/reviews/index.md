@@ -1,5 +1,27 @@
 # Reviews Index
 
+- [R2869 v1](Yin_R_G2869_v1.md#finding) Checks the proportion estimate with order patterns, two samples and the quantitative cost of the descent in C904 v311.
+- [R2868 v1](Yin_R_G2868_v1.md#finding) Checks the restrictions on a single integral output, including the initial index determinant and the congruence test, in C999 v11.
+- [R2867 v1](Yin_R_G2867_v1.md#finding) Checks the repeated denominator, a centered correction, the grid estimate and expansion in C992 v9.
+- [R2866 v1](Yin_R_G2866_v1.md#finding) Checks movement inside one block, the exact orbit obtained by descent and comparison with smaller record degrees in C904 v310.
+- [R2865 v1](Yin_R_G2865_v1.md#finding) Checks both evaluations of the paired terms, content, field heights and the corrected coprimality explanation in C998 v3.
+- [R2864 v1](Yin_R_G2864_v1.md#finding) Checks the simultaneous modular conditions, signed carry count and degree test in C993 v4.
+- [R2863 v1](Yin_R_G2863_v1.md#finding) Checks the exact boundary multiplicities and the absolute gap under the two-output hypothesis in C999 v10.
+- [R2862 v1](Yin_R_G2862_v1.md#finding) Checks the dependence of interpolation on the local parameters and the mean of the joint height in C999 v9.
+- [R2861 v1](Yin_R_G2861_v1.md#finding) Checks descent for products of conjugate denominators and the quantitative bound for whole pole classes in C904 v309.
+- [R2860 v1](Yin_R_G2860_v1.md#finding) Checks the relative bound for the sum of pole heights with local scalings in C147 v322, including two estimates in AD07.
+- [R2859 v1](Yin_R_G2859_v1.md#finding) Checks the strict radius estimate, subset covariances and denominator of the two unit outputs in C999 v8.
+- [R2858 v1](Yin_R_G2858_v1.md#finding) Checks local ordering, the signed pair estimate and averaged parameter bounds over arbitrary number fields in C999 v7.
+- [R2857 v1](Yin_R_G2857_v1.md#finding) Checks the finite test for only odd interior exponents, the sign equations and the orbit conditions in C1000 v1.
+- [R2856 v1](Yin_R_G2856_v1.md#finding) Checks strict Mahler contraction, the equality cases and the bound on the loss in C999 v6.
+- [R2855 v1](Yin_R_G2855_v1.md#finding) Checks the replacement polynomials on arbitrary occupied subsets and their joint heights in C999 v5.
+- [R2854 v1](Yin_R_G2854_v1.md#finding) Checks the separated-root obstruction for rational quadrature, common content and the midpoint in C998 v2.
+- [R2853 v1](Yin_R_G2853_v1.md#finding) Checks the estimates uniform in the first occupied index and the later even index in C999 v4.
+- [R2852 v1](Yin_R_G2852_v1.md#finding) Checks interpolation for a positive proportion of occupied indices and the arithmetic comparison at two and four in C999 v3.
+- [R2851 v1](Yin_R_G2851_v1.md#finding) Checks coefficient composition, content, field degree and the two-index restrictions in C999 v2.
+- [R2850 v1](Yin_R_G2850_v1.md#finding) Checks the joint height from a proportional prefix and the fixed even index test in C999 v1.
+- [R2849 v1](Yin_R_G2849_v1.md#finding) Checks finiteness for one fixed record, common substitution and rotation in C995 v2.
+- [R2848 v1](Yin_R_G2848_v1.md#finding) Checks the arbitrary grid estimate and the exact diffuse support of an actual Salem trace family in C992 v8.
 - [R2847 v1](Yin_R_G2847_v1.md#finding) Checks the uniform sampling estimate for an individual primitive orbit in the pencil of lifted power traces in C992 v7.
 - [R2846 v1](Yin_R_G2846_v1.md#finding) Checks the weighted sum on finitely many bands, the arithmetic mean and the attribution of the conjugate in Als26b for C996 v2.
 - [R2845 v1](Yin_R_G2845_v1.md#finding) Checks the height obstruction for coupled subsets, the scalar cases and the scope of the trace test in C998 v1.

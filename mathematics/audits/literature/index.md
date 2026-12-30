@@ -222,7 +222,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [ABR01](ABR01/readme.md) | Source and edition notes |
 | [ABT99](ABT99/readme.md) | [The sum of the points of a scale-invariant Poisson process](ABT99/Yin_U001.md#abt99-u001) |
 | [AD00](AD00/readme.md) | [Yin_U001](AD00/Yin_U001.md) |
-| [AD07](AD07/readme.md) | [Unconditional relative height and the rational-base constant](AD07/Yin_U001.md#rational-base) |
+| [AD07](AD07/readme.md) | [Unconditional relative height and the rational-base constant](AD07/Yin_U001.md#rational-base) and [the final estimates at a quadratic base](AD07/Yin_U001.md#fixed-base-estimates). |
 | [AD22](AD22/readme.md) | [Power fields](AD22/Yin_U001.md#power-field) and [Galois closures of lacunary roots](AD22/Yin_U001.md#lacunary) |
 | [AD99](AD99/readme.md) | [Yin_U001](AD99/Yin_U001.md) |
 | [ADZ14](ADZ14/readme.md) | [Yin_U001](ADZ14/Yin_U001.md) |
@@ -242,7 +242,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [AZ10](AZ10/readme.md) | [Yin_U001](AZ10/Yin_U001.md) |
 | [AZ90](AZ90/readme.md) | [Yin_U001](AZ90/Yin_U001.md) |
 | [Ban95](Ban95/readme.md) | [Cube covering and the dual first minimum](Ban95/Yin_U001.md#cube-covering) |
-| [BBL09](BBL09/readme.md#edition) | [Newton inequalities](BBL09/Yin_U001.md#bbl09-u001) · [Determinant stability and the preprint proof](BBL09/Yin_U002.md#determinant) |
+| [BBL09](BBL09/readme.md#edition) | [Newton inequalities](BBL09/Yin_U001.md#bbl09-u001) · [Determinant stability and the preprint proof](BBL09/Yin_U002.md#determinant) · [Coincidence on a disk](BBL09/readme.md#disk-coincidence) |
 | [BCCT08](BCCT08/readme.md) | [Geometric Brascamp–Lieb data and the Gaussian projection inequality](BCCT08/Yin_U001.md#geometric-data) |
 | [BCP82](BCP82/readme.md) | [Order bound with restricted composition factors](BCP82/Yin_U001.md#composition-factors) |
 | [BDGY21](BDGY21/readme.md) | [Principal angles between cluster subspaces and comparison with time-coordinate leverage](BDGY21/Yin_U001.md#cluster-angles) |
@@ -529,7 +529,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Pet20](Pet20/readme.md) | [Yin_U001](Pet20/Yin_U001.md) |
 | [Pol20](Pol20/readme.md) | [Yin_U001](Pol20/Yin_U001.md) |
 | [Pon05](Pon05/readme.md) | [Yin_U001](Pon05/Yin_U001.md) on the height of each nontorsion point of a plane torus curve |
-| [Pri08](Pri08/readme.md) | Source and access limits; [L461](../../ledger/Yin_L_G0461_v1.md#sources-and-scope): selected composition and normalized-derivative estimates |
+| [Pri08](Pri08/readme.md) | [Chapter overview](Pri08/readme.md#overview), [Szegő composition at complex coefficients](Pri08/readme.md#composition), [normalized derivatives and earlier reading](../../ledger/Yin_L_G0461_v1.md#sources-and-scope). |
 | [Pri11](Pri11/readme.md) | [Yin_U001](Pri11/Yin_U001.md), [Yin_U002](Pri11/Yin_U002.md) |
 | [QY26](QY26/readme.md) | [Yin_U001](QY26/Yin_U001.md), [Yin_U002](QY26/Yin_U002.md) |
 | [QZ19](QZ19/readme.md) | [Yin_U001](QZ19/Yin_U001.md) |
@@ -666,3 +666,5 @@ The source notes and units own their editions, inspected passages and actual ins
 | [PM26](PM26/readme.md#edition) | [Three-coordinate convention](Ope26u/Yin_U001.md#comparisons) and the use of small-order twists to isolate a cyclotomic factor. |
 | [PM26b](PM26b/readme.md#edition) | Bounds for the total primitive weight and their degree dependence. |
 | [MV73](MV73/readme.md#edition) | Brun–Titchmarsh inequality for a segment of a reduced arithmetic progression. |
+| [HW87](HW87/readme.md#overview) | [Two independent samples and permutation of the pooled list](HW87/readme.md#two-samples). |
+| [Sri11](Sri11/readme.md#overview) | [Orthogonal chains and uniform averages over disjoint subsets](Sri11/readme.md#inclusion). |

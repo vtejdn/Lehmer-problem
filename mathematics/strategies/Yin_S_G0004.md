@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a source of small measure for a third line that retains a nontorsion root after the common divisor is removed. |
+| priority | Test integral corrections to residues on individual records in [S48](Yin_S_G0048.md#selected-poles) alongside the expansion estimate for trace representatives in [S68](Yin_S_G0068.md#trace-pencils). |
 
 ## Breakthrough Target and Subroute Architecture
 
@@ -54,9 +54,14 @@ The [periodic trace pencil](Yin_S_G0068.md#trace-pencils) avoids a restriction o
 Test the actual distribution of surviving orders under the trace recurrence.
 The [negative Fourier samples](../claims/Yin_C_G0992_v6.md#statement) alone leave the sum of the exterior logarithms uncontrolled.
 For [products of conjugate roots](Yin_S_G0068.md#surviving-factors), the first tests now concern a common source of torsion factors and a surviving nontorsion root after normalization.
-I also assign a test of coefficientwise composition with real reciprocal kernels.
-Measure contraction would be useful only with simultaneous divisibility at every occupied coefficient and a nontrivial third direction.
-Keep the bivariate-parent, partner-height and dyadic-radical subroutes paused until a mechanism either supplies low-height partners / dimension-scale bidegrees on shrinking records or forces residue cancellation on a common multiplier.
+I end the two-output test for real reciprocal Szegő kernels after [C999 v10](../claims/Yin_C_G0999_v10.md#statement).
+For monic reciprocal integer inputs of even degree, integrality at every coefficient and the prescribed realizations of the two additional directions at all embeddings imply an absolute gap.
+This allows arbitrary field degrees and multiplicities of factors.
+The [separate single-output test](Yin_S_G0068.md#kernel-outputs) has a different integrality condition and supplies no third line on its own.
+
+I resume the [construction of partners in S48](Yin_S_G0048.md#selected-poles) at a new threshold.
+The new selection and a formula for the correction on a subset of conjugates make it possible to test the origin of the poles separately from the mean size.
+Keep the bivariate-parent and dyadic-radical subroutes paused until a mechanism supplies dimension-scale bidegrees on shrinking records or forces residue cancellation on a common multiplier.
 
 ## Preserved Sub-Mechanisms and Historical Milestone Anchors
 

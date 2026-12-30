@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether arithmetic relations across powers or a sparse choice of trace representatives can supply the missing upper bound in [S68](Yin_S_G0068.md#next-step). |
+| priority | Seek a simultaneous lift of the power traces with small integral cost on the [selected records](Yin_S_G0048.md#selected-poles), and test the signed carries of common cyclotomic products. |
 
 <a id="adaptive-allocation"></a>
 ## Portfolio and allocation
@@ -84,14 +84,30 @@ A different comparison now permits algebraic coefficients, arbitrary coefficient
 For \(G=d^{-1}\log D_{2d}(P)-2\mu\) in [C993 v2](../claims/Yin_C_G0993_v2.md#statement), agreement through a fixed positive fraction of the degree forces global polynomial height \(\gg G\) for any different polynomial of degree at most \(d\) with constant term one, on shrinking records.
 Thus a construction at cost \(o(G)\) on a subsequence of every shrinking sequence would suffice.
 The [single parameter weighting all subsets](../claims/Yin_C_G0998_v1.md#statement) instead costs at least a constant times \(d\) under its degree and height hypotheses, even after arbitrary rescaling of the difference.
-Test the [sum over the conjugates of the parameter](../claims/Yin_C_G0998_v1.md#trace), keeping the actual common content.
-Sublinear growth of its primitive coefficient height would still leave the smaller scale \(G\) to address.
+For the [sum over conjugates](../claims/Yin_C_G0998_v2.md#statement), one largest modulus with the stated separation gives a lower bound through half the degree, even for the permitted rational quadratures.
+This applies to the ordinary trace on shrinking Salem inputs.
+For the ordinary trace, [C998 v3](../claims/Yin_C_G0998_v3.md#statement) resolves the two-root cancellation test.
+Its coefficient bound includes the midpoint, but the growing bound on height after removing content requires a distance from the midpoint or another argument.
+I stop use of a dominant conjugate alone to seek the small upper bound.
+
+For residues at several primes, [C993 v4](../claims/Yin_C_G0993_v4.md#statement) tests the first coefficients after division by one common cyclotomic product.
+The cost can be bounded in terms of the norm of the signed carries or the number of changes among indices with the same residue labels.
+The [Salem example](../claims/Yin_C_G0993_v4.md#salem) satisfies two congruences with a common product of degree five.
+The centered bound there costs degree exponential in the length of the initial interval, and the measures tend to a positive constant.
+A further test needs actual control of the signed carries on shrinking inputs, for instance on the [two-prime scale](../claims/Yin_C_G0993_v4.md#limits).
+
+In another comparison, [C904 v310](../claims/Yin_C_G0904_v310.md#statement) uses a decrease in the least positive measure between degrees at most \(\sqrt d\) and degree \(d\).
+If the gap fails, this selects a shrinking sequence on which a bounded joint height permits only boundedly many inverse pairs of poles even after extending the coefficient field arbitrarily.
+All nonzero nontorsion poles must come from the input.
+I give priority to [constructing integral partners on this selection](Yin_S_G0048.md#selected-poles).
+The requirement of a full orbit is relaxed.
+The global upper bound itself remains open on the original contract.
 
 In the reverse direction, [C997 v1](../claims/Yin_C_G0997_v1.md#statement) tests the displacement of one cluster near one with bounded total angular displacement elsewhere.
 The [real example](../claims/Yin_C_G0997_v1.md#real) agrees with a cyclotomic polynomial on a growing initial interval and has vanishing total expansion.
 The integer condition forces many sufficiently deep exterior occurrences outside the moved cluster, violating the radial budget of that example.
 I leave [S41](Yin_S_G0041.md#circulant) paused pending an integral construction with controlled total expansion.
-In parallel with the trace sum I give priority to the [periodic pencil](Yin_S_G0068.md#trace-pencils) and to actual identities on the [surviving conjugates](Yin_S_G0068.md#surviving-factors).
+The [periodic pencil](Yin_S_G0068.md#trace-pencils) gives a separate way to use the same trace congruences if the sum of exterior logarithms can be controlled.
 Neither comparison changes the requirement of one integral input or the scope of the objective.
 
 ## Preserved Historical Policies and Milestone Anchors

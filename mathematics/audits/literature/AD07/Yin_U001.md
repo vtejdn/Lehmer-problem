@@ -43,3 +43,48 @@ For \(L=\mathbb Q^{\rm ab}\) one can include \(K\) in \(L_0\), retain the exact 
 The numerical value of \(c\) is unspecified.
 Theorem 1.3 is accepted within this scope after checking the statement, the discriminant exception, the power of each logarithm and the final height normalization.
 The full determinant and ramification arguments were not independently reviewed.
+
+<a id="fixed-base-estimates"></a>
+## Final estimates at the quadratic base
+
+For the application over \(\mathbb Q^{\rm ab}\), [R2860](../../reviews/Yin_R_G2860_v1.md#finding) raised two further issues in the last estimates of the [ESI version](readme.md#edition).
+On 30 December 2026 UTC I checked the relevant definitions and bounds on manuscript pp. 13–16 and 19–23.
+Here \(A=5,\ d=2,\ B=\log(2D),\ b=\log\log(5D)\), and \(C\) is the source's sufficiently large constant.
+I retain the source's prime counts, determinant inequalities and ramification inputs at their previous scope.
+
+On p. 21 the estimate before (5.22) gives \(A_\sigma\ge (b/(4d))\sum_{\mathfrak p\in\Lambda(\sigma)}1/e_{\mathfrak p}\).
+Since the sum is at least \(1/E\) and \(E=\lfloor CdB/b\rfloor\), this gives
+\[
+             A_\sigma\ge \frac{b^2}{4 C d^2 B}.
+\]
+It does not give the printed denominator \(8d^2 B\) by this substitution for large \(C\).
+The estimate suffices with \(C\) retained.
+Indeed the lower bound for \(\lambda_\sigma\) on p. 21 and (4.12) give
+\[
+ \sum_{\sigma\ne{\rm Id}}\lambda_\sigma
+     \ \ge\ \frac{b}{2 C^2 A d B}\,\frac{|\Lambda_1|}{2}
+     \ \gg\ \frac{5^{C-\rho-3} B^2}{C^4 b^2} .
+\]
+This keeps the factor \(1/2\) from (4.12) in applying the lower bound for \(|\Lambda_1|\) on p. 20.
+Here \(N=5^C B^3/b\) and \(b\le\log N\ll C A b\) by (5.18).
+The weighted sum in (5.23) is therefore \(\gg 5^{C-\rho-3}B/C^5\), which absorbs \(c_4\log(ND)+B=O(CB)\) for sufficiently large \(C\).
+The upper bound (5.24) and the determinant estimate still give (5.25) up to an absolute factor.
+
+On p. 22 the hypothesis for \(\Lambda_2\) shows \(4\log N\) in the denominator.
+When the lower bound for \(|\Lambda_1|\) on p. 20 fails, the split of \(\Lambda\) gives
+\[
+                    |\Lambda_2|\ge\frac{5^{-\rho}N}{4(\log N)^2}.
+\]
+This is exactly the threshold used in the lower bound following the repetition of (4.16).
+The main term there is \(\gg C^2 5^{C-\rho+1}B^5/b^4\), whereas the subtracted term is \(\ll C 5^{C-\rho+1}B^5/b^4\).
+After fixing \(C\), the difference is \(\gg B^5/b^4\).
+The coefficient of \(D h(\alpha)\) on p. 23 is \(O(B^9/b^7)\) with this choice.
+This gives \(D h(\alpha)\gg b^3/B^4\), retaining the degree factor discussed above.
+The other two bounds (5.19) and (5.25) suffice because \(B/b\) and \(Bb\) have positive absolute lower bounds for \(D\ge1\).
+
+The absolute constant in the rational-base assertion remains unspecified.
+Its use in [C995 v1](../../../claims/Yin_C_G0995_v1.md#heights), [C147 v322](../../../claims/Yin_C_G0147_v322.md#orbit) and the earlier applications of the same relative height bound requires none of the larger intermediate numerical constants.
+I found no change to the assertion used there.
+An online check recovered [the ESI text](https://www.esi.ac.at/preprints/esi1848.pdf#page=22) but did not retrieve the institutional postprint for a new comparison of these displays.
+A search for a correction to (5.22) with the authors' names and the theorem number gave no usable confirmation from the authors.
+This calculation concerns the ESI version and the fixed quadratic base.

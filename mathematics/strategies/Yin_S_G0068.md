@@ -149,7 +149,13 @@ At \(D=5^d\), writing \(x=\log(1/\mu)\), the bound \(m(B_+)=o(x)\) requires ever
 Test how many different parts prime to five must occur in the same recurrence and what controls their contributions to the logarithmic mean.
 The [orbit argument](../claims/Yin_C_G0992_v7.md#covariance) uses high central moments of the number of reduced residues in one interval.
 An extension to arbitrary unions must address simultaneous fluctuations in the counts.
-A uniform divergent lower bound would exclude the prescription, while the required upper bound would address the original problem.
+By [C992 v8](../claims/Yin_C_G0992_v8.md#statement), a grid of size \(M\) occupied at a fixed positive density by the active points must have \(M\ll N/x\) if the cost is \(o(x)\).
+The [Salem family](../claims/Yin_C_G0992_v8.md#salem) realizes a union of active orders without a dense grid of comparable size.
+Its measure is between \(\log5\) and \(\log6\), and the example includes choices with large cost.
+For the [repeated denominator](../claims/Yin_C_G0992_v9.md#statement), the centered choice modulo \(5^s\) forces the third measure to grow at least linearly in \(s\) as \(s\to\infty\).
+The same lower growth persists with the specified correction \(P H^{s-1}(X+X^{T-1})\), although it changes the first discrepancy to order one.
+I end that test and retain [general integral additive corrections](../claims/Yin_C_G0992_v9.md#limits) as the unresolved step.
+For an alternative height estimate allowing coefficients over arbitrary fields see [S48](Yin_S_G0048.md#selected-poles).
 
 <a id="surviving-factors"></a>
 ## Which conjugates can survive the common divisor?
@@ -164,7 +170,28 @@ A bounded embedding average leaves only a root of unity times a rational power o
 The broader statement about solvable extensions has a further exception involving the field of the blocks.
 Use the [cost of one line](../claims/Yin_C_G0995_v1.md#cost) to test whether actual additive identities of the remaining factors can survive after introducing arbitrary torsion factors in the third direction.
 An identity treating the conjugates as formal variables cannot decide all additive identities on the given algebraic roots.
-An obstruction depending only on the fixed record still needs a bound uniform in the degree for the original question.
+[C995 v2](../claims/Yin_C_G0995_v2.md#statement) gives a finite list for one fixed record under its relative degree and measure conditions, up to common rotation and substitution.
+It requires two entries with nontorsion roots, and two entries with a bounded total number of signed binomial factors for their torsion parts.
+The pairs may differ.
+The bound may depend on the input record.
+
+<a id="kernel-outputs"></a>
+## Two real reciprocal kernels on the same line
+
+I close the test of producing two more directions by Szegő composition after [C999 v10](../claims/Yin_C_G0999_v10.md#statement).
+The nontrivial case with an occupied even coefficient uses [the mean of the local parameters](../claims/Yin_C_G0999_v7.md#statement) and [interpolation at the actual occupied positions](../claims/Yin_C_G0999_v9.md#statement).
+At a point on the innermost circle with maximal multiplicity, [the exact formula](../claims/Yin_C_G0999_v10.md#boundary) ensures a pole at every embedding.
+The independent proof for only odd interior exponents uses a rational three-line relation.
+For a fixed irreducible input meeting the power condition, [C1000 v1](../claims/Yin_C_G1000_v1.md#statement) decides whether cyclotomic padding can produce that odd support.
+This gives no supply of such padding for shrinking sequences.
+
+For one output, [strict contraction](../claims/Yin_C_G0999_v6.md#statement) on the unpadded strict record forces every rational integer output other than the two pure power cases to have measure zero.
+The [unit parameter example](../claims/Yin_C_G0999_v8.md#units) gives two further directions at small measures but requires growing denominators in that construction.
+A single output without a nonzero interior coefficient is always available from the kernel \(1+X^d\).
+By [C999 v11](../claims/Yin_C_G0999_v11.md#statement), a nontrivial integer output with a nonzero interior coefficient requires the first positive occupied input index to be at least a constant times \(\log d/\log\log d\).
+When almost all positions are occupied, a single pair of integer polynomials of degree \(O(\sqrt d)\) relates all input and oriented output coefficients.
+The resulting [prime congruences](../claims/Yin_C_G0999_v11.md#primes) still need an opposing constraint using the same two polynomials.
+A new supply test must identify the coefficient changes that could give an additional line by another operation.
 
 <a id="evidence"></a>
 ## Evidence Pointers

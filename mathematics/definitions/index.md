@@ -7,6 +7,13 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept group | Contents |
 | --- | --- |
+| [Szegő composition with reciprocal kernels](../claims/Yin_C_G0999_v1.md#statement) | Occupied coefficients, [interpolation on the half interval](../claims/Yin_C_G0999_v5.md#nodes), [local signs and average parameters](../claims/Yin_C_G0999_v7.md#statement), and [boundary multiplicities](../claims/Yin_C_G0999_v10.md#boundary). |
+| [Two conjugates at the largest modulus](../claims/Yin_C_G0998_v3.md#statement) | Radial separation and the ordinary trace, with [rational quadrature and the midpoint](../claims/Yin_C_G0998_v2.md#statement). |
+| [Comparison with earlier record degrees](../claims/Yin_C_G0904_v310.md#statement) | Selection threshold, count of inverse pairs with a pole and [the proportion of one rational orbit](../claims/Yin_C_G0904_v311.md#statement). |
+| [Pole orders across the embeddings](../claims/Yin_C_G0904_v309.md#orders) | Extreme pole multiplicities, [integer row minima](../claims/Yin_C_G0904_v309.md#minima), and [the sum of pole heights with reciprocal local scalings](../claims/Yin_C_G0147_v322.md#statement). |
+| [Several periods on one initial interval](../claims/Yin_C_G0993_v4.md#statement) | Simultaneous congruences after division by one cyclotomic product, centered representatives, signed carries and changes within a tuple of residues. |
+| [Only odd interior exponents](../claims/Yin_C_G1000_v1.md#statement) | Unsigned multiplicities, signs, even part and [primitive orbit tests](../claims/Yin_C_G1000_v1.md#height). |
+| [A repeated cyclotomic denominator](../claims/Yin_C_G0992_v9.md#statement) | Common exponent, starting order, centered representative and the two additive terms in the correction. |
 | [Sampling at an active order](../claims/Yin_C_G0992_v7.md#statement) | Orbit size and discriminant deficit, [the Poisson measures of all roots](../claims/Yin_C_G0992_v7.md#poisson) and [central moments for the complete primitive orbit](../claims/Yin_C_G0992_v7.md#moments). |
 | [Weighted logarithms of tangents](../claims/Yin_C_G0996_v2.md#statement) | Occupied frequency bands, [groups of odd harmonics](../claims/Yin_C_G0996_v2.md#multiples) and [primitive grids](../claims/Yin_C_G0996_v2.md#arcs). |
 | [Progression sums and the logarithmic integral](../audits/literature/Als26/Yin_U001.md#conventions) | The Fourier signs, initial interval and signed progressions, with [the reflected series for integer coefficients](../audits/literature/Als26b/Yin_U001.md#inverse). |

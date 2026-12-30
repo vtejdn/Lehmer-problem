@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with arithmetic input supplying partners on individual records or forcing relations on independent power products. |
+| disposition | active |
+| priority | Test algebraic integer corrections to small prescribed residues on a growing subset of the record roots. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -23,6 +23,44 @@ author: Yin
 | Relation | Source | Scope |
 | --- | --- | --- |
 | predecessor | [High multiplicity at a nontorsion zero of a rational function with cyclotomic poles](Yin_S_G0049.md#transfer) | Absorbed on 2026-12-30 UTC together with the cyclotomic-pole half-moment criterion, modular false-candidate exclusions, and polynomial contact-order bounds in C963v1 to v8. |
+
+<a id="selected-poles"></a>
+## Which subset of the original orbit needs a partner?
+
+On 30 December 2026 UTC I resume the supply test at the [selection in C904 v310](../claims/Yin_C_G0904_v310.md#statement).
+The reduction there uses earlier degrees and preserves one exact class of orders.
+Write \(P\) for the record of degree \(d\), \(\Omega\) for its roots and \(\mu=m(P)>0\).
+On a subsequence of every shrinking sequence satisfying (1) there, it would suffice to find a quotient with bounded joint height whose nonzero nontorsion poles are confined to \(\Omega\) and meet a growing number of inverse pairs.
+The quotient may have coefficients in any number field.
+The example with just one moving pole attains bounded height.
+For a wider class of rational denominators, [C904 v311](../claims/Yin_C_G0904_v311.md#statement) only requires a specified proportion \(\rho\) of one orbit to be present.
+It bounds the measure of the union of rational orbits that meet the poles, using \(e^{12H}+e^{8H}\log(1/\rho)\) at joint height \(H\).
+This permits a quantitative test even when the height or the fraction of omitted points grows, provided the other surviving orbits also have small total measure.
+
+Here is the arithmetic source I selected for the next test.
+Let \(S\subseteq\Omega\) be nonempty and take a number field containing the roots.
+For any integer \(a\ge2\), choose \(M\ge1\) such that \(\beta^M\equiv1\bmod a\) in the ring of integers for every \(\beta\in S\).
+This is possible since all roots are units and the residue ring is finite.
+For choices \(\epsilon_\beta=\pm1\), put
+\[
+  f_J=\frac{J(X)+\sum_{\beta\in S}\epsilon_\beta
+              (\beta^M-1)/(a(X-\beta))}{X^M-1}.
+\]
+For any polynomial \(J\) with algebraic integer coefficients, the numerator of \(f_J\) over \(P(X)(X^M-1)\) has integral coefficients by monic division.
+The residues at \(\beta\in S\) are \(\epsilon_\beta/a\), since the denominator \(X^M-1\) is nonzero there.
+Every finite maximum for this presentation is one by the monic denominator.
+Its joint height is \(\mu\) plus the embedding average of the circle mean of \(\log^+|f_J|\).
+A research delegate proposed this moving correction and a test by comparing disjoint three-cycles acting on the same polynomial \(J\).
+I select the case of \(a\) comparable to the number of chosen points.
+The test must keep the original small residues and allow extension fields of arbitrary degree.
+
+A second version uses the [power trace recurrence](Yin_S_G0068.md#trace-pencils) modulo a prime comparable to \(d\).
+It permits a different correction at the grid frequencies if the inverse Fourier transform is integral and has the prescribed residues at every prime above the modulus.
+Test whether these conditions can hold at small mean cost, even when a representative that works at one prime does not work at the others.
+The lower bound for [a complete orbit in C904 v309](../claims/Yin_C_G0904_v309.md#orders) uses the maximum pole polynomial, and [C147 v322](../claims/Yin_C_G0147_v322.md#statement) instead controls the total sum of pole heights over extensions of bounded degree over the maximal abelian extension.
+The latter permits independent reciprocal scalings at the places.
+Neither result supplies an upper bound for this construction.
+The earlier tests of three fibers and of independent power products remain deferred under their own restart conditions.
 
 <a id="sumsets"></a>
 ## Can the degree of the partner be left free?
