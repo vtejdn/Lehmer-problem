@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test [short inputs on returning words](#ordered) against earlier degrees and compare [whole blocks](Yin_S_G0048.md#coherent) with [full trace grids](Yin_S_G0068.md#full-grid). |
+| priority | Test the choice of exceptional [short inputs](#ordered) and the [arithmetic cost of signed residues](Yin_S_G0048.md#residue-sums). |
 
 <a id="adaptive-allocation"></a>
 ## Portfolio and allocation
@@ -135,9 +135,14 @@ At length \(d\) their sum of squared readings divided by the squared modulus ten
 At least \((1/4-o(1))d\) nonintegral readings on common letters are consistent with this limit.
 Averaging the sum of squares over any \(2^{d/2}\) of the selected lifts admits [more than \(4^d\) actual block differences](../claims/Yin_C_G1001_v5.md#inputs) at twice the expectation bound.
 These conclusions require no comparison with polynomials of lower degree.
-For the [opposite counting bound](../claims/Yin_C_G1001_v5.md#limits) I will test whether a small simultaneous reading can give an integer competitor of lower degree by reducing the input in the trace order.
-The test must keep the original measure and the arithmetic cost of reduction.
-An estimate using the nonzero readings alone misses their small size.
+The [test in the trace order](../claims/Yin_C_G1001_v6.md#statement) now gives two integral coordinates and their relative norm.
+For any one subfamily of \(2^{d/2}\) lifts chosen in advance, at most \(10^{d/2}\exp(o(d))\) inputs give a nonzero primitive output of measure at most \(\tfrac14\log d-\log\log d\) in the two presentations before common division.
+Even after the indicated common divisions on the two coordinates, more than \(4^d\) actual small inputs survive with no such output.
+The character and the divisor can depend on the input.
+This leaves two separate requirements for a proof by these constructions.
+One needs either a way to select an exceptional input with a suitably small positive measure or a new estimate using information beyond the small squared readings.
+For the [opposite counting bound](../claims/Yin_C_G1001_v5.md#limits), a difference of two lifts would first have to meet the [necessary direction count](../claims/Yin_C_G1001_v6.md#pairs).
+I defer further common division on individual coordinates pending an arithmetic selection.
 
 ## Preserved Historical Policies and Milestone Anchors
 

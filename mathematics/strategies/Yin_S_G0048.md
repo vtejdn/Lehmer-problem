@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test [integral residue corrections](#selected-poles) on conjugate blocks, allowing a small number of extra poles, and bound their finite cost. |
+| priority | Compare the [sum of absolute residues](#residue-sums) with cancellations on the circle, and test the degree cost of correcting the original poles. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -68,6 +68,31 @@ The lower bound for [a complete orbit in C904 v309](../claims/Yin_C_G0904_v309.m
 The latter permits independent reciprocal scalings at the places.
 Neither result supplies an upper bound for this construction.
 The earlier tests of three fibers and of independent power products remain deferred under their own restart conditions.
+
+<a id="residue-sums"></a>
+## Corrections on the original poles and sums over all the poles
+
+For a subset of \(n\) original roots, [C904 v328](../claims/Yin_C_G0904_v328.md#statement) gives a finite minimum when the residue at \(\beta\) is \(\beta^k/n\), with one common integer \(k\).
+One extra simple pole gives no finite saving, irrespective of its field degree or height.
+By [C904 v329](../claims/Yin_C_G0904_v329.md#statement), even the degree of an auxiliary denominator \(Q\) with bounded joint height \(T(1,Q)\) must grow on any growing subset at bounded finite cost.
+For a subset of size at least \(d^\delta\) with fixed \(\delta>0\), the lower bound is of order at least \(\log d/\mu\).
+The numerator degree is unrestricted.
+
+With every original pole present and simple, [C904 v330](../claims/Yin_C_G0904_v330.md#statement) allows arbitrary phases and sizes.
+When the finite cost, the mean logarithm of the sum of absolute residues at the original poles and \(T(1,Q)\) are bounded above, the required auxiliary degree is at least a constant times \(d\mu^{-4/3}\log(1/\mu)\).
+This uses the [estimate at the points of cancellation](../claims/Yin_C_G0904_v330.md#sample).
+For one block or one oriented half, the [order and field identity](../claims/Yin_C_G0933_v234.md#index) identifies the change in the discriminant deficit.
+The necessary restrictions on the distribution of Frobenius still permit a [formal numerical assignment](../claims/Yin_C_G0933_v234.md#formal) which does not establish arithmetic realization.
+
+For an integral reduced numerator one can instead include the additional poles in the sum of absolute residues.
+The [cyclotomic product comparison](../claims/Yin_C_G0933_v235.md#statement) preserves the main contributions of both factors when the additional squarefree product has degree \(o(d\mu^{-2/3})\).
+If the total denominator is monic and squarefree, its degree is \(O(d)\) and its total measure tends to zero, [one orbit of preserved power degree](../claims/Yin_C_G0933_v236.md#statement) suffices for divergence with arbitrary remaining factors.
+For [arbitrary squarefree products of nontorsion units](../claims/Yin_C_G0933_v237.md#statement) the logarithm of the sum grows at least as a positive constant times the square root of the log inverse measure, up to a bounded loss.
+
+I select the test of grouping near poles in the signed sum while keeping all finite denominators.
+A contradiction would need to control the positive logarithm of the resulting function or force a small sum of absolute residues on a denominator meeting the proved hypotheses.
+For an improvement of the full product estimate, test the extra divisibility in the [completed products](../claims/Yin_C_G0933_v237.md#layers) at ramified primes and after several powers.
+Large auxiliary degrees and cancellation in the signed sum are still possible.
 
 <a id="coherent"></a>
 ## Corrections on an entire block

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the two circle integrals for a [dense inverse](#full-grid) and seek actual identities on the surviving conjugates. |
+| priority | Test the large conjugates required at [partial prime support](#partial-primes) and the new zeros of the [bordered determinant](#tensor). |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -180,6 +180,20 @@ The [comparison of two integrals](../claims/Yin_C_G0992_v13.md#average) does not
 The target is simultaneous control of the positive logarithms of \(D\) and \(C/p\) in the same integral identity.
 On the selection in [S48](Yin_S_G0048.md#selected-poles) a bound \(o(\log\log d)\) for both would suffice for the gap.
 
+<a id="partial-primes"></a>
+## A modulus supported on some of the primes
+
+The [local modulus comparison](../claims/Yin_C_G0992_v14.md#statement) permits an algebraic integer denominator supported at any nonempty subset of the primes over a common rational prime comparable to or larger than the degree.
+When all the selected primes see exactly the same frequencies, the mean log modulus of the denominator is too small to keep the stated cost of the original orbit bounded.
+The same proof gives a [rectangular determinant comparison](../claims/Yin_C_G0992_v14.md#rectangle).
+A lower bound for that determinant at a fixed multiple of the number of frequencies remains open for arbitrary sets of roots of unity.
+
+The [truncated estimates](../claims/Yin_C_G0992_v15.md#statement) apply directly to the fraction on its actual support.
+For integral weights at \(s\) distinct poles with integrated positive logarithm \(o(\log s/\log\log(3s))\), almost every combination of index and embedding has modulus at most \(s^{-1+\epsilon}\) for each fixed \(\epsilon>0\).
+The same weights must have a mean positive log contribution of at least \((1-o(1))\log s\) from entries exceeding any fixed power of \(s\).
+The test concerns the coefficients in the fractions after normalization, so integrality of a numerator alone does not give the needed lower bound for their mean log modulus.
+I will test the rectangular estimate and the cost of concentrating the large entries in exceptional embeddings.
+
 <a id="surviving-factors"></a>
 ## Which conjugates can survive the common divisor?
 
@@ -197,6 +211,21 @@ An identity treating the conjugates as formal variables cannot decide all additi
 It requires two entries with nontorsion roots, and two entries with a bounded total number of signed binomial factors for their torsion parts.
 The pairs may differ.
 The bound may depend on the input record.
+
+<a id="tensor"></a>
+## Which new roots occur after pair products cancel?
+
+The [bordered tensor square](../claims/Yin_C_G0994_v2.md#statement) supplies the three normalized polynomials \(V^2,X^qW^2,V^2-s^2X^qW^2\) over a cyclotomic field.
+All mixed noninverse products disappear, while the third entry retains the full squared root orbit with measure \(2\mu\).
+The endpoint calculation leaves only the listed phases for small cost.
+For \(a,b\) distinct noninverse original roots, the [leading pole coefficients](../claims/Yin_C_G0994_v2.md#poles) give \(2sW((ab)^{-1})=(a^q+b^q)V((ab)^{-1})\).
+The common division preserves this ratio and \(\deg V\le d^2\) by the adjugate representation.
+Thus [C994 v3](../claims/Yin_C_G0994_v3.md#statement) tests the new classes up to torsion using one large order in characteristic two.
+
+With repeated reduction the [inertia comparison](../claims/Yin_C_G0994_v4.md#statement) also uses the valuation at the odd order lift.
+The sextic and its [cyclotomic replacement](../claims/Yin_C_G0994_v4.md#substitute) give identical reduced data and different behavior on the original roots.
+I defer further counts based solely on the reduction.
+To use the three-line gap one still needs simultaneous control of the new factors at the same embeddings.
 
 <a id="kernel-outputs"></a>
 ## Two real reciprocal kernels on the same line

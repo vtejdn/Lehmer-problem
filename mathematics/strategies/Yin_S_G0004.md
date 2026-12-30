@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test interpolation on [complete blocks of poles](Yin_S_G0048.md#coherent) and the [integral cyclic inverse](Yin_S_G0068.md#full-grid). |
+| priority | Test [signed sums at the original poles](Yin_S_G0048.md#residue-sums) and [exceptional conjugates of trace representatives](Yin_S_G0068.md#partial-primes). |
 
 ## Breakthrough Target and Subroute Architecture
 
@@ -64,6 +64,12 @@ The new selection and a formula for the correction on a subset of conjugates mak
 At bounded height I now use the [reduction to whole blocks](../claims/Yin_C_G0904_v313.md#statement) for the subset question.
 For periodic corrections, [control of both parts of the product](Yin_S_G0068.md#full-grid) would let the trace estimate use a dense multiplier.
 Keep the bivariate-parent and dyadic-radical subroutes paused until a mechanism supplies dimension-scale bidegrees on shrinking records or forces residue cancellation on a common multiplier.
+
+On 30 December 2026 UTC I select the signed sum test after the [degree bound at the original poles](Yin_S_G0048.md#residue-sums).
+The [determinant on the tensor square](Yin_S_G0068.md#tensor) supplies three normalized entries by cancelling the mixed factors.
+The simultaneous control of the remaining factors still needs an upper estimate.
+In the [periodic trace construction](Yin_S_G0068.md#partial-primes) a large number of frequencies can carry very small weights at typical embeddings.
+The size at the other embeddings and the cost of the same integral lift are both essential.
 
 ## Preserved Sub-Mechanisms and Historical Milestone Anchors
 
