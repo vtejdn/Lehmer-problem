@@ -1,5 +1,17 @@
 # Reviews Index
 
+- [R2897 v1](Yin_R_G2897_v1.md#finding) Checks the excess for interpolation by powers, the finite determinant, omitted close roots and the derivative estimate at equal degrees.
+- [R2896 v1](Yin_R_G2896_v1.md#finding) Checks the two lengths, projection, Gaussian selection, integer matrices, entropy and the conditional status of the proposed count.
+- [R2895 v1](Yin_R_G2895_v1.md#finding) Checks local circles at the denominator roots, branch points, the height inequality for comparable degrees and the reciprocal example.
+- [R2894 v1](Yin_R_G2894_v1.md#finding) Checks the covering argument with extra poles, incidence for both minima, separation of the record class and degree cost.
+- [R2893 v1](Yin_R_G2893_v1.md#finding) Checks the grid and multiplicity bounds, cancellation, transport to conjugates and the obstruction for the exact exceptional set.
+- [R2892 v1](Yin_R_G2892_v1.md#finding) Checks the grid with omissions, arbitrary real normalizing factor and the gap for a full rational difference.
+- [R2891 v1](Yin_R_G2891_v1.md#finding) Checks subset interpolation, the finite period, ramification and the derivative on the entire grid.
+- [R2890 v1](Yin_R_G2890_v1.md#finding) Checks the new record selection, the sampling for the denominator, the multiplicity band and the degree bounds.
+- [R2889 v1](Yin_R_G2889_v1.md#finding) Checks the two exceptional frequencies, the general finite list and the limits of the strict record application.
+- [R2888 v1](Yin_R_G2888_v1.md#finding) Checks denominator heights, the determinant of trace moments and the two types of branch changes.
+- [R2887 v1](Yin_R_G2887_v1.md#finding) Checks the nonzero condition for the probe, simultaneous characters and the conditional resampling bound.
+- [R2886 v1](Yin_R_G2886_v1.md#finding) Checks the multiplicity bound, sampling with absolute values, regularized Green kernel and the matching.
 - [R2885 v1](Yin_R_G2885_v1.md#finding) Checks the nonintegral extension, field descent and strict comparison giving the degree gap.
 - [R2884 v1](Yin_R_G2884_v1.md#finding) Checks the four-square interpolation, denominator ideals and the scalar and polynomial multiplier examples.
 - [R2883 v1](Yin_R_G2883_v1.md#finding) Checks moving-pole interpolation, the averaging over selected tuples and the leading constant.

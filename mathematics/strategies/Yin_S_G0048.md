@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek low height numerators on [entire trace blocks](#coherent) with control at all finite places. |
+| priority | Test [integral residue corrections](#selected-poles) on conjugate blocks, allowing a small number of extra poles, and bound their finite cost. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -54,6 +54,13 @@ A research delegate proposed this moving correction and a test by comparing disj
 I select the case of \(a\) comparable to the number of chosen points.
 The test must keep the original small residues and allow extension fields of arbitrary degree.
 
+The [comparison allowing extra poles](../claims/Yin_C_G0904_v325.md#statement) now applies on either selection by earlier degrees.
+At bounded joint height and with the number of original pairs tending to infinity, the number of additional distinct nonzero nontorsion poles must be at least \(d^c\) for some \(c>0\) depending on the bound.
+They are counted on the given quotient before adjoining its conjugates.
+I select the test of using one moving auxiliary pole to help the simultaneous correction, keeping its order and field unrestricted.
+For corrections by separate fractions, also test the product of the derivatives of the polynomial of a chosen half.
+Controlling the size at individual embeddings after multiplication by units must respect the geometric mean forced by the local denominators.
+
 A second version uses the [power trace recurrence](Yin_S_G0068.md#trace-pencils) modulo a prime comparable to \(d\).
 It permits a different correction at the grid frequencies if the inverse Fourier transform is integral and has the prescribed residues at every prime above the modulus.
 Test whether these conditions can hold at small mean cost, even when a representative that works at one prime does not work at the others.
@@ -83,10 +90,21 @@ The [power difference comparison](../claims/Yin_C_G0904_v315.md#quadratic) and [
 
 For an integral shift in the block field of absolute logarithmic height \(o(\log\log d)\), [C904 v318](../claims/Yin_C_G0904_v318.md#statement) now gives a lower bound even with unrestricted denominators of the interpolant.
 On the selected records the degree must exceed half the block size by at least the square root of that size divided by logarithmic factors.
-I will test the sum of the boundary logarithms over the cofactor roots, grouping them by multiplicity.
-The distinct roots in a group must be used together for the earlier degree comparison.
-In parallel, allowing a polynomial denominator in the interpolation itself makes a degree near half the block size easier to obtain by linear algebra.
-It requires a separate height calculation for the two polynomials and the uncancelled poles.
+The [grouped estimates](../claims/Yin_C_G0904_v319.md#statement) on the cofactor now supply a stronger conclusion on the [selection through half the original degree](../claims/Yin_C_G0904_v321.md#statement).
+For polynomial interpolation the excess over half the block size \(b\) is at least a constant times \(b(\log\log d)^2/(\log d)^{84}\).
+For rational interpolation the degree difference and the normalized denominator enter separately.
+
+The [quadratic identity for a pair](../claims/Yin_C_G0904_v320.md#statement) allows a polynomial denominator in the interpolation itself.
+When its degree is comparable to \(b\), [sampling around its roots](../claims/Yin_C_G0904_v327.md#statement) handles equal or adjacent degrees as well.
+With an exact block as the norm up to a scalar, a shift of height \(o(\log\log d)\) and the original selection through \(\lfloor\sqrt d\rfloor\), the joint height of the monic denominator in the circle variable with one must diverge.
+This leaves the [negative part of its logarithm](../claims/Yin_C_G0904_v327.md#limits) to control if only the sum of the root heights is known.
+A separate derivative estimate works on a [partial grid](../claims/Yin_C_G0904_v323.md#statement) for differences of powers.
+When many torsion roots occur, a [large grid with constant multiplicities](../claims/Yin_C_G0904_v324.md#statement) allows omission of entire cosets, including points where no omission was needed.
+
+For the other choice \(\lambda_i=x_i^{\pm k}\), the [finite period for integrality](../claims/Yin_C_G0904_v322.md#period) and [linear reversal equation](../claims/Yin_C_G0904_v322.md#linear) test distinct requirements.
+The [power lower bound](../claims/Yin_C_G0904_v326.md#statement) applies on either selection for \(1\le k<b\), with no integrality assumption on the interpolant.
+It includes the case in which its degree equals \(k\).
+For a fixed record the exceptional exponents above this range still require a test that uses the finite period together with the actual coefficients.
 
 <a id="planes"></a>
 ## Positive trace polynomials
@@ -97,6 +115,8 @@ This supplies a nonzero row with poles on at least half the orbit and contradict
 A separate plane for each prime leaves the common denominator uncontrolled.
 The [modified Motzkin family](../claims/Yin_C_G1002_v1.md#family) has positive measure bounded away from zero and preserves the degrees of positive powers.
 It forces the scalar cost to diverge even over arbitrary totally real extensions, while a polynomial multiplier of bounded integral cost works.
+For this same family the [geometric sum multiplier](../claims/Yin_C_G1002_v2.md#statement) still costs at least \(\log\log d-O(1)\) at all frequencies.
+The two-square multiplier there works at precisely the two indicated frequencies \(k,k^2\) if bounded cost is required as \(k\) grows.
 The test requires additional information on the shrinking inputs and leaves the case of circle roots open.
 
 <a id="sumsets"></a>

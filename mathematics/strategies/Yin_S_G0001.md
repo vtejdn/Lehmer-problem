@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare the [ordered returns](#ordered) with the cost of interpolation on [whole blocks](Yin_S_G0048.md#coherent) and the [full trace grid](Yin_S_G0068.md#full-grid). |
+| priority | Test [short inputs on returning words](#ordered) against earlier degrees and compare [whole blocks](Yin_S_G0048.md#coherent) with [full trace grids](Yin_S_G0068.md#full-grid). |
 
 <a id="adaptive-allocation"></a>
 ## Portfolio and allocation
@@ -126,6 +126,18 @@ At large moduli it improves the bound from the first range of congruences but le
 Even a [cyclotomic example](../claims/Yin_C_G1001_v3.md#example) exhibits a large excess in a single lift.
 I will test the later coefficients in the division by \(P\) on the localized characters, keeping the [prediction error and exceptional probability](../claims/Yin_C_G1001_v3.md#test) in the same normalization.
 The comparison must use an additional arithmetic consequence of strict minimality since the lower and upper estimates alone also apply to sequences of shrinking polynomials without that property.
+
+On 30 December 2026 UTC I tested the full set of later coefficients.
+For a [nonzero lift in the ellipsoid](../claims/Yin_C_G1001_v4.md#statement), divisibility of a short integer polynomial is detected exactly by \(d\) consecutive readings modulo the chosen power of two.
+The zero lift only satisfies the variance bound.
+The [two lengths of resampled blocks](../claims/Yin_C_G1001_v5.md#statement) give a common set of more than \(2^{d/2}\) characters.
+At length \(d\) their sum of squared readings divided by the squared modulus tends to zero in expectation, uniformly for each character.
+At least \((1/4-o(1))d\) nonintegral readings on common letters are consistent with this limit.
+Averaging the sum of squares over any \(2^{d/2}\) of the selected lifts admits [more than \(4^d\) actual block differences](../claims/Yin_C_G1001_v5.md#inputs) at twice the expectation bound.
+These conclusions require no comparison with polynomials of lower degree.
+For the [opposite counting bound](../claims/Yin_C_G1001_v5.md#limits) I will test whether a small simultaneous reading can give an integer competitor of lower degree by reducing the input in the trace order.
+The test must keep the original measure and the arithmetic cost of reduction.
+An estimate using the nonzero readings alone misses their small size.
 
 ## Preserved Historical Policies and Milestone Anchors
 
