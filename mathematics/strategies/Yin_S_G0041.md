@@ -8,18 +8,28 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Construct integral pencils with a guaranteed exterior spectrum and arbitrarily small total expansion, or prove an obstruction for a class covering all possible small positive measures. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinating root trunk for small-measure counterexample and matrix-pencil constructions: construct integral pencils, operator perturbations or reciprocal families with guaranteed positive exterior spectrum and arbitrarily small total expansion without starting from a supplied small-measure polynomial, or prove an unrestricted arithmetic obstruction; paused together with all child construction subroutes while Yin_T_G0001 is paused. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Resume for a controlled choice of lattice from the spectrum or a coupled block construction meeting the determinant and cost conditions together. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| priority | Paused together with all child counterexample and construction subroutes; resume for a target-free choice of integral lattice or coupled block construction meeting the exterior-root and vanishing-cost conditions simultaneously. |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| predecessor | [Lowering the measure of a degree record by a rational isometry](Yin_S_G0039.md#endpoints) | Absorbed on 2026-12-30 UTC together with the rational-isometry Krylov-span, trace-coordinate rotation, and multiplier-modulus bounds in C957v1 to v10. |
+| predecessor | [Products of integral involutions for positive forms differing by a square](Yin_S_G0040.md#denominators) | Absorbed on 2026-12-30 UTC together with the rank-one form-pair involution realization and rational-isometry clearing-denominator lower bounds in C958v1 to v8 and C933v197 to v198. |
+| predecessor | [Clearing denominators in the trace of a cyclic matrix product](Yin_S_G0061.md#separate) | Absorbed on 2026-12-30 UTC together with the dihedral orbit-sum and second-moment denominator bounds for cyclic 2x2 matrix products in C985v1 to v8. |
 
 <a id="lattice-choice"></a>
 ## Why the lattice must be selected from the spectrum
+
+2026-12-30 UTC: Promoted to the independent counterexample and matrix-pencil construction root trunk, coordinating paused construction subroutes ([S21](Yin_S_G0021.md#route), [S31](Yin_S_G0031.md#route), [S36](Yin_S_G0036.md#route), [S50](Yin_S_G0050.md#route), [S56](Yin_S_G0056.md#route), [S58](Yin_S_G0058.md#route), [S65](Yin_S_G0065.md#route)) and absorbing the closely related matrix/operator routes [S39](Yin_S_G0039.md#endpoints) ([C957v10](../claims/Yin_C_G0957_v10.md#statement)), [S40](Yin_S_G0040.md#denominators) ([C958v8](../claims/Yin_C_G0958_v8.md#rankone)) and [S61](Yin_S_G0061.md#separate) ([C985v8](../claims/Yin_C_G0985_v8.md#statement)).
+Across all four absorbed matrix models, target-first realizations achieve the infimum on any supplied reciprocal spectrum, whereas target-free integral coefficient or denominator clearing incurs unbounded lattice or orbit-sum growth without a new global cancellation mechanism.
 
 On 28 December 2026 UTC I paused the route and its branches after both tests of the large entries.
 For a [fixed spectrum with an auxiliary prime cyclotomic factor](../claims/Yin_C_G0959_v10.md#statement), even polynomial bounds on the initial matrices permit distinct lattices with sharply different requirements on the entries in standard coordinates.

@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Require a mechanism linking strict minimality to exceptional Walsh supports or conjugate sums before further distribution estimates. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
 
 <a id="distance"></a>
 ## Can the same array carry both gains?

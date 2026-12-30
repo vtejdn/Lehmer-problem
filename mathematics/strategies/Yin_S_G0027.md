@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with an actual relation and a full height estimate reaching the mixed-factor test, or a mechanism producing such an estimate. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 <a id="mechanism"></a>
 ## Passing from a scalar to a hypersurface

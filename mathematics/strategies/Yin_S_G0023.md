@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | The stated residual and lag exponents are sharp. Reconsider a joint statistic only with a mechanism forcing a smaller list at lower cost or a noncyclic restriction on the unreduced lags. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#route) |
+| parent | [Algebraic entropy and power-sum route](Yin_S_G0001.md#route) |
 
 ## Feedback and lineage
 

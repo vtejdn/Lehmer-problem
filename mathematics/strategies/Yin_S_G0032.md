@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with an estimate of all centered coordinates for varying inputs or an arithmetic choice of scalars that also pays for the other primary components. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
 
 <a id="scalars"></a>
 ## Scalar choices on the selected pairs

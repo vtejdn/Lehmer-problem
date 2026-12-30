@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with arithmetic control of the long interval after the first large power sums for shrinking lists. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
 
 <a id="threshold"></a>
 ## What the criteria decide

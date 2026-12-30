@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with an arithmetic lower bound on uncertainty that distinguishes shrinking measure. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Algebraic entropy and power-sum route](Yin_S_G0001.md#route) |
 
 <a id="uniform"></a>
 ## Decision after estimating the collision integral

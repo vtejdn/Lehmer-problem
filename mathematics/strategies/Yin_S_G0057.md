@@ -15,11 +15,20 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Resume with a construction producing a restrictive tower, a nontrivial partition or a low-rank relation on general shrinking inputs. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| priority | Paused after proving the three-line Mahler gap over bounded-degree extensions of Q(mu_infty) (C978v8); new single-record third-line arithmetic supply is staged in proposed [S68](Yin_S_G0068.md#route). |
+| parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| predecessor | [Successive scales in an integral three-term relation](Yin_S_G0054.md#weights) | Absorbed on 2026-12-30 UTC together with the unrestricted rational three-line Mahler-gap theorem C345v1024 to v1036 and the cyclotomic/interlacing supply exclusions C968v1 to v3. |
+| predecessor | [Odd orders in the difference of two powers](Yin_S_G0055.md#pause) | Absorbed on 2026-12-30 UTC together with the square-discarded odd-order root criterion and leading-difference loss bounds for power differences in C967v1 to v4. |
 
 <a id="rotations"></a>
 ## Using rotations to obtain the missing relation
+
+2026-12-30 UTC: Reparented under [S4](Yin_S_G0004.md#route) and consolidated with [S54](Yin_S_G0054.md#scales) ([C345v1036](../claims/Yin_C_G0345_v1036.md#statement), [C968v1](../claims/Yin_C_G0968_v1.md#powers) to [C968v3](../claims/Yin_C_G0968_v3.md#statement)) and [S55](Yin_S_G0055.md#odd) ([C967v1](../claims/Yin_C_G0967_v1.md#bound) to [C967v4](../claims/Yin_C_G0967_v4.md#statement)); genuine \(\mathbb Z[X]\)-specific candidate mechanisms to generate a third small-measure pencil line from a single shrinking record are staged in [S68](Yin_S_G0068.md#route).
 
 On 29 December 2026 UTC I chose this test for Sheng Yin under [the individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [Lehmer's problem](../tasks/Yin_T_G0002_v1.md#contract).
 One can obtain several small polynomials from a single input by replacing the variable with a root of unity times the variable.

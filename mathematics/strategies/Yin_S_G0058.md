@@ -16,10 +16,18 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with control of the sum of radial errors for integral outputs or an obstruction to near-optimal ratios at arbitrary scale. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Counterexample and matrix-pencil trunk](Yin_S_G0041.md#route) |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| predecessor | [Exterior root concentrations in reciprocal sums](Yin_S_G0042.md#selection) | Absorbed on 2026-12-30 UTC together with the integer-seed angular crossing, short-arc crowding, central-coefficient uniqueness and single-flag moment-pole bounds in C961v1 to v10 and C147v285 to v288. |
 
 <a id="stable"></a>
 ## Can the analytic and arithmetic conditions hold at the same time?
+
+2026-12-30 UTC: This route now absorbs the integer-seed reciprocal-sum route [S42](Yin_S_G0042.md#mechanism) ([C961v1](../claims/Yin_C_G0961_v1.md#statement) through [C961v10](../claims/Yin_C_G0961_v10.md#distance) and [C147v285](../claims/Yin_C_G0147_v285.md#statement) through [C147v288](../claims/Yin_C_G0147_v288.md#poles)) under the counterexample and construction trunk [S41](Yin_S_G0041.md#route).
 
 On 29 December 2026 UTC I chose a construction from the strategy comparison for Sheng Yin under [the individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [Lehmer's problem](../tasks/Yin_T_G0002_v1.md#contract).
 The delegate proposed taking a polynomial \(A\) with real coefficients, constant term one and no zeros in the closed disk.

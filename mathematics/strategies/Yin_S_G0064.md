@@ -8,18 +8,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Determine whether joint information from the sections of an integral quotient can force a gap for its pole polynomial. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Superseded quotient-section pole-detection subroute whose arbitrary-denominator weighted energy lower bound (C986v32 to v39) and row-rounding lower bounds (C988v1 to v3) are absorbed into [S62](Yin_S_G0062.md#weights). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with a quotient construction or a reduction of the presentation cost that could contradict an upper estimate on the same input. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| disposition | superseded |
+| priority | Superseded on 2026-12-30 by absorption into [S62](Yin_S_G0062.md#weights); retain this record for historical anchors and evidence links. |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
 
 <a id="sections"></a>
 ## Can the joint presentation cost less than the separate ones?
+
+2026-12-30 UTC: Absorbed into [S62](Yin_S_G0062.md#weights), which unites the short bounded-integer recurrence-solution criteria and the arbitrary-denominator section-energy lower bound [C986v39](../claims/Yin_C_G0986_v39.md#statement) under [S37](Yin_S_G0037.md#route).
 
 On 29 December 2026 UTC I opened this route for Sheng Yin under [the continuation decision](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) for [Lehmer's problem](../tasks/Yin_T_G0002_v1.md#contract).
 The [lifting test](Yin_S_G0062.md#weights) led to a [quantitative obstruction](../claims/Yin_C_G0986_v31.md#statement) for arbitrary span by recovering an original pole from two sections indexed by residue classes.

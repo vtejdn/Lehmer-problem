@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Construct an arithmetic upper bound on degree-preserving reciprocal integer units with total logarithmic Mahler measure tending to zero that separates them from fixed-measure binomial and Salem controls and opposes the proved lower-bound walls. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinating root trunk for upper-bound invariants, shift-Gram determinants, trace-grid corrections and recurrence-lattice prediction on shrinking strict records; paused together with all child upper-bound subroutes while Yin_T_G0001 is paused. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Resume with arithmetic control of the remaining discriminant deficit, enough modular relations or integral coefficients obtained from the input without a prescribed smaller target. |
+| priority | Paused together with all child upper-bound and prediction subroutes; resume with arithmetic control of the remaining discriminant or residue deficit, or integral coefficients obtained from the input without a prescribed smaller target. |
 
 ## Feedback and lineage
 

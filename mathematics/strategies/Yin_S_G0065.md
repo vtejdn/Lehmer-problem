@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with a construction controlling the other roots or a bound covering individual exceptional paths outside the tested regimes. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Counterexample and matrix-pencil trunk](Yin_S_G0041.md#route) |
 
 <a id="inertia"></a>
 ## Can the crossings be counted without positive weights?

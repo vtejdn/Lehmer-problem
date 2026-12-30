@@ -16,10 +16,18 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with arithmetic input supplying partners on individual records or forcing relations on independent power products. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| predecessor | [High multiplicity at a nontorsion zero of a rational function with cyclotomic poles](Yin_S_G0049.md#transfer) | Absorbed on 2026-12-30 UTC together with the cyclotomic-pole half-moment criterion, modular false-candidate exclusions, and polynomial contact-order bounds in C963v1 to v8. |
 
 <a id="sumsets"></a>
 ## Can the degree of the partner be left free?
+
+2026-12-30 UTC: Reparented under [S4](Yin_S_G0004.md#route) and consolidated with [S49](Yin_S_G0049.md#poles) ([C963v1](../claims/Yin_C_G0963_v1.md#criterion) through [C963v8](../claims/Yin_C_G0963_v8.md#jets)), keeping joint-height partner bounds, three-fiber degree bounds, and high-order cyclotomic-pole contact obstructions in a single paused record.
 
 On 28 December 2026 UTC I chose this question under [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common problem](../tasks/Yin_T_G0002_v1.md#contract).
 For an irreducible reciprocal input \(P\) of positive logarithmic measure \(\mu\), take a nonzero integral polynomial \(Q\) avoiding \(P\).

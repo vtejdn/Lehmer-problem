@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume on a forced interpolation in the effective range, scalar orders at the required depths or a lower bound surviving both projections. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Algebraic entropy and power-sum route](Yin_S_G0001.md#route) |
 
 <a id="mechanism"></a>
 ## The square-root scale

@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume on a construction with a common numerator controlling the full centered return or a law retaining enough entropy across the uncovered interval. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
 
 <a id="mechanism"></a>
 ## Assignments at the conjugates

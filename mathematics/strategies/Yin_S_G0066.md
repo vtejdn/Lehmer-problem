@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with a source of corrections and a conflicting residue distribution on shrinking records, or with a different way of exploiting the weighted local information. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
 
 <a id="support"></a>
 ## How many roots of unity are needed at the degree denominator?

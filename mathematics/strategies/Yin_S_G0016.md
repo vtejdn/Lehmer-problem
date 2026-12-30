@@ -20,7 +20,7 @@ This change of address preserves the reviewed mathematical inputs and scope.
 | --- | --- |
 | disposition | paused |
 | priority | A near-minimal Gram cost permits simultaneous modular avoidance at arbitrary scales. Resume only with control of the same integral lift, its scale and its archimedean metric. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#route) |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
 
 <a id="threshold"></a>
 ## A rank-sensitive obstruction and its missing converse

@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with an arithmetic construction of a common law and envelope in the two-power test or an independent way to use the whole measure. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Algebraic entropy and power-sum route](Yin_S_G0001.md#route) |
 
 <a id="sampling"></a>
 ## One distribution for the circle

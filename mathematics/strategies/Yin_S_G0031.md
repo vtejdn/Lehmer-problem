@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with an arithmetic supply of the simultaneous data on actual inputs or with a construction outside the mean square condition. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Counterexample and matrix-pencil trunk](Yin_S_G0041.md#route) |
 
 <a id="comparison"></a>
 ## What a growing field allows

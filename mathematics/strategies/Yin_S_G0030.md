@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume on an actual law with a quantitative bias estimate that can beat its entropy deficit, or a mechanism producing one. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Algebraic entropy and power-sum route](Yin_S_G0001.md#route) |
 
 <a id="comparison"></a>
 ## The surviving cost

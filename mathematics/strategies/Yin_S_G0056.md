@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with an operation forcing an earlier component on shrinking inputs or controlling sign changes and integrality in a new field. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Counterexample and matrix-pencil trunk](Yin_S_G0041.md#route) |
 
 <a id="relative"></a>
 ## Can a smaller measure survive a split over earlier fields?

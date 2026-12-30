@@ -8,18 +8,26 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer descent by changes of parity parts pending a mechanism for independent changes or a gap from their constraints. Test prescribed powers in [S53](Yin_S_G0053.md#remainder). |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer trace-coordinate descent by parity-part changes and successive-power square remainders pending an arithmetic mechanism supplying independent improving changes or controlling excess capacity on general records. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Resume for a supply of independent changes or a way to turn their restrictions into a gap on general records. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| priority | Resume for a supply of independent trace-parity changes or a mechanism overcoming the capacity loss in successive-power square remainders on general records. |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| predecessor | [Square remainders for traces of successive powers](Yin_S_G0053.md#comparison) | Absorbed on 2026-12-30 UTC together with the logarithmic multiplier height bound and capacity matching estimates for second and fourth power trace square-root remainders in C966v1 to v6. |
 
 <a id="competitors"></a>
 ## Alternatives of the same degree
+
+2026-12-30 UTC: Reparented under [S37](Yin_S_G0037.md#route) and consolidated with [S53](Yin_S_G0053.md#remainder) ([C966v1](../claims/Yin_C_G0966_v1.md#statement) through [C966v6](../claims/Yin_C_G0966_v6.md#statement)), recording both the complete exclusion of proportional parity-part changes on small irreducible traces ([C965v18](../claims/Yin_C_G0965_v18.md#statement)) and the super-polynomial capacity growth of successive-power square remainders along shrinking Salem sequences.
 
 On 29 December 2026 UTC I chose a test proposed by a strategy delegate for Sheng Yin under the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [Lehmer's problem](../tasks/Yin_T_G0002_v1.md#contract).
 The [tests on the dyadic grid](Yin_S_G0051.md#exceptional) apply quite generally and so far do not turn the minimality of a strict record into an exceptional choice.

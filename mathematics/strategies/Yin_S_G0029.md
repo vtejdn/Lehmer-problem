@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | completed |
 | priority | The large prime comparison is complete. Revisit only on a challenge to the group theorem or its application. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Algebraic entropy and power-sum route](Yin_S_G0001.md#route) |
 
 <a id="verdict"></a>
 ## Answer for large primes

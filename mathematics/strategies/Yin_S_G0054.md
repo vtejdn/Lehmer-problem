@@ -8,18 +8,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test whether vanishing total measure forces an exact relation among cyclotomic products and whether general small factors supply relations. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Superseded rational three-line gap subroute whose unrestricted triple gap theorem (C345v1024 to v1036) and initial cyclotomic/interlacing supply tests (C968v1 to v3) are absorbed into [S57](Yin_S_G0057.md#relative), with new single-record third-line supply staged in proposed [S68](Yin_S_G0068.md#route). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with a mechanism forcing three small directions or a comparable relation from one shrinking polynomial. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| disposition | superseded |
+| priority | Superseded on 2026-12-30 by absorption into [S57](Yin_S_G0057.md#relative) and forward staging of single-record third-line supply in [S68](Yin_S_G0068.md#route). |
+| parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 <a id="scales"></a>
 ## Can the first discrepancy always be postponed?
+
+2026-12-30 UTC: Absorbed into [S57](Yin_S_G0057.md#relative), which extends the rational three-line Mahler gap [C345v1036](../claims/Yin_C_G0345_v1036.md#statement) to bounded-degree extensions of \(\mathbb Q(\mu_\infty)\) in [C978v8](../claims/Yin_C_G0978_v8.md#statement); the remaining arithmetic problem of generating a third small-measure line from one shrinking record is staged in [S68](Yin_S_G0068.md#route).
 
 On 29 December 2026 UTC I separated this test from the [degree question of S48](Yin_S_G0048.md#third) for Sheng Yin under the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [Lehmer's problem](../tasks/Yin_T_G0002_v1.md#contract).
 Consider three nonzero integer polynomials \(A+B=C\) with sum of logarithmic measures tending to zero.

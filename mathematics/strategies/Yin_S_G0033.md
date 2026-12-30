@@ -8,18 +8,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer the construction of an integral nonmultiple of small inverse Gram cost until a uniform arithmetic upper construction is available. The separate determinant comparison proceeds in [S34](Yin_S_G0034.md#volumes). |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Superseded subroute whose finite inverse-Gram forcing criterion and signed-tail middle-span lower bounds (C933v167 to v179) are absorbed into [S34](Yin_S_G0034.md#volumes). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with control of the joint middle and tail costs or a construction of a cheap integral nonmultiple. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| disposition | superseded |
+| priority | Superseded on 2026-12-30 by absorption into [S34](Yin_S_G0034.md#volumes); retain this record for historical anchors and evidence links. |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
 
 <a id="arithmetic"></a>
 ## The longer middle and the two integral tests
+
+2026-12-30 UTC: Absorbed into [S34](Yin_S_G0034.md#volumes), which carries the joint shift-Gram determinant and prime-power prediction comparison together with the open upper-construction obligation.
 
 2026-12-27T11:35 UTC.
 The [finite projection estimate](../claims/Yin_C_G0933_v177.md#statement) removes the logarithmic loss in the observation length for short forcing, even at circle roots.

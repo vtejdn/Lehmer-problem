@@ -8,18 +8,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test an operator built in the field of a strict degree record for a positive integral output of smaller measure. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Superseded rational-isometry descent subroute whose operator-perturbation bounds and tied-maxima barriers (C957v1 to v10) are absorbed into the matrix-pencil construction trunk [S41](Yin_S_G0041.md#route). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with control of the remaining multiplier regimes or an integral output giving a strict positive decrease. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| disposition | superseded |
+| priority | Superseded on 2026-12-30 by absorption into [S41](Yin_S_G0041.md#route); retain this record for historical anchors and evidence links. |
+| parent | [Counterexample and matrix-pencil trunk](Yin_S_G0041.md#route) |
 
 <a id="endpoints"></a>
 ## What the samples do not decide
+
+2026-12-30 UTC: Absorbed into [S41](Yin_S_G0041.md#route), which coordinates matrix-pencil, rational-isometry and quadratic-form counterexample constructions and obstructions.
 
 On 28 December 2026 UTC I paused the mixed test after checking the low ranks and the samples independently of the size of the denominators.
 The [adjoint identity](../claims/Yin_C_G0957_v9.md#statement) rules out a correction of rank one even before the integrality test and forces a reflection in ranks two and three.

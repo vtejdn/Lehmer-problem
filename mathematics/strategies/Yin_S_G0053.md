@@ -8,18 +8,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer the square remainder test after the two capacity bounds. Return to [route comparison](Yin_S_G0001.md#adaptive-allocation) pending control of the excess or a way to overcome the loss in both ranges. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Superseded square-remainder trace subroute whose capacity and integral-multiplier bounds for second and fourth power traces (C966v1 to v6) are absorbed into [S52](Yin_S_G0052.md#residual). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with arithmetic control of cost beyond the capacity term or a mechanism treating both large and small capacities on unrestricted records. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| disposition | superseded |
+| priority | Superseded on 2026-12-30 by absorption into [S52](Yin_S_G0052.md#residual); retain this record for historical anchors and evidence links. |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
 
 <a id="remainder"></a>
 ## Remainders of smaller degree
+
+2026-12-30 UTC: Absorbed into [S52](Yin_S_G0052.md#residual), consolidating trace-parity changes and successive-power trace polynomial-sqrt remainders under [S37](Yin_S_G0037.md#route).
 
 On 29 December 2026 UTC I chose a test proposed by a strategy delegate for Sheng Yin under the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [Lehmer's problem](../tasks/Yin_T_G0002_v1.md#contract).
 The difficulty with [changing parity parts](Yin_S_G0052.md#competitors) is to produce a useful change for an arbitrary record.

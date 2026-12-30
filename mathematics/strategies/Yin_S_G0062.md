@@ -15,11 +15,19 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Resume with a simultaneous upper bound for both residue costs as the polynomial varies. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| priority | Resume with a simultaneous upper bound for both residue costs as the polynomial varies or a short bounded-integer recurrence multiple contradicting C986v5 and C986v39. |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| predecessor | [Detecting pole orders in many sections of a quotient](Yin_S_G0064.md#arbitrary) | Absorbed on 2026-12-30 UTC together with the arbitrary-denominator weighted section-energy lower bound C986v32 to v39 and the row-selection rounding lower bounds C988v1 to v3. |
 
 <a id="count"></a>
 ## Can exponential growth in the number of short solutions persist?
+
+2026-12-30 UTC: Reparented under [S37](Yin_S_G0037.md#route) and consolidated with [S64](Yin_S_G0064.md#sections) ([C986v32](../claims/Yin_C_G0986_v32.md#statement) through [C986v39](../claims/Yin_C_G0986_v39.md#statement), [C988v1](../claims/Yin_C_G0988_v1.md#statement) through [C988v3](../claims/Yin_C_G0988_v3.md#statement)), pairing the \(O_B(d\log d)\) bounded-entry integer-multiple equivalence ([C986v5](../claims/Yin_C_G0986_v5.md#statement)) with the arbitrary-denominator quotient energy wall ([C986v39](../claims/Yin_C_G0986_v39.md#statement)).
 
 On 29 December 2026 UTC I opened this route for Sheng Yin under [the continuation decision](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) for [Lehmer's problem](../tasks/Yin_T_G0002_v1.md#contract).
 The strategy delegate proposed retaining all the exact integer equations on an interval longer than the degree by a growing factor.

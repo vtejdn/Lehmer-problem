@@ -9,7 +9,6 @@ author: Yin
 | --- | --- |
 | [Unrestricted Lehmer gap](../tasks/Yin_T_G0001_v1.md#contract) | Improve finite search for integer polynomials with small positive total Mahler measure and return certified candidates, distributional evidence and complete-cost diagnostics to the unrestricted proof and counterexample objective. |
 
-<a id="route"></a>
 ## Route
 
 | Field | Value |

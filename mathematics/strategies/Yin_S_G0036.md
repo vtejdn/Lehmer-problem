@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with a different endpoint profile surviving the five coefficient test and an integral prescription whose reciprocal lift can have shrinking positive measure. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Counterexample and matrix-pencil trunk](Yin_S_G0041.md#route) |
 
 <a id="mixed"></a>
 ## A test with mixed signs

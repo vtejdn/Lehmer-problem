@@ -8,18 +8,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test positive measure at arbitrarily small cost by constructing a pair of forms and integral involutions, or obtain a uniform obstruction to such pairs. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Superseded integral-involution subroute whose rank-one form-pair realizations and denominator growth bounds (C958v1 to v8, C933v197 to v198) are absorbed into [S41](Yin_S_G0041.md#route). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with control of the same denominator at low cost or a construction of varying positive spectra. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| disposition | superseded |
+| priority | Superseded on 2026-12-30 by absorption into [S41](Yin_S_G0041.md#route); retain this record for historical anchors and evidence links. |
+| parent | [Counterexample and matrix-pencil trunk](Yin_S_G0041.md#route) |
 
 <a id="denominators"></a>
 ## What a rational comparison can exclude
+
+2026-12-30 UTC: Absorbed into [S41](Yin_S_G0041.md#route), which carries the bordered-pencil and form-pair small-measure realization and lattice-denominator barriers together.
 
 On 28 December 2026 UTC I paused the test of pairs of involutions.
 Changing one involution gives a [rational isometry of the second form](../claims/Yin_C_G0933_v198.md#involution) at a known rank one distance \(\sigma\).

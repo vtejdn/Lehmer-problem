@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume with an upper estimate for a surviving construction or a one-variable comparison using additional arithmetic or joint archimedean savings. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 <a id="mechanism"></a>
 ## Relative width and the one-variable question

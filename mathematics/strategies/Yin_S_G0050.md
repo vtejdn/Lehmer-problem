@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume for evidence of descent beyond the tested congruences or a uniform obstruction at large common divisors. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Counterexample and matrix-pencil trunk](Yin_S_G0041.md#route) |
 
 <a id="trace"></a>
 ## Can the chosen roots define an integer polynomial?

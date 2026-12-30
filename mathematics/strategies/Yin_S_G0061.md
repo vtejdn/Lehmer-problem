@@ -8,18 +8,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Construct integral reciprocal polynomials of small positive measure by choosing the parameters in a matrix product. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Superseded cyclic-matrix-product trace subroute whose orbit-sum denominator bounds (C985v1 to v8) are absorbed into [S41](Yin_S_G0041.md#route). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with a way of arranging or bounding the cancellations before grouping by degree on general targets. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| disposition | superseded |
+| priority | Superseded on 2026-12-30 by absorption into [S41](Yin_S_G0041.md#route); retain this record for historical anchors and evidence links. |
+| parent | [Counterexample and matrix-pencil trunk](Yin_S_G0041.md#route) |
 
 <a id="cycle"></a>
 ## Can the trace be integral before a target polynomial is specified?
+
+2026-12-30 UTC: Absorbed into [S41](Yin_S_G0041.md#route), consolidating cyclic matrix-product trace denominator obstructions with bordered integral pencils.
 
 On 29 December 2026 UTC I opened this construction for Sheng Yin under [the continuation decision](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) for [Lehmer's problem](../tasks/Yin_T_G0002_v1.md#contract).
 The strategy delegate proposed taking the trace of a cyclic product of matrices

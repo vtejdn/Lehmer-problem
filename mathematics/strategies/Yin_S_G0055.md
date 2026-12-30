@@ -8,18 +8,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test small distinct root costs for two power polynomials with a large first difference. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Superseded square-free odd-order power-difference subroute whose leading-difference criterion and Salem circle-factor loss bounds (C967v1 to v4) are absorbed into [S57](Yin_S_G0057.md#weights). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with a construction on shrinking records controlling the odd orders and retaining a large first difference. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| disposition | superseded |
+| priority | Superseded on 2026-12-30 by absorption into [S57](Yin_S_G0057.md#weights); retain this record for historical anchors and evidence links. |
+| parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 <a id="odd"></a>
 ## Can a square absorb the uncontrolled zeros?
+
+2026-12-30 UTC: Absorbed into [S57](Yin_S_G0057.md#weights) alongside [S54](Yin_S_G0054.md#pause) as a tested and obstructed power-difference supply branch for three-term relations.
 
 On 29 December 2026 UTC I separated this test for Sheng Yin under [the individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [Lehmer's problem](../tasks/Yin_T_G0002_v1.md#contract).
 A strategy delegate working on the [supply question in S54](Yin_S_G0054.md#supply) proposed using the large first difference given by [dyadic congruences](../claims/Yin_C_G0858_v4.md#construction).

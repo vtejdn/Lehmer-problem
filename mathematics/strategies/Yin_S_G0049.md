@@ -8,18 +8,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer the construction of high order at a nontorsion point pending control with a growing number of generators. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Superseded high-multiplicity cyclotomic-pole subroute whose contact-order bounds and short-substitution transfers (C963v1 to v8, C147v301 to v303) are absorbed into [S48](Yin_S_G0048.md#transfer). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with an integral construction for growing support or an order bound in terms of the logarithmic cost alone. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| disposition | superseded |
+| priority | Superseded on 2026-12-30 by absorption into [S48](Yin_S_G0048.md#transfer); retain this record for historical anchors and evidence links. |
+| parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 <a id="poles"></a>
 ## Can a large multiplicity be obtained without prescribing the root?
+
+2026-12-30 UTC: Absorbed into [S48](Yin_S_G0048.md#transfer), where order-class preservation and joint-height substitution bounds subsume high-multiplicity cyclotomic-pole sums.
 
 On 28 December 2026 UTC I chose a construction test under [Yin's continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of the [common problem](../tasks/Yin_T_G0002_v1.md#contract).
 The [factor count in L450](../ledger/Yin_L_G0450_v1.md#positive-factor-counterexample-bridge) allows one factor to occur many times.

@@ -15,8 +15,8 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Reconsider after resumption with an arithmetic obstruction to nearly full pairs or a method that forces coverage beyond an available obstruction. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| priority | Paused after proving o(n*mu)-hole ternary multiples on Salem records (C990v11); multi-root sign control and 2-adic cyclotomic perturbation rigidity are staged in proposed [S69](Yin_S_G0069.md#route). |
+| parent | [Algebraic entropy and power-sum route](Yin_S_G0001.md#route) |
 
 <a id="disjoint"></a>
 ## Can the labels used for one representation be removed?

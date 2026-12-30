@@ -16,10 +16,18 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Reconsider after resumption with control of cancellation on actual records or a way of selecting an exceptional integral class. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| parent | [Upper-bound invariants and prediction trunk](Yin_S_G0037.md#route) |
+
+## Feedback and lineage
+
+| Relation | Source | Scope |
+| --- | --- | --- |
+| predecessor | [Integral forcing on the line and a finite quadratic form](Yin_S_G0033.md#arithmetic) | Absorbed on 2026-12-30 UTC together with the arbitrary-degree finite inverse-Gram criterion, signed-tail span lower bound ((1-o(1))(2^(1/3)/3)*d*B^(4/3)*log B), and cyclic/quadratic nonmultiple barriers in C933v167 to v179. |
 
 <a id="volumes"></a>
 ## The finite determinant test
+
+2026-12-30 UTC: This route now absorbs [S33](Yin_S_G0033.md#forcing) ([C933v167](../claims/Yin_C_G0933_v167.md#statement) through [C933v179](../claims/Yin_C_G0933_v179.md#statement)), consolidating the finite inverse-Gram line forcing criterion and the shift-Gram determinant / prime-power prediction comparisons under one paused upper-bound subroute of [S37](Yin_S_G0037.md#route).
 
 2026-12-27T11:34 UTC.
 In [S33](Yin_S_G0033.md#arithmetic) a delegate used powers to increase the necessary length of the interval between two signed tails.

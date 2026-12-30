@@ -16,7 +16,7 @@ author: Yin
 | --- | --- |
 | disposition | paused |
 | priority | Resume on a candidate satisfying the moment constraints with growing diagonal denominators and a degree or discrepancy escaping the free-endpoint obstruction. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#route) |
+| parent | [Counterexample and matrix-pencil trunk](Yin_S_G0041.md#route) |
 
 <a id="construction"></a>
 ## Constructing the polynomial before choosing the roots

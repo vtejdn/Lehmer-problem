@@ -8,18 +8,20 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Transfer a positive uniform lower bound from nonreciprocal integral seeds to arbitrary small reciprocal inputs. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Superseded nonreciprocal-seed reciprocal-sum subroute whose angular crossing, sign-pairing and single-flag pole bounds (C961v1 to v10, C147v285 to v288) are absorbed into [S58](Yin_S_G0058.md#route). |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with control of the exceptional seed or a construction moving many coefficients together at bounded signed cost. |
-| parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
+| disposition | superseded |
+| priority | Superseded on 2026-12-30 by absorption into [S58](Yin_S_G0058.md#route); retain this record for historical anchors and evidence links. |
+| parent | [Counterexample and matrix-pencil trunk](Yin_S_G0041.md#route) |
 
 <a id="selection"></a>
 ## The remaining choice of coefficients
+
+2026-12-30 UTC: Absorbed into [S58](Yin_S_G0058.md#intervals), which generalizes integer-seed reciprocal sums \(X^n Q\pm Q^*\) to rational stable summands and carries the shared target-free integrality versus exterior-error barrier.
 
 On 28 December 2026 UTC I paused the reciprocal seed construction at the choice of padding and coefficients.
 The [disjoint arc bound](../claims/Yin_C_G0961_v6.md#statement) tests the concentration of all poles which require correction.
