@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test integral corrections to residues on individual records in [S48](Yin_S_G0048.md#selected-poles) alongside the expansion estimate for trace representatives in [S68](Yin_S_G0068.md#trace-pencils). |
+| priority | Test interpolation on [complete blocks of poles](Yin_S_G0048.md#coherent) and the [integral cyclic inverse](Yin_S_G0068.md#full-grid). |
 
 ## Breakthrough Target and Subroute Architecture
 
@@ -61,6 +61,8 @@ The [separate single-output test](Yin_S_G0068.md#kernel-outputs) has a different
 
 I resume the [construction of partners in S48](Yin_S_G0048.md#selected-poles) at a new threshold.
 The new selection and a formula for the correction on a subset of conjugates make it possible to test the origin of the poles separately from the mean size.
+At bounded height I now use the [reduction to whole blocks](../claims/Yin_C_G0904_v313.md#statement) for the subset question.
+For periodic corrections, [control of both parts of the product](Yin_S_G0068.md#full-grid) would let the trace estimate use a dense multiplier.
 Keep the bivariate-parent and dyadic-radical subroutes paused until a mechanism supplies dimension-scale bidegrees on shrinking records or forces residue cancellation on a common multiplier.
 
 ## Preserved Sub-Mechanisms and Historical Milestone Anchors

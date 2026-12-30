@@ -1,5 +1,21 @@
 # Reviews Index
 
+- [R2885 v1](Yin_R_G2885_v1.md#finding) Checks the nonintegral extension, field descent and strict comparison giving the degree gap.
+- [R2884 v1](Yin_R_G2884_v1.md#finding) Checks the four-square interpolation, denominator ideals and the scalar and polynomial multiplier examples.
+- [R2883 v1](Yin_R_G2883_v1.md#finding) Checks moving-pole interpolation, the averaging over selected tuples and the leading constant.
+- [R2882 v1](Yin_R_G2882_v1.md#finding) Checks the aggregate upper bound for ordered returns, conditional predictions and the cyclotomic obstruction.
+- [R2881 v1](Yin_R_G2881_v1.md#finding) Checks coefficient descent in the full ideal, the inverse quotient, support growth and the cited factor input.
+- [R2880 v1](Yin_R_G2880_v1.md#finding) Checks the cofactor height bound, including repeated roots, all finite contributions and the coefficient one.
+- [R2879 v1](Yin_R_G2879_v1.md#finding) Checks the power-difference estimate, the uniform gap for the full difference and the quadratic application.
+- [R2878 v1](Yin_R_G2878_v1.md#finding) Checks quadratic interpolation, the integral basis comparison, descent, assignments and real trace restrictions.
+- [R2877 v1](Yin_R_G2877_v1.md#finding) Checks the trace order, simultaneous positivity, localized mass and descent to one new modulus.
+- [R2876 v1](Yin_R_G2876_v1.md#finding) Checks the ordered quadratic equality, conditional moments and uniform congruences.
+- [R2875 v1](Yin_R_G2875_v1.md#finding) Checks simultaneous tests, reduction to whole blocks and the height of a composition.
+- [R2874 v1](Yin_R_G2874_v1.md#finding) Checks the field of definition, residue determinants and the cyclic inverse for full support.
+- [R2873 v1](Yin_R_G2873_v1.md#finding) Checks the long period inequality, including the corrected explicit constant and sign.
+- [R2872 v1](Yin_R_G2872_v1.md#finding) Checks the determinant with a reserved identity class, the lift on the original period and the fixed divisibility test for C939 v2.
+- [R2871 v1](Yin_R_G2871_v1.md#finding) Checks integral Fourier weights, interpolation at every finite prime, the minimum normalized resultant and the height consequence in C992 v10.
+- [R2870 v1](Yin_R_G2870_v1.md#finding) Checks signed fractions, the rank forced by simultaneous residue choices and the two-coefficient field bounds in C904 v312.
 - [R2869 v1](Yin_R_G2869_v1.md#finding) Checks the proportion estimate with order patterns, two samples and the quantitative cost of the descent in C904 v311.
 - [R2868 v1](Yin_R_G2868_v1.md#finding) Checks the restrictions on a single integral output, including the initial index determinant and the congruence test, in C999 v11.
 - [R2867 v1](Yin_R_G2867_v1.md#finding) Checks the repeated denominator, a centered correction, the grid estimate and expansion in C992 v9.

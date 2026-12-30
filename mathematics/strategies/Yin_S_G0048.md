@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test algebraic integer corrections to small prescribed residues on a growing subset of the record roots. |
+| priority | Seek low height numerators on [entire trace blocks](#coherent) with control at all finite places. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -61,6 +61,43 @@ The lower bound for [a complete orbit in C904 v309](../claims/Yin_C_G0904_v309.m
 The latter permits independent reciprocal scalings at the places.
 Neither result supplies an upper bound for this construction.
 The earlier tests of three fibers and of independent power products remain deferred under their own restart conditions.
+
+<a id="coherent"></a>
+## Corrections on an entire block
+
+On 30 December 2026 UTC I narrow the search to choices that keep the residues related as the conjugates move.
+The integral numerator of \(f_J\) above is available without an estimate at infinity.
+In [C904 v312](../claims/Yin_C_G0904_v312.md#statement) independent changes on disjoint triples force a height cost even in the presence of arbitrary extra poles.
+For \(q\) points of one oriented half of a block of size at least \(q^{64}\), [C904 v317](../claims/Yin_C_G0904_v317.md#statement) gives a sharp lower bound \((1-o(1))\log q\) when the degree in each moving label is \(o(q\log q)\).
+That degree measures the complete integral numerator over the specified denominator.
+The degree in the circle variable can be arbitrary.
+
+In the search for bounded joint height with an unbounded number of inverse pairs, [C904 v313](../claims/Yin_C_G0904_v313.md#statement) permits restriction to reciprocal quotients with poles on whole blocks.
+The equivalence preserves the optional finite norm bound and simplicity on the input orbit.
+I selected the following integral interpolation test on a block of traces \(t_i=x_i+x_i^{-1}\), with \(t=X+X^{-1}\) and \(B(T)=\prod_i(T-t_i)\).
+Choose \(\lambda_i+\lambda_i^{-1}=t_i+1\) and try \(A(t)/B(t)\) with \(A(t_i)=\lambda_i\).
+The [integral coefficient test](../claims/Yin_C_G0904_v314.md#units) is exactly that \(\lambda_i\lambda_j-1\) be a unit at every distinct pair.
+At bounded height and degree below the block size the [choice of branches](../claims/Yin_C_G0904_v314.md#exchange) reduces to two assignments, even if the initial field is unrestricted.
+The case with many nonreal traces still requires an estimate.
+The [power difference comparison](../claims/Yin_C_G0904_v315.md#quadratic) and [cofactor matching](../claims/Yin_C_G0904_v316.md#statement) test the degree cost of this interpolation through \(A^2-(T+1)A+1\).
+
+For an integral shift in the block field of absolute logarithmic height \(o(\log\log d)\), [C904 v318](../claims/Yin_C_G0904_v318.md#statement) now gives a lower bound even with unrestricted denominators of the interpolant.
+On the selected records the degree must exceed half the block size by at least the square root of that size divided by logarithmic factors.
+I will test the sum of the boundary logarithms over the cofactor roots, grouping them by multiplicity.
+The distinct roots in a group must be used together for the earlier degree comparison.
+In parallel, allowing a polynomial denominator in the interpolation itself makes a degree near half the block size easier to obtain by linear algebra.
+It requires a separate height calculation for the two polynomials and the uncancelled poles.
+
+<a id="planes"></a>
+## Positive trace polynomials
+
+For the part of the problem with a trace polynomial positive on the whole real axis, [C1002 v1](../claims/Yin_C_G1002_v1.md#statement) gives a separate arithmetic construction.
+Test whether one totally isotropic plane over the residue algebra of the trace polynomial can be chosen with simultaneous cost \(o(\log(1/\mu))\) for the [four leading classes](../claims/Yin_C_G1002_v1.md#module).
+This supplies a nonzero row with poles on at least half the orbit and contradicts the quantitative height estimate there.
+A separate plane for each prime leaves the common denominator uncontrolled.
+The [modified Motzkin family](../claims/Yin_C_G1002_v1.md#family) has positive measure bounded away from zero and preserves the degrees of positive powers.
+It forces the scalar cost to diverge even over arbitrary totally real extensions, while a polynomial multiplier of bounded integral cost works.
+The test requires additional information on the shrinking inputs and leaves the case of circle roots open.
 
 <a id="sumsets"></a>
 ## Can the degree of the partner be left free?

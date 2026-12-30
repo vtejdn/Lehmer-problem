@@ -16,7 +16,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Seek a simultaneous lift of the power traces with small integral cost on the [selected records](Yin_S_G0048.md#selected-poles), and test the signed carries of common cyclotomic products. |
+| priority | Compare the [ordered returns](#ordered) with the cost of interpolation on [whole blocks](Yin_S_G0048.md#coherent) and the [full trace grid](Yin_S_G0068.md#full-grid). |
 
 <a id="adaptive-allocation"></a>
 ## Portfolio and allocation
@@ -32,7 +32,7 @@ The first needs an actual third line after cancellation, and the second needs an
 The upper estimates in S37 and a construction with vanishing cost in S41 still need a mechanism taking the original integral inputs to the required bounds.
 Their restart conditions and those of the other paused routes remain in force.
 
-1. **This trunk (`S1`)** coordinates algebraic-entropy, return-word collision, finite-window Fourier and disjoint power-sum mechanisms ([S5](Yin_S_G0005.md#route), [S6](Yin_S_G0006.md#route), [S23](Yin_S_G0023.md#route), [S26](Yin_S_G0026.md#route), completed [S29](Yin_S_G0029.md#route), [S30](Yin_S_G0030.md#route), [S35](Yin_S_G0035.md#route), [S43](Yin_S_G0043.md#route), [S46](Yin_S_G0046.md#route), [S47](Yin_S_G0047.md#route), [S63](Yin_S_G0063.md#route), [S67](Yin_S_G0067.md#route)), with the latest test recorded in [S69](Yin_S_G0069.md#route).
+1. **This trunk (`S1`)** coordinates algebraic-entropy, return-word collision, finite-window Fourier and disjoint power-sum mechanisms ([S5](Yin_S_G0005.md#route), [S6](Yin_S_G0006.md#route), [S23](Yin_S_G0023.md#route), [S26](Yin_S_G0026.md#route), completed [S29](Yin_S_G0029.md#route), [S30](Yin_S_G0030.md#route), [S35](Yin_S_G0035.md#route), [S43](Yin_S_G0043.md#route), [S46](Yin_S_G0046.md#route), [S47](Yin_S_G0047.md#route), [S63](Yin_S_G0063.md#route), [S67](Yin_S_G0067.md#route)), with [S69](Yin_S_G0069.md#route) paused after testing sparse changes of the words.
 2. **[S4](Yin_S_G0004.md#route)** coordinates arithmetic heights, rational substitutions, cyclic resultants and three-line polynomial-pencil rigidity ([S8](Yin_S_G0008.md#route), [S10](Yin_S_G0010.md#route), [S19](Yin_S_G0019.md#route), [S20](Yin_S_G0020.md#route), [S22](Yin_S_G0022.md#route), [S27](Yin_S_G0027.md#route), [S38](Yin_S_G0038.md#route), [S48](Yin_S_G0048.md#route) absorbing superseded [S49](Yin_S_G0049.md#route), and [S57](Yin_S_G0057.md#route) absorbing superseded [S54](Yin_S_G0054.md#route) and [S55](Yin_S_G0055.md#route)), with the current test in [S68](Yin_S_G0068.md#route).
 3. **[S37](Yin_S_G0037.md#route)** coordinates upper-bound invariants, shift-Gram determinants, trace-grid corrections and recurrence-lattice prediction on shrinking strict records ([S16](Yin_S_G0016.md#route), [S25](Yin_S_G0025.md#route), [S28](Yin_S_G0028.md#route), [S32](Yin_S_G0032.md#route), [S34](Yin_S_G0034.md#route) absorbing superseded [S33](Yin_S_G0033.md#route), [S44](Yin_S_G0044.md#route), [S45](Yin_S_G0045.md#route), [S51](Yin_S_G0051.md#route), [S52](Yin_S_G0052.md#route) absorbing superseded [S53](Yin_S_G0053.md#route), [S59](Yin_S_G0059.md#route), [S60](Yin_S_G0060.md#route), [S62](Yin_S_G0062.md#route) absorbing superseded [S64](Yin_S_G0064.md#route), and [S66](Yin_S_G0066.md#route)).
 4. **[S41](Yin_S_G0041.md#route)** coordinates small-measure counterexample and matrix-pencil constructions (absorbing superseded [S39](Yin_S_G0039.md#route), [S40](Yin_S_G0040.md#route) and [S61](Yin_S_G0061.md#route) directly, alongside [S21](Yin_S_G0021.md#route), [S31](Yin_S_G0031.md#route), [S36](Yin_S_G0036.md#route), [S50](Yin_S_G0050.md#route), [S56](Yin_S_G0056.md#route), [S58](Yin_S_G0058.md#route) absorbing superseded [S42](Yin_S_G0042.md#route), and [S65](Yin_S_G0065.md#route)).
@@ -43,7 +43,7 @@ Their restart conditions and those of the other paused routes remain in force.
 Every monic integer reciprocal polynomial \(P\in\mathbb Z[X]\) of degree \(d\) and positive logarithmic Mahler measure \(\mu=m(P)\) induces an algebraic endomorphism of topological and algebraic entropy \(\mu\), and any hypothetical counterexample sequence to Lehmer's gap reduces to degree-preserving [shrinking strict records](../claims/Yin_C_G0933_v35.md#records) with \(\mu\to 0^+\).
 On long exponent intervals \([0,n)\), small entropy forces exponential collisions among signed and positive power sums \(\sum_{j=0}^{n-1}\epsilon_j\alpha^j\) across all roots of \(P\).
 In [S67](Yin_S_G0067.md#signs), [C990v11](../claims/Yin_C_G0990_v11.md#statement) proved that on any shrinking sequence of Salem records this collision pressure produces at least \(\exp(n\log 2-(1+o(1))n\mu)\) multiples of \(P(X)(X-1)\) in \(\{-1,0,1\}[X]\) with at most \((2+o(1))n\mu/\log(1/\mu)=o(n\mu)\) zero coefficients, strictly exceeding the occupancy available to generic real weights.
-The central strategic objective of this trunk is to couple near-full \(\{-1,0,1\}\) multiples with genuine \(\mathbb Z[X]\) divisibility obstructions (mod-\(2\) / \(2\)-adic perturbations of \((X^n-1)/(X-1)\) or coprime pencil generation) and multi-exterior-root block sign control in [S69](Yin_S_G0069.md#mechanism).
+The [ordered quadratic equality](#ordered) gives an additional restriction at an exact return, using the common letters of the two words.
 
 ## Central Obstruction and Key Open Points
 
@@ -109,6 +109,23 @@ The integer condition forces many sufficiently deep exterior occurrences outside
 I leave [S41](Yin_S_G0041.md#circulant) paused pending an integral construction with controlled total expansion.
 The [periodic pencil](Yin_S_G0068.md#trace-pencils) gives a separate way to use the same trace congruences if the sum of exterior logarithms can be controlled.
 Neither comparison changes the requirement of one integral input or the scope of the objective.
+
+<a id="ordered"></a>
+### A second equality on two words with a common endpoint
+
+On 30 December 2026 UTC I select the ordered quadratic statistic in [C1001 v1](../claims/Yin_C_G1001_v1.md#statement) for a test on all signatures.
+At length \(n=d^2\), write \(W=(x-y)/2=P Q\) for two returning sign words and use their common signs on the zero positions of \(W\).
+Equality of the two ordered sums is an exact system of \(d/2\) ordinary integer equations in those signs and the coefficients of \(Q\).
+It uses the original division by \(P\).
+The [older terminal lag question](Yin_S_G0023.md#next-step) keeps its separate restart conditions.
+
+By [C1001 v2](../claims/Yin_C_G1001_v2.md#statement) there is a power of two in a range determined by the discriminant and the root moduli with at least \(2^{d/2}\) new characters of bias at least \(\exp(-d/2)\).
+The contributions are nonnegative after averaging over all returns.
+The [upper estimate](../claims/Yin_C_G1001_v3.md#statement) uses the first different frequency coordinate and the variance of successive conditional means.
+At large moduli it improves the bound from the first range of congruences but leaves a large gap.
+Even a [cyclotomic example](../claims/Yin_C_G1001_v3.md#example) exhibits a large excess in a single lift.
+I will test the later coefficients in the division by \(P\) on the localized characters, keeping the [prediction error and exceptional probability](../claims/Yin_C_G1001_v3.md#test) in the same normalization.
+The comparison must use an additional arithmetic consequence of strict minimality since the lower and upper estimates alone also apply to sequences of shrinking polynomials without that property.
 
 ## Preserved Historical Policies and Milestone Anchors
 

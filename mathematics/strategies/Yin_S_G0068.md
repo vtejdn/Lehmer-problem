@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the spectral upper estimate using the trace recurrence, and seek actual identities on the surviving conjugates. |
+| priority | Test the two circle integrals for a [dense inverse](#full-grid) and seek actual identities on the surviving conjugates. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -156,6 +156,29 @@ For the [repeated denominator](../claims/Yin_C_G0992_v9.md#statement), the cente
 The same lower growth persists with the specified correction \(P H^{s-1}(X+X^{T-1})\), although it changes the first discrepancy to order one.
 I end that test and retain [general integral additive corrections](../claims/Yin_C_G0992_v9.md#limits) as the unresolved step.
 For an alternative height estimate allowing coefficients over arbitrary fields see [S48](Yin_S_G0048.md#selected-poles).
+
+<a id="full-grid"></a>
+## Representatives at every prime above the modulus
+
+On 30 December 2026 UTC I separate the finite construction from its cost on the circle.
+Use a prime \(p\ge cd\) for fixed \(c>0\), a period \(T\) of the power sums modulo \(p\) prime to \(p\), and an integral polynomial \(E\) of degree below \(T\) representing those sums modulo the full ideal \((p)\).
+For \(G=1-X^T\), let \(H_E\) be the mean over embeddings of the circle integral of \(\log^+|E/(pG)|\).
+By [C992 v10](../claims/Yin_C_G0992_v10.md#statement) the minimum normalized logarithmic resultant is attainable over finite extensions on every nonempty permissible support.
+This operation leaves \(H_E\) uncontrolled.
+Integral Fourier weights on just the compulsory support of size \(K\) force \(H_E\ge(1/4-o(1))\log K\).
+
+The Fourier algebra norm of the periodic coefficient function divided by \(p\) bounds this integral through [C992 v10, (10)](../claims/Yin_C_G0992_v10.md#circle).
+A bounded moment of order twice the relative degree over the field of roots of unity, with that degree bounded, would give a [rational representative on the original period](../claims/Yin_C_G0939_v2.md#statement).
+For an inversion invariant visible set of size \(r\), a least period at least \(p^{(1/3+\delta)r}\) with fixed \(\delta>0\) excludes a bounded rational Fourier norm as that period tends to infinity by [C992 v11](../claims/Yin_C_G0992_v11.md#statement).
+The logarithmic mean in arbitrary fields is outside the descent argument.
+
+On the full grid [C992 v12](../claims/Yin_C_G0992_v12.md#inverse) identifies equality at the finite places with an integral cyclic inverse \(D\) satisfying \(ED=p+GC\).
+Its unit sets at the primes over \(p\) are the complements of the visible sets.
+The [ordinary product test](../claims/Yin_C_G0992_v13.md#statement) concerns the quotient \(C\) even when no visible unit survives.
+It excludes a sparse correction in the indicated multiplier ranges, with the [length input](../claims/Yin_C_G0992_v13.md#length) for the divisible case.
+The [comparison of two integrals](../claims/Yin_C_G0992_v13.md#average) does not use this length theorem.
+The target is simultaneous control of the positive logarithms of \(D\) and \(C/p\) in the same integral identity.
+On the selection in [S48](Yin_S_G0048.md#selected-poles) a bound \(o(\log\log d)\) for both would suffice for the gap.
 
 <a id="surviving-factors"></a>
 ## Which conjugates can survive the common divisor?
