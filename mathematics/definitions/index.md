@@ -7,6 +7,9 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept group | Contents |
 | --- | --- |
+| [Discriminant deficit and absolute residues](../claims/Yin_C_G0933_v231.md#statement) | The statistic for all the logarithmic radii, [prime images before substitution](../claims/Yin_C_G0933_v231.md#images) and [weights at coincident roots](../claims/Yin_C_G0933_v231.md#weights). |
+| [Layers of a power map](../claims/Yin_C_G0933_v232.md#statement) | Sizes, entropy and the change in normalized Gram determinants, with [a comparison for partial prime fibers of irreducibles](../claims/Yin_C_G0933_v233.md#statement). |
+| [Equal sums using almost every power](../claims/Yin_C_G0990_v11.md#statement) | Counting by the number of unused positions and [the error in following a prescribed sign word](../claims/Yin_C_G0990_v11.md#control). |
 | [Sunflowers of sets](../audits/literature/Ope26ad/Yin_U001.md#ope26ad-u001) | The fixed number of petals in [the counting argument on blocks](../claims/Yin_C_G0990_v8.md#blocks) and comparison with [the rank argument](../claims/Yin_C_G0990_v10.md#limits). |
 | [Prices of placed tensors](../audits/literature/Ope26i/Yin_U001.md#prices) | Restriction, spectral points, wires and the metric used for [the planar placement](../audits/literature/Ope26i/Yin_U001.md#existence) in [the sunflower argument](../audits/literature/Ope26ad/Yin_U001.md#ope26ad-u001). |
 | [Tagged tensors and the price of an error](../audits/literature/Ope26i/Yin_U002.md#tag-and-gap) | The [routing protocol](../audits/literature/Ope26i/Yin_U002.md#routing-protocol), [line test](../audits/literature/Ope26i/Yin_U002.md#line-test) and [width profile](../audits/literature/Ope26i/Yin_U002.md#profile). |

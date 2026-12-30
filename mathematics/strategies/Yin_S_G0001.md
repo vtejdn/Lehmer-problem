@@ -8,17 +8,36 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives, testing proposed mechanisms against the full requirements on the input. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinate the unrestricted gap and construction alternatives. All research is paused until Yin explicitly resumes the Task and the eligible routes are reassessed. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether large substitutions can reduce the cost of the integral comparison. Check whether powers permit equal sums with almost complete coverage. |
+| disposition | paused |
+| priority | All research is paused at Yin's request. On explicit resumption reassess the options for controlling signed cancellation or constructing small positive measures. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+<a id="pause-substitutions"></a>
+### Assessment at the end of the substitution and counting round
+
+On 30 December 2026 UTC I assessed the unrestricted Lehmer problem for Sheng Yin.
+The [discriminant bounds in S34](Yin_S_G0034.md#cancellation) now treat arbitrary power degrees for an irreducible unit and exclude small sums of absolute residues for the proposed products of substitutions of records.
+The [sign construction in S67](Yin_S_G0067.md#signs) improves the proportion of occupied positions when one real conjugate accounts for the expansion.
+Neither gives an upper bound conflicting with a necessary lower bound on every possible shrinking sequence.
+No construction here produces positive measures tending to zero.
+Both alternatives of the [common contract](../tasks/Yin_T_G0002_v1.md#contract) remain open.
+
+I reviewed the remaining route priorities and found no proposed root awaiting a first test.
+At Yin's request I pause this coordinating route and all execution on its subroutes, including S34 and S67, on closing this round.
+The other deferred and settled routes retain their dispositions.
+Following the [pause decision](../tasks/Yin_T_G0001_v1.md#decision-pause-after-substitutions-and-counts), wait for Yin to resume the Task.
+On resumption first recheck the route conditions and compare any new mechanism for controlling signed cancellation on actual records with an independent construction of small positive measure.
+If neither has a concrete entry point, seek a strategy comparison at that obstruction before refining local estimates.
+
+### Earlier assessments
 
 On 30 December 2026 UTC I assessed [the exact count in S67](Yin_S_G0067.md#occupancy) and [the new bounds in S34](Yin_S_G0034.md#substitution) for Sheng Yin.
 The cost of disjointness at a prescribed length on the previous scale no longer gives a route to a contradiction.

@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Seek an upper bound on the determinant of shifts on a subsequence of every hypothetical shrinking record sequence. Use the original polynomial or jointly estimate its determinants and the determinants of its prime powers. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Seek an upper bound on the determinant of shifts on a subsequence of every hypothetical shrinking record sequence. Use the original polynomial or jointly estimate its determinants and the determinants of its prime powers. Deferred pending an estimate for actual cancellation or a construction in a selected class. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test absolute residues and determinants for products of substitutions whose degrees can grow independently of their measures. |
+| disposition | paused |
+| priority | Reconsider after resumption with control of cancellation on actual records or a way of selecting an exceptional integral class. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="volumes"></a>
@@ -236,3 +236,22 @@ A strategy delegate proposed coupling a polynomial to its substitutions by chang
 This can increase the degree without increasing the measure of each factor.
 Before choosing the coefficients I will test whether even the sum of absolute residues of a proper fraction can be small for these denominators.
 The delegate will check which collisions of roots survive when several different bases are used.
+
+<a id="cancellation"></a>
+## Which upper estimates remain possible?
+
+On 30 December 2026 UTC I assessed the substitution test for Sheng Yin.
+The [discriminant and residue estimate](../claims/Yin_C_G0933_v231.md#statement) applies to any product of distinct substitutions of a single strict record, even after reduction to a nonempty denominator.
+It also covers the indicated products from bases of different degrees.
+For example, adjoining the factor \(P(X^p)\) to the record \(P(X)\) leaves the logarithm of the sum of absolute residues at least of order \(\mu^{-1/3}\log(1/\mu)\) for every reduced integral numerator as \(\mu=m(P)\to0\), uniformly in \(p\ge2\).
+Increasing the substitution exponent therefore cannot give the desired small sum even when it makes the degree arbitrarily large.
+
+Two separate arguments address coincidences among conjugates.
+The [comparison by layers](../claims/Yin_C_G0933_v232.md#statement) keeps all roots of a squarefree unit polynomial when the sizes of the fibers vary.
+The [descent for irreducible units](../claims/Yin_C_G0933_v233.md#statement) gives a discriminant deficit of order at least \(\mu^{-1/3}\log(1/\mu)\) without any assumption on power degrees.
+Both results allow the degree to grow.
+
+I pause this route without subroutes at the end of the authorized round.
+The residue estimate still allows extensive cancellation between terms on the circle, and the counting argument for integral lifts still allows exceptional classes.
+Reconsider after resumption with an arithmetic way to select such a class or to bound the signed sum on actual records at the required weight budget.
+A proposed estimate should reach the [unrestricted comparison](../claims/Yin_C_G0986_v39.md#statement) or specify how it keeps the degree within the stronger determinant bounds.

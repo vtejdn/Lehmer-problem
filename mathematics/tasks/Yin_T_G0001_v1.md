@@ -188,7 +188,7 @@ The Task remains mathematically unresolved.
 The [responsible strategy entrance](../strategies/Yin_S_G0001.md#entropy-gap-route) locates the retained allocation across all routes and their inquiries and review limits; the selected decision below owns lifecycle.
 
 ## Current decision
-[Selected decision](#decision-resume-annular-and-colored-returns)
+[Selected decision](#decision-pause-after-substitutions-and-counts)
 
 ## Lifecycle and completion
 
@@ -763,6 +763,19 @@ The [99.5 percent shared weekly usage threshold](#decision-consecutive-unit-cons
 | status | active |
 | authority | Yin explicitly requested that the main research agent resume the Task under the current framework. |
 | reason | Test whether the arithmetic of a record and its powers can control the factor forced into a short multiple. In parallel, determine how the reciprocal involution and the unreduced word coefficients constrain colored returns. Both alternatives of the original question remain open. |
+
+| Relation | Target | Scope |
+| --- | --- | --- |
+| contract | [Lehmer's problem](#contract) | The unrestricted positive gap or a sequence of positive total logarithmic Mahler measures tending to zero. |
+
+### Decision pause-after-substitutions-and-counts
+
+| Field | Value |
+| --- | --- |
+| date | 2026-12-30T02:42 |
+| status | paused |
+| authority | Yin instructed the main research agent to finish the current round and then pause. |
+| reason | The discriminant bounds still allow unbounded degree, and the counts of disjoint equal sums give no contradiction on every possible shrinking sequence. Neither alternative of the common contract has been established. Suspend individual research and all delegated work until Yin explicitly authorizes resumption. |
 
 | Relation | Target | Scope |
 | --- | --- | --- |

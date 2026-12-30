@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test whether the number and placement of disjoint equal sums on a shrinking sequence conflict with the pressure or the growth of the powers. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test whether the number and placement of disjoint equal sums on a shrinking sequence conflict with the pressure or the growth of the powers. Deferred pending an obstruction or a way to exceed it. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether the structure of powers allows equal sums to use all but a vanishing fraction of the remaining positions, starting with two sums on a freely chosen interval. |
+| disposition | paused |
+| priority | Reconsider after resumption with an arithmetic obstruction to nearly full pairs or a method that forces coverage beyond an available obstruction. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="disjoint"></a>
@@ -88,3 +88,18 @@ The [congruence example](../claims/Yin_C_G0990_v10.md#limits) shows why the dist
 For \(r\) disjoint equal sums on an interval of \(n\) exponents I will test whether a freely chosen long interval allows \(o(n\mu)\) unused positions, where \(\mu\) is the measure of the record.
 For two sums the case with every position used asks for a multiple with all coefficients in \(\{-1,1\}\) and value zero at one.
 I assigned the search for an obstruction or a way of joining nearly full intervals to a research delegate.
+
+<a id="signs"></a>
+## How many positions does one real conjugate cost?
+
+On 30 December 2026 UTC I assessed [the estimate for one real conjugate](../claims/Yin_C_G0990_v11.md#statement) for Sheng Yin.
+On a hypothetical shrinking sequence of Salem numbers it supplies two disjoint sets of the same size and sum on every sufficiently long interval.
+At most \((2+o(1))n\mu/\log(1/\mu)\) positions are left over, and the count at one size is at least \(\exp(n\log 2-(1+o(1))n\mu)\).
+This goes beyond the guarantee for arbitrary weights.
+It still allows a positive number of omissions, and the [cost of the other expanding conjugates](../claims/Yin_C_G0990_v11.md#finite) prevents the same estimate from applying to all shrinking records.
+
+I pause this route without subroutes at the end of the authorized round.
+The unrestricted gap remains open because the power count has no incompatible upper bound on the same inputs.
+Reconsider it after resumption if an arithmetic obstruction to this many nearly full pairs or a way of forcing coverage against such an obstruction becomes available.
+One suggestion from the delegate, still unproved, is to group nearby expanding conjugates and test whether a bounded number of sign changes in a block can simultaneously correct their values.
+This would address the coverage estimate alone.

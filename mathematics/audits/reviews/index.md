@@ -1,5 +1,9 @@
 # Reviews Index
 
+- [R2818 v1](Yin_R_G2818_v1.md#finding) checks the discriminants and absolute residues of products of substitutions.
+- [R2817 v1](Yin_R_G2817_v1.md#finding) checks the discriminant estimate for irreducible units with arbitrary power degrees.
+- [R2816 v1](Yin_R_G2816_v1.md#finding) checks the layers of a power map and the finite determinant comparison.
+- [R2815 v1](Yin_R_G2815_v1.md#finding) checks nearly full coverage by two sums in the presence of a dominant real conjugate.
 - [R2814 v1](Yin_R_G2814_v1.md#finding) checks finite moment bounds and the transition at exponent one.
 - [R2813 v1](Yin_R_G2813_v1.md#finding) checks the probability of equal sums with few unused positions.
 - [R2812 v1](Yin_R_G2812_v1.md#finding) checks the disjoint count at an exact prescribed length.
