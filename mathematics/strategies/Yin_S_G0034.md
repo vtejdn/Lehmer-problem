@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with an upper bound on the weighted degree on actual records and control of the corresponding odd sums, or an independent upper construction for the determinant. |
+| disposition | active |
+| priority | Bound the loss from nontorsion factors in the determinant comparison and test a compatible upper bound for the actual records. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="volumes"></a>
@@ -195,3 +195,26 @@ For fixed \(0<\epsilon<1\), if that span is at most \((1-\epsilon)H\) and every 
 The proof uses the same determinant and allows circle roots.
 At sufficiently small positive exponents, rounding a real numerator after scaling suggests testing the inequality with the full resultant term retained, since this term changes by exactly the logarithm of the scale.
 Control of the determinant at a shorter length would sharpen this test independently of the separate conditional estimate for powers.
+
+<a id="common"></a>
+## Can adding cyclotomic factors reduce the cost of the quotient?
+
+On 30 December 2026 UTC I resumed the [determinant test](#volumes) for Sheng Yin under [the continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-annular-and-colored-returns) of [Lehmer's problem](../tasks/Yin_T_G0002_v1.md#contract).
+The [signed comparison](../claims/Yin_C_G0933_v192.md#statement) controls corrections to the logarithm with bounded total weighted degree.
+For the [estimate with arbitrary poles](../claims/Yin_C_G0986_v39.md#statement) the degree of the denominator is free, but the control of a weighted second moment is weaker than what the finite determinant gives at the original degree.
+
+A strategy delegate proposed retaining additional cyclotomic poles in the determinant and projecting away the rows of common factors as each new prime is added.
+I asked the delegate to develop the finite comparison and the application when the total degree of the cyclotomic factors is at most a fixed multiple of the remaining degree.
+The next test is to allow a growing degree or an unrestricted numerator while still forcing an exponential cost.
+This could also give a way to test an upper construction on the actual records.
+
+<a id="extra"></a>
+## Which extra factors can cancel the resultant contribution?
+
+On 30 December 2026 UTC I assessed the [common factor calculation](../claims/Yin_C_G0933_v223.md#statement) for Sheng Yin.
+There is no bound on the number of cyclotomic factors.
+At comparable degrees the logarithm of the weighted second moment is still at least of order \(\mu^{-1/3}\log(1/\mu)\) when the irreducible factor has measure \(\mu\), the numerator has comparable span and the loss of the weight is \(O(\mu)\).
+If other nontorsion factors are allowed, they may supply previous copies of a new prime image or a new copy of the original factor.
+I will count the possible losses by comparing the heights of the roots.
+A useful test is the [denominator of a rational unitary comparison](../claims/Yin_C_G0933_v198.md#comparison), where the earlier argument had to retain the cost of the extra factors.
+I asked for a separate attempt to construct an upper bound from the actual records, including a comparison with the [least joint height for powers](../claims/Yin_C_G0933_v213.md#statement).

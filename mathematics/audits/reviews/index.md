@@ -1,5 +1,10 @@
 # Reviews Index
 
+- [R2804 v1](Yin_R_G2804_v1.md#finding) checks the nearby length and the support of the common values for disjoint positive sums on shrinking records.
+- [R2803 v1](Yin_R_G2803_v1.md#finding) checks intersecting classes of representations by integer weights and their contribution to the total count.
+- [R2802 v1](Yin_R_G2802_v1.md#finding) checks the mass captured from a spread law and the comparison of the two counts over lengths.
+- [R2801 v1](Yin_R_G2801_v1.md#finding) checks the Gram comparison with shared cyclotomic factors and the weighted cost of a reduced quotient.
+- [R2800 v1](Yin_R_G2800_v1.md#finding) checks the rate for positive sums on two sides, the conflict estimates and the strengthened signed count.
 - [R2799 v1](Yin_R_G2799_v1.md#finding) checks the limit of the rank calculation with linear labels, including the example with increasing weights.
 - [R2798 v1](Yin_R_G2798_v1.md#finding) checks the directed counting argument for disjoint equal sums on masks and the lower bound from a positive real root.
 - [R2797 v1](Yin_R_G2797_v1.md#finding) checks the exponential rates for signed sums at prescribed even lengths and the threshold for common values at equal lengths.

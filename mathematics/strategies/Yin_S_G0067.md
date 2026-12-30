@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Measure the cost of disjointness for three or more positive sums and identify any additional restriction on powers of a unit. |
+| priority | Test a lower bound for the total number of tuples forming sunflowers when the measure decreases slowly relative to the degree. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="disjoint"></a>
@@ -56,3 +56,19 @@ I will compare the count when each position may be used in several sets to the c
 For three or more positive sums the integrand used for the signed lower bound can take nonreal values.
 I asked for a separate attempt using small positive weights on the occupied positions.
 The important test is whether some arithmetic cost of disjointness survives on the scale \(n\mu\).
+
+<a id="length"></a>
+## Positive sums with no repeated exponent
+
+On 30 December 2026 UTC I assessed the disjoint counts for Sheng Yin.
+The [two sides of the comparison](../claims/Yin_C_G0990_v4.md#statement) permit arbitrary prescribed common lengths on the scale \(n\mu\) and forbid sparse sets of pairs across the sides.
+The [sampling argument](../claims/Yin_C_G0990_v5.md#spread) gives enough disjoint tuples for the full count under a restriction on the spread.
+Using it on shorter intervals, [the count at a nearby length](../claims/Yin_C_G0990_v7.md#statement) has the unrestricted rate with all repetitions forbidden when \(\mu\log d\to0\).
+The conclusion permits arbitrarily long intervals but still allows the loss of some letters.
+It also preserves the minimum exponential rate of the number of common values.
+
+The [intersecting examples](../claims/Yin_C_G0990_v6.md#statement) show why a separate argument is needed for slowly decreasing measures.
+Even among representations of an integer by distinct positive integer weights, removing a common subset by the indicated maximization can leave no disjoint pair at any step.
+Such classes can carry nearly all the weight, yet the remaining classes can carry the full leading exponential rate.
+The examples leave open a comparison by counting tuples with a common intersection and disjoint remainders.
+I will test how many such tuples are needed and whether a lower bound can use only the assumptions available on every shrinking sequence.

@@ -15,10 +15,16 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test disjointness for positive sums and compare its arithmetic content to alternative ways of obtaining an upper bound or a construction. |
+| priority | Test whether the determinant cost survives additional poles and whether available upper constructions can contradict it. Check the remaining restriction on the positive count. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 30 December 2026 UTC I assessed [the positive counts in S67](Yin_S_G0067.md#length) for Sheng Yin and resumed [S34](Yin_S_G0034.md#common) on a strategy delegate's proposal.
+The count with no repetitions preserves the rate for a nearby length under an extra assumption on the measure and degree.
+A uniform lower bound for disjoint samples from a single class fails without further hypotheses.
+I will retain the test of total counts while giving priority to [the effect of extra factors](Yin_S_G0034.md#extra) on the integral comparison in S34.
+I assigned the search for compatible upper constructions separately to distinguish a necessary cost on the record polynomial from a restriction on a chosen auxiliary polynomial.
 
 On 30 December 2026 UTC I opened [S67](Yin_S_G0067.md#disjoint) for Sheng Yin and assessed the [signed and positive counts](Yin_S_G0067.md#comparison).
 I assigned separate tests of the constraint that the sets share no exponents and the possible improvements to the rank bound.

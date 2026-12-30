@@ -5,6 +5,12 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Lov25](Lov25/readme.md#overview) | Unaudited discovery overview of the PCMI exercises and [the intersecting example](Lov25/readme.md#example). |
+| [LSZ19](LSZ19/readme.md#overview) | Unaudited discovery overview of regularity and sunflowers and [the intersecting family](LSZ19/readme.md#rows). |
+| [FG13](FG13/readme.md#overview) | Unaudited discovery overview of spectral functions and [the inequality for principal minors](FG13/readme.md#minors). |
+| [MNSZ25](MNSZ25/readme.md#overview) | Unaudited discovery overview of the spread lemma and [Yin’s check of conditional sampling and iteration](MNSZ25/Yin_U001.md#mnsz25-u001). |
+| [CFS10](CFS10/readme.md#overview) | Unaudited discovery overview of homomorphism densities and [the complete bipartite case](CFS10/readme.md#complete). |
+| [Sok01](Sok01/readme.md#overview) | Unaudited discovery overview of chromatic zeros and [the spanning tree estimate](Sok01/readme.md#trees). |
 | [Ope26ad](Ope26ad/readme.md#overview) | Unaudited discovery overview of the fixed-petal sunflower bound. |
 | [Wan26](Wan26/readme.md#overview) | Unaudited discovery overview of the nonreciprocal spectrum and sparse quotients. |
 | [OSW12](OSW12/readme.md#overview) | Unaudited discovery overview of universal sampling and [Yin’s check of the prime power criterion and zero sets](OSW12/Yin_U001.md#osw12-u001). |
