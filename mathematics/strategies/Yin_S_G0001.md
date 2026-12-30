@@ -15,10 +15,16 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether the determinant cost survives additional poles and whether available upper constructions can contradict it. Check the remaining restriction on the positive count. |
+| priority | Test whether large substitutions can reduce the cost of the integral comparison. Check whether powers permit equal sums with almost complete coverage. |
 
 <a id="adaptive-allocation"></a>
 ## Current adaptive allocation
+
+On 30 December 2026 UTC I assessed [the exact count in S67](Yin_S_G0067.md#occupancy) and [the new bounds in S34](Yin_S_G0034.md#substitution) for Sheng Yin.
+The cost of disjointness at a prescribed length on the previous scale no longer gives a route to a contradiction.
+I assigned the test of almost complete coverage by powers as a separate question.
+The determinant comparison now handles additional factors at bounded degree ratio, and a count of the integral lifts shows why the proposed rounding argument cannot work for most classes.
+I give priority to substitutions that increase the degree at fixed measure and to testing the resulting absolute residues before trying to construct an exceptional numerator.
 
 On 30 December 2026 UTC I assessed [the positive counts in S67](Yin_S_G0067.md#length) for Sheng Yin and resumed [S34](Yin_S_G0034.md#common) on a strategy delegate's proposal.
 The count with no repetitions preserves the rate for a nearby length under an extra assumption on the measure and degree.

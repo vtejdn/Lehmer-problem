@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test a lower bound for the total number of tuples forming sunflowers when the measure decreases slowly relative to the degree. |
+| priority | Test whether the structure of powers allows equal sums to use all but a vanishing fraction of the remaining positions, starting with two sums on a freely chosen interval. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="disjoint"></a>
@@ -72,3 +72,19 @@ Even among representations of an integer by distinct positive integer weights, r
 Such classes can carry nearly all the weight, yet the remaining classes can carry the full leading exponential rate.
 The examples leave open a comparison by counting tuples with a common intersection and disjoint remainders.
 I will test how many such tuples are needed and whether a lower bound can use only the assumptions available on every shrinking sequence.
+
+<a id="occupancy"></a>
+## Equalities with few unused positions
+
+On 30 December 2026 UTC I assessed the two counts for Sheng Yin.
+The [bound on sunflowers](../audits/literature/Ope26ad/Yin_U001.md#ope26ad-u001) gives [a nearby length without the extra restriction on the degree](../claims/Yin_C_G0990_v8.md#statement).
+A delegate and I tested the distribution over the remaining lengths.
+The [Fourier bound and interpolation](../claims/Yin_C_G0990_v9.md#cycle) allow us to [prescribe the exact positive length](../claims/Yin_C_G0990_v9.md#statement), even with all repetitions and the specified pairs forbidden.
+Consequently disjointness by itself gives no improvement to the leading exponential rate on this scale.
+
+In a separate argument [the rank bound and a second use of blocks](../claims/Yin_C_G0990_v10.md#statement) control prescribed sizes even close to full coverage.
+This estimate uses no sunflower bound.
+The [congruence example](../claims/Yin_C_G0990_v10.md#limits) shows why the distinction between arbitrary weights and powers may now matter.
+For \(r\) disjoint equal sums on an interval of \(n\) exponents I will test whether a freely chosen long interval allows \(o(n\mu)\) unused positions, where \(\mu\) is the measure of the record.
+For two sums the case with every position used asks for a multiple with all coefficients in \(\{-1,1\}\) and value zero at one.
+I assigned the search for an obstruction or a way of joining nearly full intervals to a research delegate.

@@ -16,4 +16,5 @@ Pages 1–3 give the statement and an outline.
 For sets choosing one element from each of \(k\) classes, look at the \(r\) choices within one class.
 The required condition is that the symbols in each column are either all the same or all distinct.
 The outline describes separate tensor constructions for a fixed number of sets and for dependence on \(r\).
-I did not audit the proof.
+I subsequently checked [the proof for fixed \(r\)](Yin_U001.md#ope26ad-u001) with its stated planar input.
+I did not audit Part II on the dependence on the number of sets.

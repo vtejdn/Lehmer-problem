@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Bound the loss from nontorsion factors in the determinant comparison and test a compatible upper bound for the actual records. |
+| priority | Test absolute residues and determinants for products of substitutions whose degrees can grow independently of their measures. |
 | parent | [Coordinating strategy](Yin_S_G0001.md#adaptive-allocation) |
 
 <a id="volumes"></a>
@@ -218,3 +218,21 @@ If other nontorsion factors are allowed, they may supply previous copies of a ne
 I will count the possible losses by comparing the heights of the roots.
 A useful test is the [denominator of a rational unitary comparison](../claims/Yin_C_G0933_v198.md#comparison), where the earlier argument had to retain the cost of the extra factors.
 I asked for a separate attempt to construct an upper bound from the actual records, including a comparison with the [least joint height for powers](../claims/Yin_C_G0933_v213.md#statement).
+
+<a id="substitution"></a>
+## Which denominator changes preserve the cost?
+
+On 30 December 2026 UTC I assessed the bounds for Sheng Yin.
+The [prime comparison](../claims/Yin_C_G0933_v224.md#statement) now charges other factors only for the powers they can actually supply.
+In particular the [comparison by arc counts](../claims/Yin_C_G0933_v225.md#statement) applies at bounded degree ratio regardless of the number of unselected factors.
+For a single irreducible denominator the [estimate at a prescribed budget](../claims/Yin_C_G0933_v226.md#statement) identifies a critical degree from a finite determinant.
+The [density estimates](../claims/Yin_C_G0933_v227.md#statement) give the variation of the obstacle with the penalty.
+The [interaction at the roots](../claims/Yin_C_G0933_v228.md#statement) determines the first coefficient in the degree asymptotic for fixed input, and the [bounds at a fixed power](../claims/Yin_C_G0933_v229.md#statement) give the transition at exponent one as the budget shrinks.
+
+The [cost of integral lifts](../claims/Yin_C_G0933_v230.md#records) rules out one simple upper estimate at the critical degree.
+Nearly every class in the indicated ball with a small real lift costs exponentially more for integer coefficients.
+The minimum over classes is still open.
+A strategy delegate proposed coupling a polynomial to its substitutions by changing the indices in the integer recurrence.
+This can increase the degree without increasing the measure of each factor.
+Before choosing the coefficients I will test whether even the sum of absolute residues of a proper fraction can be small for these denominators.
+The delegate will check which collisions of roots survive when several different bases are used.

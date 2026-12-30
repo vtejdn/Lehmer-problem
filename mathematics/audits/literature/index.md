@@ -11,7 +11,11 @@ The source notes and units own their editions, inspected passages and actual ins
 | [MNSZ25](MNSZ25/readme.md#overview) | Unaudited discovery overview of the spread lemma and [Yin’s check of conditional sampling and iteration](MNSZ25/Yin_U001.md#mnsz25-u001). |
 | [CFS10](CFS10/readme.md#overview) | Unaudited discovery overview of homomorphism densities and [the complete bipartite case](CFS10/readme.md#complete). |
 | [Sok01](Sok01/readme.md#overview) | Unaudited discovery overview of chromatic zeros and [the spanning tree estimate](Sok01/readme.md#trees). |
-| [Ope26ad](Ope26ad/readme.md#overview) | Unaudited discovery overview of the fixed-petal sunflower bound. |
+| [AKS83](AKS83/readme.md#overview) | Unaudited discovery overview of sorting networks and [Yin's check of the size bound](AKS83/readme.md#edition). |
+| [Bat68](Bat68/readme.md#overview) | Unaudited discovery overview of sorting networks and [Yin's check of the bitonic construction](Bat68/readme.md#edition). |
+| [Sei09](Sei09/readme.md#overview) | Unaudited discovery overview of a later presentation and [Yin's reading of the introduction](Sei09/readme.md#edition). |
+| [BH99](BH99/readme.md#overview) | Unaudited discovery overview of nonpositive curvature and [Yin's check of the parallel set](BH99/readme.md#edition). |
+| [Ope26ad](Ope26ad/readme.md#overview) | Unaudited discovery overview of the fixed-petal sunflower bound and [Yin's check of the planar proof](Ope26ad/Yin_U001.md#ope26ad-u001). |
 | [Wan26](Wan26/readme.md#overview) | Unaudited discovery overview of the nonreciprocal spectrum and sparse quotients. |
 | [OSW12](OSW12/readme.md#overview) | Unaudited discovery overview of universal sampling and [Yin’s check of the prime power criterion and zero sets](OSW12/Yin_U001.md#osw12-u001). |
 | [Naz97](Naz97/readme.md#overview) | Unaudited discovery overview of the coefficient problem and [the one sign argument](Naz97/readme.md#signs). |
@@ -491,7 +495,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Ope26b](Ope26b/readme.md) | [Yin_U001](Ope26b/Yin_U001.md) |
 | [Ope26c](Ope26c/readme.md) | [Yin_U001](Ope26c/Yin_U001.md), [Yin_U002](Ope26c/Yin_U002.md), [Yin_U003](Ope26c/Yin_U003.md) |
 | [Ope26d](Ope26d/readme.md) | [Yin_U001](Ope26d/Yin_U001.md) |
-| [Ope26i](Ope26i/readme.md) | Placed tensors in Hilbert space, convex-hull mean-width costs and joint position convexity |
+| [Ope26i](Ope26i/readme.md) | Placed tensors in Hilbert space, convex-hull mean-width costs and joint position convexity with [Yin's coordinated checks for a planar placement](Ope26i/readme.md#plane). |
 | [Ope26j](Ope26j/readme.md) | [Planar spectral functionals and two-error tensor stability beyond bipartite cut ranks](Ope26j/Yin_U001.md#ope26j-u001) |
 | [Ope26k](Ope26k/readme.md) | [Adelic tensor comparison inequalities, the Hilbert--Schmidt bridge recovery and fixed-rank Hodge packet limits](Ope26k/Yin_U001.md#ope26k-u001) |
 | [Ope26l](Ope26l/readme.md) | [Dual-weight Witt-vector jets, placewise tensor choice and residue-field functional gluing](Ope26l/Yin_U001.md#ope26l-u001) |

@@ -1,3 +1,10 @@
+<a id="aks-conference"></a>
+## Sorting by predetermined comparisons
+
+Obtain the complete [1983 conference paper of Ajtai, Komlós and Szemerédi](audits/literature/AKS83/readme.md#edition) for the private collection and compare its opening page with the online scan.
+The web reader supplied the statement and register model.
+The author upload and ACM returned HTTP 403 on direct download.
+
 <a id="khinchin-kahane-inequality"></a>
 ## Khinchin–Kahane inequality
 

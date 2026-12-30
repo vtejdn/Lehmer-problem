@@ -1,5 +1,15 @@
 # Reviews Index
 
+- [R2814 v1](Yin_R_G2814_v1.md#finding) checks finite moment bounds and the transition at exponent one.
+- [R2813 v1](Yin_R_G2813_v1.md#finding) checks the probability of equal sums with few unused positions.
+- [R2812 v1](Yin_R_G2812_v1.md#finding) checks the disjoint count at an exact prescribed length.
+- [R2811 v1](Yin_R_G2811_v1.md#finding) checks the determinant estimate and the distribution of integral lifts.
+- [R2810 v1](Yin_R_G2810_v1.md#finding) checks the disjoint count at a nearby length on all shrinking sequences.
+- [R2809 v1](Yin_R_G2809_v1.md#finding) checks the coefficient of the degree asymptotic and nonmonic inputs.
+- [R2808 v1](Yin_R_G2808_v1.md#finding) checks density thresholds, atoms and the obstacle derivative.
+- [R2807 v1](Yin_R_G2807_v1.md#finding) checks the use of spectral arc counts and one angular grid.
+- [R2806 v1](Yin_R_G2806_v1.md#finding) checks the prescribed weight budget and critical degree.
+- [R2805 v1](Yin_R_G2805_v1.md#finding) checks prime images and losses due to other factors.
 - [R2804 v1](Yin_R_G2804_v1.md#finding) checks the nearby length and the support of the common values for disjoint positive sums on shrinking records.
 - [R2803 v1](Yin_R_G2803_v1.md#finding) checks intersecting classes of representations by integer weights and their contribution to the total count.
 - [R2802 v1](Yin_R_G2802_v1.md#finding) checks the mass captured from a spread law and the comparison of the two counts over lengths.
