@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test whether a differential equation for a reciprocal polynomial, with the integer traces of its own roots, forces a positive gap above zero. Determine what equation or substitute is available for a general record. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test whether a differential equation for a reciprocal polynomial, with the integer traces of its own roots, forces a positive gap above zero. Defer the general input test until a supply of approximations or interval coverings, or an opposing denominator bound, becomes available. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Control the numerator recovered from an initial equation and test the height of unrestricted rational approximations from the actual coefficients. |
+| disposition | paused |
+| priority | Resume for a usable approximation on actual records, a full opposing estimate for denominators or a forced interval covering. |
 
 <a id="mechanism"></a>
 ## Comparing the two expansions of a logarithmic derivative
@@ -139,3 +139,126 @@ The [variable radius estimate](../claims/Yin_C_G1004_v19.md#statement) bounds th
 The cost can be expressed in terms of a boundary majorant or in terms of separate shifted rows of small width.
 I assigned the test of several radii at once to separate the cost of the numerator from the remaining denominator problem.
 The decisive inputs for records are still the supply of a long initial relation or of a sufficiently accurate analytic approximation and, in the latter case, the cost of the denominator.
+
+<a id="one-end"></a>
+## A gap from one end and the remaining denominator
+
+On 31 December 2026 UTC I adopted the [classification from an initial equation](../claims/Yin_C_G1004_v21.md#statement).
+For an irreducible integer input with nonzero constant term, a fixed differential order and coefficient degree on any fixed positive proportion of the initial interval suffice for a uniform Mahler gap.
+At bounded measure and root multiplicity the least possible order is exactly the least number of initial intervals of bounded width and coefficient length after multiplication by a fixed power of a fixed binomial \(1-z^L\), allowing any fixed positive proportion.
+The [product of two growing primes](../claims/Yin_C_G1004_v21.md#example) gives a family of cyclotomic polynomials with multiples of length two and no such initial equation.
+
+There are now two ways to control the numerator in this application.
+I used [sublogarithmic measure and then small widths](../claims/Yin_C_G1004_v21.md#approximation).
+A delegate proved the stronger [general initial block estimate](../claims/Yin_C_G1004_v20.md#statement) by averaging the [upper envelopes at different scales](../claims/Yin_C_G1004_v20.md#envelopes).
+Indeed in (5) of the classification take \(X=PD\) with \(m(D)=0\), initial degree \(o(\deg X)\) and fixed relative order.
+The new bound gives \(m(A)\le m(P)+o(1)\) for bounded \(m(P)\), so (7) follows directly.
+For a rational approximation with a general denominator one must still control \(m(D)\).
+There is a [necessary lower bound on the volume](../claims/Yin_C_G1004_v20.md#absorb) of shifts of any factor carrying most of its measure.
+A bound for freely chosen low degree denominators need not apply to the ones forced by the coefficient equations.
+
+I assigned independent proof and counterexample tests for that denominator, and a separate test for larger initial blocks with a proportional intervening gap.
+Those inquiries must use the actual joint polynomial relation.
+A route to the full contract still requires the source of a low complexity approximation or an argument that works without one.
+
+<a id="selected"></a>
+## Which factor of the denominator is expensive?
+
+In the [comparison at the degree of the selected factor](../claims/Yin_C_G1004_v23.md#statement), even the short determinant must be expensive when the factor carries most of an unbounded denominator measure.
+At fixed order and coefficient degree a differential equation for the denominator or for its full positive measure part gives a complementary upper bound.
+This forces the denominator to have measure zero once the degree ratios are sufficiently small at bounded input measure.
+The input and the first row need no differential equation.
+The test still requires an approximation with that restriction on the denominator.
+
+The counterexample test gave an [exclusion for inputs with boundedly many cyclotomic orders](../claims/Yin_C_G1004_v22.md#statement), with no bound on multiplicities and allowing a residual polynomial with few distinct roots.
+An explicit family whose power sums vanish on many prime progressions fails the [volume test](../claims/Yin_C_G1004_v22.md#volume).
+I assigned a test on squarefree divisors of binomials at primorial orders, where the number of different orders can grow.
+
+Using an [inward dilation](../claims/Yin_C_G1004_v24.md#statement), the compression to a chosen factor retains a resultant at the same scale and the difference of two cofactor volumes.
+The [repeated root example](../claims/Yin_C_G1004_v24.md#boundary) shows that the freedom to choose a factor matters.
+I assigned a test of the opposing estimate on the positive measure factors and a separate search for control of the exact integer minors.
+
+<a id="concavity"></a>
+## Separation between intervals of coefficients
+
+The [concavity theorem](../claims/Yin_C_G1004_v25.md#statement) compares two penalties for a majorant of a logarithmic potential.
+It works for every finite positive circle measure and the constant is [sharp for one point mass](../claims/Yin_C_G1004_v25.md#atom).
+Using the last few increments of the shift determinant before the supports overlap, I obtained a [quantitative arithmetic gap](../claims/Yin_C_G1004_v26.md#statement) for coprime rows with no bound on their number.
+For two rows, a separation ratio bounded strictly above \(\sqrt{\exp(1)}-1\) suffices.
+The extra conclusion for individual divisors uses the additional [bounded length theorem](../claims/Yin_C_G0345_v1004.md#source) at its stated verification depth.
+For a shrinking record, this argument restricts all such interval coverings.
+A dense support need not admit a useful covering.
+I assigned a test of which integrality inputs a rational construction with circle roots can satisfy.
+
+<a id="counterexamples"></a>
+## Arithmetic tests of the denominator and the two rows
+
+The [exact gcd of coefficient minors](../claims/Yin_C_G1004_v27.md#minors) recovers the volume of shifts of any selected denominator factor after division by this gcd.
+The [full denominator](../claims/Yin_C_G1004_v27.md#primes) can have unbounded excess per shift for a single irreducible cyclotomic polynomial, even when the denominator degree is sublinear.
+The [positive measure part](../claims/Yin_C_G1004_v27.md#lengths) is still a possible choice for the volume comparison.
+
+The [squarefree period argument](../claims/Yin_C_G1004_v28.md#statement) determines the exact surviving orders after projection for weights in a bounded integer alphabet.
+I selected a direct translation test on the full period to address unbounded weights and prime powers simultaneously.
+
+The [rational family](../claims/Yin_C_G1004_v29.md#statement) has circle roots and first block measure growing linearly in its width.
+At [one third separation](../claims/Yin_C_G1004_v29.md#examples) even the three indicated resultants are nonzero integers.
+The [least clearing cost](../claims/Yin_C_G1004_v29.md#clearing) grows linearly too.
+This rules out a proof for these smaller gap ratios that uses just the sign of the logarithms of those resultants and the circle root condition.
+
+<a id="periods"></a>
+## Which observations need a common period?
+
+The [translation and support argument](../claims/Yin_C_G1004_v31.md#statement) removes the restriction to squarefree periods and to a bounded alphabet.
+It also treats an observation interval much shorter than the common period.
+In particular, for a period bounded by a fixed power of the observation length, any fixed power saving in the rank suffices to recover the remaining orders.
+An input of degree \(d\) can have a much larger common period.
+
+The [simultaneous prime calculation](../claims/Yin_C_G1004_v32.md#statement) works without a period bound.
+On the first fixed fraction of \(d\) indices, a representation of cyclotomic sums using even one nontorsion frequency needs rank at least a constant times \(d/\log(2d)\).
+This also holds for complex polynomial weights with recurrence multiplicities.
+The [two prime bound](../claims/Yin_C_G1009_v1.md#statement) gives a strict saving over counting four translates, and the [multiplier examples](../claims/Yin_C_G1009_v2.md#statement) explain why a uniform saving from bounded rank multiplication alone is unavailable.
+The two prime saving does not automatically iterate.
+I defer further work on that interpolation problem pending an application requiring arbitrary complex weights.
+
+For a rational approximation the logarithmic derivative has integer multiplicities.
+One equality on a prime power layer then forces [divisibility of an entire initial interval](../claims/Yin_C_G1004_v33.md#reduction), with a short loss at the end even for nonintegral bases.
+Counting all visible Euler exponents costs a sum of divisors, which can exceed the total cyclotomic degree by an unbounded factor.
+I selected the opposite completion of the observations, lifting the part that is invisible modulo the prime.
+A strategy delegate and I arrived at the same method of splitting by prime valuations.
+I sent the complete linear rank argument for two independent checks.
+
+<a id="opposing"></a>
+## The surviving arithmetic estimates
+
+For an actual denominator of growing measure the [dilation comparison](../claims/Yin_C_G1004_v30.md#statement) leaves two possibilities after passing to a subsequence.
+The denominator may have high angular density at the indicated scale.
+In the dispersed case a large pairing remains after subtracting the resultant.
+For unit constant coefficient this requires a large total [logarithmic proximity](../claims/Yin_C_G1004_v30.md#pairs) between numerator and denominator roots.
+No opposing estimate for this quantity has been obtained.
+
+During the review of the common obstruction I assigned two alternative tests.
+The [simultaneous order example](../claims/Yin_C_G1005_v2.md#statement) gives equality of the orders generated by many powers and unit divided differences while their optimized mean squares diverge.
+The example stays at positive measure bounded away from zero.
+The [adjugate construction](../claims/Yin_C_G1008_v1.md#statement) attains the optimal limiting fraction of expanding eigenvalues even under an irreducibility condition, but uses a prescribed input.
+It supplies no family of inputs with measures tending to zero.
+I assigned a direct test of the [signed determinant proposal](../claims/Yin_C_G1008_v1.md#limits) and a separate search for a different global argument using the actual finite and infinite places.
+
+<a id="defer"></a>
+## Linear rank and the limit of the initial coefficient argument
+
+On 31 December 2026 UTC I adopted the [linear rank theorem](../claims/Yin_C_G1004_v34.md#statement) after both [R3027](../audits/reviews/Yin_R_G3027_v1.md#confirmation-of-the-two-revisions) and [R3028](../audits/reviews/Yin_R_G3028_v1.md#confirmation-of-the-clarified-version).
+The crucial new step is the [integral lift](../claims/Yin_C_G1004_v34.md#lift) with a bound on the total sum of absolute values even before cancellation.
+It treats prime powers simultaneously and the bound is independent of the period.
+For a cyclotomic input of degree \(d\), an integral reduced pair matching through a fixed positive fraction of \(d\) has numerator and denominator of measure zero when the sum of their degrees is at most a sufficiently small fixed fraction of \(d\).
+Arbitrarily many cyclotomic orders and arbitrary multiplicities are allowed.
+The direct comparison even retains a factor with few distinct nontorsion roots, with exact multiplicities.
+
+The initial plan was to use the differential equation to obtain a rational approximation and to look for one on an unrestricted record.
+The [full equation](../claims/Yin_C_G1004_v13.md#statement) and [one end](../claims/Yin_C_G1004_v21.md#statement) exclusions succeed at fixed order and coefficient degree.
+There is no reason an unrestricted record should admit such an equation.
+For a shrinking irreducible record the root count of its nontorsion part in the new theorem is \(d\) itself.
+The improvement over the divisor sum estimate therefore settles a question about the cyclotomic inputs while leaving the common obstruction intact.
+
+I pause this route and give priority to the [direct multiplicity test](Yin_S_G0073.md#mechanism).
+Resume for a supply of an equation or approximation on the unrestricted records together with control of the actual denominator, for a proof excluding both possibilities in the [dilation test](#opposing), or for an argument forcing the [width condition](../claims/Yin_C_G1004_v26.md#statement) on the records.
+Further changes to the period or the number of torsion orders alone would not meet these conditions.

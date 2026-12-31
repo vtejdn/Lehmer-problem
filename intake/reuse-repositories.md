@@ -6,6 +6,11 @@ Supplementary entrances are [Share your ACME repository](https://github.com/vtej
 Listing is separate from actual acquisition provenance under `intake/<initiator>/`.
 The [public repository reuse rule](../framework/rules/literature-search.md#public-repository-discovery-and-reuse) owns search and refresh responsibilities.
 
+On 31 December 2026 UTC the public GitHub Topic query above returned the framework repository vtejdn/acme.
+The supplementary full-name README query returned that repository, vtejdn/yin-math-research and vtejdn/Lehmer-problem.
+Both searches included forks and reported complete result sets for their queries.
+This check concerns discovery only and leaves the earlier discussion date and the summary sources in the table unchanged.
+
 Sharing discussion last checked (UTC): **2026-11-13**.
 Coverage: the discussion body and all three displayed repository-sharing comments, each showing no replies.
 This date covers that discussion read, not the Topic or README searches linked above or the freshness or whole-repository inspection of the entries below.

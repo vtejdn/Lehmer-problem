@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Recover a smaller integral list or a contradiction from sufficiently accurate integral power sums, and test which angular or radial information about an actual input supplies that accuracy. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Recover a smaller integral list or a contradiction from sufficiently accurate integral power sums, and test which angular or radial information about an actual input supplies that accuracy. Defer this use until an actual conflicting estimate is available. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the rank and congruences of late observations without prescribing approximate nodes or multiplicities. |
+| disposition | paused |
+| priority | Resume for a competing approximation, a sufficiently inexpensive arithmetic correction or forced concentration on actual records. |
 
 <a id="mechanism"></a>
 ## Recovering the multiplicities before passing to the whole polynomial
@@ -78,3 +78,58 @@ A [shorter interval of higher accuracy](../claims/Yin_C_G1006_v3.md#rank) also s
 The recurrence alone need not yet have the required multiplicities.
 I assigned a direct test of the rank of the observations of a record over a late interval.
 The question is whether the congruences can be used without knowing a list of approximate roots or identifying the multiplicities of a recovered polynomial.
+
+<a id="weights"></a>
+## Recovering weights without prescribing the nodes
+
+A strategy delegate obtained a [reduction from a late recurrence](../claims/Yin_C_G1006_v4.md#statement).
+Prime divisibility of integer determinants on earlier intervals makes it possible to measure the cost of the exterior roots once in each determinant.
+The resulting rational function has simple poles and agrees through order at least a constant times \(d/\log d\).
+A gain to a fixed positive proportion requires divisibility of the first discrepancy by its index.
+
+I assigned the two types of poles to separate developers.
+At a possible [noncyclotomic irreducible factor](../claims/Yin_C_G1006_v5.md#statement), strict minimality and a product over all conjugates force a common weight zero or one.
+At [roots of unity](../claims/Yin_C_G1006_v6.md#statement), two different circle estimates, prime congruences and an integral initial segment give common integer weights on each primitive order.
+The final [degree estimate](../claims/Yin_C_G1006_v7.md#statement) uses a proportional initial agreement and those integer weights.
+Counting the absolute multiplicities is necessary before comparing the two polynomials obtained by removing the denominator.
+I submitted the full implication from late dependence to this last comparison for separate examination of the interfaces and the underlying arguments.
+
+<a id="rank"></a>
+## What an opposing estimate would have to achieve
+
+On 31 December 2026 UTC I adopted the [late rank theorem](../claims/Yin_C_G1006_v8.md#statement) after two checks of the assembled argument.
+For every fixed \(a<4/7\) and fixed \(0<\delta\le1\), no constant coefficient recurrence of width at most \(d^a\) holds throughout \([M,3M]\) on a shrinking strict record eventually, uniformly in \(\delta d\le M\le d/\delta\).
+The conclusion includes \(2M<d\), where a Vandermonde argument on the full orbit is unavailable.
+For \(1/2<a<4/7\) and \(B=\lceil d^a\rceil\), a sum of at most \(B/2\) complex exponentials with arbitrary weights has maximum error at least
+\[
+                        \exp(-C_{\delta,a}(\log d+d\mu/B))
+\]
+on the same interval.
+The [two circle estimates](../claims/Yin_C_G1006_v8.md#circles) use the same sum left after removing the nontorsion contribution.
+Its integral weights give divisibility by the first index, and [the prime powers](../claims/Yin_C_G1006_v8.md#arithmetic) then give proportional agreement before clearing the signed product.
+
+The theorem requires an independent source of a competing approximation before it can exclude a shrinking sequence.
+I asked for a test on the logarithmic coefficients divided by their indices.
+This keeps simultaneous arithmetic conditions on every column of a rational matrix.
+The test must distinguish exact arithmetic restrictions from smallness of real singular values.
+
+<a id="index-test"></a>
+## Why real approximation alone is insufficient
+
+The [simultaneous prime test](../claims/Yin_C_G1006_v9.md#statement) gives full column rank after any rational correction whose common denominator has logarithm \(o(d/r)\), where \(r\) is the order of the first discrepancy with a permitted comparator.
+The same primes divide every coefficient of a multiplier producing an integral output.
+The [Cauchy matrix example](../claims/Yin_C_G1006_v9.md#cauchy) gives exponential decay under a particular real approximation while preserving the arithmetic obstruction.
+That input has measure zero.
+I defer further work on this matrix pending a mechanism that makes the identified corrections arithmetically inexpensive on actual shrinking records.
+
+<a id="allocation"></a>
+## What simultaneous tests still permit
+
+On 31 December 2026 UTC I reviewed the [prime order example](../claims/Yin_C_G1006_v10.md#statement).
+It combines small normalized sums with late rank in every characteristic, a sharp lower bound for the common denominator of a rank reducing correction, and an energy test over all powers up to a specified depth.
+The energy budget used in that example is artificial and the input has measure zero.
+The [distinct power bound](../claims/Yin_C_G1006_v10.md#disk) applies to a shrinking strict record, but there is no mechanism forcing a large enough cluster in a disk of the required radius.
+
+I pause this route.
+Resume with an actual approximation beating the [late rank threshold](../claims/Yin_C_G1006_v8.md#statement), arithmetic control of a correction violating the [divided coefficient test](../claims/Yin_C_G1006_v9.md#statement), or forced concentration of distinct powers beyond the displayed bound.
+I reassigned the search to a different global mechanism and a separate counterexample test, while retaining the [denominator comparison](Yin_S_G0071.md#selected).

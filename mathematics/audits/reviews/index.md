@@ -1,5 +1,35 @@
 # Reviews Index
 
+- [R3028 v1](Yin_R_G3028_v1.md#finding) Independently checks the linear bound, including nonintegral bases, the centered representatives and the precise minimum over positive indices.
+- [R3027 v1](Yin_R_G3027_v1.md#finding) Checks the entire linear rank proof including the integral lift, the visible terms, rational content and the two final clarifications.
+- [R3026 v1](Yin_R_G3026_v1.md#finding) Checks both obstructions to bounded rank multiplication, the interpolation implication and the example for the restricted matrix.
+- [R3025 v1](Yin_R_G3025_v1.md#finding) Checks the adjugate construction, degree and rational pairing obstructions, and the sharp limiting fraction at fixed input.
+- [R3024 v1](Yin_R_G3024_v1.md#finding) Checks prime divisibility with nonintegral bases and the divisor sum estimate for matching signed integer power sums.
+- [R3023 v1](Yin_R_G3023_v1.md#finding) Independently checks the two sequence indices, the coefficient field, each map to the sequence ring and the group bound for two excluded primes.
+- [R3022 v1](Yin_R_G3022_v1.md#finding) Checks the strict saving for two excluded primes, including specialization on the shifted factors and the quadratic extensions.
+- [R3021 v1](Yin_R_G3021_v1.md#finding) Checks the rank bound without a common period restriction, the simultaneous layers and the limitation of the mixed rank count.
+- [R3020 v1](Yin_R_G3020_v1.md#finding) Checks simultaneous equality of orders for many powers with unbounded rescaled mean squares and the primitive factor upper estimate.
+- [R3019 v1](Yin_R_G3019_v1.md#finding) Checks the joint majorant comparison at a dilation, the singular average, the selected factor and the necessary close pairs.
+- [R3018 v1](Yin_R_G3018_v1.md#finding) Checks the arbitrary period recurrence theorem, including progression counts, the support bound over an additive group and the recovered weights.
+- [R3017 v1](Yin_R_G3017_v1.md#finding) Checks the circle roots, transition and finite place costs for the rational family with two separated blocks.
+- [R3016 v1](Yin_R_G3016_v1.md#finding) Checks recovery from a fixed fraction of a squarefree period, the projected weights and the change at the last observation.
+- [R3015 v1](Yin_R_G3015_v1.md#finding) Checks simultaneous isolation, the cost of a rational correction, the depth for all powers and the distinct power concentration inequality.
+- [R3014 v1](Yin_R_G3014_v1.md#finding) Checks the exact gcd of the coefficient minors, their volume and the counterexample for the full denominator.
+- [R3013 v1](Yin_R_G3013_v1.md#finding) Checks the width and separation criterion for arbitrary interval counts, including the distinction between the whole polynomial and individual divisors.
+- [R3012 v1](Yin_R_G3012_v1.md#finding) Independently checks the variation in the density cap, the periodic comparison and passage to arbitrary positive measures.
+- [R3011 v1](Yin_R_G3011_v1.md#finding) Checks the logarithmic concavity theorem, endpoint contacts and the two limits for a point mass.
+- [R3010 v1](Yin_R_G3010_v1.md#finding) Checks the exact compression formula under inward dilation, factor selection and the repeated root example at the same initial data.
+- [R3009 v1](Yin_R_G3009_v1.md#finding) Checks the Ramanujan descent, simultaneous order classes, rank and volume restrictions, and the family omitting prime progressions.
+- [R3008 v1](Yin_R_G3008_v1.md#finding) Checks the index and full rank of a rationally corrected matrix of divided power sums, and the cyclotomic Cauchy matrix test.
+- [R3007 v1](Yin_R_G3007_v1.md#finding) Checks the two determinant lengths and the positive measure factor selection when an equation holds for the denominator.
+- [R3006 v1](Yin_R_G3006_v1.md#finding) Independently challenges the late rank chain, including primitive orders, the character argument and the arithmetic and degree assumptions for cancellation.
+- [R3005 v1](Yin_R_G3005_v1.md#finding) Checks the full rank of late trace columns, both circle controls, the prime power step, clearing at the actual degree and the approximation bound.
+- [R3004 v1](Yin_R_G3004_v1.md#finding) Checks the total signed multiplicity bound and the conditional exclusion after clearing both products with a linear degree bound.
+- [R3003 v1](Yin_R_G3003_v1.md#finding) Checks cyclotomic weights from congruences, two circles and the additional integral prefix, including the example with nonintegral weights.
+- [R3002 v1](Yin_R_G3002_v1.md#finding) Checks the gap and classification from one initial equation and the example separating this property from existence of a short multiple.
+- [R3001 v1](Yin_R_G3001_v1.md#finding) Checks the multiscale upper envelopes, the initial measure estimate with vanishing relative loss and the determinant comparison on the denominator.
+- [R3000 v1](Yin_R_G3000_v1.md#finding) Checks the weights at the noncyclotomic irreducible factor of a rational function under the specified height and initial agreement conditions.
+- [R2999 v1](Yin_R_G2999_v1.md#finding) Checks late dependence, the earlier integral minors, the first discrepancy and Cartier identities, including the conditional divisibility step and the approximation test.
 - [R2998 v1](Yin_R_G2998_v1.md#finding) Checks the variable Jensen region, upper derivative bound, reflected pairing and both estimates at the roots of an initial segment.
 - [R2997 v1](Yin_R_G2997_v1.md#finding) Checks the deformed arc, all rectangular minors, initial equation, rational solution, denominator height, subsequence example and rank obstruction.
 - [R2996 v1](Yin_R_G2996_v1.md#finding) Checks the support decomposition at sublogarithmic measure and the uniform multiplier and exponential bounds on widths and logarithmic lengths.
