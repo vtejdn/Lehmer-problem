@@ -1,5 +1,36 @@
 # Reviews Index
 
+- [R2998 v1](Yin_R_G2998_v1.md#finding) Checks the variable Jensen region, upper derivative bound, reflected pairing and both estimates at the roots of an initial segment.
+- [R2997 v1](Yin_R_G2997_v1.md#finding) Checks the deformed arc, all rectangular minors, initial equation, rational solution, denominator height, subsequence example and rank obstruction.
+- [R2996 v1](Yin_R_G2996_v1.md#finding) Checks the support decomposition at sublogarithmic measure and the uniform multiplier and exponential bounds on widths and logarithmic lengths.
+- [R2995 v1](Yin_R_G2995_v1.md#finding) Checks almost linear separation through the joint numerator energy, actual denominator multiplicities and the two different scopes for the measure and divisor bounds.
+- [R2994 v1](Yin_R_G2994_v1.md#finding) Checks the simultaneous derivative cost, weighted remainder minors, exact dependence criterion and dense family, leaving the proposed lower bound open.
+- [R2993 v1](Yin_R_G2993_v1.md#finding) Checks equality of the least order and the least number of short intervals for families of bounded measure, including uniformity and sharpness.
+- [R2992 v1](Yin_R_G2992_v1.md#finding) Checks late power sum recovery, genuine sublists, the prime power condition, the accurate interval inside the weaker observations and the degree ten control.
+- [R2991 v1](Yin_R_G2991_v1.md#finding) Checks the bounded measure decomposition with general endpoints and the bounded length multiple including all nontorsion multiplicities.
+- [R2990 v1](Yin_R_G2990_v1.md#finding) Independently challenges the order reduction, the interval factorization and the degree bounds for the differential equation and its two corollaries.
+- [R2989 v1](Yin_R_G2989_v1.md#finding) Checks the full fixed order gap, including the two-sided decomposition, the clearing polynomial, the measure in the first interval and the rational sum assertion.
+- [R2988 v1](Yin_R_G2988_v1.md#finding) Checks rational descent and the all-place denominator estimate for separated monomial shifts.
+- [R2987 v1](Yin_R_G2987_v1.md#finding) Checks the support decomposition by successive minimal equations, both limiting coefficient lists and the smaller order equations on the separated intervals.
+- [R2986 v1](Yin_R_G2986_v1.md#finding) Checks the concentration estimate for a minimal equation on increasingly long initial segments.
+- [R2985 v1](Yin_R_G2985_v1.md#finding) Checks moving initial coefficients, derivative estimates and a polynomially bounded integer basis for relations.
+- [R2984 v1](Yin_R_G2984_v1.md#finding) Checks the recovery theorem on a late interval, the Salem factorization and calibration, and the necessary count on strict records.
+- [R2983 v1](Yin_R_G2983_v1.md#finding) Checks the logarithmic loss when recovering a rational coefficient in a sum of separated shifts.
+- [R2982 v1](Yin_R_G2982_v1.md#finding) Checks the uniform coupling bound for complex stable factors on a growing grid.
+- [R2981 v1](Yin_R_G2981_v1.md#finding) Checks the linear coefficient bound for substituted and padded records, the large dilation and the six-term family.
+- [R2980 v1](Yin_R_G2980_v1.md#finding) Checks the Mahler gap under the normalized linear coefficient condition at arbitrary order and the signed multiplicity comparison.
+- [R2979 v1](Yin_R_G2979_v1.md#finding) Checks the sum of orders on a grid at independent delays and the two angular moment tests.
+- [R2978 v1](Yin_R_G2978_v1.md#finding) Checks integral recovery from approximate power sums and nearby algebraic points at growing degree.
+- [R2977 v1](Yin_R_G2977_v1.md#finding) Checks the order three gap, the three rational summand consequence and the required differential and arithmetic arguments.
+- [R2976 v1](Yin_R_G2976_v1.md#finding) Checks the coupling parameter bound for real stable factors at arbitrary positive delays.
+- [R2975 v1](Yin_R_G2975_v1.md#finding) Checks the number of distinct zeros after reciprocal differentiation.
+- [R2974 v1](Yin_R_G2974_v1.md#finding) Checks rigidity for rescaled divided differences and distinguishes the signed identity from an absolute upper bound.
+- [R2973 v1](Yin_R_G2973_v1.md#finding) Checks coefficient sections, solution dimensions and the discriminant test over prime fields.
+- [R2972 v1](Yin_R_G2972_v1.md#finding) Checks the coefficient test in varying order and the range giving an exact rational solution.
+- [R2971 v1](Yin_R_G2971_v1.md#finding) Checks the integral divisor comparison from an initial agreement and an approximation of the boundary logarithm.
+- [R2970 v1](Yin_R_G2970_v1.md#finding) Checks the order two gap, the reciprocal sum application and the coupling bound.
+- [R2969 v1](Yin_R_G2969_v1.md#finding) Checks prime power interpolation and the support bounds for a single integral composition.
+- [R2968 v1](Yin_R_G2968_v1.md#finding) Checks recovery of a bounded degree rational logarithmic derivative on an integral prefix.
 - [R2967 v1](Yin_R_G2967_v1.md#finding) Checks the proof through the two nonscalar input gap, spectral separation and both directions of the finite description at zero.
 - [R2966 v1](Yin_R_G2966_v1.md#finding) Checks the two coefficient bounds and the exclusion of a growing exceptional count in finite free addition.
 - [R2965 v1](Yin_R_G2965_v1.md#finding) Checks bounded exceptional rank, the degree bound and a fifth coefficient obstruction.
