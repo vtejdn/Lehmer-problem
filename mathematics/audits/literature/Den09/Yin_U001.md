@@ -42,6 +42,21 @@ No principal-value convention or exclusion of zeros is used.
 A nonzero Laurent polynomial has integrable logarithm and therefore positive Mahler measure; this familiar analytic fact is stated but not proved in Section 1 and is retained as a standard input.
 It does not extend to every nonzero bounded measurable function.
 
+<a id="root-formula-scope"></a>
+### Source of the one-variable formula
+
+On 31 December 2026 UTC I rechecked the [definition in the preprint, §1, pp. 1–2](../../../literature/pdf/Den09.pdf#page=1) and the [centered Jensen formula and boundary argument](../Hay59/Yin_U001.md#hay59-u001).
+Deninger defines the integral with Haar probability measure and mentions Jensen's formula on page 1.
+The explicit root sum below is a deduction in this audit.
+Those two pages do not display that sum.
+This distinction applies also to earlier research and review references to the root formula of Den09 that point to this section, including the use in [C1004 v32](../../../claims/Yin_C_G1004_v32.md#rational).
+The normalization comes from Den09.
+The root calculation follows from [Hay59, Part I, §1.2, pp. 3–4, (1.2)](../../../literature/pdf/Hay59--tifr17.pdf#page=8).
+After removing any monomial at zero, add the interior contributions $\log(1/|\alpha_j|)$ to $\log|P(0)|=\log|a|+\sum_j\log|\alpha_j|$.
+The integral is unchanged by the removed monomial.
+The boundary terms are integrable and contribute zero to the correction.
+This clarification concerns attribution and leaves the normalization, the separate finding on height and the uses of the identity unchanged.
+
 In one variable, Jensen's formula gives, for $P(z)=a\prod_{j=1}^n(z-\alpha_j)$,
 
 $$

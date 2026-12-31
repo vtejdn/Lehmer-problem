@@ -20,3 +20,13 @@ For [C926 v36](../../../claims/Yin_C_G0926_v36.md#sources), use the full-circle 
 The two upper limits below (8.1) would give incorrect coefficients even on a constant.
 [The source check in R1835](../../reviews/Yin_R_G1835_v1.md#source-completeness-and-prior-evidence) records the normalization, the open-annulus issue in Lemma 8.4 and the limitation of the delta substitution on p. 100.
 The [multiplier argument](../../../claims/Yin_C_G0926_v36.md#multiplier) uses absolute convergence and full-circle orthogonality.
+
+<a id="polynomials"></a>
+## Polynomial zeros and the disk maximum principle
+
+On 31 December 2026 UTC I checked the statements in the retained May 14, 2023 Princeton notes for attribution in arguments that also prove the needed polynomial cases directly.
+[Theorem 6.33 and Corollary 6.34, p. 54](../../../literature/pdf/Sha23.pdf#page=54) give existence of a complex zero for a nonconstant complex polynomial and the factorization by its roots with multiplicities.
+[Corollary 7.52, p. 88](../../../literature/pdf/Sha23.pdf#page=88) excludes an interior maximum of the modulus of a nonconstant holomorphic function.
+For a polynomial on a closed disk use continuity and compactness to obtain a maximum, then apply the corollary on the open disk.
+A constant polynomial has the same modulus on the boundary.
+This is a check of the statements and their use on disks, without an audit of the analytic proofs.

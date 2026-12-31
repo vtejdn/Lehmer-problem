@@ -563,7 +563,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Sch14](Sch14/readme.md) | [Yin_U001](Sch14/Yin_U001.md) |
 | [Sch25](Sch25/readme.md) | [Sumsets of progression-free integer sets](Sch25/Yin_U001.md#sumsets) and [order-two models](Sch25/Yin_U001.md#modelling) |
 | [Sel56](Sel56/readme.md) | [Irreducibility of \(x^n-x-1\) in every degree \(n\ge2\)](Sel56/Yin_U001.md#sel56-u001) |
-| [Sha23](Sha23/readme.md) | [Yin_U001](Sha23/Yin_U001.md#sha23-u001): disk Rouche theorem with multiplicity |
+| [Sha23](Sha23/readme.md) | [Rouché on a disk with multiplicity](Sha23/Yin_U001.md#sha23-u001) · [Polynomial zeros and the disk maximum principle](Sha23/readme.md#polynomials) |
 | [Sha74](Sha74/readme.md) | [Yin_U001](Sha74/Yin_U001.md) |
 | [Sil12](Sil12/readme.md) | [Fejér weights and a height bound from a congruence at one period](Sil12/Yin_U001.md#sil12-u001) |
 | [Sim08](Sim08/readme.md) | [Yin_U001](Sim08/Yin_U001.md) |

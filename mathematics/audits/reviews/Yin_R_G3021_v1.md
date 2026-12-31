@@ -142,6 +142,24 @@ Its conditional consequence concerns (13) alone.
 A general exclusion at rank $o(d)$ and the existence of suitable approximations for shrinking strict records remain unresolved.
 This review makes no Task determination.
 
+### Clarification of the root formula
+
+At `2026-12-31T04:01` UTC I rechecked the attribution in the [rational application of C1004 v32](../../claims/Yin_C_G1004_v32.md#rational).
+I incorrectly attributed the displayed root sum above to Den09 v1, Section 1, pages 1–2.
+Those pages give the [integral with Haar probability measure](../literature/Den09/Yin_U001.md#mahler-measure) and mention Jensen's formula.
+The [Den09 audit derives the root sum locally](../literature/Den09/Yin_U001.md#root-formula-scope) using [Hay59, Part I, Section 1.2, pages 3–4, formula (1.2)](../literature/Hay59/Yin_U001.md#hay59-u001).
+
+I checked the centered formula and boundary argument as recorded in the two source units.
+At radius one, $D$ is analytic on a neighborhood of the closed disk and $D(0)\ne0$.
+The boundary mean equals $\log|D(0)|$ plus $\log(1/|u_i|)$ for each interior zero counted with multiplicity.
+Boundary zeros have integrable logarithmic singularities and contribute zero to the correction.
+Substituting $\log|D(0)|=\log|c|+\sum_i\log|u_i|$ gives the displayed sum, including the leading coefficient and the empty product.
+This confirms $m(D)=0$ for the primitive cyclotomic denominator.
+
+I verified that the body ending immediately before `\n## Assessment history` has SHA-256 `1AEE5334E59186B3CDF5D2D8A6AD1F7F63733210ED3C43FA9F7439175F435A0D`.
+Restoring only the earlier attribution in memory at its unique occurrence reproduced the original SHA-256 `3A89863CE48EF552F03555AA3A6D22E9008B7D0AD58ACB9A97297FC7DC263044`.
+The review covers the revised wording and preserves all earlier mathematical conclusions.
+
 ## Review relationships
 
 | Review | Relationship |

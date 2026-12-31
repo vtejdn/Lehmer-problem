@@ -1,5 +1,26 @@
 # Reviews Index
 
+- [R3049 v1](Yin_R_G3049_v1.md#finding) Checks both lifted kernels, mixed exterior ranks, the Hermitian pairing and the two separate full support examples.
+- [R3048 v1](Yin_R_G3048_v1.md#finding) Independently checks the small polynomial space, power collisions, evaluation rank and the multiplicity cutoff.
+- [R3047 v1](Yin_R_G3047_v1.md#finding) Checks the uniform mixed separation proof including projection counts, rank on translates and derivative costs.
+- [R3046 v1](Yin_R_G3046_v1.md#finding) Independently checks the perturbation theorem and its applications with integral and integer-valued coefficients.
+- [R3045 v1](Yin_R_G3045_v1.md#finding) Checks the bound on copies removed by a polynomial perturbation, including the complete powered fibre and noncancellation.
+- [R3044 v1](Yin_R_G3044_v1.md#finding) Checks the coefficient and frequency bounds for decompositions modulo the real span of integral circle inputs.
+- [R3043 v1](Yin_R_G3043_v1.md#finding) Checks the random ternary basis, the complementary determinant and the joint probability bound.
+- [R3042 v1](Yin_R_G3042_v1.md#finding) Independently checks the shift volume, simultaneous divisibility and reduction to the least measure per degree.
+- [R3041 v1](Yin_R_G3041_v1.md#finding) Checks the uniform realization at a fixed rank and fixed exponent lists for each degree.
+- [R3040 v1](Yin_R_G3040_v1.md#finding) Checks the conjugate interpolation bound, the minimum direct ternary width and the conditional family with small minors.
+- [R3039 v1](Yin_R_G3039_v1.md#finding) Checks the frequency count, failure of projection and the proposed sufficient span condition.
+- [R3038 v1](Yin_R_G3038_v1.md#finding) Independently checks the two sharp limits and the simultaneous exponent restrictions, including the local zero measure proof.
+- [R3037 v1](Yin_R_G3037_v1.md#finding) Checks the sharp multiplicity limit for each prescribed polynomial, the cost of the equations and the gap equivalence.
+- [R3036 v1](Yin_R_G3036_v1.md#finding) Independently checks the complete Smith counterexample and the sharpened bound from the endpoints of the corner determinant.
+- [R3035 v1](Yin_R_G3035_v1.md#finding) Checks tensor products, integral Wronskians and the order between consecutive nonvanishing Hankel determinants.
+- [R3034 v1](Yin_R_G3034_v1.md#finding) Checks the exact optimum for integer-valued separation, the uniform test at a prescribed threshold and degree bounds.
+- [R3033 v1](Yin_R_G3033_v1.md#finding) Checks degree and denominator restrictions from coordinate support and the example with equal power orders.
+- [R3032 v1](Yin_R_G3032_v1.md#finding) Checks the count of equal columns under simultaneous triangularization and its use for the specified Vandermonde powers.
+- [R3031 v1](Yin_R_G3031_v1.md#finding) Checks initial integer-valued separation tests on trace polynomials and the revised comparisons with the classical inputs.
+- [R3030 v1](Yin_R_G3030_v1.md#finding) Checks the simultaneous Smith orders at two, records the endpoint argument and verifies the revised attributions.
+- [R3029 v1](Yin_R_G3029_v1.md#finding) Checks separated exponent scales, the dependence on short directions and the examples for signed determinants.
 - [R3028 v1](Yin_R_G3028_v1.md#finding) Independently checks the linear bound, including nonintegral bases, the centered representatives and the precise minimum over positive indices.
 - [R3027 v1](Yin_R_G3027_v1.md#finding) Checks the entire linear rank proof including the integral lift, the visible terms, rational content and the two final clarifications.
 - [R3026 v1](Yin_R_G3026_v1.md#finding) Checks both obstructions to bounded rank multiplication, the interpolation implication and the example for the restricted matrix.
