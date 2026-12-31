@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test nonvanishing from multiplicative independence or the unit condition with all simultaneous finite divisors allowed. |
+| disposition | paused |
+| priority | Resume for a uniform collision or nonvanishing mechanism independent of the separation, or for a vanishing rate bound on the class of distinct powers. |
 
 <a id="mechanism"></a>
 ## Nonvanishing on a single input
@@ -133,3 +133,18 @@ It uses different models at distinct places.
 
 The [independent zero](../claims/Yin_C_G1010_v8.md#specialization) can have a nonzero finite valuation.
 I therefore assigned a further test restricted to unit tuples, including whether the finite condition on an entire expression can still pay for an archimedean gain there.
+
+<a id="threshold"></a>
+## Nonvanishing on unit tuples
+
+The [exact rate on unit tuples](../claims/Yin_C_G1010_v9.md#statement) changes the conclusion of the preceding test.
+If nonvanishing is required on units with distinct signed coordinates under every common power, the best rate equals the least total measure in the corresponding integral class.
+The same equality holds under multiplicative independence on units, with the corresponding class changed in both places.
+The [congruence construction](../claims/Yin_C_G1010_v9.md#divisor) and the [extra prime](../claims/Yin_C_G1010_v9.md#units) attain every smaller positive rate once the separation is given.
+Thus simultaneous finite divisibility can be arranged in that range.
+
+The [power test (15)](../claims/Yin_C_G1010_v9.md#limits) still needs a collision of signed coordinates whenever the powered coefficients satisfy the specified bound.
+In the class of distinct powers, [uniformly positive rates](../claims/Yin_C_G1010_v9.md#records) would already give the unrestricted gap.
+The construction requires the threshold to decide which relations can be used, leaving this step circular as a proof of a uniform bound.
+I pause this route.
+Resume with a threshold independent way to force such a collision, a construction with uniform nonvanishing independent of the least measure, or an upper bound on the attainable rates tending to zero for the class of distinct powers.

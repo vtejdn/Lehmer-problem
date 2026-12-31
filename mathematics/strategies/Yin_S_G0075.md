@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the weighted modular zero estimate for an unrestricted moving exceptional spectrum. |
+| disposition | paused |
+| priority | Resume with control of the full scattered zero count, an example reaching its critical scale or an integral construction independent of a prescribed output. |
 
 <a id="mechanism"></a>
 ## Positive spectra and zero roots
@@ -91,3 +91,18 @@ I assigned the [weighted count of modular zeros](../claims/Yin_C_G1011_v9.md#lim
 A failure of this estimate would identify a way the coefficient argument could lose its saving.
 A proof would exclude this range of ranks for the whole product.
 Neither conclusion alone would settle the inverse case or every extraction.
+
+<a id="scattered"></a>
+## The spacing of modular zeros
+
+The [Pascal relations](../claims/Yin_C_G1011_v11.md#triangles) restrict long runs of modular zeros.
+The [conditional count](../claims/Yin_C_G1011_v11.md#blocks) also limits how many coefficient blocks can give a large weighted count when the tail and the range of residues have been fixed.
+This still allows an exceptional block at every degree.
+The [moving root construction](../claims/Yin_C_G1011_v11.md#inputs) realizes prescribed scattered zeros on the selected primes while retaining an exterior root arbitrarily close to four.
+Its [whole product](../claims/Yin_C_G1011_v11.md#cost) is nonintegral.
+The selected primes reach order \(k^2\), leaving the factor \(\log(n/k)\) in the required scale.
+
+I pause the route at the [total weighted count (23)](../claims/Yin_C_G1011_v9.md#limits) for the actual moving spectra and the [unaccounted primes](../claims/Yin_C_G1011_v11.md#limits).
+A further bound for consecutive runs or a count with a prescribed tail would still allow this obstruction.
+Resume with an estimate for scattered zeros across enough primes without prescribing the tail, a counterexample reaching the entire weighted scale under the stated hypotheses, or a construction controlling the integral output without specifying it in advance.
+The [exact inverse](../claims/Yin_C_G1011_v7.md#statement) at very unequal ranks still requires the output polynomial as input.

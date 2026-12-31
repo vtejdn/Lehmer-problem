@@ -7,6 +7,13 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept group | Contents |
 | --- | --- |
+| [Repeated branches](../claims/Yin_C_G1015_v5.md#statement) | [Two boundary states](../claims/Yin_C_G1015_v5.md#transfer), [local eigenvalue test](../claims/Yin_C_G1015_v5.md#local) and [full precision](../claims/Yin_C_G1015_v5.md#precision). |
+| [First transverse label](../claims/Yin_C_G1013_v4.md#statement) | [Local stabilizer](../claims/Yin_C_G1013_v5.md#statement), [prime level products](../claims/Yin_C_G1013_v6.md#statement), [translated equations](../claims/Yin_C_G1013_v7.md#statement) and [degree of the map](../claims/Yin_C_G1013_v8.md#statement). |
+| [First nonzero restriction](../claims/Yin_C_G1014_v1.md#statement) | [Common prime average](../claims/Yin_C_G1014_v2.md#statement), [volume threshold](../claims/Yin_C_G1014_v3.md#statement) and [biased recurrence](../claims/Yin_C_G1014_v3.md#recurrence). |
+| [Cut polynomial with an exceptional edge](../claims/Yin_C_G1015_v1.md#statement) | [Odd vertex degrees](../claims/Yin_C_G1015_v2.md#statement), [branch length and precision](../claims/Yin_C_G1015_v3.md#statement) and [minimum weight components](../claims/Yin_C_G1015_v4.md#statement). |
+| [Complete primitive norm](../claims/Yin_C_G1016_v1.md#statement) | [Independent output copies](../claims/Yin_C_G1016_v1.md#copies) and [initial derivative resultant](../claims/Yin_C_G1016_v2.md#statement). |
+| [Rates on unit tuples](../claims/Yin_C_G1010_v9.md#statement) | [Separation and the power collision test](../claims/Yin_C_G1010_v9.md#limits). |
+| [Modular zeros in a moving spectrum](../claims/Yin_C_G1011_v11.md#statement) | [Coefficient table](../claims/Yin_C_G1011_v11.md#table) and [runs of zeros](../claims/Yin_C_G1011_v11.md#triangles). |
 | [Ratios of elliptic functions on a prime level modular curve](../claims/Yin_C_G1013_v1.md#statement) | [Orders on the two types of cusps](../claims/Yin_C_G1013_v1.md#products), [relative edge widths](../claims/Yin_C_G1013_v1.md#polygon), [disjoint annuli](../claims/Yin_C_G1013_v2.md#statement) and [radial variation of a clipped ratio](../claims/Yin_C_G1013_v2.md#clip). |
 | [Rational tests on full signed orbits](../claims/Yin_C_G1010_v8.md#statement) | [Simultaneous local divisibility](../claims/Yin_C_G1010_v8.md#local) and [sampling the archimedean distribution](../claims/Yin_C_G1010_v8.md#sampling). |
 | [Finite free multiplication and the trace interval](../claims/Yin_C_G1011_v7.md#statement) | [Root comparison](../claims/Yin_C_G1011_v7.md#projection), [normalized derivatives](../claims/Yin_C_G1011_v8.md#statement), [weighted modular zeros](../claims/Yin_C_G1011_v9.md#statement) and [concentration in both inputs](../claims/Yin_C_G1011_v10.md#statement). |

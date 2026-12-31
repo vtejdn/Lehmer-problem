@@ -8,7 +8,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [LP12](LP12/readme.md#overview) | Unaudited discovery overview and [prime divisors of nonzero polynomial values](LP12/readme.md#prime-values). |
 | [MRV07](MRV07/readme.md#overview) | Unaudited discovery overview and [the classical three circles comparison](MRV07/readme.md#circles). |
 | [Mil97](Mil97/readme.md#overview) | Unaudited discovery overview and [compact quotients, finite fibers and the Weierstrass derivative](Mil97/Yin_U001.md#surface). |
-| [Str23](Str23/readme.md#overview) | Unaudited discovery overview and [the marked point in the analytic model](Str23/readme.md#marked). |
+| [Str23](Str23/readme.md#overview) | Unaudited discovery overview, [marked point](Str23/readme.md#marked) and [rational modular units and cusp expansions](Str23/Yin_U001.md#units). |
 | [Bru15](Bru15/readme.md#overview) | Unaudited discovery overview and [a particular cycle at level thirteen](Bru15/readme.md#cycle). |
 | [Ari20](Ari20/readme.md#overview) | Unaudited discovery overview and [the monotone first difference estimate](Ari20/readme.md#increments). |
 | [Hel12](Hel12/readme.md#overview) | Unaudited discovery overview and [Vaughan's identity for a finite sum](Hel12/readme.md#identity). |

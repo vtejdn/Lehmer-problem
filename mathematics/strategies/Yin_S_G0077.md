@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Check the integral expansion, count the whole fiber and test the part outside the cusps against simultaneous cancellation. |
+| disposition | refuted |
+| priority | The uniform lower bound excludes the full equations. Preserve the local estimate and the independent question about the degree of the map. |
 
 <a id="mechanism"></a>
 ## Two functions before the equation
@@ -68,3 +68,40 @@ If the cost of the equation were too small, the [Fourier tail bounds](../claims/
 For real exponents the [local product estimate](../claims/Yin_C_G1013_v2.md#products) retains a quotient of coefficient sums.
 For nonzero integral lists this quotient is at least one.
 I chose to test the resulting obstruction with the actual covering degree and to vary both functions by changing the basis of exponent lists.
+
+<a id="disk"></a>
+## A uniform lower bound at a single cusp
+
+The [change of the two arrays](../claims/Yin_C_G1013_v3.md#plane) first excluded a plane containing a nonzero vector of bounded support.
+In the original construction with one fixed derivative ratio the [complementary contribution](../claims/Yin_C_G1013_v3.md#change) is at least linear in the level for the lists whose high cusp contribution tends to zero.
+Thus the cancellation first observed on those lists cannot lower the full measure.
+I retained the case of two changing arrays and the issue of complex rescalings.
+The [translation argument](../claims/Yin_C_G1013_v7.md#statement) bounds the translated measure in terms of the original equation under an edge or vertex hypothesis.
+It also [counts distinct equations among the lifts](../claims/Yin_C_G1013_v7.md#images) of a nonsingular monomial substitution.
+
+The relevant size at one cusp is the first index at which the logarithmic coefficient vector leaves the line of the two orders.
+A [count for products of residues](../claims/Yin_C_G1013_v4.md#statement) bounds the cost of the logarithm on the corresponding radius even for dense arrays.
+At the [selected cusp](../claims/Yin_C_G1013_v4.md#selection) the first nonzero transverse coefficient is a nonzero integer multiple of the common divisor of the two orders.
+The [disk estimate](../claims/Yin_C_G1013_v5.md#statement) uses only the local repetitions, whose number divides this same integer.
+These facts give a lower bound independent of the global covering degree.
+
+The [uniform gap](../claims/Yin_C_G1013_v6.md#statement) holds for every nonzero integral Laurent equation of two independent products including arbitrary complex rescalings.
+The [direct calculation](../claims/Yin_C_G1013_v6.md#applications) covers the original derivative ratios.
+The proof also covers pairs of rational modular units on the specified prime level model using [Streng's generation theorem](../audits/literature/Str23/Yin_U001.md#units) at [the recorded scope](../audits/literature/Str23/Yin_U001.md#scope).
+The choice between [two first rows](../claims/Yin_C_G1013_v6.md#selection) controls both the support and the constant part of the array.
+The assertion about the leading constants is used at the width \(p\) cusps in the displayed expansion.
+
+This refutes the proposed construction with independent products and the whole equation.
+It leaves open the behavior of individual factors after specialization and gives no conclusion for all complex modular units or all composite levels.
+A different construction would need a way to control the measure of the actual integral output beyond this obstruction.
+I reassigned the construction test to [cut polynomials](Yin_S_G0079.md#mechanism) and the separate arithmetic test to [independent power substitutions](Yin_S_G0078.md#mechanism).
+The independent question about the size of the covering is no longer needed for the measure estimate.
+
+<a id="degree"></a>
+## Independent comparison of the degrees
+
+I retained the degree test developed in parallel with the local argument.
+The [uniform bound and linear examples](../claims/Yin_C_G1013_v8.md#statement) give \(e=o(p^2)\) for every independent pair and \(e=(p-1)/8\) on an infinite family with no nonzero combination of bounded support.
+The [four fibers](../claims/Yin_C_G1013_v8.md#descent) and the [specialization of the auxiliary equation](../claims/Yin_C_G1013_v8.md#specialization) rule out quadratic growth.
+The best general growth rate remains open.
+The refutation of the proposed small full equations stands independently of this comparison.

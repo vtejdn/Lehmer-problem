@@ -8,7 +8,7 @@ The article gives generators of the rational modular units on the affine modular
 Theorem 1.1 uses Tate normal form, a discriminant and equations for lower levels.
 Theorem 1.2 gives an analytic description using products of Siegel functions with two congruences on the exponents.
 I inspected the notation of both statements and the product in (1.4).
-The deeper generation theorem and its proof are outside my use here.
+The [later check of the unit theorem](Yin_U001.md#units) gives the specific prime level application, the [row transformation](Yin_U001.md#expansion) and [the scope of the proof inspection](Yin_U001.md#scope).
 
 <a id="marked"></a>
 ## The marked point and the cusp at infinity

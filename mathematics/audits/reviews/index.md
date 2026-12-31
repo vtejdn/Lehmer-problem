@@ -1,5 +1,31 @@
 # Reviews Index
 
+- [R3100 v1](Yin_R_G3100_v1.md#finding) Independently checks the two-logarithm estimate on changing fields and the exclusion of both finite precision families.
+- [R3099 v1](Yin_R_G3099_v1.md#finding) Checks the full repetition bound, successive minimum cuts, residue fields, valuation growth and height factors.
+- [R3098 v1](Yin_R_G3098_v1.md#finding) Independently verifies the first coefficient test, annulus iteration and exact assumptions in the record application.
+- [R3097 v1](Yin_R_G3097_v1.md#finding) Checks the initial resultant estimate for a complete norm and confirms the finite place locator and hypotheses.
+- [R3096 v1](Yin_R_G3096_v1.md#finding) Checks the dimension cost for convex bodies, the determinant bounds and the biased recurrence implication.
+- [R3095 v1](Yin_R_G3095_v1.md#finding) Checks the minimum vertex weight constraints, component valuations and realizations by ladder polynomials.
+- [R3094 v1](Yin_R_G3094_v1.md#finding) Checks the lifting construction on chains of blocks, the eventual length classes and both terminal orientations.
+- [R3093 v1](Yin_R_G3093_v1.md#finding) Checks the subquadratic covering degree and the linear family for the two derivative ratio products.
+- [R3092 v1](Yin_R_G3092_v1.md#finding) Checks the nonlinear norm, the two resultant arguments, the energy comparison and examples at large parameter degree.
+- [R3091 v1](Yin_R_G3091_v1.md#finding) Checks divisibility at a negative edge weight, the parameter bound for odd degrees and the tests at roots of unity.
+- [R3090 v1](Yin_R_G3090_v1.md#finding) Checks the whole measure bound for cut polynomials, valuation constraints and the equal weight exclusion.
+- [R3089 v1](Yin_R_G3089_v1.md#finding) Independently checks the radial weights, iteration over variables and transport through all embeddings.
+- [R3088 v1](Yin_R_G3088_v1.md#finding) Checks the common prime average in arbitrary coefficient fields and the cost of excluding zero evaluations.
+- [R3087 v1](Yin_R_G3087_v1.md#finding) Independently checks the disk estimate, the constant direction and both applications with the specified cusp scope.
+- [R3086 v1](Yin_R_G3086_v1.md#finding) Checks the prime level bound for independent Siegel products, including rescalings, and confirms the corrected inputs.
+- [R3085 v1](Yin_R_G3085_v1.md#finding) Checks the translation comparison, unit characters, distinct conjugate factors and monomial changes of coordinates.
+- [R3084 v1](Yin_R_G3084_v1.md#finding) Checks the first nonzero restriction, simultaneous prime divisibility, sharp support and the cofactor conditions.
+- [R3083 v1](Yin_R_G3083_v1.md#finding) Independently checks the inverse radius, stabilizer order, Jensen averages and the one-sided root count.
+- [R3082 v1](Yin_R_G3082_v1.md#finding) Checks the lower bound for an integral equation on a single disk using the first transverse coefficient.
+- [R3081 v1](Yin_R_G3081_v1.md#finding) Independently verifies the cost of constructing dilations, the two Fourier arguments and cusp selection.
+- [R3080 v1](Yin_R_G3080_v1.md#finding) Checks the incidence estimate for products of residues and the logarithmic sums at the first transverse label.
+- [R3079 v1](Yin_R_G3079_v1.md#finding) Checks consecutive and scattered modular zeros, the conditional count and the construction with a nonintegral whole product.
+- [R3078 v1](Yin_R_G3078_v1.md#finding) Verifies the fixed divisors, the extra prime and the implication for records with no power collisions.
+- [R3077 v1](Yin_R_G3077_v1.md#finding) Checks the optimal rate for nonvanishing on unit tuples with the specified excluded relations.
+- [R3076 v1](Yin_R_G3076_v1.md#finding) Independently checks the uniform bound for a plane with a direction of bounded support, including repetitions.
+- [R3075 v1](Yin_R_G3075_v1.md#finding) Checks the normalization of the two modular arrays, the support alternatives and the cost outside the high cusps.
 - [R3074 v1](Yin_R_G3074_v1.md#finding) Independently checks the radial projections and [confirms the amended scope for the product estimate](Yin_R_G3074_v1.md#integer-lists).
 - [R3073 v1](Yin_R_G3073_v1.md#finding) Reviews the lower bound on disjoint annuli and [confirms the precise integer exponent condition](Yin_R_G3073_v1.md#integer-lists).
 - [R3072 v1](Yin_R_G3072_v1.md#finding) Independently checks the two types of cusps, integer expansions, branch counting, orders and selection.
