@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | The [mixed tests](#mixed) require an independent threshold. I paused this use pending a rule forcing nonvanishing on actual records or the opposite construction and assigned a new global comparison and a counterexample search. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test a new source of nonvanishing without a prescribed threshold using simultaneous integrality on full conjugate lists. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume with nonvanishing independent of a positive threshold or a nontorsion input escaping all tests above a rate tending to zero. |
+| disposition | active |
+| priority | Test nonvanishing from multiplicative independence or the unit condition with all simultaneous finite divisors allowed. |
 
 <a id="mechanism"></a>
 ## Nonvanishing on a single input
@@ -107,3 +107,29 @@ On shrinking strict records the achieved rate tends to zero and the [strict uppe
 Further work on the multiplicity cutoff alone would leave this obstruction in place.
 Resume with a test that forces nonvanishing from a property of the actual integral input independent of a positive measure threshold, or a mechanism to construct a nontorsion point in the common zero set of all tests above a rate tending to zero.
 I assigned a fresh comparison of global mechanisms and an independent search for a construction on the refutation side.
+
+<a id="independence"></a>
+## Nonvanishing and simultaneous finite divisibility
+
+The comparison assigned after the [threshold test](#defer) returned a different way of asking for nonvanishing.
+On 31 December 2026 UTC I resumed the test with rational Laurent polynomials in representatives of the inverse pairs.
+They must take integral values on every labeling of the conjugates of reciprocal units with full signed permutation group.
+A test that has no multiplicatively independent algebraic zero would be nonzero on any independent representatives, without an initial positive threshold.
+I do not assume that the full signed group or independence holds for all strict records.
+The related test of nonvanishing on all nontorsion units with distinct powered inverse pairs would apply to [the actual records](../claims/Yin_C_G0933_v35.md#records).
+I first assigned a check of the strongest possible rate under the independence condition, allowing common divisibility at every prime in the entire expression.
+This uses the [single rational orbit comparison](Yin_S_G0060.md#tests) as calibration.
+The simultaneous finite divisors were absent from the real inequalities of that comparison.
+
+<a id="universal"></a>
+## Which inputs have to be avoided?
+
+The [independence condition](../claims/Yin_C_G1010_v8.md#statement) now gives an obstruction at every Laurent degree.
+The test can take integral values on every labeling of each full signed reciprocal orbit, even after simultaneous division at many primes.
+If it never vanishes at a multiplicatively independent algebraic tuple, the best possible exponential rate tends to zero.
+[One distribution per prime](../claims/Yin_C_G1010_v8.md#local) controls the entire denominator, and [sampling without replacement](../claims/Yin_C_G1010_v8.md#sampling) compares it with a single distribution for the complex values in each dimension.
+This addresses the joint divisibility of different factors in the same expression.
+It uses different models at distinct places.
+
+The [independent zero](../claims/Yin_C_G1010_v8.md#specialization) can have a nonzero finite valuation.
+I therefore assigned a further test restricted to unit tuples, including whether the finite condition on an entire expression can still pay for an archimedean gain there.

@@ -1,5 +1,30 @@
 # Reviews Index
 
+- [R3074 v1](Yin_R_G3074_v1.md#finding) Independently checks the radial projections and [confirms the amended scope for the product estimate](Yin_R_G3074_v1.md#integer-lists).
+- [R3073 v1](Yin_R_G3073_v1.md#finding) Reviews the lower bound on disjoint annuli and [confirms the precise integer exponent condition](Yin_R_G3073_v1.md#integer-lists).
+- [R3072 v1](Yin_R_G3072_v1.md#finding) Independently checks the two types of cusps, integer expansions, branch counting, orders and selection.
+- [R3071 v1](Yin_R_G3071_v1.md#finding) Checks the full integral fiber equation, the character choice and simultaneous bounds in the high cusp region.
+- [R3070 v1](Yin_R_G3070_v1.md#finding) Checks the uniform obstruction to nonvanishing on all independent tuples, with [attribution for prime divisors](../literature/LP12/readme.md#prime-values) recorded separately.
+- [R3069 v1](Yin_R_G3069_v1.md#finding) Checks exceptional counts, the polynomial bound and the prime conditions at two positive concentrations.
+- [R3068 v1](Yin_R_G3068_v1.md#finding) Independently checks all projection formulas, the finite discrepancies, the strict bound and the real example.
+- [R3067 v1](Yin_R_G3067_v1.md#finding) Verifies the energy identities, descent and uniform gap for rational nodes at all direction counts.
+- [R3066 v1](Yin_R_G3066_v1.md#finding) Reviews the translated minors and the remaining spectral and arithmetic conditions for macroscopic ranks. The [classical comparison](../literature/MRV07/readme.md#circles) supplies the separate attribution.
+- [R3065 v1](Yin_R_G3065_v1.md#finding) Verifies the finite bound and decision procedure at two products, the example and the covering degree.
+- [R3064 v1](Yin_R_G3064_v1.md#finding) Checks the failure of a positive proportion of rows near arbitrary rational arithmetic progressions.
+- [R3063 v1](Yin_R_G3063_v1.md#finding) Independently checks the fixed dimensions, root comparison and removal of inherited roots.
+- [R3062 v1](Yin_R_G3062_v1.md#finding) Checks realization of positive traces and all unequal-rank restrictions through the remaining divisibility condition.
+- [R3061 v1](Yin_R_G3061_v1.md#finding) Independently checks all positive derivative orders and the revised phase boundary argument.
+- [R3060 v1](Yin_R_G3060_v1.md#finding) Reviews the three sufficient ranges for normalized derivatives and confirms the phase boundary dimensions.
+- [R3059 v1](Yin_R_G3059_v1.md#finding) Verifies the analysis of all times for the first derivative and the variance test at higher orders.
+- [R3058 v1](Yin_R_G3058_v1.md#finding) Checks the grounded tree inequalities, opposite vectors, leading coefficients and faces.
+- [R3057 v1](Yin_R_G3057_v1.md#finding) Independently checks multiplicative transforms, the two edges and the exclusion of nonscalar limits.
+- [R3056 v1](Yin_R_G3056_v1.md#finding) Checks the limit restriction and the arithmetic obstruction at positive rank fractions.
+- [R3055 v1](Yin_R_G3055_v1.md#finding) Independently checks the two coefficient tests, carries, prime powers and final wording of the derivative exclusion.
+- [R3054 v1](Yin_R_G3054_v1.md#finding) Verifies the reciprocal prime phases and sublinear-order derivative exclusion including the clarifications.
+- [R3053 v1](Yin_R_G3053_v1.md#finding) Checks all parameter choices in the scaled family and the degree restriction for retaining an exterior factor.
+- [R3052 v1](Yin_R_G3052_v1.md#finding) Verifies full fibers, the simultaneous row equations and geometric node exclusions for the rational parametrization.
+- [R3051 v1](Yin_R_G3051_v1.md#finding) Checks the equal-rank cost, the scaled rational construction and its prime-parameter factors.
+- [R3050 v1](Yin_R_G3050_v1.md#finding) Verifies coefficient overlap and denominator growth for finite free multiplication near the degree, including the clarified second input.
 - [R3049 v1](Yin_R_G3049_v1.md#finding) Checks both lifted kernels, mixed exterior ranks, the Hermitian pairing and the two separate full support examples.
 - [R3048 v1](Yin_R_G3048_v1.md#finding) Independently checks the small polynomial space, power collisions, evaluation rank and the multiplicity cutoff.
 - [R3047 v1](Yin_R_G3047_v1.md#finding) Checks the uniform mixed separation proof including projection counts, rank on translates and derivative costs.

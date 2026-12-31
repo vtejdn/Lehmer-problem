@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the arithmetic cost at unequal ranks and the possibility of extracting a monic factor from a rational output. |
+| priority | Test the weighted modular zero estimate for an unrestricted moving exceptional spectrum. |
 
 <a id="mechanism"></a>
 ## Positive spectra and zero roots
@@ -46,3 +46,48 @@ The first proposal uses two short lists of positive roots and many zeros to make
 I requested a proof with the ranks equal, including the cost at the constant coefficient and the fate of factor extraction at the proposed prime parameters.
 For the general test one rank can be much smaller than the other and a whole-lift estimate may not control an individual factor.
 I will compare the spectral restrictions and the divisibility of the same output in those regimes.
+
+<a id="inverse"></a>
+## What an inverse multiplication can realize
+
+The [equal-rank trial](../claims/Yin_C_G1011_v1.md#statement) with positive ranks tending to infinity and negligible compared with the dimension has exponential denominator cost near four.
+The [scaled example](../claims/Yin_C_G1011_v1.md#scale) gives rational polynomials with small positive exterior cost.
+[No monic integral factor can retain an exterior root](../claims/Yin_C_G1011_v3.md#statement) in this family, even at the composite parameters.
+
+Removing the rank balance changes the problem.
+[Every squarefree monic integer polynomial with positive real roots](../claims/Yin_C_G1011_v7.md#inverse) of degree at least two can occur as the entire reduced output, with one input a projection of sufficiently large rank.
+The freedom to let the original dimension grow arbitrarily therefore recovers the [positive real trace question](../claims/Yin_C_G1011_v7.md#gap).
+A small output in this construction is supplied in advance.
+For general shrinking whole integral outputs with \(r=o(n)\), [the extreme-root bounds](../claims/Yin_C_G1011_v7.md#statement) give \(r=o(s)\).
+The proof also controls the ordered roots and the influence of a single large entry, with a separate [residual distribution](../claims/Yin_C_G1011_v7.md#residual) for repeated roots.
+
+<a id="projections"></a>
+## Normalized derivatives
+
+Projection onto \(s\) positions is normalized differentiation of order \(n-s\), apart from zero factors.
+The [fixed-order argument](../claims/Yin_C_G1011_v5.md#statement) compares traces at moving times, and the [sublinear-order exclusion](../claims/Yin_C_G1011_v6.md#statement) uses two coefficients and [prime divisibilities](../claims/Yin_C_G1011_v6.md#distribution).
+I then reversed the divisibilities when very few roots remain.
+For the [entire integral derivative](../claims/Yin_C_G1011_v8.md#statement) to have its largest root tending to four from above, all three conditions
+\[
+           s/n\to0,\qquad \max_i a_i\to\infty,\qquad
+                   n/d^B\to\infty\quad\text{for each fixed }B
+\]
+are necessary.
+Here \(a_i\) are the original roots being differentiated and \(d\) is the number of distinct roots of the derivative.
+The construction with prescribed output leaves exactly this issue of dimension.
+
+<a id="exceptions"></a>
+## Two positive rank fractions
+
+At positive limiting rank fractions the [law of the product](../claims/Yin_C_G1011_v4.md#statement) together with the [arithmetic of near-central coefficients](../claims/Yin_C_G1011_v2.md#statement) forces almost all the entries of at least one list to be equal to a positive integer.
+The [translated coefficient minors](../claims/Yin_C_G1011_v9.md#matrix) and their [full rank](../claims/Yin_C_G1011_v9.md#rank) imply a uniform spectral separation if either input has a bounded number of distinct roots and both are nonscalar.
+In a sequence approaching four from above both numbers of distinct roots must tend to infinity.
+Ordering the lists by increasing number of entries away from one gives counts \(k,l\) with \(k\to\infty,\ k=o(l)\).
+The second law is purely atomic along each convergent subsequence and must charge zero unless it is the unit mass at one.
+
+When both lists concentrate at positive integers, [the full coefficient restriction](../claims/Yin_C_G1011_v10.md#statement) forces \(n=O(k^{10})\) and a power separation of the two exceptional counts in its notation.
+Its [prime bound](../claims/Yin_C_G1011_v10.md#limits) still leaves larger exceptional sets.
+I assigned the [weighted count of modular zeros](../claims/Yin_C_G1011_v9.md#limits) as the test for an arbitrary moving spectrum.
+A failure of this estimate would identify a way the coefficient argument could lose its saving.
+A proof would exclude this range of ranks for the whole product.
+Neither conclusion alone would settle the inverse case or every extraction.

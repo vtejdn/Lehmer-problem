@@ -5,6 +5,15 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [LP12](LP12/readme.md#overview) | Unaudited discovery overview and [prime divisors of nonzero polynomial values](LP12/readme.md#prime-values). |
+| [MRV07](MRV07/readme.md#overview) | Unaudited discovery overview and [the classical three circles comparison](MRV07/readme.md#circles). |
+| [Mil97](Mil97/readme.md#overview) | Unaudited discovery overview and [compact quotients, finite fibers and the Weierstrass derivative](Mil97/Yin_U001.md#surface). |
+| [Str23](Str23/readme.md#overview) | Unaudited discovery overview and [the marked point in the analytic model](Str23/readme.md#marked). |
+| [Bru15](Bru15/readme.md#overview) | Unaudited discovery overview and [a particular cycle at level thirteen](Bru15/readme.md#cycle). |
+| [Ari20](Ari20/readme.md#overview) | Unaudited discovery overview and [the monotone first difference estimate](Ari20/readme.md#increments). |
+| [Hel12](Hel12/readme.md#overview) | Unaudited discovery overview and [Vaughan's identity for a finite sum](Hel12/readme.md#identity). |
+| [JY22](JY22/readme.md#overview) | Unaudited discovery overview and [the error in a prime sum](JY22/readme.md#error). |
+| [AFPU24](AFPU24/readme.md#overview) | Unaudited discovery overview, [finite coefficient ratios](AFPU24/Yin_U001.md#ratios) and [the negative real argument of the limit](AFPU24/Yin_U001.md#negative). |
 | [AP16](AP16/readme.md#overview) | Unaudited discovery overview and [the inverse Cauchy transform](AP16/Yin_U001.md#transforms), with [the series indexing](AP16/Yin_U001.md#indexing). |
 | [Bel06](Bel06/readme.md#overview) | Unaudited discovery overview and [the transform identities](Bel06/Yin_U001.md#subordination) and [the continuous part of the free sum](Bel06/Yin_U001.md#continuous). |
 | [MV86](MV86/readme.md#overview) | Unaudited discovery overview and [the even central moment bound for reduced residues](MV86/readme.md#moments). |
