@@ -5,6 +5,10 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Mos10](Mos10/readme.md#overview) | Unaudited discovery overview and [the Schwartz–Zippel bound for a finite field](Mos10/readme.md#zeros). |
+| [Ers12](Ers12/readme.md#overview) | Unaudited discovery overview, [contents](../../literature/contents/Ers12.md) and [the graded Golod–Shafarevich inequality](Ers12/readme.md#graded). |
+| [Dim19](Dim19/readme.md#overview) | Unaudited discovery overview, [absolute house](Smy08/Yin_U001.md#smy08-house) and [the relative degree in the height identity](Dim19/readme.md#relative). |
+| [Ven12](Ven12/readme.md#overview) | Unaudited discovery overview, [contents](../../literature/contents/Ven12.md) and [the semilinear action in the Gassner representation](Ven12/readme.md#moves). |
 | [LP12](LP12/readme.md#overview) | Unaudited discovery overview and [prime divisors of nonzero polynomial values](LP12/readme.md#prime-values). |
 | [MRV07](MRV07/readme.md#overview) | Unaudited discovery overview and [the classical three circles comparison](MRV07/readme.md#circles). |
 | [Mil97](Mil97/readme.md#overview) | Unaudited discovery overview and [compact quotients, finite fibers and the Weierstrass derivative](Mil97/Yin_U001.md#surface). |

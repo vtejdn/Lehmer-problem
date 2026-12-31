@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether the full derivative resultant removes both output widths without the conditions on the first terms. |
+| disposition | paused |
+| priority | Resume for a transverse component with small total cost or a bound for large parameter degrees or individual factors. |
 
 <a id="mechanism"></a>
 ## From a record to an equation
@@ -58,3 +58,28 @@ Then no later output degree enters the estimate.
 This rules out small primitive norms for \(r=O(1/m(P))\) under those initial conditions.
 The [monomial example](../claims/Yin_C_G1016_v2.md#limits) prevents just dropping the condition on the initial polynomial.
 I separately requested a bound on the derivative resultant normalized by the entire output width, with no restriction on the first terms.
+
+<a id="uniform"></a>
+## Both output widths removed
+
+The [full derivative resultant](../claims/Yin_C_G1016_v3.md#statement) recovers the logarithm of the largest output width in the root speed product.
+The [projected determinant](../claims/Yin_C_G1016_v3.md#volume) and the [directions on a short interval](../claims/Yin_C_G1016_v3.md#intervals) control how often a parameter root can stay near a prescribed value.
+Thus the [complete primitive norm estimate](../claims/Yin_C_G1016_v3.md#norm) is uniform over both output widths and all coefficients.
+For support dimension at least two and parameter degree at most a fixed power of \(\log d\) up to a constant, the total measure of this norm tends to infinity on shrinking records.
+This includes the proposed degree range of order \(1/m(P)\) by the [relative height estimate over the rational base](../audits/literature/AD07/Yin_U001.md#rational-base), applied with the trivial extension and relative degree \(d\).
+The [split example](../claims/Yin_C_G1016_v1.md#split) still prevents a general conclusion at parameter degree \(d-1\).
+
+There is also a restriction after specializing, independent of the parameter degree.
+Write \(G=F(\alpha,X,Y)\ne0\) over \(\mathbb Q(\alpha)\).
+With the [absolute height convention](../claims/Yin_C_G0904_v285.md#statement), \(m(D_0)=d\,\mathfrak m(G)\).
+Indeed the infinite contributions sum over precisely the \(d\) embeddings.
+At each rational prime the minimum valuation of the product is the sum of the minima by multiplicativity of the Gauss norm, so removing its content includes precisely the finite contributions.
+If a geometric factor has support dimension two, [additivity, nonnegativity and the bound in any positive width](../claims/Yin_C_G0954_v4.md#statement), applied in [its difference lattice](../claims/Yin_C_G0954_v4.md#lattice), give
+\[
+                        m(D_0)\gg \frac{d}{\log(256 W)}
+\]
+for each of its positive integral projection widths \(W\).
+Thus all these widths must be exponentially large in \(d/m(D_0)\) if the complete product is small and retains such a factor.
+The calculation does not force any upper bound on them.
+
+I pause the route until there is an actual mechanism producing the required transverse component with small total cost, or an estimate reaching large parameter degrees or an individual selected factor.

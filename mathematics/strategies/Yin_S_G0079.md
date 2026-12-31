@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test scalar restrictions without repetition and the effect of deleting vertices from a connected component of minimum weight. |
+| disposition | paused |
+| priority | Resume with control of all coefficients at the actual graph size or an obstruction for general networks. |
 
 <a id="mechanism"></a>
 ## Two terminals in a connected graph
@@ -80,3 +80,21 @@ The successful lifting at any prescribed fixed precision cannot give the require
 
 I retain the tests for nonidentical blocks and the weights on connected components.
 The repeated branch calculation does not apply to arbitrary networks, and another fixed number of denominator layers would not decide that case.
+
+<a id="deletions"></a>
+## Connected components and scalar factors
+
+The [cyclic graphs of maximum degree six](../claims/Yin_C_G1015_v6.md#statement) disprove the proposed linear bound for the integer in [the component test](../claims/Yin_C_G1015_v4.md#limits).
+Their [unique minimizing coefficient](../claims/Yin_C_G1015_v6.md#slope) allows powers of two growing exponentially in the size of the graph.
+However the [necessary cancellation by deletions](../claims/Yin_C_G1015_v6.md#deletion) and the [loss per affected block](../claims/Yin_C_G1015_v6.md#exclusion) exclude every denominator at least three for those components under the specified weight gap.
+Both [initial and Laurent conditions at any prescribed precision](../claims/Yin_C_G1015_v6.md#correction) can hold together on larger graphs.
+
+The [factor estimate at one](../claims/Yin_C_G1015_v7.md#statement) requires almost all of the degree to come from factors whose cleared evaluations have a large part supported at primes of the denominator.
+In particular a factor of degree at least a constant times \(n/\log n\) must contribute, where \(n\) is the number of vertices.
+The [two conditional sums of a subgraph](../claims/Yin_C_G1015_v7.md#local) can force a common monic factor excluding integrality.
+The [correction networks of different sizes](../claims/Yin_C_G1015_v7.md#lift) retain this obstruction after any prescribed scalar precision is attained.
+They still allow repeated copies in the subgraph.
+
+I pause this route.
+No estimate on the required large irreducible factor for general graphs, or on all deletion losses, follows from these examples.
+Reconsider a construction controlling the simultaneous coefficient conditions at its actual size or an obstruction to them for general networks.
