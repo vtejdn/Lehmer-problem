@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Produce a lower degree integral competitor from a strict record, with a bound on its entire logarithmic measure and a reason for positivity. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer the affine transformation test at the quadratic threshold. Resume with a mechanism forcing a positive integral competitor, while testing simultaneous arithmetic choices on the original input. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test larger common denominators and the dependence on trace coordinates beyond their mean. |
+| disposition | paused |
+| priority | Reopen for a new operation with simultaneous integrality and positive measure, or a forcing principle for such a factor. |
 
 <a id="mechanism"></a>
 ## Integrality at one input
@@ -60,3 +60,16 @@ The degree ratio and shifted moments still constrain the leading terms when the 
 The diagonal divisor argument uses a coefficient of modulus one and may fail below this modulus.
 The next comparison should decide if higher trace coordinates can genuinely survive there and whether simultaneous integrality and positivity can hold for a small input.
 Stop this test on a rigidity statement leaving only the known operations or a precise obstruction to the attempted extension, unless a new operation with a different arithmetic test emerges.
+
+<a id="quadratic-threshold"></a>
+## Up to the second binomial coefficient
+
+For sufficiently large \(g\) the [new classification](../claims/Yin_C_G0904_v350.md#statement) covers every common denominator strictly below \(\binom g2\).
+Within the stated degrees only the mean and the signed normalized first derivative survive for a general affine rule.
+The reciprocal extension permits an additional fixed endpoint factor.
+Neither operation can produce a monic integral factor of positive measure on the indicated shrinking records.
+The [normalized second derivative](../claims/Yin_C_G0904_v350.md#sharp) attains the threshold, but the positive specialization there gives no shrinking input.
+
+On 1 January 2027 UTC I paused the test at this rigidity statement.
+Classifying further denominators alone would still leave the forcing question.
+I selected the tests of simultaneous arithmetic choices in [S91](Yin_S_G0091.md#mechanism) and [S92](Yin_S_G0092.md#mechanism).

@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test a construction without a supplied small polynomial, retaining the leading coefficient and the cost of all critical values. Compare critical points and their images and measure the cost of representing general algebraic numbers. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer after the concentration and denominator tests. Resume on control of larger components, a constraint for sparse values or a general representation. The new tests concern simultaneous end coefficients, integral quadratic forms and symmetric sums. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether the inverse branches above nonzero critical values can support the concentration required by the discriminant bound. |
+| disposition | paused |
+| priority | Resume for an incompatible bound on the same components, a way to control the sparse values, or a representation of arbitrary small positive measures. |
 
 <a id="mechanism"></a>
 ## The output of elimination
@@ -200,3 +200,19 @@ The choice is made after summation.
 This leaves the original threshold without a margin open, and gives no reason for either surviving expression to have the required small cost.
 I stop enlarging the support in the product search.
 Further work on these two cases needs an estimate giving actual agreement or disagreement of the logarithmic derivatives on the same representatives at all relevant primes.
+
+<a id="many-points"></a>
+## Concentration beyond pairs
+
+On 1 January 2027 UTC the [comparison on the same fibers](../claims/Yin_C_G1022_v14.md#statement) forced a proportion at least \(1/6-o(1)\) of the weight into components containing another critical point when \(\tau\to0\) and \(\log D/\log b\to1\).
+The weight of a point in its fiber is its squared multiplicity divided by the sum of those squares.
+The [two scale comparison](../claims/Yin_C_G1022_v15.md#statement) rules out components containing at most two distinct critical points at all contributing centers.
+The existence conclusion holds with arbitrary multiplicities.
+The positive fraction in the stronger estimate counts total multiplicity, and the further improvements require the indicated simplicity hypotheses.
+In the single simple point case the argument also gives a [cubic discriminant divisibility](../claims/Yin_C_G1022_v15.md#order) for reducible polynomials and odd degrees.
+
+The arithmetic information does not exclude larger components.
+For example, the [local control](../claims/Yin_C_G1022_v15.md#controls) allows the loss from several simple points together and supplies no integer construction with the simultaneous unit conditions.
+No estimate here shows that \(\log D/\log b\to1\) must hold for every shrinking sequence in this family.
+I pause the test pending an opposing restriction in the same regime or a way of forcing this construction.
+I reallocated work to [specified end blocks](Yin_S_G0091.md#mechanism), [integral quadratic forms](Yin_S_G0092.md#mechanism) and a [new counterexample test](Yin_S_G0093.md#mechanism).

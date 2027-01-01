@@ -522,7 +522,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [NR92](NR92/readme.md) | [Boyd's degree-eighteen example in §4.5](NR92/Yin_U001.md#nr92-u001) |
 | [NS06](NS06/readme.md) | [Yin_U001](NS06/Yin_U001.md), [Yin_U002](NS06/Yin_U002.md) |
 | [NV11](NV11/readme.md) | [Yin_U001](NV11/Yin_U001.md) |
-| [Nat26](Nat26/readme.md) | [Unaudited discovery overview](Nat26/readme.md#overview), [Yin_U001](Nat26/Yin_U001.md), [Yin_U002](Nat26/Yin_U002.md), [Yin_U003](Nat26/Yin_U003.md) |
+| [Nat26](Nat26/readme.md) | [Unaudited discovery overview](Nat26/readme.md#overview), [finite binomial theorem and recurrence](Nat26/readme.md#finite-q-binomial), [Yin_U001](Nat26/Yin_U001.md), [Yin_U002](Nat26/Yin_U002.md), [Yin_U003](Nat26/Yin_U003.md) |
 | [ODo07](ODo07/readme.md) | Source and edition notes |
 | [Ope26](Ope26/readme.md) | [Yin_U001](Ope26/Yin_U001.md) |
 | [Ope26b](Ope26b/readme.md) | [Yin_U001](Ope26b/Yin_U001.md) |

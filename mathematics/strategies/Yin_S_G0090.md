@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Construct integral polynomials from the product of two points in an orbit and control the total measure of the output and of individual factors. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer after the uniform factor gap for the tested trinomials. Resume on a new family with different height behavior or a general representation. Test simultaneous cancellation and a different integral construction. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether cancellation of radial displacements survives the arithmetic of the two equations with the same product. |
+| disposition | paused |
+| priority | Reconsider only for a new family escaping both height arguments or a representation of unrestricted small measures. |
 
 <a id="mechanism"></a>
 ## A product invariant under rotations
@@ -41,3 +41,22 @@ The initial tests use \(B=X^b-3\) and a variable correction \(B=X^b-A(X)\) of sm
 A scalar congruence in the first case motivates a choice with nonmonomial reduction at every prime in the second.
 If the resulting elimination leaves monomials whose heights are not known to tend to zero, test whether the original two equations force that additional conclusion.
 A positive factor gap in the tested class would end that construction unless a change of exponents or coefficients breaks its actual obstruction.
+
+<a id="all-ratios"></a>
+## Products at every exponent ratio
+
+On 1 January 2027 UTC I closed the scalar and sublinear tests at the [individual factor bounds](../claims/Yin_C_G1024_v1.md#statement).
+The example with \(B=X^b-3\) and both parameters divisible by three has logarithmic measure of order \(b\) even though every root is close to the circle.
+The arguments count the actual fiber positions and separate torsion multiplicity.
+
+For \(B=X^b-X^a-1\) I used two different height comparisons.
+The [first version of the irrational ratio argument](../claims/Yin_C_G1024_v2.md#decision-projection-condition-open) did not keep its equation fixed over every embedding.
+The [corrected proof](../claims/Yin_C_G1024_v3.md#angles) raises the relation to kill the torsion coefficient before projecting.
+The [rational ratio argument](../claims/Yin_C_G1024_v4.md#coordinates) keeps the error in the ratio as a separate power.
+It includes both endpoints.
+The [second moment bound](../claims/Yin_C_G1024_v5.md#degree) gives a uniform degree estimate even when the house estimate loses a logarithm.
+Combining them gives a [uniform positive lower bound for each noncyclotomic factor](../claims/Yin_C_G1024_v6.md#statement), including after cancellation in the map.
+The argument controls total measure and the leading coefficient.
+
+There is no representation of general shrinking measures by these products.
+I pause this construction and now test [simultaneous cancellation](Yin_S_G0091.md#mechanism) on arbitrary reciprocal inputs, with [an independent construction](Yin_S_G0093.md#mechanism) in the opposite direction.

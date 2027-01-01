@@ -1,5 +1,7 @@
 # Computations Index
 
+- [J226, one omitted exponent in an elementary symmetric sum](programs/Yin_J_G0226/readme.md#statement) verifies the finite integer coefficient inequalities for [the limiting series and rational slopes](../claims/Yin_C_G1027_v1.md#counts).
+
 - [J225, the nearest representatives of the trace differences](programs/Yin_J_G0225/readme.md#control) checks all 142 choices for [the degree ten example](../claims/Yin_C_G1021_v6.md#lehmer).
 
 - [J224, ten powers on the exterior domain](programs/Yin_J_G0224/readme.md#statement) gives the rational second order calculation in [the critical value obstruction](../claims/Yin_C_G1022_v2.md#sign).

@@ -9,7 +9,25 @@ author: Yin
 
 The NIST Digital Library of Mathematical Functions is an online reference covering special functions, their defining series, transformations and applications.
 Selected [original pages](#retained-selected-pages) locate the earlier uses in orthogonal polynomials and theta functions.
-The following inspection concerns the elliptic modular lambda function at a cusp.
+The following inspections concern the finite binomial theorem with a variable base and the elliptic modular lambda function at a cusp.
+
+<a id="finite-q-binomial"></a>
+### The finite product with one marked variable
+
+On 1 January 2027 UTC I checked the statements of four formulas on the [official section](https://dlmf.nist.gov/17.2) for Sheng Yin after the attribution question in [R3278](../../reviews/Yin_R_G3278_v1.md#finding).
+The [retained HTML](../../../literature/pdf/Nat26/section-17-2-20270101.html) displays release 1.2.9 of 15 December 2026.
+It is the original UTF-8 response with embedded MathML, formula text and native equation anchors.
+The 420293 bytes have SHA-256 `1eb99663052e81478b5eeeeeebb0679ee3553f4734ea7f7ff72ec785b5917cd2`.
+The three referenced stylesheets are already in the same work group.
+The [section contents](../../../literature/contents/Nat26/section-17-2-20270101.html.md) list all six subsections.
+I used the mathematical text and equation data, without executing the page scripts or checking the rest of the chapter.
+
+With base \(q=z\), [17.2.1](../../../literature/pdf/Nat26/section-17-2-20270101.html#E1) and [17.2.27](../../../literature/pdf/Nat26/section-17-2-20270101.html#E27) give the product defining \(G(N,k,z)\) in [C1027 v1](../../../claims/Yin_C_G1027_v1.md#quotient) by taking \(n=N,m=k\) in the coefficient formula.
+Equation [17.2.32](../../../literature/pdf/Nat26/section-17-2-20270101.html#E32) uses the weight \(z^{N-k}\) for the term with lower index \(k-1\).
+In [17.2.35](../../../literature/pdf/Nat26/section-17-2-20270101.html#E35) set the marked variable to \(-Y\) and \(n=N\).
+The coefficient of \(Y^k\) in the finite product is then \(z^{\binom{k}{2}}G(N,k,z)\).
+This supplies the attribution for the identity and the precise recurrence used in the local proof.
+The local recurrence proves the polynomial identity even at specializations where a displayed quotient has zero denominator.
 
 <a id="modular-lambda"></a>
 ### The first term in the elliptic nome
@@ -19,7 +37,7 @@ With \(q=e^{\pi i\tau}\), \(\Im\tau>0\), [§23.15(i) and (23.15.6)](../../../lit
 The series in [(23.17.4)](../../../literature/pdf/Nat26/section-23-17-20261229.html#E4) starts with \(16q\).
 The [theta series (20.2.2)–(20.2.3)](../../../literature/pdf/Nat26/section-20-2-20261229.html#E2) and the [identities (20.7.12) and (20.7.14)](../../../literature/pdf/Nat26/section-20-7-20261229.html#E12) relate the values at \(q\) and \(q^2\).
 The [normalization check in R2610](../../reviews/Yin_R_G2610_v1.md#finding) uses these formulas for attribution.
-The [covering argument in C345 v1027](../../claims/Yin_C_G0345_v1027.md#cover) derives the coefficient independently.
+The [covering argument in C345 v1027](../../../claims/Yin_C_G0345_v1027.md#cover) derives the coefficient independently.
 I checked the formulas and retained the four HTML sections with embedded mathematical markup.
 The inspection did not extend to the underlying references or to offline rendering of the site.
 

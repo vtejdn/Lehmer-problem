@@ -1,5 +1,37 @@
 # Reviews Index
 
+- [R3279 v1](Yin_R_G3279_v1.md#finding) Checks the phase restrictions and disjoint disks in C1027 v1 and verifies J226 by a bivariate logarithmic derivative.
+- [R3278 v1](Yin_R_G3278_v1.md#finding) Reviews the complete polynomial gap in C1027 v1 and independently verifies J226 by integer series inversion.
+- [R3277 v1](Yin_R_G3277_v1.md#finding) Verifies the two shifts, integer rounding and cost of two empty gaps in C1025 v5.
+- [R3276 v1](Yin_R_G3276_v1.md#finding) Checks the finite Taylor lists, initial block projection and explicit estimates for C1025 v5.
+- [R3275 v1](Yin_R_G3275_v1.md#finding) Examines the volume ratio, correction within the interval and rounding in C1025 v4.
+- [R3274 v1](Yin_R_G3274_v1.md#finding) Verifies the common cyclotomic divisor and polynomial comparison of the three completion costs in C1025 v4.
+- [R3273 v1](Yin_R_G3273_v1.md#finding) Reviews the integral forms, exterior roots and asymptotic determinant at fixed Salem polynomial in C1026 v1.
+- [R3272 v1](Yin_R_G3272_v1.md#finding) Checks existence and volume for the prescribed metric change in C1026 v1.
+- [R3271 v1](Yin_R_G3271_v1.md#finding) Examines the planar branches, integral specialization and the surviving three inverse pairs in C1025 v2.
+- [R3270 v1](Yin_R_G3270_v1.md#finding) Reviews the six positions, lifted geometry, power bounds and source scope in C1025 v2.
+- [R3269 v1](Yin_R_G3269_v1.md#finding) Checks both coefficient norms in C1025 v3 and notes the minimum length of each block in its four position example.
+- [R3268 v1](Yin_R_G3268_v1.md#finding) Verifies the quotient and the estimates for integer completion of two blocks in C1025 v3.
+- [R3267 v1](Yin_R_G3267_v1.md#finding) Examines all intermediate scales, local arithmetic and the paired components in C1022 v15.
+- [R3266 v1](Yin_R_G3266_v1.md#finding) Checks weighted critical components, both radii and the distinct point assertion in C1022 v15.
+- [R3265 v1](Yin_R_G3265_v1.md#finding) Verifies the two alternatives and the restriction on the reduced ratio in C1025 v1.
+- [R3264 v1](Yin_R_G3264_v1.md#finding) Reviews simultaneous end approximations, embedding counts and rational logarithms in C1025 v1.
+- [R3263 v1](Yin_R_G3263_v1.md#finding) Checks the two position counts and passage across all exponent ratios in C1024 v6.
+- [R3262 v1](Yin_R_G3262_v1.md#finding) Reviews reduced fibers, uniform height and total measure bounds for all divisors in C1024 v6.
+- [R3261 v1](Yin_R_G3261_v1.md#finding) Examines both signs and the classification of affine rules below the second binomial coefficient in C904 v350.
+- [R3260 v1](Yin_R_G3260_v1.md#finding) Verifies the shifted moments, boundary multiplicities and threshold example in C904 v350.
+- [R3259 v1](Yin_R_G3259_v1.md#finding) Reviews the varying power degrees and the resulting transfer to total measure in C1024 v5.
+- [R3258 v1](Yin_R_G3258_v1.md#finding) Checks the short arc and second moment estimates and the actual degree in C1024 v5.
+- [R3257 v1](Yin_R_G3257_v1.md#finding) Tests the collapsed coordinates, removal of torsion and specialization in C1024 v4.
+- [R3256 v1](Yin_R_G3256_v1.md#finding) Verifies both rational endpoint calculations and irreducibility after formal substitution in C1024 v4.
+- [R3255 v1](Yin_R_G3255_v1.md#finding) Checks the compact projection, irrational slices and degree transfer for C1024 v3.
+- [R3254 v1](Yin_R_G3254_v1.md#finding) Reviews the corrected limiting phase argument, elimination and both bounds in C1024 v3.
+- [R3253 v1](Yin_R_G3253_v1.md#finding) Checks the full two point construction of C1024 v1 and its individual factor estimates.
+- [R3252 v1](Yin_R_G3252_v1.md#finding) Verifies the product polynomial, repeated positions, torsion counts and corrections of smaller degree in C1024 v1.
+- [R3251 v1](Yin_R_G3251_v1.md#finding) Checks C1024 v2 subject to an invariant choice of character and the nontorsion restriction.
+- [R3250 v1](Yin_R_G3250_v1.md#finding) Identifies the gap in preserving one equation at all embeddings in the argument of C1024 v2.
+- [R3249 v1](Yin_R_G3249_v1.md#finding) Examines inverse branches, disjoint angular intervals, energy at two values and the arithmetic input to C1022 v14.
+- [R3248 v1](Yin_R_G3248_v1.md#finding) Checks both weighted comparisons and concentration in connected preimages in C1022 v14.
 - [R3247 v1](Yin_R_G3247_v1.md#finding) Examines the next degree ratio and the conclusions for monic integral factors in C904 v349.
 - [R3246 v1](Yin_R_G3246_v1.md#finding) Checks the two reciprocal polynomials, extraction of the divisor and complete classification in C904 v349.
 - [R3245 v1](Yin_R_G3245_v1.md#finding) Examines sampling, derivative estimates and uniformity for arbitrary coefficient heights in C904 v346.
