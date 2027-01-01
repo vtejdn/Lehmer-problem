@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test whether exact arithmetic on the original records supplies more low-cost rational scalars than the ordinary value and leading term counts permit. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | The scalar counts and period restrictions are paused pending a source of the required returns or a new arithmetic obstruction in the surviving classes. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Seek a supply of distinct rational scalars at ordinary values on shrinking records, or a mechanism overcoming the cost of common zeros at a prescribed pole. |
+| disposition | paused |
+| priority | Resume if an actual shrinking record supplies an exceptional scalar, if arithmetic forces collisions in the surviving residue classes, or if a construction controls the cost at a prescribed pole. |
 
 <a id="mechanism"></a>
 ## The difference between residues and integral congruences
@@ -123,3 +123,22 @@ I end further work on counting exceptional heights for its own sake.
 I selected a test of simultaneous signed power returns in the original orders, allowing their integer factors to overlap.
 I also asked a strategy delegate to test whether a single such return forces an impossible concentration of the absolute logarithms of the conjugates.
 These tests concern what an actual sequence of shrinking records would provide.
+
+<a id="returns"></a>
+## Which returns can still occur?
+
+For the [ordinary values of signed binomials and quotients](../claims/Yin_C_G1036_v12.md#statement), a finite list on the same sequence of shrinking records is strongly restricted when the rational height tends to infinity and the multiplier has negligible height in comparison.
+Only one signed exponent can persist for a single binomial.
+The quotient bounds keep the specified orientation.
+For one such scalar the [period and residue distribution](../claims/Yin_C_G1036_v13.md#statement) have to meet further restrictions.
+The product of two noninverse conjugates must range over at least a fraction \(2/3-o(1)\) of the residues of the exponent in the stated odd prime power case of full precision and squarefree reduction.
+
+A delegate tested Frobenius on the original roots at each retained depth.
+For a [negative sign at a dyadic exponent](../claims/Yin_C_G1036_v14.md#statement), full precision requires every numerator prime to act as the identity or inversion on the roots of unity of order twice the exponent.
+At odd prime powers and at exponents supported on a fixed set of primes there are weighted exclusions even without full precision.
+These three conclusions and the [rank test for odd traces](../claims/Yin_C_G1036_v14.md#traces) avoid the higher abc input.
+The [simultaneous extension](../claims/Yin_C_G1036_v14.md#simultaneous) for varying prime support retains the external assumption and verification limits of the common ideal estimate.
+
+The surviving residue actions alone need not identify different roots.
+The fresh comparison through S104 supplied no actual large rational scalar on a hypothetical shrinking family.
+I pause further refinements of the count and of the residue cases without an input forcing such a return or an additional collision.

@@ -26,3 +26,22 @@ For \(X^m+1\) direct multiplication gives all positive coefficients instead.
 The recurrence mechanism is relevant to a test using only tails modulo individual primes.
 The paper's generic reconstruction statement is not invoked for that test.
 I did not check the full proof of the generic bounds.
+
+<a id="recovery"></a>
+## The short reconstruction questions
+
+I checked [arXiv v4, (1.1) on p. 1](../../../literature/pdf/HL04--arxiv-v4.pdf#page=1), [Theorem 1.1 and Conjectures 1.2 and 1.3 on p. 2](../../../literature/pdf/HL04--arxiv-v4.pdf#page=2), the two uses of genericity in the proof of that theorem on [p. 9](../../../literature/pdf/HL04--arxiv-v4.pdf#page=9) and [p. 10](../../../literature/pdf/HL04--arxiv-v4.pdf#page=10), and the [small degrees in Section 5, p. 11](../../../literature/pdf/HL04--arxiv-v4.pdf#page=11).
+The field is algebraically closed of characteristic zero and the polynomial of degree \(d\) is monic.
+For roots \(\lambda_i\) the convention is \(r_n=\operatorname{Res}(f,X^n-1)=\prod_i(\lambda_i^n-1)\).
+Theorem 1.1 gives sufficient lengths \(2^{d+1}\) and \(2\cdot3^{d/2}\) in the respective generic cases.
+
+Conjecture 1.2 attributes a length of \(d/2+1\) for reciprocal polynomials of even degree to Sturmfels and Zworski.
+Its printed statement contains no genericity qualifier.
+Conjecture 1.3 asks for \(d+1\) in the generic monic case.
+The proof of Theorem 1.1 uses explicit conditions.
+It excludes roots of unity and asks that all subset products be distinct for general monic inputs.
+In the reciprocal setting with one representative from each pair it compares the products with exponents in \(\{-1,0,1\}\).
+The mention of quartic inversion on p. 11 also notes the change in denominator behavior in higher degrees.
+A statement outside a proper Zariski closed subset and a pointwise test by the two explicit conditions require separate arguments.
+This reading identifies questions and conventions.
+It does not audit the original reconstruction proof or attribute a choice between different readings of Conjecture 1.3 to the authors.

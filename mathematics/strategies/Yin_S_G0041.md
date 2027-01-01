@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test the norm of a connected algebraic Hermitian matrix with integral principal minors. Reopen earlier constructions only with the missing simultaneous integral realization and small total expansion. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test whether actual shrinking inputs force an integral moment representation. Reopen earlier constructions only with the missing simultaneous integral realization and small total expansion. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the new principal minor construction over fields of unbounded degree. Keep the earlier pencil, lattice and path tests paused at their stated boundaries. |
+| priority | Investigate whether the one-coordinate rigidity theorem supplies an obstruction on actual small inputs through a nontrivial integral moment representation. Earlier pencil and path tests remain paused. |
 
 ## Feedback and lineage
 
@@ -148,3 +148,12 @@ It starts with algebraic matrices and takes a norm to obtain a monic integer pol
 A growing field can make the elementary trace of diagonal moments expensive even on a connected graph.
 The first question is whether cycle products can realize arbitrarily small positive expansion at their actual arithmetic cost.
 The existing path and pencil restrictions have not acquired a new supply of inputs and remain paused.
+
+<a id="probability"></a>
+## From the matrix construction to a representation of the input
+
+The [spectral gap for the construction](../claims/Yin_C_G1039_v1.md#statement) and [the structural exception with only one deletion](../claims/Yin_C_G1039_v4.md#statement) settle the selected matrix tests at their respective scopes.
+I retain the one-coordinate question in [S104](Yin_S_G0104.md#moments).
+A representation of a general small polynomial would have to provide positive measures at every embedding and make some expansion visible without collapsing the coordinate to the exceptional support.
+The arguments to date have supplied no such representation.
+The unrestricted objective still includes nonreal traces, and the original problem of producing or excluding an integer input of arbitrarily small positive total measure is open.

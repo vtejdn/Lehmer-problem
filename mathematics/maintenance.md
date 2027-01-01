@@ -61,6 +61,13 @@ The publisher's chapter record spans pp. 7–26, while existing bibliography giv
 The public download did not yield the body, so confirm the last printed article page from a complete copy. [Publisher](https://doi.org/10.1515/9783110848632-004)
 Check the count, constants and relative error directly against the published restatement and the counting comparison. [MPV98](audits/literature/MPV98/Yin_U002.md#unrestricted-cyclotomic-products) · [Smy08](audits/literature/Smy08/Yin_U003.md#smy08-bounded-measure-count)
 
+<a id="compact-case"></a>
+## Author's notes on sequential compactness
+
+Obtain the original [Tao09b HTML](audits/literature/Tao09b/readme.md#compact) for the private collection and compare Corollary 50 with the online statement.
+The web reader supplied the statement for attribution.
+The author's site returned HTTP 403 on direct download.
+
 ## Recover fixed inputs for historical computation reviews
 
 Ten of Yin's computation reviews still bind particular missing files.

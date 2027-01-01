@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Compare the two signs of the exact products on a single orbit. Revisit determinant depths only with a new arithmetic restriction on shrinking records. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | The tests of both signs and of primitive products remain paused pending arithmetic control of the exceptional integral inputs or of all conjugates in a construction. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test finite recovery from the actual cyclic resultants for both signs, especially exceptional inputs satisfying all the small measure hypotheses. |
+| disposition | paused |
+| priority | Resume if a condition on exceptional integral fibers forces growth on actual strict records, or if there is a way to control the coefficient field and every conjugate of the examples. |
 
 <a id="mechanism"></a>
 ## Which simultaneous arithmetic consequences survive without integer coefficients?
@@ -87,3 +87,31 @@ The remaining arithmetic question is what the values must do on integral records
 I selected a comparison with the cyclic resultants for \(X^j-1\).
 I will test the exceptional fibers separately from a generic reconstruction argument and check whether both signs of the observations help exclude coincidences in the small measure range.
 In parallel I resumed the [construction test over a varying field](Yin_S_G0041.md#principal).
+
+<a id="comparison"></a>
+## Exceptional fibers and tests in the ring of integers
+
+The [generic cyclic resultants calculation](../claims/Yin_C_G0910_v20.md#statement) gives the sharp generic length for both ordinary and reciprocal inputs, and the precise generic number left with one fewer reading.
+It gives the length in the [Hillar and Levine conjecture](../audits/literature/HL04/readme.md#recovery) in the Zariski open sense.
+The [reciprocal case is also in Graham](../audits/literature/Gra26/readme.md#recovery).
+The distinctness conditions used for an earlier longer bound do not themselves suffice pointwise at the shorter length.
+I also tested whether a small total measure or the record condition rules out the exceptions.
+
+The [degree-eight and degree-ten fibers](../claims/Yin_C_G0910_v21.md#statement) have extra integral entries for one of the signs.
+The record identifications use the reported catalogue exhaustion through degree ten.
+The extra entries exceed the indicated measure threshold, but [other small integral pairs](../claims/Yin_C_G0910_v21.md#examples) already coincide through the generic length for one sign.
+For sufficiently large strict records all ties are [torsion twists](../claims/Yin_C_G0910_v21.md#twists).
+A finite test for separating these twists does not bound the common measure.
+
+I next imposed integrality of each [primitive product](../claims/Yin_C_G0910_v22.md#statement).
+For reciprocal degree \(d=2s\) with \(L\) initial integral coefficients, the sharp length for arbitrary algebraic coefficients is \(2(s-L)-1\), even using both signs.
+The residue degree and the field of the coefficients matter.
+Adding products of monomials with every exponent nonzero forces integrality already at [length \(d-cd/\log^2 d\)](../claims/Yin_C_G0910_v23.md#statement) for some absolute \(c>0\) and sufficiently large \(d\).
+The [examples through \(d-O(d/\log d)\)](../claims/Yin_C_G1038_v4.md#statement) satisfy those relative product tests for every support, with a growing block of rational integer coefficients and all the numerical comparisons at one real embedding.
+They use a ramified denominator and do not control the other embeddings.
+An independent strategy probe also obtained the leading order of these lengths at the level of finite residue assignments alone.
+
+A search through all 104 strategies identified no untested proposed root and advised stopping further recovery estimates without a restriction on exceptional integral inputs.
+I pause this test.
+On an actual integral record the integrality conclusions are automatic.
+A sharper secondary term in the observation length alone would leave the original obstruction unchanged.

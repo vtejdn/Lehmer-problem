@@ -5,11 +5,16 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [CEF19](CEF19/readme.md#overview) | Unaudited discovery overview and [the one-sided form of Wiener's lemma](CEF19/readme.md#wiener). |
+| [Tao09b](Tao09b/readme.md#overview) | Unaudited discovery overview and [sequential compactness for probability measures](Tao09b/readme.md#compact). |
+| [GT13](GT13/readme.md#overview) | Unaudited discovery overview and [the two Hermitian coefficient rings](GT13/readme.md#comparison). |
+| [LS09](LS09/readme.md#overview) | Unaudited discovery overview and [cycle products over the principal minor algebra](LS09/readme.md#cycles). |
+| [Gra26](Gra26/readme.md#overview) | Unaudited discovery overview and [generic recovery of reciprocal polynomials](Gra26/readme.md#recovery). |
 | [Gro14](Gro14/readme.md#overview) | Unaudited discovery overview and [the area inequality with its printed correction](Gro14/readme.md#area). |
 | [SR13](SR13/readme.md#overview) | Unaudited discovery overview and [the one-dimensional energy identity](SR13/readme.md#real). |
 | [LM04](LM04/readme.md#overview) | Unaudited discovery overview and [Yin's reading of the counting theorem, height convention and determinant argument](LM04/Yin_U001.md#lm04-u001). |
 | [Wan14](Wan14/readme.md#overview) | Unaudited discovery overview and [the exceptional coset for local powers](Wan14/readme.md#powers). |
-| [HL04](HL04/readme.md#overview) | Unaudited discovery overview and [the determinant criterion for a recurrence](HL04/readme.md#recurrence). |
+| [HL04](HL04/readme.md#overview) | Unaudited discovery overview, [determinant criterion](HL04/readme.md#recurrence) and [short reconstruction questions](HL04/readme.md#recovery). |
 | [Hil05](Hil05/readme.md#overview) | Unaudited discovery overview and [group algebra factorization for cyclic resultants](Hil05/readme.md#factors). |
 | [GUWZ10](GUWZ10/readme.md#overview) | Unaudited discovery overview and [the notion of a translated observable](GUWZ10/readme.md#motion). |
 | [Ope26ae](Ope26ae/readme.md#overview) | Unaudited discovery overview and [the guide and release comparison](Ope26ae/readme.md#version). |
@@ -617,7 +622,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Tom26](Tom26/readme.md#edition) | [Finite exceptions for totally positive and totally real heights](Tom26/Yin_U001.md#tom26-u001) |
 | [Tot12](Tot12/readme.md) | [Prescribed boundary zeros and the supremum norm](Tot12/Yin_U001.md#tot12-u001) |
 | [TV07](TV07/readme.md) | [Yin_U001](TV07/Yin_U001.md) |
-| [Tao09](Tao09/readme.md) | Source and edition notes |
+| [Tao09](Tao09/readme.md) | [Fejér approximation in Exercise 26](Tao09/readme.md#fejer). |
 | [Tao10](Tao10/readme.md) | [Quadratic progressions and the character criterion](Tao10/Yin_U001.md#tao10-u001) and [the error in a Fejér estimate](Tao10/Yin_U001.md#fejer-rate) |
 | [Tao26](Tao26/readme.md) | [Yin_U001](Tao26/Yin_U001.md), [Yin_U002](Tao26/Yin_U002.md), [Yin_U003](Tao26/Yin_U003.md) |
 | [Tay92](Tay92/readme.md) | [Witt's extension theorem](Tay92/Yin_U001.md#witt-extension) and [finite-field Witt indices](Tay92/Yin_U001.md#finite-indices) |

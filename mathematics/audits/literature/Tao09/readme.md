@@ -4,6 +4,17 @@ author: Yin
 
 # Tao09: positive-definite Fourier attribution
 
+<a id="fejer"></a>
+## Uniform approximation of continuous functions on the circle
+
+On 1 January 2027 UTC I checked Exercise 26 in the [retained HTML of 6 April 2009](../../../literature/pdf/Tao09/fourier-transform-20090406.html) against its mathematical formula text.
+The [author's notes](https://terrytao.wordpress.com/2009/04/06/the-fourier-transform/) use Cesàro means of partial sums indexed from zero through \(N-1\).
+The exercise identifies convolution by the Fejér kernel, its unit mass and uniform convergence for continuous functions on the circle.
+At \(z=\exp(2\pi i t)\) its squared sine ratio divided by \(N\) equals \(N^{-1}|1+z+\cdots+z^{N-1}|^2\), using the continuous value at one.
+This is the qualitative approximation in [C1039 v4](../../../claims/Yin_C_G1039_v4.md#limit), which proves the needed estimates directly.
+This source is an exercise statement and supplies attribution alone.
+No quantitative rate is presumed.
+
 <a id="positive-definite-attribution"></a>
 ## Selected source and checked scope
 
