@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test a construction without a supplied small polynomial, retaining the leading coefficient and the cost of all critical values. Defer to the arithmetic tensor update comparison until a test covers the remaining degrees or a new construction. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test a construction without a supplied small polynomial, retaining the leading coefficient and the cost of all critical values. Defer after testing the entire rational construction until a new weight constraint or integral family applies. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Reconsider after the requested literature comparison with an integral construction for separated indices or mixed even degree, or a method treating the remaining cases together. |
+| priority | Reconsider on a new constraint for several exterior powers on the exceptional map or a construction covering untested degrees. |
 
 <a id="mechanism"></a>
 ## The output of elimination
@@ -55,3 +55,39 @@ I defer this strategy on 1 January 2027 UTC for the comparison of the newly publ
 Even degrees of mixed prime support and separated indices in odd degree are still available.
 Resume the construction test with an integral example in those ranges that controls all critical values, or a mechanism forcing the coefficient restrictions on that full remaining input.
 No new reason has appeared for arbitrary records to have this presentation.
+
+<a id="rational-critical-values"></a>
+## A test with several finite poles
+
+On 1 January 2027 UTC I tested a different source of small positive outputs after the comparison of the arithmetic tensor curve papers.
+Use \(f=A/B\) with monic integral numerator and denominator of degrees \(a>b>0\) and unit resultant.
+This uses the entire elimination of finite critical values, lifted by \(z+z^{-1}\), with its primitive leading coefficient.
+Write \(n=a-b\) and \(k=b/n\).
+I asked for either a construction with unbounded \(k\) or an obstruction using the simultaneous inverse branches at all poles.
+
+[The elimination and logarithmic area argument](../claims/Yin_C_G1022_v3.md#statement) forces integer \(k\) if the output is sufficiently small, and bounds the measure below in terms of \(k\) outside the exceptional composition.
+[The explicit construction](../claims/Yin_C_G1022_v4.md#statement) passes the derivative and unit tests at every integer \(k\ge2\).
+Consequently those tests alone cannot bound the ratio.
+The disjoint inverse images already exclude small outputs on that family for every permitted numerator.
+
+[The polynomial part on all the branches](../claims/Yin_C_G1022_v5.md#statement) gives a uniform lower bound \(\log(4/3)/5\) for the full output unless its leading coefficient is one and \(A=B^2+1\).
+In the product of the first terms at the finite poles, each pair of distinct poles occurs twice with opposite exponents.
+The remaining factor is the absolute norm of an algebraic integer.
+This eliminates the unbounded degree ratio from the lower bound.
+It says nothing about an individual factor of the lifted output.
+
+In the remaining case let \(G=\gcd(B,B')\) be monic and put \(U=B'/(bG)\).
+One needs \(U\) integral and \(|\operatorname{Res}(B,U)|=1\).
+For \(Q(T)=\operatorname{Res}_X(U,T-B)\) the full cost is twice its logarithmic Mahler measure \(m(Q)\).
+This is a monic unit polynomial, and the same area estimate permits equality at zero for the exceptional map.
+There is still no representation of arbitrary records by this construction.
+
+[The higher degree test](../claims/Yin_C_G1022_v6.md#statement) rules out increasing the degree alone in this exceptional case.
+When \(m(Q)<(\log 2)/4\), any monic test of degree at least \(b\) with integral normalized derivative and just one positive exterior power must be a power of a common polynomial up to a constant.
+Even [finite combinations](../claims/Yin_C_G1022_v6.md#equality) of these tests reproduce the same limiting equality.
+
+I pause the construction after this comparison.
+A different input would be a weight \(H'=B'P\) with \(\deg P<b\) allowing several positive exterior powers at once.
+To reopen the area argument one needs an arithmetic constraint on their joint quadratic form that forces a uniform excess of the finite contributions whenever the remaining cost is positive.
+It must allow the zero cases, including \(B=X^b-1\).
+An integral construction outside the tested pole mechanism that treats the previously deferred degrees would also change this decision.

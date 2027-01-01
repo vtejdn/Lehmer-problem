@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Couple full-rank (`2n >= 2d`) Fourier character-table four-corner rectangle tensor lower bounds (`Ope26o`) with adelic placewise comparison and Hilbert--Schmidt bridge-inequality norm recovery (`Ope26k` Proposition A.12) over `Q(i)` to test Frobenius congruences against critical-grid cyclotomic evaluations without Witt-vector carry variables or field-discriminant loss. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Couple full-rank (`2n >= 2d`) Fourier character-table four-corner rectangle tensor lower bounds (`Ope26o`) with adelic placewise comparison and Hilbert--Schmidt bridge-inequality norm recovery (`Ope26k` Proposition A.12) over `Q(i)` to test Frobenius congruences against critical-grid cyclotomic evaluations without Witt-vector carry variables or field-discriminant loss. Defer at the missing size bound for the jointly compatible integer readings. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test for a common integral constraint forcing growth of the normalized grid determinant. Curtail this test if coupling only recovers the individual determinants. |
+| disposition | paused |
+| priority | Require growth on jointly bounded representatives that survives passage to the finite image, or a size bound using strict minimality after descent. |
 | parent | [Arithmetic tensor geometry and Witt-jet route](Yin_S_G0012.md#route) |
 
 <a id="target-and-mechanism"></a>
@@ -115,3 +115,55 @@ The separate height inequality leaves exactly the same margin for all the inputs
 I assigned separate bounded tests of shared coordinates on one lift and of the tower of signed grids.
 I also requested comparison with alternative global mechanisms and possible counterexamples.
 The test ends if the joint statistic reduces to separate determinants or if the construction needs the asserted determinant growth as a premise.
+
+<a id="integer-readings"></a>
+## Which tests force a global polynomial
+
+On 1 January 2027 UTC I tested the missing lower bound through the joint sign choices, the local order data and the congruence of the determinants themselves.
+These were tests of [the original problem](../tasks/Yin_T_G0002_v1.md#contract) at unbounded degree.
+The only price assumptions in this stage are those in the four-site interpretation of [the mixed sign calculation](../claims/Yin_C_G0931_v7.md#statement).
+The determinant, recurrence and descent arguments are unconditional.
+
+For separate probes a common integral projection still permits all the strict finite-place rates, with no bound on its real norm.
+Requiring all mixed sign words on the same input changes the answer.
+[The sign translates](../claims/Yin_C_G0931_v7.md#signs) then fill almost all dimensions below the new error threshold.
+The cost is at least \(\tfrac12\log 2-o(1)\) on shrinking records for \(N/d\to\infty\), and the penalty can occur even for a cyclotomic unit.
+The full input column retains an actual denominator.
+[The comparison at equal degree](../claims/Yin_C_G0931_v7.md#controls) retains the coefficient separation, while the normalized joint ideal index tends to zero on both positive-measure controls.
+The missing construction in this direction would have to exploit strict minimality to obtain the sign-space bound on the same representatives.
+
+[The simultaneous local model](../claims/Yin_C_G0931_v8.md#statement) has full-degree integral realizations at any given finite set of primes, for all orders at once.
+It fits unit residues as well as valuations at a growing list of primes on the dyadic tower.
+The separate normalized log weights can still be as small as \(1/\log d\), and there is no common global polynomial.
+This refutes the proposed inference from those local tests alone.
+
+I then tested the effect of using the same residues at consecutive lengths.
+[The resulting reconstruction](../claims/Yin_C_G0931_v9.md#statement) works when the common product of tested primes on each fixed window has strictly larger logarithmic growth than the readings.
+It restores a monic integral polynomial on the non-torsion part and gives equality of the growth rate with its total logarithmic Mahler measure.
+The equality case of the growth comparison has a counterexample under the stated congruence hypotheses.
+[Using only a fixed interval of multipliers](../claims/Yin_C_G0931_v10.md#statement) at successive dyadic levels restores integrality after a fixed shift under the stated growth and coverage conditions.
+This already contradicts the particular large orders in the local model in the stronger congruence regime.
+The shift can nevertheless give arbitrarily small positive normalized limits from degree two data.
+
+For [descent at one level](../claims/Yin_C_G0931_v11.md#statement) fix the number of labels \(d\) first, then the dyadic order \(N\) and \(2\cdot4^d\) nonzero integer readings.
+At a successful prime require a single multiset of nonzero labels, stable under inversion and Frobenius, to give all the prescribed signed products modulo that prime.
+If the upper density of failures is less than \(1/(dN)\) and at least one absolute reading exceeds \(2^d\), the finite list yields a nontorsion unit of degree at most \(d\) with the bound in (3).
+The error density in this result concerns primes all the way to infinity at the fixed level.
+It cannot be replaced by agreement at most primes through a linear cutoff.
+The degree two examples make the distinction quantitative.
+The original leading coefficient issue is handled by the [strict record reduction](../claims/Yin_C_G0933_v35.md#records) in the reverse implication.
+The number of readings in this criterion depends on the degree, for which there is no ceiling in the problem.
+
+The global compatibility step has advanced.
+The remaining lower bound on the size of the readings after descent has the strength of the original gap.
+The integer reconstructions cannot be used as if they gave this further inequality.
+
+I tested whether preservation of all power degrees could supply the missing lower bound through independent additive contributions from distinct exponent classes.
+[Every one of these classes](../claims/Yin_C_G0931_v12.md#image) already supplies the whole odd part of the joint image for each fixed modulus of the exponent classes at all sufficiently high dyadic levels when the coefficients are arbitrary integers.
+Even bounding the coefficients on one side before taking the quotient permits [a ternary Salem family](../claims/Yin_C_G0931_v12.md#binary) with only one class for squares and linearly many classes for cubes and sixth powers.
+Those examples have measures bounded away from zero and do not test record minimality.
+
+I pause this route.
+Reopen the arithmetic comparison if a bound for the same representatives on both sides survives for arbitrarily many blocks with a growth rate per exponent bounded away from zero, or if a new consequence of strict minimality forces growth of the descended integers.
+A lower bound for a single block of degree size would still have to survive concatenation and passage to the finite image.
+Further optimizing separate placewise rates will not decide this.

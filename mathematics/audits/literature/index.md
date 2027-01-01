@@ -5,6 +5,9 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Wan14](Wan14/readme.md#overview) | Unaudited discovery overview and [the exceptional coset for local powers](Wan14/readme.md#powers). |
+| [HL04](HL04/readme.md#overview) | Unaudited discovery overview and [the determinant criterion for a recurrence](HL04/readme.md#recurrence). |
+| [Hil05](Hil05/readme.md#overview) | Unaudited discovery overview and [group algebra factorization for cyclic resultants](Hil05/readme.md#factors). |
 | [GUWZ10](GUWZ10/readme.md#overview) | Unaudited discovery overview and [the notion of a translated observable](GUWZ10/readme.md#motion). |
 | [Ope26ae](Ope26ae/readme.md#overview) | Unaudited discovery overview and [the guide and release comparison](Ope26ae/readme.md#version). |
 | [Rod26](Rod26/readme.md#overview) | Unaudited discovery overview and [the fixed prime criterion](Rod26/readme.md#criterion). |

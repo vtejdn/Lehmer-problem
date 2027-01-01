@@ -1,5 +1,25 @@
 # Reviews Index
 
+- [R3197 v1](Yin_R_G3197_v1.md#finding) Checks the fixed polynomial test, the divisibility of the first error and the boundary equality in C1022 v6.
+- [R3196 v1](Yin_R_G3196_v1.md#finding) Examines the polynomial parts, the truncated area estimate and the exceptional powers in C1022 v6.
+- [R3195 v1](Yin_R_G3195_v1.md#finding) Checks the simultaneous maps, the exact indices and the scope of the binary test in C931 v12.
+- [R3194 v1](Yin_R_G3194_v1.md#finding) Examines the uniform odd image, the joint two-primary bound and the Salem calculation in C931 v12.
+- [R3193 v1](Yin_R_G3193_v1.md#finding) Checks the local multiplicities, power descent and degree-two density obstruction in C931 v11.
+- [R3192 v1](Yin_R_G3192_v1.md#finding) Examines the finite power sums and prime density condition for descent in C931 v11.
+- [R3191 v1](Yin_R_G3191_v1.md#finding) Checks the coprime orders and the simultaneous pole estimates in C1022 v4.
+- [R3190 v1](Yin_R_G3190_v1.md#finding) Checks the rational recurrence, sparse integrality, limiting exponent and local exceptions in C931 v10.
+- [R3189 v1](Yin_R_G3189_v1.md#finding) Examines the fixed interval of dyadic multipliers and the counterexamples to unshifted recovery in C931 v10.
+- [R3188 v1](Yin_R_G3188_v1.md#finding) Checks the weighted product over finite poles and both degree-ratio cases in C1022 v5.
+- [R3187 v1](Yin_R_G3187_v1.md#finding) Examines the mixed-word rank threshold and the two control limits in C931 v7.
+- [R3186 v1](Yin_R_G3186_v1.md#finding) Checks all-order valuation bounds and finite realization versus global compatibility in C931 v8.
+- [R3185 v1](Yin_R_G3185_v1.md#finding) Examines the unbounded degree ratios and the area obstruction for all numerators in C1022 v4.
+- [R3184 v1](Yin_R_G3184_v1.md#finding) Checks the common integral projection, sign translates and joint rates in C931 v7.
+- [R3183 v1](Yin_R_G3183_v1.md#finding) Examines the simultaneous area estimate and the uniform nonexceptional gap in C1022 v5.
+- [R3182 v1](Yin_R_G3182_v1.md#finding) Checks the rank threshold, odd torsion, descent and Lehmer equivalence in C931 v9.
+- [R3181 v1](Yin_R_G3181_v1.md#finding) Examines the reconstruction of an integral polynomial from common consecutive prime tests in C931 v9.
+- [R3180 v1](Yin_R_G3180_v1.md#finding) Checks the full local valuation model and the growing congruence cutoff in C931 v8.
+- [R3179 v1](Yin_R_G3179_v1.md#finding) Examines pole multiplicities, the first unmatched coefficient, the exceptional output and the denominator criterion in C1022 v3.
+- [R3178 v1](Yin_R_G3178_v1.md#finding) Checks critical-value elimination, the logarithmic area of all pole branches and the degree-ratio bound in C1022 v3.
 - [R3177 v1](Yin_R_G3177_v1.md#finding) Examines the weighted Latin square lower bound and the role of the single-cell upper bound in C931 v5.
 - [R3176 v1](Yin_R_G3176_v1.md#finding) Checks the sparse support requirements and primitive ideal asymptotics in C387 v4.
 - [R3175 v1](Yin_R_G3175_v1.md#finding) Examines the optimized discriminant bound, valuation layers and the Salem comparison of C387 v4.

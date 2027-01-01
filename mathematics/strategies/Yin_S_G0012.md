@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Develop a rational-base (`K = Q`) global arithmetic rigidity mechanism using planar placed-tensor spectral functionals, place-dependent adelic decompositions and dual-weight Witt-vector Frobenius jets without number-field discriminant loss. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Develop a rational-base (`K = Q`) global arithmetic rigidity mechanism using planar placed-tensor spectral functionals, place-dependent adelic decompositions and dual-weight Witt-vector Frobenius jets without number-field discriminant loss. Defer until a joint estimate supplies information beyond the recovered integral input. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test only the rational placement in S18 for a lower bound beyond the separate determinant formula after the new all-place control comparison. S13 and S17 remain paused. |
+| disposition | paused |
+| priority | Reopen on a joint arithmetic lower bound surviving the new tests or a construction of compatible maps on the actual inputs. |
 
 2026-12-16 UTC.
 Disposition `active` -> `paused`, including all non-superseded child routes ([S13](Yin_S_G0013.md#route), [S17](Yin_S_G0017.md#route) and [S18](Yin_S_G0018.md#route) are all `paused`; [S14](Yin_S_G0014.md#route) and [S15](Yin_S_G0015.md#route) remain `superseded`).
@@ -120,3 +120,31 @@ The [new matrix formula](Yin_S_G0013.md#precision) and the [packet intersection 
 The [spectral and return tests](Yin_S_G0008.md#finite-returns) limit the use of the explicit formula as a substitute for the missing lower bound.
 The immediate comparison is between a joint arithmetic statistic beyond the coefficient norm and a direct estimate of the grid determinant.
 Stop pursuing the local price bounds alone since their exact values for this statistic are now available conditionally.
+
+<a id="integer-reconstruction"></a>
+## Passing from the comparison to a size bound
+
+On 1 January 2027 UTC I completed the requested comparison with the new [arithmetic tensor curve papers](../audits/literature/Ope26ae/readme.md#version).
+I expected the common integral lift to impose a stronger constraint than the separate places in [S18](Yin_S_G0018.md#rational-grid).
+The [joint sign test](../claims/Yin_C_G0931_v7.md#statement) does detect a cost, but there is no construction with the required ranks for the same strict record.
+The [consecutive congruences](../claims/Yin_C_G0931_v9.md#statement) and [one-level density condition](../claims/Yin_C_G0931_v11.md#statement) give two ways to recover an actual algebraic input.
+They do so without assuming the geometric price comparison.
+The latter criterion leaves a lower bound for the recovered readings equivalent to the [full gap](../tasks/Yin_T_G0002_v1.md#contract).
+In particular no bound for arbitrary degree follows from existence of the global input alone.
+
+I also tested [a construction using every finite critical value](Yin_S_G0086.md#rational-critical-values) independently of a price hypothesis.
+It eliminates a source of examples outside an explicit composition, with no passage from an arbitrary record to this output.
+Neither route gives a uniform lower bound on positive measures or a sequence of positive measures tending to zero.
+
+I pause this coordinating route with [S18](Yin_S_G0018.md#integer-readings).
+The obstruction is now the size of the compatible integers or a simultaneous rank estimate before projecting away the coefficient restrictions.
+Reconsider the comparison on a new joint estimate that survives the sign and exponent tests, or on an arithmetic construction of the required comparison maps for the actual inputs.
+The [packet intersection test](Yin_S_G0017.md#new-price) and [matrix calculation](Yin_S_G0013.md#precision) retain their separate restart conditions.
+
+At this decision I checked the available root and sibling routes again for the individual Task.
+No proposed root remains untested.
+The new congruence arguments concern the input itself and supply neither a cheaper integral competitor nor the simultaneous controls needed by the paused routes.
+In particular the [finite relation count](Yin_S_G0082.md#obstruction) gives a separate reason to require growth per original exponent from any choice of bounded representatives.
+The [nearly full pairs](Yin_S_G0067.md#signs) are a constraint on any attempt to impose uniqueness in the real case.
+I give priority to a test of dependence between successive blocks that keeps both sets of coefficients bounded, provided it can distinguish the actual algebraic relations from the finite obstruction.
+Absent such dependence information, the next comparison should seek a new global mechanism on the original contract.
