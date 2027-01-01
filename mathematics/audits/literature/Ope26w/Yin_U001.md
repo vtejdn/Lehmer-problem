@@ -79,3 +79,25 @@ In Section 10 (pp. 194--204), allow target flag lines \(\alpha_v\in\mathbb P^1(F
 
 Checked on 2026-12-20 UTC for author Yin: exact definitions, height and valuation normalizations, and full Part I / Section 10 deductions of Lemma 2.2, Lemma 2.4, the Cauchy--Binet direction of Theorem 3.1, Theorem 3.3, Proposition 3.4, Corollary 3.5 / Theorem 1.1, and Corollaries 10.7 and 10.10 conditional on Theorems 2.1 and 10.2, together with the ramified Witt different calculation in [Ope26x](../Ope26x/readme.md#overview) (Section 2, pp. 7--12).
 The internal proofs of Theorem 2.1 and Theorem 10.2 through Parts II--IV (Sections 4--9, pp. 22--193, which depend on [Ope26v-U001](../Ope26v/Yin_U001.md#ope26v-u001) and [Ope26x](../Ope26x/readme.md#overview) Section 6) have not been audited line by line, and the manuscript is not formalized in Lean (`lean/docs/385.md`).
+
+<a id="first-order-ring"></a>
+## Integral representatives modulo the square of the evaluation kernel
+
+On 1 January 2027 UTC I rechecked the [first page of the 14 December preprint](../../../literature/pdf/Ope26w.pdf#page=1) on the rendered PDF, the period ring on [p. 8](../../../literature/pdf/Ope26w.pdf#page=8) and the paragraphs on evaluation and algebraic lifts on [p. 10](../../../literature/pdf/Ope26w.pdf#page=10).
+These are the conventions used for the critical value test.
+At slot zero put \(A=A_{\rm inf}\), \(H=A[1/p]/(\xi^2)\).
+The evaluation on \(A\) is surjective onto \(\mathcal O_{\mathbb C_p}\) with kernel \(\xi A\).
+An element of \(A\) evaluating to a unit is invertible in \(A\).
+These facts about the ring are used at their stated scope.
+
+The lift \(\overline{\mathbb Q}_p\to H\) is a \(\mathbb Q_p\)-algebra map.
+At first order the correction to an arbitrary lift of a simple algebraic root is minus the value of its minimal polynomial divided by the derivative.
+The derivative is invertible since it has nonzero image in the quotient field \(H/(\xi)=\mathbb C_p\) and the evaluation ideal in \(H\) is square-zero.
+This corrects the root exactly and gives uniqueness.
+Applying this in finite simple extensions and restricting to subfields gives the compatibility in the paragraph on p. 10.
+Division by \(\xi\) of an element of the evaluation ideal is unique modulo \(\xi\), which identifies its first-order coefficient after evaluation.
+In particular two representatives in \(A\) of the same integral element differ by a multiple of \(\xi\) with coefficient in \(A\).
+The resulting derivatives computed with these two representatives differ by an element of \(\mathcal O_{\mathbb C_p}\).
+
+I use the first inequality of Theorem 1.1 at \(T=2\) conditionally, within the [proof boundary above](#audit-scope).
+This additional reading neither establishes the global comparison nor changes the recorded proof-assistant scope.

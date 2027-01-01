@@ -141,7 +141,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [Dus10](Dus10/readme.md#overview) | Unaudited discovery overview and [the weighted prime sum](Dus10/readme.md#weighted). |
 | [IL13](IL13/readme.md#overview) | [Boyd–Lawton specialization and the maximum of logarithms](IL13/readme.md#specialization), attribution and unaudited overview. |
 | [BZ97](BZ97/readme.md#overview) | Unaudited discovery overview of projective height bounds and [the reciprocal sum test](BZ97/readme.md#sum). |
-| [JT26b](JT26b/readme.md#overview) | Unaudited discovery overview of heights, truncated differents and the external assumptions on the spectral height bound. |
+| [JT26b](JT26b/readme.md#overview) | Unaudited discovery overview of heights, truncated differents and the external assumptions on the spectral height bound. See also [the critical value comparison](JT26b/readme.md#critical) and [the inspection of Lemmas 3.1 to 3.3 and 4.2](JT26b/Yin_U001.md#jt26b-u001). |
 | [JH26](JH26/readme.md#overview) | Unaudited discovery overview of the proposed decidability proof for zeros of integer recurrences. |
 | [Ngu26](Ngu26/readme.md#overview) | Unaudited discovery overview of simultaneous height bounds for ideal generators in number fields. |
 | [Mus22](Mus22/readme.md#overview) | Unaudited discovery overview of commutative algebra and [the graded proof of the Artin–Rees lemma](Mus22/readme.md#graded). |
@@ -509,7 +509,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [McM11](McM11/readme.md) | [Yin_U001](McM11/Yin_U001.md) |
 | [Mer13](Mer13/readme.md) | [Yin_U001](Mer13/Yin_U001.md) |
 | [Mig78](Mig78/readme.md) | [Yin_U001](Mig78/Yin_U001.md) |
-| [Mil96](Mil96/readme.md) | [The finite cyclotomic conductor of a quadratic field](Mil96/readme.md#quadratic-conductor), [ordinary ideal classes](Mil96/Yin_U001.md#mil96-u001), [quadratic Hilbert reciprocity](Mil96/Yin_U002.md#mil96-u002) and [prescribed finite residues and real signs in a ray class](Mil96/Yin_U003.md#mil96-u003). |
+| [Mil96](Mil96/readme.md) | [The finite cyclotomic conductor of a quadratic field](Mil96/readme.md#quadratic-conductor), [ordinary ideal classes](Mil96/Yin_U001.md#mil96-u001), [principalization by adjoining a root](Mil96/Yin_U001.md#principalization), [quadratic Hilbert reciprocity](Mil96/Yin_U002.md#mil96-u002) and [prescribed finite residues and real signs in a ray class](Mil96/Yin_U003.md#mil96-u003). |
 | [Miy22](Miy22/readme.md) | [Yin_U001](Miy22/Yin_U001.md), [Yin_U002](Miy22/Yin_U002.md), [Yin_U003](Miy22/Yin_U003.md), [Yin_U004](Miy22/Yin_U004.md), [Yin_U005](Miy22/Yin_U005.md), [Yin_U006](Miy22/Yin_U006.md), [Yin_U007](Miy22/Yin_U007.md), [Yin_U008](Miy22/Yin_U008.md), [Yin_U009](Miy22/Yin_U009.md) |
 | [Miy26](Miy26/readme.md) | [Yin_U001](Miy26/Yin_U001.md), [Yin_U002](Miy26/Yin_U002.md), [Yin_U003](Miy26/Yin_U003.md), [Yin_U004](Miy26/Yin_U004.md), [Yin_U005](Miy26/Yin_U005.md), [Yin_U006](Miy26/Yin_U006.md), [Yin_U007](Miy26/Yin_U007.md), [Yin_U008](Miy26/Yin_U008.md) |
 | [Mor14](Mor14/readme.md) | [Yin_U001](Mor14/Yin_U001.md) |

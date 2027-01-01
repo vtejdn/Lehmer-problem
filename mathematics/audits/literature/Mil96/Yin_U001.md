@@ -22,3 +22,20 @@ The inspected edition is J. S. Milne, *Class Field Theory*, version 4.03.
 Chapter V, §3 defines the prime and ideal Artin maps on printed page 156, states Theorems 3.5 and 3.6 on page 158, and identifies the ordinary Hilbert class field in Example 3.9 on page 159.
 These passages establish the stated source interface, including the convention at real places.
 The proof of global reciprocity in Chapter VII lies outside this inspection. [Edition notes](readme.md) · [Chapter V, §3 in the author PDF](../../../literature/pdf/Mil96--v4.03.pdf#page=165)
+
+<a id="principalization"></a>
+## Principalization after a finite extension
+
+On 1 January 2027 UTC I checked the elementary construction in [Chapter V, §3, Remark 3.20, printed p. 163, PDF p. 172](../../../literature/pdf/Mil96--v4.03.pdf#page=172) of the same version 4.03 for Sheng Yin.
+For an ideal of a number field \(K\) whose ordinary class has finite order \(h\), write \(I^h=(a)\) and adjoin an \(h\)-th root \(b\) of \(a\).
+In the resulting extension \(L\) the ideals \(I\mathcal O_L\) and \((b)\) have the same \(h\)-th power.
+They agree by [unique factorization of fractional ideals](../Sut21d/readme.md#edition).
+This checks the construction for one ideal.
+The source applies it to generators of cyclic summands of the class group and observes that the field need not be Galois.
+Only the existence of a finite extension for a single ideal is used here.
+I do not rely on the degree divisibility in that remark or on the Hilbert class field principal ideal theorem.
+
+For the finiteness input I checked [Sutherland, Lecture 14, Lemma 14.17 and its first proof on p. 7](../../../literature/pdf/Sut18.pdf#page=7) and [Corollary 14.18 on p. 8](../../../literature/pdf/Sut18.pdf#page=8).
+An integral ideal of index \(m\) contains \(m\mathcal O_K\), so there are only finitely many of any bounded norm.
+The corollary uses the bound for a representative in each class from the [preceding theorem](../Sut18/readme.md#discriminant).
+The single ideal construction also works whenever the finiteness of the sequence of classes of its powers is proved directly.

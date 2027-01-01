@@ -84,3 +84,21 @@ Question 14.1 (pp. 34–35) asks whether every such block coefficient field has 
 Section 14.4 (p. 35) makes all height bounds involving \(\kappa\) conditional on [29, Theorem 2.1].
 Theorem F also uses the Amoroso–Viada product theorem, Chen’s conjugacy class estimate relying on the classification of finite simple groups, and the Guralnick–Tiep character bound.
 Other inputs include Schmidt’s free product theorem for E, Sen’s filtration theorem for H and fixed point ratio bounds for I.
+
+<a id="critical"></a>
+## Local derivatives and the comparison at a critical value
+
+On 1 January 2027 UTC I checked the relevant passages of the [21 December preprint](../../../literature/pdf/JT26b--arxiv-v1.pdf) for Sheng Yin.
+The [conditional Theorem 1.2 on p. 2](../../../literature/pdf/JT26b--arxiv-v1.pdf#page=2) concerns algebraic numbers outside \(\mathbb Q\).
+It bounds \(2h(x)+J(x)\) below using [the spectral height input](../Ope26w/Yin_U001.md#layers-and-theorem-2-1), identified as reference 29 on p. 36.
+Here \(h\) is the absolute logarithmic Weil height.
+The [local definition on pp. 7–8](../../../literature/pdf/JT26b--arxiv-v1.pdf#page=7) takes the valuation of the annihilator of the differential of an integral affine coordinate.
+For a nonzero element outside the local unit disk the coordinate is its inverse.
+If that differential vanishes then the annihilator is the unit ideal and the local charge is zero.
+Lemma 3.3 uses the derivative of an integral polynomial to reduce the local charge.
+
+I compared the definitions in [§4.2 on p. 9](../../../literature/pdf/JT26b--arxiv-v1.pdf#page=9), the constant mark in §4.3 and the two choices of frequency intervals in §4.4 on pp. 10–11.
+The comparison suggested testing the first-order lift of a critical value directly in the period ring.
+The project deduction can use the [two-layer inequality of Ope26w](../Ope26w/Yin_U001.md#unrestricted-weights-and-opening) itself.
+It needs neither the general comparison of the two local invariants in Lemma 4.2 nor the optimized numerical bound in Proposition 4.5.
+I did not verify that general identification, the numerical enclosure, or the proofs of the global spectral inputs here.
