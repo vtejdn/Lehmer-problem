@@ -1,5 +1,37 @@
 # Reviews Index
 
+- [R3333 v1](Yin_R_G3333_v1.md#finding) Checks the sparse obstruction and unrestricted trace lifts of C1028 v15, with the denominator qualification after (4).
+- [R3332 v1](Yin_R_G3332_v1.md#finding) Checks the full ramified quotient, common projection and both lifting inequalities of C1028 v15.
+- [R3331 v1](Yin_R_G3331_v1.md#finding) Independently checks the two field cases, arbitrary moduli, orbit and weight hypotheses of C1028 v14.
+- [R3330 v1](Yin_R_G3330_v1.md#finding) Verifies the Fourier selection, signed energy bound and growth of the finite cost in C1028 v14.
+- [R3329 v1](Yin_R_G3329_v1.md#finding) Verifies the exact remainder condition, centered lifts at all periods and the grid estimate of C1028 v13.
+- [R3328 v1](Yin_R_G3328_v1.md#finding) Checks the sampling constants, signed transfer and both truncation examples in C1028 v13.
+- [R3327 v1](Yin_R_G3327_v1.md#finding) Reconstructs the field independent estimates and integral application of C1028 v12 for the full ideal of an arbitrary modulus.
+- [R3326 v1](Yin_R_G3326_v1.md#finding) Checks the geometric height budget, derivative comparison and both size alternatives in C1028 v12.
+- [R3325 v1](Yin_R_G3325_v1.md#finding) Verifies the original and modified central choices and the distinction between coefficient norms and output heights in C1029 v6.
+- [R3324 v1](Yin_R_G3324_v1.md#finding) Independently verifies the local and global estimates of C1028 v10 including the uniform weights at ramified primes.
+- [R3323 v1](Yin_R_G3323_v1.md#finding) Checks the separation of nearby and repeated roots and the two module maps in C1028 v10.
+- [R3322 v1](Yin_R_G3322_v1.md#finding) Checks the endpoint, minor and coefficient restrictions at their respective field scopes in C1029 v6.
+- [R3321 v1](Yin_R_G3321_v1.md#finding) Checks the primitive dependence, derivative bound and congruence exclusion in C1028 v11 for variable integer moduli.
+- [R3320 v1](Yin_R_G3320_v1.md#finding) Verifies the two finite quotient bounds in C1028 v11 including the filtration at prime powers dividing the period.
+- [R3319 v1](Yin_R_G3319_v1.md#finding) Reconstructs the geometric repetition estimate and both pole hypotheses of C1028 v9.
+- [R3318 v1](Yin_R_G3318_v1.md#finding) Checks the absolute heights of geometric factors, resultant signs and projection errors in C1028 v9.
+- [R3317 v1](Yin_R_G3317_v1.md#finding) Verifies the two conjugate images, rational descent and cancellation orders over varying coefficient fields in C1028 v8.
+- [R3316 v1](Yin_R_G3316_v1.md#finding) Checks the uniform integer value estimate and the common leading coefficient in C1028 v8.
+- [R3315 v1](Yin_R_G3315_v1.md#finding) Independently verifies the height sums, common scales and field degrees of C1028 v7 at the recorded verification scope.
+- [R3314 v1](Yin_R_G3314_v1.md#finding) Checks the two applications of the asymmetric estimate and the full prime range in C1028 v7.
+- [R3313 v1](Yin_R_G3313_v1.md#finding) Checks the precise replacement, nonuniform example and the resulting proof in C1029 v5.
+- [R3312 v1](Yin_R_G3312_v1.md#finding) Rechecks the retained construction and the corrected local calculation in C1029 v5.
+- [R3311 v1](Yin_R_G3311_v1.md#finding) Verifies the simultaneous budget restriction and both divisibility arguments in C1029 v4.
+- [R3310 v1](Yin_R_G3310_v1.md#finding) Checks the contact order, the exceptional even case and the height estimates in C1029 v4.
+- [R3309 v1](Yin_R_G3309_v1.md#finding) Independently checks both integral lifts, their critical divisors and the forced lower bound in C1029 v3.
+- [R3308 v1](Yin_R_G3308_v1.md#finding) Verifies the two derivative multiplicities and the interpolation and height estimates of C1029 v3.
+- [R3307 v1](Yin_R_G3307_v1.md#finding) Checks the finite quotient, uniform binomial and first Taylor change restriction of C1029 v2.
+- [R3306 v1](Yin_R_G3306_v1.md#finding) Verifies the differentiated ideal including content and the two height comparisons in C1029 v2.
+- [R3305 v1](Yin_R_G3305_v1.md#finding) Checks the radical construction, degree and height tests of C1029 v1 using regularity at a fixed root.
+- [R3304 v1](Yin_R_G3304_v1.md#finding) Identifies the nonuniform local remainder in C1029 v1 and checks the construction and obstructions that use only local regularity.
+- [R3303 v1](Yin_R_G3303_v1.md#finding) Independently verifies the mixed relation, graph argument and conditional exclusion in C1028 v6.
+- [R3302 v1](Yin_R_G3302_v1.md#finding) Checks the prime bound and the radial and conjugate arguments of C1028 v6, with the extra premises of the cluster test.
 - [R3301 v1](Yin_R_G3301_v1.md#finding) Independently assesses the combined estimates and their range on shrinking records in C1028 v5.
 - [R3300 v1](Yin_R_G3300_v1.md#finding) Checks the use of one denominator and the quantitative prime dependence of the signed cost in C1028 v5.
 - [R3299 v1](Yin_R_G3299_v1.md#finding) Verifies the full proof of C1028 v3, including auxiliary multiplicities, collisions and the count of orders.

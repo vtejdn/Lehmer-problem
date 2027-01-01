@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Prescribe a monomial modulo a growing power of the original polynomial and integral expansions of a radical at both ends. Test whether a rational differential expression with small height retains the original orbit after removal of all extra poles. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer after the ideal and coefficient estimates. The remaining question is the signed cost of an integral differential combination retaining every original double pole. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test simultaneous integrality and small signed cost in passing from the radical to a rational expression with the prescribed double poles. |
+| disposition | paused |
+| priority | Resume with a construction of small signed cost or a new estimate on that cost for the primitive squarefree case with unrestricted degrees. |
 
 <a id="mechanism"></a>
 ## Separate the algebraic approximation from the rational function needed at the poles
@@ -41,3 +41,24 @@ A bounded cost would contradict the [whole pole estimate](../claims/Yin_C_G0904_
 First check the construction at all places, the precise cancellation equation and the degree at which it admits nonzero solutions.
 Curtail simple degree counting if favorable dimensions are compatible with large signed cost.
 In that case a new test must use the residue constraints or a simultaneous choice of the three polynomials.
+
+<a id="comparison"></a>
+## Which cost survives removal of the extra poles?
+
+On 1 January 2027 UTC I retained the [corrected radical construction](../claims/Yin_C_G1029_v5.md#statement).
+It gives simultaneous integral expansions and small circle cost of the radical on shrinking records.
+The [first version](../claims/Yin_C_G1029_v1.md#statement) remains open because the regular term in one expansion has no uniform bound, as [R3304](../audits/reviews/Yin_R_G3304_v1.md#finding) observed.
+The [exact term and its use](../claims/Yin_C_G1029_v5.md#calculation) suffice for the pole and height calculations.
+The [contact order comparison](../claims/Yin_C_G1029_v4.md#statement) also restricts how far one can increase the prescribed power at a given differential cost.
+
+With unrestricted degrees of the integral coefficients, the [ideal of possible numerators](../claims/Yin_C_G1029_v2.md#statement) is determined up to a single binomial factor by the content and the remaining repeated factors of the first derivative numerator.
+I selected a test prescribing [two different critical multiplicities](../claims/Yin_C_G1029_v3.md#statement) within the same approximation bounds.
+A forced cube divisor of large measure rules out the desired output for the second family.
+For the first family that numerator is primitive and squarefree, and the ideal calculation returns the problem of finding any small integral output retaining the double poles, up to a bounded change of cost.
+
+The [endpoint and coefficient estimates](../claims/Yin_C_G1029_v6.md#statement) apply at distinct scopes.
+For the specified square reduction at the first possible endpoint they force the height itself to grow, even over varying number fields.
+At unrestricted degrees the estimates for the two prescribed lifts and the rescaling exclude bounded normalized coefficient norms for the indicated choices.
+Large norms alone give no lower estimate for a signed sum of the two terms.
+I pause this strategy pending an estimate or a construction for that sum which goes beyond the ideal and coefficient bounds.
+The [simple pole route](Yin_S_G0094.md#degree) has a different test involving the same finite and infinite places.

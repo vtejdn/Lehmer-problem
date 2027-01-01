@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Produce a quotient with the original orbit of poles by correcting a logarithmic derivative modulo one prime. Test whether all prescribed residues can be realized with small logarithmic cost, even with repeated auxiliary poles. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test the signed and finite costs of prescribed simple poles at a whole orbit, allowing arbitrary integer moduli, moving coefficient fields and auxiliary poles. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine whether very large primes can escape the signed estimate. Test the actual residue identity on two conjugates, with the number of exponents allowed to grow. |
+| priority | Test the simultaneous supply of integral moments with noninteger phase weights at moving poles, after the lower bounds for general moduli and trace differences. |
 
 <a id="mechanism"></a>
 ## Prescribe the reduction of a rational function
@@ -55,3 +55,59 @@ I assigned a test of the remaining primes using the two conjugates in the equati
 The [fixed support theorem](../claims/Yin_C_G0933_v58.md#statement) charges a fixed positive power of the field degree.
 Before proceeding further, check both the varying support and that field cost on the same pair.
 The [radical construction](Yin_S_G0095.md#mechanism) tests a different source of integral expansions on the same orbit.
+
+<a id="moduli"></a>
+## Which restrictions on the field and the modulus matter?
+
+On 1 January 2027 UTC the [test at two conjugates](../claims/Yin_C_G1028_v6.md#statement) bounded the prime and constrained any relation mixing the two rows.
+The restriction to a fixed number of groups in that test requires both an extra growth hypothesis and the stated relative Jacobian input.
+I used [two applications of an asymmetric estimate](../claims/Yin_C_G1028_v7.md#statement) to obtain the signed lower bound for all primes above the degree, without that group restriction.
+The [leading coefficient estimate](../claims/Yin_C_G1028_v8.md#statement) isolates the part of this argument which also works over arbitrary fields with no constraint on the other poles.
+These uses retain the [reported verification assumptions for two Witt steps](../claims/Yin_C_G1028_v7.md#sources).
+
+I then tested arbitrary integer moduli, with all prime powers and ramification included, and allowed the field of the correcting coefficients to vary.
+The [geometric comparison](../claims/Yin_C_G1028_v9.md#statement) bounds repetitions of the whole radical after projection.
+This restricts the additional factors of a denominator to binomials in few directions at the required scale.
+A [finite quotient estimate](../claims/Yin_C_G1028_v11.md#statement) retains multiplicities at every prime divisor of the modulus.
+The [simultaneous estimate for translated binomials](../claims/Yin_C_G1028_v10.md#statement) charges one rational subsum for each direction, even when many constants coincide after reduction.
+I used a single rational relation which stays short during the projection.
+Its derivative already accounts for all factors dividing that relation.
+
+Together these estimates give a [lower bound for simple poles with a prescribed leading coefficient](../claims/Yin_C_G1028_v12.md#statement), even with a small height contribution from other nontorsion poles.
+For the [integral congruence](../claims/Yin_C_G1028_v12.md#correction) the mean signed cost over the coefficient field is at least \(\tfrac18\log\log\log d-O(1)\) for every \(M\ge d\) under the small measure and power degree hypotheses.
+This is the actual cost after summation.
+An upper construction on a subsequence of every shrinking sequence of strict records with cost \(o(\log\log\log d)\) would contradict its existence.
+The lower bound itself supplies no such construction.
+
+<a id="rotation"></a>
+## Differences of trace representatives
+
+A strategy delegate proposed subtracting a trace representative from its substitution at \(X^p\), so that the trace congruence could cancel many overlapping coefficients.
+The [grid calculation](../claims/Yin_C_G1028_v13.md#statement) transfers a small cost to an ordinary correction if the actual remainder is short.
+This covers the centered choice at every period.
+The two tests of literal truncation there show why one needs another argument for unrestricted changes of the representative.
+
+I used the [difference under rotation by a primitive root of unity](../claims/Yin_C_G1028_v15.md#statement) to remove a function of \(X^p\) outright.
+The two orbits coincide modulo the maximal ideal.
+The [full ring modulo the prime](../claims/Yin_C_G1028_v15.md#rotation) retains enough information to control the second orbit with its multiplicities.
+This gives the same lower bound of \(\tfrac18\log\log\log d-O(1)\) for the [trace difference with arbitrary integral changes](../claims/Yin_C_G1028_v15.md#trace), even over varying number fields.
+It also gives a bound with coefficient \(1/16\) for the more general [congruence with an invariant summand](../claims/Yin_C_G1028_v15.md#invariant).
+For a prescribed denominator the congruence still requires clearing every nonzero finite pole of the sum after reduction.
+I stop the search for an improvement by widening the support of a trace lift alone.
+
+<a id="weights"></a>
+## Which residues can occur at the auxiliary poles?
+
+The [integer weight test](../claims/Yin_C_G1028_v14.md#statement) is stronger in a different range.
+Consider simple fractions with residues \(a_x x/M\), integer \(a_x\), and \(a_x=1\) along the original orbit.
+If \(\sum a_x^2\le M(\log M)^A\) for fixed \(A\), under the height and Laurent correction hypotheses of (4) there the finite cost divided by \(\log\log M\) tends to infinity.
+A signed sum on the circle cannot compensate for this finite contribution to the joint height.
+The proof uses the integrality of a first power sum divided by its index.
+The [phase example](../claims/Yin_C_G1028_v14.md#limits) shows why the same argument leaves open noninteger weights.
+
+I asked a strategy delegate to test roots of unity as weights on moving unit poles.
+The upper target is simultaneous integrality of the divided power sums, small total height of the extra poles and a small enough number of weights to keep the circle cost low.
+This question requires an actual construction or a separate obstruction even when the first-coefficient method fails.
+A second search concerns new counterexample families outside the exclusions for a bounded number of terms.
+I also requested a check of the actual combined gain and loss at overlapping frequencies in the [arithmetic tensor strategy](Yin_S_G0012.md#tensor-witt-rigidity).
+The [differential comparison](Yin_S_G0095.md#comparison) is paused pending a direct signed estimate.
