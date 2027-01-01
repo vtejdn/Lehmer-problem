@@ -17,3 +17,23 @@ The inspected statements therefore use only the numbering and content of the lin
 GM02 is the joint paper, distinct from Gross's single-author [Gro02](../Gro02/readme.md), *Unramified reciprocal polynomials and Coxeter decompositions*.
 The Gro02 source notes and their earlier inspection do not supply inspection of GM02's realization theorem.
 [Yin_U001](Yin_U001.md#gm02-u001) retains the selected theorem, signature hypotheses, fractional-ideal and pairing interface, and limits of changing the fixed trace-form realization.
+
+<a id="trace"></a>
+## The trace construction at a large parameter
+
+On 1 January 2027 UTC I checked the [author copy, Theorem 7.3 on printed page 19](../../../literature/pdf/GM02--author-2002.pdf#page=20), the [proof on page 20](../../../literature/pdf/GM02--author-2002.pdf#page=21) and the [double root remark on page 21](../../../literature/pdf/GM02--author-2002.pdf#page=22) for attribution.
+For fixed monic integral separable \(C\) of even degree with roots in \((-2,2)\), the theorem forms
+\[
+                       R(x)=C(x)(x^2-4)(x-a)-1
+\]
+for sufficiently large integral \(a\).
+It gives the unramified Salem trace and its reciprocal lift.
+The remark allows double roots where \(C''>0\).
+The threshold for \(a\) can depend on \(C\).
+The assertion supplies no uniform threshold for a varying sequence of trace factors.
+
+In the last paragraph on irreducibility on page 20, the value of \(R\) at a zero of \(C\) is printed as \(1\).
+The defining expression on page 19 gives \(-1\), in agreement with the stated endpoint values.
+The step uses only nonvanishing.
+This observation concerns the displayed author edition alone.
+I did not audit the theorem or compare a journal correction.

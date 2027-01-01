@@ -1,5 +1,42 @@
 # Reviews Index
 
+- [R3157 v1](Yin_R_G3157_v1.md#finding) Checks the power degrees, uniform estimates and all 142 choices in the degree ten test of C1021 v6.
+- [R3156 v1](Yin_R_G3156_v1.md#finding) Checks the exact denominator and nonzero trace supports in C1021 v6, including J225.
+- [R3155 v1](Yin_R_G3155_v1.md#finding) Checks the simultaneous area inequality and independently reproduces the negative term in C1022 v2.
+- [R3154 v1](Yin_R_G3154_v1.md#finding) Checks the two close indices, forced coefficients and the ten powers in C1022 v2.
+- [R3153 v1](Yin_R_G3153_v1.md#finding) Checks the close coefficient calculation, divisibility and exceptional cases in C1022 v1.
+- [R3152 v1](Yin_R_G3152_v1.md#finding) Checks the complete critical value construction, area formula and degree conditions in C1022 v1.
+- [R3151 v1](Yin_R_G3151_v1.md#finding) Checks all the fibers and trace applications in C1021 v5 and confirms the corrected Fourier range.
+- [R3150 v1](Yin_R_G3150_v1.md#finding) Checks the mean bounds, denominator costs and power trace restriction in C1021 v5, including the indexing clarification.
+- [R3149 v1](Yin_R_G3149_v1.md#finding) Checks interlacing, common roots, multiplicities and arithmetic consequences in C1019 v9.
+- [R3148 v1](Yin_R_G3148_v1.md#finding) Checks the signed logarithmic derivatives and two scales of the ellipse in C1019 v9.
+- [R3147 v1](Yin_R_G3147_v1.md#finding) Checks arbitrary constant levels, the Gram comparison and the Salem family in C1019 v8.
+- [R3146 v1](Yin_R_G3146_v1.md#finding) Checks the expansions of all branches and both height conclusions in C1021 v4.
+- [R3145 v1](Yin_R_G3145_v1.md#finding) Checks the limit equations and simultaneous powers for additive cycles in C1021 v4.
+- [R3144 v1](Yin_R_G3144_v1.md#finding) Checks saturation, the leading term and exceptional fibers in C1021 v3.
+- [R3143 v1](Yin_R_G3143_v1.md#finding) Checks the integral equation and inclusion of all branches in C1021 v3.
+- [R3142 v1](Yin_R_G3142_v1.md#finding) Checks the two rows of the cubic construction and the cofactor qualifications in C1019 v6.
+- [R3141 v1](Yin_R_G3141_v1.md#finding) Checks the exceptional sets, arithmetic use and determinant comparison in C1019 v7.
+- [R3140 v1](Yin_R_G3140_v1.md#finding) Checks the moment and derivative estimates for polynomial changes in C1019 v7.
+- [R3139 v1](Yin_R_G3139_v1.md#finding) Checks the deleted grids and the full trace construction in C1020 v5.
+- [R3138 v1](Yin_R_G3138_v1.md#finding) Checks the estimate on orders of torsion roots and samples in C1020 v5.
+- [R3137 v1](Yin_R_G3137_v1.md#finding) Checks valuations of truncated minors, including the dyadic case and growing control in C926 v61.
+- [R3136 v1](Yin_R_G3136_v1.md#finding) Checks specialization, the removal of torsion and the grid restriction in C1020 v4.
+- [R3135 v1](Yin_R_G3135_v1.md#finding) Checks the sign alternatives, varying cycles and transfer to every factor in C1021 v2.
+- [R3134 v1](Yin_R_G3134_v1.md#finding) Checks the simultaneous character obstruction for the three-neighbor equation in C1021 v2.
+- [R3133 v1](Yin_R_G3133_v1.md#finding) Checks the index of truncated simultaneous remainders and source interfaces in C926 v61.
+- [R3132 v1](Yin_R_G3132_v1.md#finding) Checks the factor angle test, the critical point count and the conditional construction in C1020 v4.
+- [R3131 v1](Yin_R_G3131_v1.md#finding) Checks multiplicities, leading terms and the necessary condition on records in C1019 v5.
+- [R3130 v1](Yin_R_G3130_v1.md#finding) Checks the inner polynomial restriction for a rational outer function in C1019 v5.
+- [R3129 v1](Yin_R_G3129_v1.md#finding) Checks integral reduction, conjugate bounds and the large power obstruction in C1021 v1.
+- [R3128 v1](Yin_R_G3128_v1.md#finding) Checks contraction reduction, singular value losses and arithmetic uses in C926 v60.
+- [R3127 v1](Yin_R_G3127_v1.md#finding) Checks the simultaneous determinant estimate, rank term and sharpness in C926 v60.
+- [R3126 v1](Yin_R_G3126_v1.md#finding) Checks the exterior contribution, sharpness and strict record applications in C1019 v3.
+- [R3125 v1](Yin_R_G3125_v1.md#finding) Checks the signed compression and the repeated root count in C1019 v3.
+- [R3124 v1](Yin_R_G3124_v1.md#finding) Checks the realization and large interior examples with the direct sum hypothesis in C1020 v3.
+- [R3123 v1](Yin_R_G3123_v1.md#finding) Checks simultaneous degrees and the characteristic dependent cases in C1019 v4.
+- [R3122 v1](Yin_R_G3122_v1.md#finding) Checks the Cayley correspondence and the integral shortening argument in C1020 v3.
+- [R3121 v1](Yin_R_G3121_v1.md#finding) Checks integral signed weights, rotation bounds and common multipliers in C1019 v4.
 - [R3120 v1](Yin_R_G3120_v1.md#finding) Checks the single cycle and shear, optimal rank and gap equivalence under a diverging rank allowance in C1017 v6.
 - [R3119 v1](Yin_R_G3119_v1.md#finding) Checks matching on pair orbits, the endpoint estimate and inverse cofactor costs in C1019 v2.
 - [R3118 v1](Yin_R_G3118_v1.md#finding) Independently checks both quantitative estimates and the impossibility of the tournament test in C1020 v2.

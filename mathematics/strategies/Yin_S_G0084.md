@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test whether an odd integral skew matrix with a distinguished coordinate can give a primitive monic reciprocal polynomial with a single exterior root tending to one. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test whether an odd integral skew matrix with a distinguished coordinate can give a primitive monic reciprocal polynomial with a single exterior root tending to one. Defer to the critical value construction pending new control of integral gluing or of the two entry maxima. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test control of the spatial block after integral changes of basis or stabilization with zero-measure factors. |
+| disposition | paused |
+| priority | Reconsider an effective bound on the spatial entries under integral gluing or a construction with both entry maxima unbounded. |
 
 <a id="mechanism"></a>
 ## An index bound on the number of exceptional coordinates
@@ -49,3 +49,22 @@ Any shrinking family of primitive outputs with positive leading coefficient must
 I requested a separate test of the freedom to choose coordinates or stabilize an integral Lorentz isometry while retaining the spectrum and controlling the interior.
 The [unramified realization theorem](../audits/literature/GM02/Yin_U001.md#unimodular-realization) concerns an even lattice of the stated signature.
 It does not itself control the coordinates of a skew matrix for this construction.
+
+<a id="stabilization"></a>
+## What can be changed without moving the exterior root
+
+I checked the freedom to append a negative signed cycle as an orthogonal direct summand.
+With the interior entries bounded, the [shortening argument](../claims/Yin_C_G1020_v3.md#statement) bounds its length in terms of the rank of the original summand for bounded exterior root.
+The same calculation gives necessary angular and real value estimates.
+It includes examples for which prescribing the extra cyclotomic factors forces the interior bound to grow.
+There is no analogous shortening conclusion here for an arbitrary integral extension of the form.
+
+A [multiple with bounded term count](../claims/Yin_C_G1020_v4.md#statement) already forces the two spectral estimates on the Salem factor after removal of all cyclotomic factors.
+The proposed test of deleting cyclotomic orbits from a Chebyshev grid fails by the [order and maximum estimates](../claims/Yin_C_G1020_v5.md#applications).
+The same estimates give bounded term multiples for the stated trace constructions with bounded parameter and the required compact root count.
+Passing these spectral tests alone gives no bounded spatial entries.
+
+I pause this strategy on 1 January 2027 UTC.
+The unrestricted representation and the simultaneous control of the two entry maxima remain open.
+Reconsider it on an integral change of basis or gluing with an effective bound on the interior independent of dimension, or on an explicit sequence with both entry maxima unbounded and a mechanism controlling the leading coefficient and all expanding roots.
+I transferred the construction effort to [the critical value test](Yin_S_G0086.md#mechanism).

@@ -5,6 +5,13 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Ope26ae](Ope26ae/readme.md#overview) | Unaudited discovery overview and [the guide and release comparison](Ope26ae/readme.md#version). |
+| [Ope26af](Ope26af/readme.md#overview) | Unaudited discovery overview and [prescribed prices and height](Ope26af/readme.md#price). |
+| [Ope26ag](Ope26ag/readme.md#overview) | Unaudited discovery overview and [sections at independent positions](Ope26ag/readme.md#sections). |
+| [Ope26ah](Ope26ah/readme.md#overview) | Unaudited discovery overview and [specialization of joint diagrams](Ope26ah/readme.md#specialization). |
+| [BS16](BS16/readme.md#overview) | Unaudited discovery overview and [the strong Grunsky inequality for the Faber coefficients](BS16/readme.md#grunsky). |
+| [McM25](McM25/readme.md#overview) | Unaudited discovery overview, [contents](../../literature/contents/McM25.md) and [the exterior area comparison](McM25/readme.md#area). |
+| [LY25](LY25/readme.md#overview) | Unaudited discovery overview and [the comparison with orderings at a prime](LY25/readme.md#order). |
 | [Mos10](Mos10/readme.md#overview) | Unaudited discovery overview and [the Schwartz–Zippel bound for a finite field](Mos10/readme.md#zeros). |
 | [Ers12](Ers12/readme.md#overview) | Unaudited discovery overview, [contents](../../literature/contents/Ers12.md) and [the graded Golod–Shafarevich inequality](Ers12/readme.md#graded). |
 | [Dim19](Dim19/readme.md#overview) | Unaudited discovery overview, [absolute house](Smy08/Yin_U001.md#smy08-house) and [the relative degree in the height identity](Dim19/readme.md#relative). |
@@ -394,7 +401,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [GK24](GK24/readme.md) | [Yin_U001](GK24/Yin_U001.md) |
 | [GK78](GK78/readme.md) | [Yin_U001](GK78/Yin_U001.md) |
 | [GL06](GL06/readme.md) | [Yin_U001](GL06/Yin_U001.md) |
-| [GM02](GM02/readme.md) | [Yin_U001](GM02/Yin_U001.md#unimodular-realization): unramified reciprocal realization and fractional-ideal pairing interface |
+| [GM02](GM02/readme.md) | [Unramified reciprocal realization and fractional ideal pairing](GM02/Yin_U001.md#unimodular-realization) and [the trace construction and its sign](GM02/readme.md#trace). |
 | [GM16](GM16/readme.md) | [Yin_U001](GM16/Yin_U001.md) |
 | [GM84](GM84/readme.md) | [Three fixed primes generating the multiplicative group modulo a prime](GM84/Yin_U001.md#gm84-u001) |
 | [GMR18](GMR18/readme.md) | [Yin_U001](GMR18/Yin_U001.md) |
@@ -476,7 +483,7 @@ The source notes and units own their editions, inspected passages and actual ins
 | [MS05b](MS05b/readme.md) | [Small induced subgraphs of index greater than two](MS05b/Yin_U001.md#ms05b-u001) |
 | [MRW08](MRW08/readme.md) | [Degree threshold below Lehmer's measure](MRW08/Yin_U001.md#degree) and the two completeness ranges of the original searches. |
 | [MS12](MS12/readme.md) | [Yin_U001](MS12/Yin_U001.md), [Minimal principal submatrices](MS12/Yin_U002.md#ms12-u002) |
-| [MS12b](MS12b/readme.md) | [Yin_U001](MS12b/Yin_U001.md), [Yin_U002](MS12b/Yin_U002.md) |
+| [MS12b](MS12b/readme.md) | [Yin_U001](MS12b/Yin_U001.md), [Yin_U002](MS12b/Yin_U002.md) and [the v2 product count](MS12b/readme.md#product-count). |
 | [MS17](MS17/readme.md) | [Yin_U001](MS17/Yin_U001.md), including [the Laplacian of the planar logarithm](MS17/Yin_U001.md#logarithmic-laplacian) |
 | [MS24](MS24/readme.md) | [Yin_U001](MS24/Yin_U001.md), [Yin_U002](MS24/Yin_U002.md), [Yin_U003](MS24/Yin_U003.md), [Yin_U004](MS24/Yin_U004.md), [Yin_U005](MS24/Yin_U005.md), [Yin_U006](MS24/Yin_U006.md) |
 | [MS25](MS25/readme.md) | Source and edition notes |

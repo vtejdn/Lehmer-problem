@@ -7,6 +7,12 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept group | Contents |
 | --- | --- |
+| [Changes of a trace polynomial](../claims/Yin_C_G1019_v9.md#statement) | [Costs of signed residues](../claims/Yin_C_G1019_v3.md#statement), [integral weights](../claims/Yin_C_G1019_v4.md#statement), [rational outer maps](../claims/Yin_C_G1019_v5.md#statement), [the cubic rows](../claims/Yin_C_G1019_v6.md#statement), [exceptional points](../claims/Yin_C_G1019_v7.md#statement) and [constant levels](../claims/Yin_C_G1019_v8.md#statement). |
+| [Two determinant comparisons](../claims/Yin_C_G0926_v60.md#statement) | [Changing a matrix on a subspace](../claims/Yin_C_G0926_v60.md#statement) and [truncated simultaneous power remainders](../claims/Yin_C_G0926_v61.md#statement). |
+| [Cayley coordinates and angles](../claims/Yin_C_G1020_v3.md#statement) | [Conjugate angles of Salem factors](../claims/Yin_C_G1020_v4.md#statement) and [orders and arc maxima](../claims/Yin_C_G1020_v5.md#statement). |
+| [Coupled trace equations](../claims/Yin_C_G1021_v1.md#statement) | [An additional neighbor](../claims/Yin_C_G1021_v2.md#statement), [the monic equation over the torus](../claims/Yin_C_G1021_v3.md#statement) and [additive cycles with arbitrary powers](../claims/Yin_C_G1021_v4.md#statement). |
+| [Approximating individual conjugates](../claims/Yin_C_G1021_v5.md#statement) | [Mean logarithmic excess](../claims/Yin_C_G1021_v5.md#rounding) and [denominator ideals of the trace corrections](../claims/Yin_C_G1021_v6.md#ideals). |
+| [All critical values](../claims/Yin_C_G1022_v1.md#statement) | [Geometry of the inverse branch](../claims/Yin_C_G1022_v1.md#branch) and [two close initial indices](../claims/Yin_C_G1022_v2.md#statement). |
 | [Prime-order factors](../claims/Yin_C_G1017_v3.md#statement) | [First nonrational coefficient](../claims/Yin_C_G1017_v3.md#coefficient) and [attainable matrices at the ramified prime](../claims/Yin_C_G1017_v3.md#image). |
 | [One signed cycle and a shear](../claims/Yin_C_G1017_v6.md#statement) | [Minimum rank](../claims/Yin_C_G1017_v6.md#lower), [common spatial order](../claims/Yin_C_G1017_v6.md#order) and [the cost of changing one entry](../claims/Yin_C_G1017_v5.md#statement). |
 | [Fixed points of compositions](../claims/Yin_C_G1019_v1.md#statement) | [Uniform critical levels](../claims/Yin_C_G1019_v1.md#uniform), [the shifted quadratic](../claims/Yin_C_G1019_v2.md#orders) and [cofactor cost](../claims/Yin_C_G1019_v2.md#cofactor). |
