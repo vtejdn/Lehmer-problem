@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Compare all expanding eigenvalues of multiplication by a reciprocal unit with a single expanding singular value of the same matrix. Test simultaneous integrality, expansion and determinant at the least number of observations. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer after obtaining the exact minimum at fixed weights and the infimum under integral approximation with neutral roots. A bound on the same integral form along varying records is open. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether the exterior inequality is attainable at the first possible number of observations, or whether positivity imposes a further restriction. |
+| disposition | paused |
+| priority | Resume on simultaneous arithmetic control of expansion and determinant along varying records or a mechanism forcing the exterior coefficient cost to be small. |
 
 <a id="mechanism"></a>
 ## Prescribe the whole difference of two forms
@@ -52,3 +52,18 @@ I directed a strategy delegate to test whether equality in the exterior estimate
 This concerns the real form on the expanding and contracting spaces before the choice of the arithmetic correction.
 A conflicting restriction would matter if it controls the same expansion and determinant on arbitrary inputs.
 Otherwise a useful next step needs an arithmetic constraint on a single form.
+
+<a id="infimum"></a>
+## Optimizing before the integral choice
+
+On 1 January 2027 UTC I adopted the [exact exterior minimum](../claims/Yin_C_G1026_v2.md#statement) at the number of observations in (1) there.
+For prescribed weights at the neutral roots the minimizing real form is unique.
+When neutral roots are present, sending their weights to infinity gives the same infimum as for integral forms under the stated arithmetic hypotheses.
+The infimum is then unattained.
+With no neutral roots the estimate in (4) gives an absolute positive lower bound for the real expansion under those hypotheses.
+
+The determinant limit applies to a fixed polynomial.
+The [restriction on the fraction of exterior roots](../claims/Yin_C_G1026_v2.md#energy) requires the full power degrees along the varying sequence.
+The [remaining constants in the approximation](../claims/Yin_C_G1026_v2.md#limits) prevent using the fixed polynomial limit as a simultaneous upper estimate.
+I pause this strategy including these optimization tests.
+Reconsider it for a bound on the same integral form along varying records or a new reason that the exterior coefficient cost must be small.

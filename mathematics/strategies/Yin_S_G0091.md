@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test whether the same integral multiple can have two isolated pairs of end terms at controlled cost, allowing an arbitrary middle. Seek an arithmetic construction on shrinking records or an obstruction to this approach. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer after the end block comparison and the fixed measure tests of two rounding procedures. The unrestricted problem still requires control at a nonzero remainder along shrinking records. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether the logarithmic mean at a prescribed nonzero remainder admits a comparison that survives the polynomial coefficient cost. |
+| disposition | paused |
+| priority | Reconsider on an arithmetic choice with small signed cost on shrinking records, or on a comparison valid at the same nonzero remainder without the loss from the length. |
 
 <a id="mechanism"></a>
 ## Which powers meet the same exceptional conjugates?
@@ -76,3 +76,24 @@ It would require a bound on a normalized logarithmic determinant with integral c
 The coefficient comparison applies to a multiple with zero remainder and can lose a logarithm growing with the length.
 It leaves the determinant bound and the choice of coefficients for the prescribed tail open.
 I will stop this use as well unless a mechanism avoids both losses.
+
+<a id="rounding"></a>
+## The fixed remainder and the choice of coordinates
+
+On 1 January 2027 UTC I completed the planned comparison at a monomial remainder.
+The [two real constructions and the unit example](../claims/Yin_C_G1025_v6.md#statement) have different implications.
+The positive real construction works at all roots of an arbitrary input of the stated kind.
+For prime substitutions of a single polynomial, [nearest choices for that construction](../claims/Yin_C_G1025_v8.md#statement) violate [a necessary regularity condition on coefficient limits](../claims/Yin_C_G1025_v7.md#statement).
+For the different real construction by partial fractions, [the minimum admissible fixed coefficient error](../claims/Yin_C_G1025_v9.md#statement) for bounded cost is exactly the sum of the four oscillation amplitudes.
+This last test also excludes a smaller fixed error confined to a growing initial segment and required on only a fixed positive fraction of the embeddings.
+
+Both failures concern specific procedures.
+The monomial itself has bounded cost on this fixed measure example.
+Only the [other prescribed unit](../claims/Yin_C_G1025_v6.md#unit) excludes all simultaneous algebraic integer lifts with bounded joint height along the indicated sequence.
+The argument for partial fractions uses one progression of coefficients.
+A [separate extraction test](../claims/Yin_C_G1025_v10.md#statement) permits a bounded number of occupied residue classes in height estimates, but gives explicit failure for unrestricted extraction at growing step.
+
+I pause this strategy including its tests on end blocks and the prescribed Taylor tail.
+Neither rounding argument gives the required upper construction for the same nonzero remainder on varying strict records.
+An improvement would need the signed cost of an actual integral representative, or a mechanism transferring that cost without an error growing with length.
+The [test with auxiliary poles](Yin_S_G0094.md#mechanism) changes the denominator and keeps a whole nonzero orbit by a congruence.

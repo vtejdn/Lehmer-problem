@@ -1,5 +1,27 @@
 # Reviews Index
 
+- [R3301 v1](Yin_R_G3301_v1.md#finding) Independently assesses the combined estimates and their range on shrinking records in C1028 v5.
+- [R3300 v1](Yin_R_G3300_v1.md#finding) Checks the use of one denominator and the quantitative prime dependence of the signed cost in C1028 v5.
+- [R3299 v1](Yin_R_G3299_v1.md#finding) Verifies the full proof of C1028 v3, including auxiliary multiplicities, collisions and the count of orders.
+- [R3298 v1](Yin_R_G3298_v1.md#finding) Checks all the simultaneous requirements on block translation, residues and orders in C1028 v3.
+- [R3297 v1](Yin_R_G3297_v1.md#finding) Independently verifies the finite hypotheses and the conditional statement for the correction in C1028 v4.
+- [R3296 v1](Yin_R_G3296_v1.md#finding) Checks the small determinant, coset argument, quantitative consequences and older analytic input of C1028 v4.
+- [R3295 v1](Yin_R_G3295_v1.md#finding) Independently verifies the examples, the discontinuities and the exact effect of padding in C1025 v10.
+- [R3294 v1](Yin_R_G3294_v1.md#finding) Checks the extraction estimate, the growing strides and all prefix limits in C1025 v10.
+- [R3293 v1](Yin_R_G3293_v1.md#finding) Checks C1025 v9 independently through both endpoints and the exact attainment of the error threshold.
+- [R3292 v1](Yin_R_G3292_v1.md#finding) Verifies the common initial lengths, conjugate test and sharp error in varying fields in C1025 v9.
+- [R3291 v1](Yin_R_G3291_v1.md#finding) Checks C1028 v2 independently for arbitrary shifts, multiplier dependence and the exact coverage counts.
+- [R3290 v1](Yin_R_G3290_v1.md#finding) Assesses the logarithmic section costs, simultaneous centering and deletion in C1028 v2.
+- [R3289 v1](Yin_R_G3289_v1.md#finding) Verifies the primitive count and repeated fractions, discriminant input and arithmetic lifts in C1028 v1.
+- [R3288 v1](Yin_R_G3288_v1.md#finding) Checks the complete support argument, integral cost and boundary examples of C1028 v1.
+- [R3287 v1](Yin_R_G3287_v1.md#finding) Independently examines all estimates for C1025 v8 with the root and construction premises of v6.
+- [R3286 v1](Yin_R_G3286_v1.md#finding) Checks the positive real lift, scaling limit and rounding threshold in C1025 v8, conditional on the specified inputs from v6.
+- [R3285 v1](Yin_R_G3285_v1.md#finding) Independently checks the costs, choice of basis, algebraic descent and historical shift argument for C1025 v6.
+- [R3284 v1](Yin_R_G3284_v1.md#finding) Verifies the treatment of coalescing shifts, finite partitions and the input hypotheses of C1025 v7.
+- [R3283 v1](Yin_R_G3283_v1.md#finding) Examines all three completion tests in C1025 v6 and separates the two real lifts from the unit obstruction.
+- [R3282 v1](Yin_R_G3282_v1.md#finding) Checks the weak equation and the one-sided regularity of coefficient limits in C1025 v7.
+- [R3281 v1](Yin_R_G3281_v1.md#finding) Verifies all cases of C1026 v2 independently, including equality, the arithmetic obstruction and the exterior root count.
+- [R3280 v1](Yin_R_G3280_v1.md#finding) Checks the real optimizer in C1026 v2, integral approximation and the exact fixed polynomial limits.
 - [R3279 v1](Yin_R_G3279_v1.md#finding) Checks the phase restrictions and disjoint disks in C1027 v1 and verifies J226 by a bivariate logarithmic derivative.
 - [R3278 v1](Yin_R_G3278_v1.md#finding) Reviews the complete polynomial gap in C1027 v1 and independently verifies J226 by integer series inversion.
 - [R3277 v1](Yin_R_G3277_v1.md#finding) Verifies the two shifts, integer rounding and cost of two empty gaps in C1025 v5.
