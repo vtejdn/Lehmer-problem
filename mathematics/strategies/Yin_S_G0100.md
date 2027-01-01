@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test the signed cost at small exponent spans on a shrinking record, preserving the original values and the simultaneous congruences at good primes. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Compare the absolute cost of a prescribed pole with simultaneous orbit values, finite orders and the signed integral of an integral representative. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test whether a bounded normalized sum of absolute coefficients can coexist with a fixed saving in the logarithmic integral outside the proved dominance range. |
+| priority | Compare the absolute integral at the original pole with interpolation at the exact order of the unit modulo a large prime power. |
 
 <a id="mechanism"></a>
 ## The difference between residues and integral congruences
@@ -68,3 +68,27 @@ They leave the central obstruction to a uniform gap in place.
 I commissioned separate tests of bounded coefficient sums at an exact remainder and of the passage to the integral for the original pole problem.
 A strategy delegate compared the available routes through S100 and found no untested proposed root.
 I also requested a separate test of a cubic phase in the [Gaussian comparison](../claims/Yin_C_G0926_v54.md#proof) and a comparison with new counterexample constructions.
+
+<a id="exact-order"></a>
+## Which finite orders can pay for a prescribed pole?
+
+The [joint height comparison](../claims/Yin_C_G1036_v7.md#statement) allows arbitrary cancellation among the specified auxiliary poles.
+It charges essentially the full logarithm of the denominator even though the positive part of the logarithm on the circle can be small.
+The [simultaneous test on arcs](../claims/Yin_C_G1036_v8.md#statement) identifies exactly when a fixed saving at bounded coefficient sum exists along a shrinking sequence.
+Both the [power discriminant example](../claims/Yin_C_G1036_v9.md#statement) and the [mixed resultant example](../claims/Yin_C_G1036_v10.md#statement) permit unbounded savings on real lists.
+The second example has absolute value less than one at one.
+Neither result determines the outcome for integer inputs.
+
+The arithmetic tensor comparison also distinguishes relative and absolute cost.
+At full finite contribution the [formal cutoffs](../claims/Yin_C_G0928_v30.md#orders) prescribe a single direction for all coefficients of nearly maximal price.
+The resulting [absolute error bounds](../claims/Yin_C_G0928_v30.md#shifts) change only by translations with mean zero over each rational place and vanishing size at infinity.
+This uses the stated price axioms.
+The [separate result for actual minors](../claims/Yin_C_G0928_v30.md#minors) requires fixed rational choices before varying precision.
+I will not increase the precision in either of those fixed comparisons without a mechanism that changes the estimate after specialization.
+
+I selected a new test with the auxiliary poles on the circle.
+For the original unit \(\alpha\), take the exact order \(L\) modulo a prime power \(M\) in its order.
+Ask for a Laurent polynomial with algebraic integer coefficients taking value \((\alpha^L-1)/M\) at \(\alpha\).
+The relevant cost is the mean positive logarithm after dividing by \((X/\alpha-1)(X^L-1)\) over the circle and all embeddings.
+The sequence of powers of the unit modulo the prescribed modulus now determines the relevant period.
+I commissioned a test of the necessary support at different divisors of \(L\), including the possibility of a sparse rational presentation.

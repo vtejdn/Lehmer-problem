@@ -1,5 +1,21 @@
 # Reviews Index
 
+- [R3419 v1](Yin_R_G3419_v1.md#finding) Checks the all-order inequalities in C1038 v1 and distinguishes pairwise from joint independence.
+- [R3418 v1](Yin_R_G3418_v1.md#finding) Checks frequency pairing, all primitive orders and simultaneous probability estimates in C1038 v1.
+- [R3417 v1](Yin_R_G3417_v1.md#finding) Checks uniformity under substitution and the two fixed examples of C1036 v7.
+- [R3416 v1](Yin_R_G3416_v1.md#finding) Checks the winding, middle terms and fixed character tests for C1037 v1.
+- [R3415 v1](Yin_R_G3415_v1.md#finding) Checks C926 v62 through the quantitative range and compares current arguments with earlier review digests.
+- [R3414 v1](Yin_R_G3414_v1.md#finding) Checks the prime choices, moment errors and logarithmic loss on one list in C1036 v10.
+- [R3413 v1](Yin_R_G3413_v1.md#finding) Checks place averages, the transfer at the same powers and the actual minors in C928 v30.
+- [R3412 v1](Yin_R_G3412_v1.md#finding) Checks all the simultaneous mixed resultants and the two gaps in C1036 v10.
+- [R3411 v1](Yin_R_G3411_v1.md#finding) Checks the bound for all the ratio equations in C1037 v1, including bounded arity.
+- [R3410 v1](Yin_R_G3410_v1.md#finding) Checks the common coefficients, disk criterion, rounding and failure at growing powers in C1036 v8.
+- [R3409 v1](Yin_R_G3409_v1.md#finding) Checks the invariant forms, contour comparison and scale estimates in C926 v62.
+- [R3408 v1](Yin_R_G3408_v1.md#finding) Checks valuation, descent and cancellation at the auxiliary poles in C1036 v7.
+- [R3407 v1](Yin_R_G3407_v1.md#finding) Checks the formal coefficient cuts and the separate test for matrix minors in C928 v30.
+- [R3406 v1](Yin_R_G3406_v1.md#finding) Checks the arc selection, equivalence and interpolation example in C1036 v8.
+- [R3405 v1](Yin_R_G3405_v1.md#finding) Checks the dependence on the power, the two real roots and the angular gap in C1036 v9.
+- [R3404 v1](Yin_R_G3404_v1.md#finding) Checks the simultaneous choice of all powered discriminants and the signed integral in C1036 v9.
 - [R3403 v1](Yin_R_G3403_v1.md#finding) Verifies the projection, powers, precision quantifiers and unrestricted span comparison in C1036 v6.
 - [R3402 v1](Yin_R_G3402_v1.md#finding) Checks the common kernel, exact prime orders and the growth of the signed saving in C1036 v6.
 - [R3401 v1](Yin_R_G3401_v1.md#finding) Verifies the uniform phase test, binomial multiplier and logarithmic transfer in C1036 v5.
