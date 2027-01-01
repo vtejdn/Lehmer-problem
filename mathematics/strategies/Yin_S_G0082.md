@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Compare a lower growth bound obtained from minimal homogeneous relations with the count using every embedding. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Compare a lower growth bound obtained from minimal homogeneous relations with the count using every embedding. Test dependencies of the same words before and after reduction. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume for a dependency estimate or a selection producing positive growth per exponent independently of the measure. |
+| disposition | active |
+| priority | Test one common binary support for a congruence with a prescribed last successful level. |
 
 <a id="mechanism"></a>
 ## Factoring out all shorter equalities
@@ -64,3 +64,27 @@ Their hyperbolicity assumption excludes Salem inputs.
 The asymptotics stated for increasing modulus also give no estimate in that abstract uniform in the degree and matrix at the lengths in the proposed test.
 The comparison uses only the abstracts, without adopting a theorem about mixing.
 No argument from that search supplies the needed probability estimate.
+
+<a id="two-sides"></a>
+## Can the same relation be restricted from both sides?
+
+On 1 January 2027 UTC I returned to the original [growth test](#mechanism) after the [single-pair proposal](../ledger/Yin_L_G0505_v1.md#next).
+I asked for either a reason that two exterior observations force a short list of possible intervening partial sums, or an arithmetic constraint on the exact equalities among the surviving words.
+I also compared the [extra identifications in a signed quotient](Yin_S_G0018.md#bounded-representatives) with equalities in the original order.
+
+[The simultaneous construction](../claims/Yin_C_G0990_v15.md#statement) rules out the proposed list inference even with the two exterior observations, the intervening gap and the specified block counts.
+It works on any hypothetical shrinking sequence of strict records.
+The support can be made nearly full on a shrinking Salem sequence.
+The stronger [comparison at a fixed aggregate](../claims/Yin_C_G0990_v15.md#aggregate) needs several rows and the extra condition \(\mu\log d\to0\).
+It leaves the slow decay regime open.
+
+For the other test, take one pair of independent binary words of length \(n=\lceil Cd\log d\rceil\) with \(C>0\) fixed.
+The [weighted estimate at all conjugates](../claims/Yin_C_G0931_v14.md#weights) gives an earlier cutoff than the direct norm bound.
+On shrinking records all dyadic coincidence tests equal exact equality by a depth \((1/2+o(1))\log_2 n\).
+[Conditioning on earlier frequency digits](../claims/Yin_C_G0931_v14.md#blocks) still pays the original loss.
+[Large-measure examples](../claims/Yin_C_G0931_v14.md#control) can reproduce the entire modular experiment of the given cyclotomic inputs through the proposed terminal depth.
+
+I now test the weaker requirement of [one pair surviving one modulus but failing the next](../claims/Yin_C_G0931_v14.md#certificate).
+Such a pair at the specified larger depth would itself force a positive gap on the given input sequence.
+It must use more than the tested modular restrictions, and the same support has to admit the required signing.
+I will stop this use of the congruence test if the proposal can only count survivors without distinguishing their exact zeros, or if it just tests the same residue data as the large-measure examples.

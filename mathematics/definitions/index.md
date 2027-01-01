@@ -7,6 +7,10 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept group | Contents |
 | --- | --- |
+| [The height sum of one number field](../claims/Yin_C_G1023_v2.md#statement) | [Counting by projective height](../claims/Yin_C_G1023_v2.md#count), [independence and powers](../claims/Yin_C_G1023_v2.md#direction), [one-sided excess on an order](../claims/Yin_C_G1023_v2.md#orders) and [the absolute Fourier estimate](../claims/Yin_C_G1023_v1.md#statement). |
+| [Observation of a balanced partition](../claims/Yin_C_G0990_v15.md#statement) | [Conditional laws at a split](../claims/Yin_C_G0990_v15.md#splits), [preservation of the aggregate](../claims/Yin_C_G0990_v15.md#aggregate) and [simultaneous choices](../claims/Yin_C_G0990_v15.md#choices). |
+| [Dyadic congruences of the same pair](../claims/Yin_C_G0931_v14.md#statement) | [The conditioned pair](../claims/Yin_C_G0931_v14.md#condition), [the deterministic threshold](../claims/Yin_C_G0931_v14.md#depth) and [one surviving difference](../claims/Yin_C_G0931_v14.md#certificate). |
+| [Polynomial weights at the poles](../claims/Yin_C_G1022_v7.md#statement) | [Complex centers](../claims/Yin_C_G1022_v7.md#centers), [conjugate pairs](../claims/Yin_C_G1022_v7.md#pairs) and [an odd weight on a quadratic substitution](../claims/Yin_C_G1022_v7.md#quadratic). |
 | [Bounded representatives in a signed quotient](../claims/Yin_C_G0931_v13.md#statement) | [Choice of levels](../claims/Yin_C_G0931_v13.md#levels), [the size of a fiber](../claims/Yin_C_G0931_v13.md#division) and [loss per exponent](../claims/Yin_C_G0931_v13.md#scope). |
 | [Images of exponent classes](../claims/Yin_C_G0931_v12.md#statement) | [Simultaneous residues](../claims/Yin_C_G0931_v12.md#image), [Salem order indices](../claims/Yin_C_G0931_v12.md#indices) and [binary representatives](../claims/Yin_C_G0931_v12.md#binary). |
 | [Polynomial tests on the exceptional map](../claims/Yin_C_G1022_v6.md#statement) | [Integral series](../claims/Yin_C_G1022_v6.md#series), [the first negative power](../claims/Yin_C_G1022_v6.md#area) and [the boundary terms](../claims/Yin_C_G1022_v6.md#equality). |

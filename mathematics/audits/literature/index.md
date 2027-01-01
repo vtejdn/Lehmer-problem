@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [LM04](LM04/readme.md#overview) | Unaudited discovery overview and [Yin's reading of the counting theorem, height convention and determinant argument](LM04/Yin_U001.md#lm04-u001). |
 | [Wan14](Wan14/readme.md#overview) | Unaudited discovery overview and [the exceptional coset for local powers](Wan14/readme.md#powers). |
 | [HL04](HL04/readme.md#overview) | Unaudited discovery overview and [the determinant criterion for a recurrence](HL04/readme.md#recurrence). |
 | [Hil05](Hil05/readme.md#overview) | Unaudited discovery overview and [group algebra factorization for cyclic resultants](Hil05/readme.md#factors). |

@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test a construction without a supplied small polynomial, retaining the leading coefficient and the cost of all critical values. Defer after testing the entire rational construction until a new weight constraint or integral family applies. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test a construction without a supplied small polynomial, retaining the leading coefficient and the cost of all critical values. Compare the critical points and their images for the exceptional rational family. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Reconsider on a new constraint for several exterior powers on the exceptional map or a construction covering untested degrees. |
+| disposition | active |
+| priority | Test whether divisibility between critical points and their images conflicts with the simultaneous unit conditions. |
 
 <a id="mechanism"></a>
 ## The output of elimination
@@ -91,3 +91,20 @@ A different input would be a weight \(H'=B'P\) with \(\deg P<b\) allowing severa
 To reopen the area argument one needs an arithmetic constraint on their joint quadratic form that forces a uniform excess of the finite contributions whenever the remaining cost is positive.
 It must allow the zero cases, including \(B=X^b-1\).
 An integral construction outside the tested pole mechanism that treats the previously deferred degrees would also change this decision.
+
+<a id="several-powers"></a>
+## Changing the weight or the input
+
+On 1 January 2027 UTC I tested the proposed several positive powers on the exceptional map after the [one-power obstruction](../claims/Yin_C_G1022_v6.md#statement).
+The [conjugate-pair identity](../claims/Yin_C_G1022_v7.md#pairs) shows that the original weight comparison can fail to give any excess even at positive measures and in unbounded degree.
+The real-rooted counterexamples have a separate gap.
+For a [quadratic substitution](../claims/Yin_C_G1022_v7.md#centers) centered at any point above the unit circle the new nonzero critical value itself costs nothing, and all old critical values occur twice with multiplicity.
+An [explicit odd weight](../claims/Yin_C_G1022_v7.md#quadratic) then gives strict excess on the example.
+The argument gives no uniform excess as the positive cost tends to zero.
+
+I now test an arithmetic restriction on the critical points.
+At a root of the denominator its normalized derivative after removing the common factor is a unit.
+At a critical point not over zero the denominator value is a unit.
+It may be possible to contrast these facts with the divisibility of differences of critical values by powers of the differences of their preimages.
+The test must keep the actual multiplicities, including coincidences of the values.
+Stop it if the resulting discriminant comparison only bounds one of these two point sets without conflicting control on the same set.
