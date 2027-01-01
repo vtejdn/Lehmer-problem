@@ -7,6 +7,7 @@ See the [owning rule](../../framework/rules/definitions.md) for content, authori
 
 | Concept group | Contents |
 | --- | --- |
+| [Bounded representatives in a signed quotient](../claims/Yin_C_G0931_v13.md#statement) | [Choice of levels](../claims/Yin_C_G0931_v13.md#levels), [the size of a fiber](../claims/Yin_C_G0931_v13.md#division) and [loss per exponent](../claims/Yin_C_G0931_v13.md#scope). |
 | [Images of exponent classes](../claims/Yin_C_G0931_v12.md#statement) | [Simultaneous residues](../claims/Yin_C_G0931_v12.md#image), [Salem order indices](../claims/Yin_C_G0931_v12.md#indices) and [binary representatives](../claims/Yin_C_G0931_v12.md#binary). |
 | [Polynomial tests on the exceptional map](../claims/Yin_C_G1022_v6.md#statement) | [Integral series](../claims/Yin_C_G1022_v6.md#series), [the first negative power](../claims/Yin_C_G1022_v6.md#area) and [the boundary terms](../claims/Yin_C_G1022_v6.md#equality). |
 | [Descent at one level](../claims/Yin_C_G0931_v11.md#statement) | [Integral power sums](../claims/Yin_C_G0931_v11.md#moments), [the local labels](../claims/Yin_C_G0931_v11.md#labels), [the exceptional primes](../claims/Yin_C_G0931_v11.md#power) and [the degree two test](../claims/Yin_C_G0931_v11.md#density). |

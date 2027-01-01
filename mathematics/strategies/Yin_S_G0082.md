@@ -44,3 +44,23 @@ The [subalphabet inequalities](../claims/Yin_C_G1018_v1.md#subsets) permit much 
 The [unique decoding example](../claims/Yin_C_G1018_v1.md#decoding) can give free growth on very long blocks, but the growth rate per original exponent still tends to zero.
 I pause this route.
 Reconsider a lower bound from actual dependencies among the relations or a selection with a positive rate independent of the measure.
+
+<a id="predicting-carries"></a>
+## Dependence on earlier blocks
+
+On 1 January 2027 UTC a strategy delegate tested whether the exact relations in the [nearly full pairs](Yin_S_G0067.md#signs) force predictable partial sums after division into two balanced parts.
+[The conditional test](../ledger/Yin_L_G0505_v1.md#loss) rules out this particular restriction in the shrinking Salem regime, even if the lists depend on earlier choices.
+This leaves the route paused.
+An estimate using information on both sides of each division, such as a bound for [modular coincidences of the same pair](../ledger/Yin_L_G0505_v1.md#next), could change the decision.
+
+<a id="modular-walks"></a>
+## Which mixing estimate would apply?
+
+On 1 January 2027 UTC I compared the proposed [modular test](../ledger/Yin_L_G0505_v1.md#next) with results on affine random walks modulo integers.
+I looked for estimates with a fixed linear part, binary increments, growing dimension, a power of two as modulus and possible eigenvalues on the unit circle.
+The earlier [finite field comparison](../ledger/Yin_L_G0446_v1.md) does not give independence of several reductions.
+The [published abstract of Dubail and Massoulié](https://link.springer.com/article/10.1007/s00440-022-01128-x) and the [first page of the preprint](https://arxiv.org/pdf/2106.10079v2#page=1) give a useful comparison with the evolution driven by multiplication by the original unit.
+Their hyperbolicity assumption excludes Salem inputs.
+The asymptotics stated for increasing modulus also give no estimate in that abstract uniform in the degree and matrix at the lengths in the proposed test.
+The comparison uses only the abstracts, without adopting a theorem about mixing.
+No argument from that search supplies the needed probability estimate.

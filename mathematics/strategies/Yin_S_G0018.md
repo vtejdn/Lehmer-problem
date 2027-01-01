@@ -167,3 +167,20 @@ I pause this route.
 Reopen the arithmetic comparison if a bound for the same representatives on both sides survives for arbitrarily many blocks with a growth rate per exponent bounded away from zero, or if a new consequence of strict minimality forces growth of the descended integers.
 A lower bound for a single block of degree size would still have to survive concatenation and passage to the finite image.
 Further optimizing separate placewise rates will not decide this.
+
+<a id="bounded-representatives"></a>
+## Identifications before and after reduction
+
+On 1 January 2027 UTC I isolated the last operation in the preceding comparison.
+The change is to divide a difference of two bounded representatives by the actual generator of the principal ideal, and to choose the level by summing the lengths of gaps between visits near minus one.
+This avoids assuming that an additive decomposition remains independent after projection.
+
+[For more than a quarter of the levels](../claims/Yin_C_G0931_v13.md#levels) in any interval of length at least twice the degree, the bound for a single fiber of the binary values is \((80N)^d\).
+The [resulting loss](../claims/Yin_C_G0931_v13.md#scope) in log cardinality divided by \(N\) tends to zero when \(N/(d\log(2N))\) tends to infinity.
+The conclusion holds for subsets too.
+Thus a positive growth bound at all sufficiently large lengths for a fixed input would transfer at these levels, with the same lower rate.
+
+This still allows exponentially many words representing the same algebraic integer.
+I leave the comparison paused at the growth of distinct values in the original order.
+A new estimate on dependence among the exact equalities under [the finite relation obstruction](Yin_S_G0082.md#obstruction) could reopen it.
+No uniform positive growth follows from the estimate on additional identifications.

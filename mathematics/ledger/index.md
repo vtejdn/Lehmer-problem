@@ -5,6 +5,7 @@ See the [owning rule](../../framework/rules/ledger.md) for entry content, author
 
 | Material | Title | Subject |
 | --- | --- | --- |
+| [Yin_L_G0505_v1](Yin_L_G0505_v1.md#question) | Predictable lists at the boundaries of consecutive blocks | A conditional obstruction to prescribing frequent visits for two parts of one balanced Salem relation. |
 | [Yin_L_G0504_v1](Yin_L_G0504_v1.md#question) | Two nearby expanding coordinates can require many sign changes | A common sign sequence and an obstruction to a uniform correction after a threshold crossing. |
 | [Yin_L_G0503_v1](Yin_L_G0503_v1.md#question) | Why the two ends of a dyadic radical give the same jump | The constant term on both annuli and the cut contribution for a single exterior pair. |
 | [Yin_L_G0502_v1](Yin_L_G0502_v1.md#question) | Which partial degree enters a Mahler height bound? | Minimum and maximum coordinate degrees in earlier estimates and the rate from one directional width. |
