@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Coordinating root trunk for upper-bound invariants, shift-Gram determinants, trace-grid corrections and recurrence-lattice prediction on shrinking strict records; paused together with all child upper-bound subroutes while Yin_T_G0001 is paused. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer the search for an upper bound on the growth of power determinants and on the cost of short vectors pending arithmetic input for one of these comparisons. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused together with all child upper-bound and prediction subroutes; resume with arithmetic control of the remaining discriminant or residue deficit, or integral coefficients obtained from the input without a prescribed smaller target. |
+| priority | Reconsider the paused branches for an actual upper bound on the relative deficit, a suitable integral lift, or a method of using the quotients after division. |
 
 ## Feedback and lineage
 
@@ -105,3 +105,20 @@ A bound for a short initial interval alone leaves the long interval open.
 - Prime-decoupled two-row modular product and partial-gcd ceiling \(Q\le l^{1+o(1)}\): [C948v5](../claims/Yin_C_G0948_v5.md#statement) ([R2418](../audits/reviews/Yin_R_G2418_v1.md#finding)), using [Che26c-U001](../audits/literature/Che26c/Yin_U001.md#multiplicity).
 - Shift-Gram determinant and prime-power prediction lower bounds awaiting an opposing upper bound: [C933v178](../claims/Yin_C_G0933_v178.md#statement) in [S34](Yin_S_G0034.md#volumes).
 - Twisted rational-power short-multiple criterion and missing residue-concentration upper bound: [C147v284](../claims/Yin_C_G0147_v284.md#comparison) in [S22](Yin_S_G0022.md#mechanism-and-duality).
+
+<a id="complete-groups"></a>
+## Complete groups and the cost of simultaneous derivatives
+
+I retain the pause on this route and its deferred upper bound branches after two bounded tests under the [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-pencils-and-ternary-multiples).
+The [weighted counting ceiling and support reduction](../claims/Yin_C_G0933_v254.md#statement) show that counting minors alone cannot give divergent excess and that the question for every growing subset reduces to the least deficit on unions of complete groups.
+The [two coefficient maps](../claims/Yin_C_G0933_v255.md#statement) give a determinant test requiring both volume and an effective rank or order bound.
+On one canonical group, the [minimum slope argument](../claims/Yin_C_G0933_v256.md#statement) can use successive iterates to avoid a fixed length rank condition.
+Its index and volume hypothesis for a rational lift is open on actual coefficient fields.
+At unramified primes, scaled subfield embeddings cannot improve the grouped resultant estimate.
+An opposing upper bound on the same deficit is also missing.
+
+The [complete powered orbits](../claims/Yin_C_G0933_v257.md#statement) give exponentially many short vectors for the specified normalized derivative constraints.
+A common factor takes at least half the available degree asymptotically.
+The [coefficient obstruction](Yin_S_G0022.md#derivative-divisor) persists for all linear combinations in the specified dyadic families.
+A useful new test must supply arithmetic information after division, for example a way to control both the ideals and the embedding sizes of quotients.
+The search for a suitable perturbation directly on one record continues separately in [S68](Yin_S_G0068.md#two-signs).

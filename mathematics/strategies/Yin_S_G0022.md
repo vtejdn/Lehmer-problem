@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer the search for short multiples and power certificates. Resume for an upper bound on one actual integral multiple at the required scale, evidence for the multiplicity criterion on shrinking records or a new estimate on costs omitted from that comparison. |
+| [Unrestricted Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer short multiples and power certificates until there is an actual integral upper estimate or a way of using the quotients by the compulsory factors. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | The tower obstruction remains. Weight optimization and independent choices of residue lifts do not justify resumption. |
+| priority | Resume for a new construction that avoids the shared factors or uses the quotients without losing the simultaneous arithmetic information. |
 | parent | [Arithmetic heights and resultant route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -370,3 +370,14 @@ Preserve the exact quantifier order throughout: \(F=P_j\) (with its ancestor str
    Test whether choosing auxiliary factors \(Q_1,\ldots,Q_t\) from the conductor ideal between the original and powered orders bounds \(T(F)\le 2L+\eta/d+M+E_\tau(a,\eta)\) uniformly along a subsequence of every shrinking strict-record sequence without assuming small annular resultants in advance.
 3. **Large-\(\Delta_F\) window falsification probe (coordinated with [S19](Yin_S_G0019.md#window-falsification-and-multiscale)):**
    Before multi-round attempts to prove \(T(F)=O(1)\) on the entire enlarged window class of [C147v225](../claims/Yin_C_G0147_v225.md#criterion) without record ancestors, test explicit power-stable reciprocal units \(F\) in \(1\le m(F)<2\) with growing discriminant deficit \(\Delta_F\) to check whether \(T(F)\) or \(\mathcal B(F)\) can grow when \(F\) lacks dyadic roots of smaller Mahler measure.
+
+<a id="derivative-divisor"></a>
+## What linear combinations of short derivative vectors retain
+
+The [simultaneous derivative test](../claims/Yin_C_G0933_v257.md#statement) uses a product of the minimal polynomials on full powered orbits with total measure tending to zero.
+At the prescribed normalization the supply of integer polynomials is exponential.
+The first surviving derivative on each orbit forces a [common factor](../claims/Yin_C_G0933_v257.md#degree) occupying at least half the available degree asymptotically.
+With a common dyadic level and different odd parts, the [coefficient bound](../claims/Yin_C_G0933_v257.md#dyadic) applies to every nonzero integer combination and its primitive part.
+I retain the pause on this approach.
+The large number of short vectors gives no control of a pair of quotient values generating the same ideal and close at every embedding in the required sum.
+The [upper bound comparison](Yin_S_G0037.md#complete-groups) remains open.

@@ -9,14 +9,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Coordinating root trunk for arithmetic height bounds, cyclic resultants, rational pullbacks, joint partner heights and three-line polynomial-pencil Mahler-gap mechanisms. Defer with the subroutes pending a new way to meet the integral upper bound or supply the third line after division. |
+| [Single Lehmer Task](../tasks/Yin_T_G0001_v1.md#contract) | Use S68 to test simultaneous root counts for an integral perturbation of a shrinking record. Other height and resultant constructions remain deferred. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume for an actual integral completion, simultaneous terminal correction or new three-line construction. |
+| disposition | active |
+| priority | Test whether a single record supplies a common delay or integral direction with few exterior roots for both signs. |
 
 ## Breakthrough Target and Subroute Architecture
 
@@ -128,3 +128,14 @@ For \(A\in GL_d(\mathbb Z)\) without torsion eigenvalues, periodic-orbit counts 
 ### Fixed-template and bounded-period exclusions (C842 to C851)
 
 Adopted Claims [C842](../claims/Yin_C_G0842_v1.md#decision-whole-reviewed-2026-10-28), [C844](../claims/Yin_C_G0844_v1.md#decision-whole-reviewed-2026-10-28), [C845](../claims/Yin_C_G0845_v1.md#decision-whole-reviewed-2026-10-28), [C847](../claims/Yin_C_G0847_v1.md#decision-whole-reviewed-2026-10-28), [C848](../claims/Yin_C_G0848_v1.md#decision-whole-reviewed-2026-10-28), [C849](../claims/Yin_C_G0849_v1.md#decision-whole-reviewed-2026-10-28) and [C851](../claims/Yin_C_G0851_v1.md#decision-whole-reviewed-2026-10-28) establish uniform Mahler gaps on supplied fixed-period, fixed-denominator, low-energy seed and fixed-bivariate template classes, leaving automatic coverage of unrestricted degree-growing records as the sole open barrier.
+
+<a id="root-counts"></a>
+## From a single record to a third line by controlling two counts
+
+I reopen this route for [S68](Yin_S_G0068.md#two-signs) under the unchanged [individual continuation](../tasks/Yin_T_G0001_v1.md#decision-resume-pencils-and-ternary-multiples).
+The [perturbation theorem](../claims/Yin_C_G0961_v11.md#statement) applies to both real and nonreal traces.
+It uses the original [rational three-line gap](../claims/Yin_C_G0345_v1036.md#statement) after checking the common divisor.
+The new input to test is a pair of shorter sums obtained from the two ends of the same polynomial.
+An estimate on the two exterior counts could force both measures to be small without already having to assume the measure bound for either shorter sum.
+I give this test priority over the [positive moment route](Yin_S_G0104.md#denominators), where the single bounded denominator still has to be supplied.
+No other deferred branch of S4 is restarted by this choice.

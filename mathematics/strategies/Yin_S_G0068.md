@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Candidate arithmetic supply mechanism to generate a third non-proportional small-measure line in a coprime two-dimensional polynomial pencil from one hypothetical shrinking strict record, feeding the proved three-line Mahler-gap theorems C345v1036 and C978v8. Defer pending control of the two ends of the interval or a different supply mechanism. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test whether a single shrinking strict record supplies a common integral direction making two shorter signed sums have few exterior roots. The original pole and terminal correction tests remain deferred. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Resume for a simultaneous cheap integral correction retaining the prescribed poles, or a new way of supplying the third line. |
+| disposition | active |
+| priority | Seek one common delay or one central direction under the support and coefficient bounds in C961 v11. Test it against actual irreducible inputs for both signs. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
@@ -341,3 +341,22 @@ A new supply test must identify the coefficient changes that could give an addit
 - Three-line Mahler-gap theorem over bounded-degree extensions of \(\mathbb Q(\mu_\infty)\) and unit counterexample at unbounded degree: [C978v8](../claims/Yin_C_G0978_v8.md#statement), [C978v8 scope](../claims/Yin_C_G0978_v8.md#scope).
 - Two-line sufficiency on shrinking records and tower-degree ceiling for shrinking multiples: [C976v2](../claims/Yin_C_G0976_v2.md#records), [C976v12](../claims/Yin_C_G0976_v12.md#statement).
 - Failure modes of cyclotomic power identities, type IV Salem interlacings and low-rank rotation padding: [C968v1](../claims/Yin_C_G0968_v1.md#powers), [C968v2](../claims/Yin_C_G0968_v2.md#statement), [C968v3](../claims/Yin_C_G0968_v3.md#statement), [C979v3](../claims/Yin_C_G0979_v3.md#rotations), [C979v5](../claims/Yin_C_G0979_v5.md#statement).
+
+<a id="two-signs"></a>
+## A common delay for the two shorter sums
+
+On 1 January 2027 UTC a fresh comparison through S104 found no eligible proposed root left without a test.
+It suggested revisiting the three-line question by counting the exterior roots of two integer perturbations.
+I resume this construction because the [new count theorem](../claims/Yin_C_G0961_v11.md#statement) gives a separate way to certify the measures of both lines.
+For a shrinking record \(P\) of degree \(d=2g\), split \((z^2-1)P=z^{g+2}B-B^\#\) at the middle as in the [exact identity](../claims/Yin_C_G0961_v11.md#delays).
+A common \(k\) between \(g/3\) and \(2g/3\) with both \(z^k B\pm B^\#\) having \(o(\sqrt d/\log d)\) exterior roots would contradict the theorem.
+The same conclusion holds for an admissible central perturbation satisfying this count at both signs.
+The [ramification estimate](../claims/Yin_C_G0961_v11.md#growth) supplies a second test on the components meeting the unit circle for reciprocal perturbations.
+The [plastic number example](../claims/Yin_C_G0961_v11.md#directions) has positive limiting measure and distinguishes the central monomial from a direction involving the fifth cyclotomic polynomial.
+It makes testing a flexible choice essential.
+
+I assigned a bounded search for control of both signed counts through the crossings, components and choice of a shorter sum.
+I also compare the available central coefficients and possible extra cyclotomic factors under the same support restriction.
+The existence of a suitable direction on hypothetical shrinking inputs is open.
+If the counts cannot be made small and the only information is an additional necessary condition with no construction, reconsider this allocation.
+The earlier correction at prescribed poles remains paused.

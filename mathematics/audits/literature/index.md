@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Fou14](Fou14/readme.md#overview) | Unaudited discovery overview and [Paley's lacunary coefficient estimate](Fou14/readme.md#paley). |
 | [CEF19](CEF19/readme.md#overview) | Unaudited discovery overview and [the one-sided form of Wiener's lemma](CEF19/readme.md#wiener). |
 | [Tao09b](Tao09b/readme.md#overview) | Unaudited discovery overview and [sequential compactness for probability measures](Tao09b/readme.md#compact). |
 | [GT13](GT13/readme.md#overview) | Unaudited discovery overview and [the two Hermitian coefficient rings](GT13/readme.md#comparison). |

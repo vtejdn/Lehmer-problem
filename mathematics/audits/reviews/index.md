@@ -1,5 +1,39 @@
 # Reviews Index
 
+- [R3497 v1](Yin_R_G3497_v1.md#finding) Verifies the derivative volume and dyadic coefficient obstruction for C933 v257.
+- [R3496 v1](Yin_R_G3496_v1.md#finding) Checks the supply, minimum multiplicities and common factor in C933 v257.
+- [R3495 v1](Yin_R_G3495_v1.md#finding) Checks both variation regimes and the uniform grid construction of C1039 v15.
+- [R3494 v1](Yin_R_G3494_v1.md#finding) Reviews nested gaps, approximation, reciprocal weights and sign choices in C1039 v15.
+- [R3493 v1](Yin_R_G3493_v1.md#finding) Checks cancellation of the poles, parity intervals and real trace rounding in C1039 v14.
+- [R3492 v1](Yin_R_G3492_v1.md#finding) Reviews parity, uniform estimates, rational attainment and the real trace construction in C1039 v14.
+- [R3491 v1](Yin_R_G3491_v1.md#finding) Checks the quotient volumes, ramification losses and rational lift condition in C933 v256.
+- [R3490 v1](Yin_R_G3490_v1.md#finding) Verifies the slope and field graph estimates in C933 v256 and rechecks the axis index.
+- [R3489 v1](Yin_R_G3489_v1.md#finding) Reviews the determinant polynomial and boundary examples for C933 v255.
+- [R3488 v1](Yin_R_G3488_v1.md#finding) Checks the matrix of two coefficient maps, rank alternative and length transfer in C933 v255.
+- [R3487 v1](Yin_R_G3487_v1.md#finding) Reviews uniformity, component counts and the two directions on the same polynomial in C961 v11.
+- [R3486 v1](Yin_R_G3486_v1.md#finding) Checks both signed perturbations, the common delay, ramification and integral examples in C961 v11.
+- [R3485 v1](Yin_R_G3485_v1.md#finding) Reviews the finite bound and rational constructions in C1039 v13.
+- [R3484 v1](Yin_R_G3484_v1.md#finding) Examines the two gap tests, variation threshold and attribution of the separated coefficient estimate in C1039 v13.
+- [R3483 v1](Yin_R_G3483_v1.md#finding) Checks the pair weights, sampling of groups and local bounds in C933 v254.
+- [R3482 v1](Yin_R_G3482_v1.md#finding) Verifies the reduction to unions, projected indices and the two inertia gains in C933 v254.
+- [R3481 v1](Yin_R_G3481_v1.md#finding) Checks recurrence windows, scaling, simultaneous returns and recovery of all moments in C1039 v12.
+- [R3480 v1](Yin_R_G3480_v1.md#finding) Reviews the two denominator estimates and both grid constructions in C1039 v12.
+- [R3479 v1](Yin_R_G3479_v1.md#finding) Verifies total positivity, the largest radii in each fiber and the irreducible family in C1039 v11.
+- [R3478 v1](Yin_R_G3478_v1.md#finding) Checks C1039 v11 for finite lists and shows why countable supports would change the result.
+- [R3477 v1](Yin_R_G3477_v1.md#finding) Checks the corner matrix, the center of the disk and rational weights on one grid in C1039 v10.
+- [R3476 v1](Yin_R_G3476_v1.md#finding) Reviews the moment disk, strict finite realization and arithmetic equivalence in C1039 v10.
+- [R3475 v1](Yin_R_G3475_v1.md#finding) Checks interpolation, full groups, torsion support and concentration in C1039 v9.
+- [R3474 v1](Yin_R_G3474_v1.md#finding) Verifies the first nonzero moment and finite height bounds in C1039 v9.
+- [R3473 v1](Yin_R_G3473_v1.md#finding) Checks the minimum over fields, mean weight and grid length restrictions in C1039 v5.
+- [R3472 v1](Yin_R_G3472_v1.md#finding) Examines support, degree, the one-trace grid and coefficient cost in C1039 v5.
+- [R3471 v1](Yin_R_G3471_v1.md#finding) Reviews the two integral observations, strict threshold and finite height bound in C1039 v8.
+- [R3470 v1](Yin_R_G3470_v1.md#finding) Checks the phase estimate, common embedding condition and departure bound in C1039 v8.
+- [R3469 v1](Yin_R_G3469_v1.md#finding) Checks stability, the distinct power hypothesis and the discriminant estimate in C933 v253.
+- [R3468 v1](Yin_R_G3468_v1.md#finding) Verifies the rank and count estimates for consecutive sets of columns in C933 v253.
+- [R3467 v1](Yin_R_G3467_v1.md#finding) Examines torsion, unoccupied entries and interpolation in C1039 v6.
+- [R3466 v1](Yin_R_G3466_v1.md#finding) Checks rigidity on inverse pairs, the action fixing weights and the finite height estimate in C1039 v6.
+- [R3465 v1](Yin_R_G3465_v1.md#finding) Tests common embeddings in C1039 v7 and gives the failure for independent matching.
+- [R3464 v1](Yin_R_G3464_v1.md#finding) Checks the excess weight, first surviving coefficient and group estimate in C1039 v7.
 - [R3463 v1](Yin_R_G3463_v1.md#finding) Checks all powers, locally retained roots, trace ranks and fixed primes in C1036 v14.
 - [R3462 v1](Yin_R_G3462_v1.md#finding) Checks the Frobenius restrictions of C1036 v14 and which conclusions avoid the external height theorem.
 - [R3461 v1](Yin_R_G3461_v1.md#finding) Checks C1039 v2 from the moment and deletion hypotheses through recovery from a long path.

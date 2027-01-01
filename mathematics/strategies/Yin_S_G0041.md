@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test whether actual shrinking inputs force an integral moment representation. Reopen earlier constructions only with the missing simultaneous integral realization and small total expansion. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Defer the construction and positive moment branches pending a supply of integer observations or simultaneous integral data with small total expansion. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Investigate whether the one-coordinate rigidity theorem supplies an obstruction on actual small inputs through a nontrivial integral moment representation. Earlier pencil and path tests remain paused. |
+| disposition | paused |
+| priority | Resume only with actual arithmetic input for the representation or a different integral construction. |
 
 ## Feedback and lineage
 
@@ -157,3 +157,14 @@ I retain the one-coordinate question in [S104](Yin_S_G0104.md#moments).
 A representation of a general small polynomial would have to provide positive measures at every embedding and make some expansion visible without collapsing the coordinate to the exceptional support.
 The arguments to date have supplied no such representation.
 The unrestricted objective still includes nonreal traces, and the original problem of producing or excluding an integer input of arbitrarily small positive total measure is open.
+
+<a id="moment-limit"></a>
+## What the two-observation formulation leaves open
+
+I pause the integral construction search, including [S104](Yin_S_G0104.md#denominators).
+The [disk criterion](../claims/Yin_C_G1039_v10.md#criterion) turns the full question into a bounded denominator condition after a long zero prefix.
+The rational realizations and limits on all later denominators do not supply that one bound uniformly over the original polynomials.
+Requiring exact positive weights would fail already on the [irreducible family with a unique largest root](../claims/Yin_C_G1039_v11.md#comparison).
+I would reconsider the representation with a construction giving a bounded initial denominator at variation tending to one, or a mechanism forcing the required integral observations on an actual small input.
+The other deferred constructions remain paused.
+The new comparison selects [a two-sign test on S68](Yin_S_G0068.md#two-signs), which starts directly with a splitting of the polynomial.

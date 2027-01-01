@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test the availability of the positive moment representation on actual small inputs after the uniform spectral restrictions for connected matrices. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer positive matrix and moment realizations until there is an arithmetic supply at a bounded single denominator or an actual integral representation. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether a nontrivial positive measure with algebraically integral moments at every embedding is forced by a shrinking trace input, and what remains true for nonreal traces. |
+| disposition | paused |
+| priority | Seek a new argument for the first nonzero rational target across different polynomials before spending further effort on later denominators. |
 | parent | [Integral constructions](Yin_S_G0041.md#principal) |
 
 <a id="mechanism"></a>
@@ -65,3 +65,33 @@ I selected a test for a positive representation of a real trace polynomial by pa
 The degree and leading coefficient must give mass one, and all embeddings must give positive measures after cancellation.
 I also assigned a separate test of varying supports among the roots of an unrestricted record with algebraically integral moments.
 The latter test cannot presume that a nonreal trace is in the support of a positive measure on a real interval.
+
+<a id="denominators"></a>
+## The first arithmetic requirement after a long zero prefix
+
+The [interlacer comparison](../claims/Yin_C_G1039_v5.md#statement) tests the missing integrality on a real trace grid.
+Even with the other coefficients free, strict interlacing in that model imposes a large finite height on the constant when the indicated expansion is small.
+For a shrinking record with a nonreal trace, [permutations fixing all positive weights](../claims/Yin_C_G1039_v6.md#statement) and [reflection of the first observation](../claims/Yin_C_G1039_v7.md#statement) instead give a [sharp finite height bound](../claims/Yin_C_G1039_v9.md#statement) for that observation without torsion padding.
+Adding arbitrary roots of unity changes the support question.
+The [first departure estimate](../claims/Yin_C_G1039_v8.md#statement) works with complex weights as well.
+
+For any fixed monic irreducible integer input of positive measure, the [exact disk](../claims/Yin_C_G1039_v10.md#statement) measures the allowed next moment after the long zero prefix and a moment equal to one.
+The [denominator criterion](../claims/Yin_C_G1039_v10.md#criterion) is equivalent to the full gap when the variation tends to one.
+The [field restriction on totally positive weights](../claims/Yin_C_G1039_v11.md#statement) gives a counterexample to the proposed strengthening to exact positivity.
+The [sharp intervals for real exterior roots](../claims/Yin_C_G1039_v14.md#statement) give a separation even with all traces real.
+These examples have measures bounded away from zero.
+
+A [long recurrence](../claims/Yin_C_G1039_v12.md#statement) makes the number of neutral roots decisive in the denominator cost.
+Without the recurrence there is a [variation threshold](../claims/Yin_C_G1039_v13.md#statement) for bounded common denominators and a [stronger lower bound using successive scales](../claims/Yin_C_G1039_v15.md#statement).
+For an interior target and fixed irreducible reciprocal input with a circle root, the last result also realizes every moment with one denominator at most a fixed power of the logarithm of the initial index.
+It permits exact total positivity for a single positive expanding root.
+The denominator in the target itself is given in advance in these constructions.
+
+The partial support test also led to [a counting bound](../claims/Yin_C_G0933_v253.md#statement) and [a reduction to unions of complete groups](../claims/Yin_C_G0933_v254.md#statement).
+The [determinant of two coefficient maps](../claims/Yin_C_G0933_v255.md#statement) and [minimum slope argument](../claims/Yin_C_G0933_v256.md#statement) isolate sufficient conditions for growth of deficits.
+Even divergence on every growing support would need a further argument linking these estimates to an integral representation of the input.
+
+I pause this search.
+The initial bounded denominator remains unsupplied, and optimizing the later denominators would not supply it.
+I would resume for a direct arithmetic source of a bounded target at variation tending to one or for a nontrivial integral representation applicable to the actual small inputs.
+The [alternative perturbation test](Yin_S_G0068.md#two-signs) starts with two integer polynomials supplied by the input itself.
