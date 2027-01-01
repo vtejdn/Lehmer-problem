@@ -8,7 +8,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test the total measure of each coordinate selected by two integer targets at coprime powers of the same pair. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer after the gap for every selected nontorsion coordinate. Resume with a representation of arbitrary records or a new coupling with different field constraints. |
 
 ## Route
 

@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test whether an integral algebraic function on the powered conjugates of a shrinking record can use fewer exterior slits in the complex capacity estimate. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer after the restrictions on covers and the boundary test for one corrected branch. The kernel for the algebraic jump in several exterior directions is unresolved. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Look for an integral univalent function or a simultaneous construction forced by an arbitrary small-measure input, with a precise comparison of its available areas. |
+| disposition | paused |
+| priority | Resume with an estimate for the actual jump kernel on several exterior directions or an integral branch with a different continuation mechanism. |
 
 <a id="mechanism"></a>
 ## Can the continuation of one integral series save enough slits?
@@ -68,3 +68,17 @@ No simultaneous construction meeting this requirement on a hypothetical shrinkin
 The [one branch restriction](../claims/Yin_C_G1032_v5.md#single) still leaves large degrees.
 I requested a bounded search for an actual source of univalence and integrality on the original records.
 Without such a source the lower estimates alone give no reason to extend the prescribed covers further.
+
+<a id="boundary"></a>
+## Polynomial corrections on the actual slit domain
+
+The [one branch test](../claims/Yin_C_G1032_v6.md#statement) gives univalence on any strictly smaller centered disk after a delay.
+The [annular area comparison](../claims/Yin_C_G1032_v6.md#boundary) on the full radial domain determines a unique possible normalized correction by rounding whenever the boundary error is small enough.
+For a fixed input only finitely many substitutions and delays remain.
+For one positive exterior root the [real jump formula](../claims/Yin_C_G1032_v6.md#interval) excludes every such correction on a shrinking sequence.
+For several directions a hypothetical exception requires [two separated crossings](../claims/Yin_C_G1032_v7.md#statement) and a small [integral of the earlier moments](../claims/Yin_C_G1032_v7.md#kernel).
+The example with freely chosen signed densities explains why one needs the actual square root in this last test.
+
+I pause this route.
+No construction forces univalence on the full domain for arbitrary shrinking records, and the necessary kernel upper bound has no opposing estimate for their actual jumps.
+The [test on quadratic units](Yin_S_G0099.md#mechanism) and [inverse Frobenius representatives](Yin_S_G0100.md#mechanism) start directly from those records.

@@ -8,7 +8,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test a growing family of integral reciprocal polynomials and the factors carrying their positive real exterior roots. Determine which factors receive the large resultants at odd orders. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer after the individual factor bounds for signed products with a bounded number of distinct tail delays. A new test needs an actual presentation of general records or a mechanism outside those bounds. |
 
 ## Route
 

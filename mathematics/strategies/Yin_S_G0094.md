@@ -8,7 +8,7 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test the signed and finite costs of prescribed simple poles at a whole orbit, allowing arbitrary integer moduli, moving coefficient fields and auxiliary poles. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Defer after the bounds for prescribed leading coefficients. Resume with simultaneous low cost representatives of the required simple poles on arbitrary shrinking records. |
 
 ## Route
 

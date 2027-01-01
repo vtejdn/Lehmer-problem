@@ -1,5 +1,27 @@
 # Reviews Index
 
+- [R3403 v1](Yin_R_G3403_v1.md#finding) Verifies the projection, powers, precision quantifiers and unrestricted span comparison in C1036 v6.
+- [R3402 v1](Yin_R_G3402_v1.md#finding) Checks the common kernel, exact prime orders and the growth of the signed saving in C1036 v6.
+- [R3401 v1](Yin_R_G3401_v1.md#finding) Verifies the uniform phase test, binomial multiplier and logarithmic transfer in C1036 v5.
+- [R3400 v1](Yin_R_G3400_v1.md#finding) Checks the weighted second moment, strictness at both endpoints and signed comparison in C1036 v5.
+- [R3399 v1](Yin_R_G3399_v1.md#finding) Verifies the multipliers, numerical bounds and comparison with signed densities in C1032 v7.
+- [R3398 v1](Yin_R_G3398_v1.md#finding) Verifies the pairwise gcd estimate, two-row reduction and bijection restriction in C1035 v2.
+- [R3397 v1](Yin_R_G3397_v1.md#finding) Verifies the simultaneous quotient construction and explicit choice count in C1036 v4.
+- [R3396 v1](Yin_R_G3396_v1.md#finding) Checks radial jumps, both crossing constraints and the kernel condition in C1032 v7.
+- [R3395 v1](Yin_R_G3395_v1.md#finding) Checks the exact local interpolation at common variable precision in C1036 v4.
+- [R3394 v1](Yin_R_G3394_v1.md#finding) Verifies the prime selection, probability estimate and coefficient index in C1036 v3.
+- [R3393 v1](Yin_R_G3393_v1.md#finding) Verifies both Galois alternatives, moment vanishing and the height cost in C1036 v1.
+- [R3392 v1](Yin_R_G3392_v1.md#finding) Checks the separate prime estimates, oriented rows and bijective matching in C1035 v2.
+- [R3391 v1](Yin_R_G3391_v1.md#finding) Verifies the parity argument, exceptional field and distinct power thresholds of C1035 v3.
+- [R3390 v1](Yin_R_G3390_v1.md#finding) Checks the signed products on four inverse pairs and the common subfield in C1035 v3.
+- [R3389 v1](Yin_R_G3389_v1.md#finding) Checks interpolation on Frobenius graphs, one determinant for nested spaces and the exact index in C1036 v3.
+- [R3388 v1](Yin_R_G3388_v1.md#finding) Verifies the boundary estimates, finiteness assertions and degree ten example in C1032 v6.
+- [R3387 v1](Yin_R_G3387_v1.md#finding) Checks the independent rotations, full ideal and weighted count of radical corrections in C1036 v1.
+- [R3386 v1](Yin_R_G3386_v1.md#finding) Verifies the full excess comparison and the uniform discriminant formula in C1035 v1.
+- [R3385 v1](Yin_R_G3385_v1.md#finding) Checks the annular area estimate, polynomial rounding and the real interval argument in C1032 v6.
+- [R3384 v1](Yin_R_G3384_v1.md#finding) Verifies the two height inequalities and the full Laurent polynomial application in C1036 v2.
+- [R3383 v1](Yin_R_G3383_v1.md#finding) Checks simultaneous representatives, nonzero minors after omissions and coefficient bounds in C1036 v2.
+- [R3382 v1](Yin_R_G3382_v1.md#finding) Checks common proximity, simple prime weights and the discriminant of every element in C1035 v1.
 - [R3381 v1](Yin_R_G3381_v1.md#finding) Reconstructs the estimates of C1030 v5 with repeated residues, exponent collisions and both formulas at each endpoint.
 - [R3380 v1](Yin_R_G3380_v1.md#finding) Checks the full gap of C1030 v5 for every individual factor, including arbitrary tail lengths and the successive congruences.
 - [R3379 v1](Yin_R_G3379_v1.md#finding) Checks the substitution comparison, simultaneous branch bounds and exact example in C1032 v4.
