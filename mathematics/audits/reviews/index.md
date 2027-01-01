@@ -1,5 +1,35 @@
 # Reviews Index
 
+- [R3381 v1](Yin_R_G3381_v1.md#finding) Reconstructs the estimates of C1030 v5 with repeated residues, exponent collisions and both formulas at each endpoint.
+- [R3380 v1](Yin_R_G3380_v1.md#finding) Checks the full gap of C1030 v5 for every individual factor, including arbitrary tail lengths and the successive congruences.
+- [R3379 v1](Yin_R_G3379_v1.md#finding) Checks the substitution comparison, simultaneous branch bounds and exact example in C1032 v4.
+- [R3378 v1](Yin_R_G3378_v1.md#finding) Reconstructs the two uniform bounds of C1034 v1 with the stated external verification assumptions.
+- [R3377 v1](Yin_R_G3377_v1.md#finding) Checks the elimination, height estimates and comparison of conjugate images in C1034 v1.
+- [R3376 v1](Yin_R_G3376_v1.md#finding) Verifies the normalized integral inverse condition, common critical values and quantitative tests of C1032 v4.
+- [R3375 v1](Yin_R_G3375_v1.md#finding) Verifies the full area calculation, uniform domains and individual degree estimate in C1032 v5.
+- [R3374 v1](Yin_R_G3374_v1.md#finding) Checks the integral pair ratio and area and degree bounds in C1032 v5.
+- [R3373 v1](Yin_R_G3373_v1.md#finding) Checks the simultaneous endpoint congruences, additive restrictions and final norm of C1030 v4.
+- [R3372 v1](Yin_R_G3372_v1.md#finding) Verifies the uniform bound of C1030 v4 including nonvanishing and both coefficient spaces.
+- [R3371 v1](Yin_R_G3371_v1.md#finding) Reconstructs the integral invariant, real circuits and maximality assertion of C1032 v3.
+- [R3370 v1](Yin_R_G3370_v1.md#finding) Checks the generation argument and the two quadratic alternatives in C1032 v3.
+- [R3369 v1](Yin_R_G3369_v1.md#finding) Verifies both local conditions and the finite matrix test of C1033 v3.
+- [R3368 v1](Yin_R_G3368_v1.md#finding) Checks the singular fibre, the lifting calculation and the example of C1033 v3.
+- [R3367 v1](Yin_R_G3367_v1.md#finding) Verifies the three-sheet and hyperplane comparisons and the real-root exclusion of C1033 v2.
+- [R3366 v1](Yin_R_G3366_v1.md#finding) Checks all powers, rotation counts and the return to a single inverse pair in C1032 v2.
+- [R3365 v1](Yin_R_G3365_v1.md#finding) Checks the equivalence and specialized three-torsion section in C1033 v1 and both examples.
+- [R3364 v1](Yin_R_G3364_v1.md#finding) Reconstructs the endpoint costs, sign choices and final constants for C1031 v3 under the rational hypothesis.
+- [R3363 v1](Yin_R_G3363_v1.md#finding) Verifies the exact pairing, ramification and field descent in C1032 v2.
+- [R3362 v1](Yin_R_G3362_v1.md#finding) Checks the individual cuts and capacity and angular estimates in C1033 v2, including the joint construction.
+- [R3361 v1](Yin_R_G3361_v1.md#finding) Checks the conditional uniform bound in C1031 v3 including the two different tests of overlapping intervals.
+- [R3360 v1](Yin_R_G3360_v1.md#finding) Verifies integral character projection, capacity and the action on oriented blocks in C1032 v1.
+- [R3359 v1](Yin_R_G3359_v1.md#finding) Verifies the cubic criterion, divisor specialization and the two polynomial examples of C1033 v1.
+- [R3358 v1](Yin_R_G3358_v1.md#finding) Reconstructs the finite and complex determinant comparisons for the real-root factor in C1030 v3.
+- [R3357 v1](Yin_R_G3357_v1.md#finding) Checks the support, lift and substitution restrictions and the trace test of C1032 v1.
+- [R3356 v1](Yin_R_G3356_v1.md#finding) Verifies the sign and error estimates of C1031 v2 and the dyadic example without the global hypothesis.
+- [R3355 v1](Yin_R_G3355_v1.md#finding) Checks both endpoint expansions, rotations and Hankel estimates of C1030 v3.
+- [R3354 v1](Yin_R_G3354_v1.md#finding) Reconstructs the paired averages, subtraction of a rational quotient and constant bounds of C1028 v22.
+- [R3353 v1](Yin_R_G3353_v1.md#finding) Checks both distributions of radii, coefficient transport and the single point estimate of C1028 v22.
+- [R3352 v1](Yin_R_G3352_v1.md#finding) Checks simultaneous kernel replacements, pair accounting, prime powers and the conditional global comparison of C1031 v2.
 - [R3351 v1](Yin_R_G3351_v1.md#finding) Independently verifies the finite loss and both height bounds of C1028 v21, including the cardinality estimate.
 - [R3350 v1](Yin_R_G3350_v1.md#finding) Checks the truncated mean, the large modulus argument and the separate phase case of C1028 v21.
 - [R3349 v1](Yin_R_G3349_v1.md#finding) Verifies the differentiated blocks, descent with a fixed point and bounds on the auxiliary fields in C1028 v20.

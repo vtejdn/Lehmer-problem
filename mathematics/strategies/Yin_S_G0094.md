@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the effect of comparable numerator and denominator at a single point, and seek an opposing upper construction on the original records. |
+| disposition | paused |
+| priority | Resume with a way of forcing a small integral representative or a large rational leading coefficient on arbitrary shrinking records. |
 
 <a id="mechanism"></a>
 ## Prescribe the reduction of a rational function
@@ -138,3 +138,24 @@ The [higher order conditions](../claims/Yin_C_G1031_v1.md#orders) require additi
 I requested a bounded test on overlapping slots, without changing the status of [S12](Yin_S_G0012.md#tensor-witt-rigidity).
 After comparing the eligible strategies again, I selected the [signed cyclic family](Yin_S_G0096.md#mechanism) and a separate test of the branch sets of integral algebraic functions.
 The central obstruction for arbitrary shrinking records remains.
+
+<a id="rational"></a>
+## Rational coefficients and overlapping frequencies
+
+I adopted [the single point estimate for rational scalars](../claims/Yin_C_G1028_v22.md#statement) after both independent reviews.
+The argument deals with comparable numerator and denominator by comparing terms at different embeddings and, in the second case, subtracting a rational quotient after [proving its rationality](../claims/Yin_C_G1028_v22.md#rational).
+The evidence limits for the asymmetric estimate and both Witt steps remain in force.
+This closes the scalar test without an upper construction on the original records.
+
+The comparison requested for the arithmetic tensor input led to a [simultaneous estimate for value readings](../claims/Yin_C_G1031_v2.md#statement).
+It includes a dyadic example with unbounded mismatched contact, proved independently of the global comparison.
+I then used [two signed tests](../claims/Yin_C_G1031_v3.md#statement) to obtain a uniform positive difference when the explicit arithmetic error is sufficiently small.
+In particular the test covers bounded width ratios tending to one and \(Nh\to0\), with \(h\) the height of the unit and \(N\) the largest index.
+This conclusion assumes the rational comparison on the two coordinate lines.
+The algebraic powers being tested have order one, zero finite weights and identity metric.
+The global proof of the spectral theorem remains unverified here.
+There is no reason from these results to reactivate [the earlier arithmetic tensor program](Yin_S_G0012.md#tensor-witt-rigidity).
+
+I pause the simple pole construction.
+The bounds on the cost apply to prescribed data, while the central implication that a shrinking sequence would provide those data at low cost remains open.
+A further test needs such an arithmetic construction or a different way of producing a large value with limited finite support from the original records.

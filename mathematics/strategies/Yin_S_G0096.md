@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the first dyadic coefficient near either endpoint for a constant tail, including factors with a power degree drop. |
+| disposition | paused |
+| priority | Resume with a mechanism forcing this form of relation on general shrinking records or a construction outside the bounds on the distinct delays. |
 
 <a id="mechanism"></a>
 ## Can small radial distances produce a factor with small total measure?
@@ -51,3 +51,24 @@ Test a constant tail next.
 For residues associated with a position near either end, compute the first nonzero term of the difference from the odd order lift.
 Check whether those terms allow multiplication of the root by a root of unity, and whether their valuations force a measure gap for the remaining factors.
 The critical issue is the allocation to the designated factor.
+
+<a id="all-factors"></a>
+## A uniform gap at boundedly many different tail exponents
+
+The [calculation at the two ends](../claims/Yin_C_G1030_v3.md#statement) gives a uniform gap when any power of the specified real root loses degree.
+With all power degrees preserved, the same determinants force a lower bound for the sum of reciprocal valuations over distinct residues.
+The remaining logarithmic loss came from summing over the end positions separately.
+
+The [common polynomial for one constant tail](../claims/Yin_C_G1030_v4.md#statement) has high valuation at every selected position.
+It cannot vanish at the specified root because the other residues of that irreducible factor would require too many different ranges of indices.
+One norm then pays the cost at infinity for all positions together.
+This excludes shrinking measure for that factor throughout the constant tail family.
+
+I extended this argument to [every noncyclotomic irreducible factor](../claims/Yin_C_G1030_v5.md#statement) with the prescribed initial progression and any tail using a bounded number of distinct exponents.
+The tail may have arbitrary finite length, signs, repetitions and order.
+The proof only needs degrees at two powers of two.
+A single linear functional controls the exceptional orders in the [nonvanishing argument](../claims/Yin_C_G1030_v5.md#separation).
+The count of [actual exponents modulo one endpoint exponent](../claims/Yin_C_G1030_v5.md#support) makes the successive binary restrictions work even in the presence of exact relations between delays.
+
+This rules out a source of counterexamples and does not put general shrinking records in this family.
+I pause expansion of the signed products and test whether the same common norm and nonvanishing method can be used without a presentation by these matrices.

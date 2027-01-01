@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused after proving o(n*mu)-hole ternary multiples on Salem records (C990v11); multi-root sign control and 2-adic cyclotomic perturbation rigidity are staged in proposed [S69](Yin_S_G0069.md#route). |
+| priority | The [Salem construction](../claims/Yin_C_G0990_v11.md#statement) leaves \(o(n\mu)\) positions unused for sufficiently long intervals as the measure tends to zero. The [successor test](Yin_S_G0069.md#route) is paused pending a restriction specific to exact vanishing or a choice of exceptional pairs. |
 | parent | [Algebraic entropy and power-sum route](Yin_S_G0001.md#route) |
 
 <a id="disjoint"></a>

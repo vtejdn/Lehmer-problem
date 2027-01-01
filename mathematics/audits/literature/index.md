@@ -5,6 +5,7 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [Gro14](Gro14/readme.md#overview) | Unaudited discovery overview and [the area inequality with its printed correction](Gro14/readme.md#area). |
 | [SR13](SR13/readme.md#overview) | Unaudited discovery overview and [the one-dimensional energy identity](SR13/readme.md#real). |
 | [LM04](LM04/readme.md#overview) | Unaudited discovery overview and [Yin's reading of the counting theorem, height convention and determinant argument](LM04/Yin_U001.md#lm04-u001). |
 | [Wan14](Wan14/readme.md#overview) | Unaudited discovery overview and [the exceptional coset for local powers](Wan14/readme.md#powers). |

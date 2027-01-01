@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | paused |
-| priority | Paused after proving the three-line Mahler gap over bounded-degree extensions of Q(mu_infty) (C978v8); new single-record third-line arithmetic supply is staged in proposed [S68](Yin_S_G0068.md#route). |
+| priority | The [three-line gap](../claims/Yin_C_G0978_v8.md#statement) covers bounded relative degree over the field of roots of unity. The [test for a third line from one record](Yin_S_G0068.md#route) has been examined and paused pending an arithmetic construction. |
 | parent | [Arithmetic heights and three-line pencil route](Yin_S_G0004.md#route) |
 
 ## Feedback and lineage
