@@ -1,5 +1,23 @@
 # Reviews Index
 
+- [R3351 v1](Yin_R_G3351_v1.md#finding) Independently verifies the finite loss and both height bounds of C1028 v21, including the cardinality estimate.
+- [R3350 v1](Yin_R_G3350_v1.md#finding) Checks the truncated mean, the large modulus argument and the separate phase case of C1028 v21.
+- [R3349 v1](Yin_R_G3349_v1.md#finding) Verifies the differentiated blocks, descent with a fixed point and bounds on the auxiliary fields in C1028 v20.
+- [R3348 v1](Yin_R_G3348_v1.md#finding) Checks transport of the coefficients and both height comparisons in the field of a single root in C1028 v20.
+- [R3347 v1](Yin_R_G3347_v1.md#finding) Reconstructs the optimized and higher order estimates and the two-slot identity in C1031 v1.
+- [R3346 v1](Yin_R_G3346_v1.md#finding) Checks the signed spectral comparison and local calculations in C1031 v1 under its two rational hypotheses.
+- [R3345 v1](Yin_R_G3345_v1.md#finding) Verifies the full comparison and moment corollary at the explicit modulus scale of C1028 v19.
+- [R3344 v1](Yin_R_G3344_v1.md#finding) Checks the simultaneous powers and individual pole estimates in C1028 v19 with the stated coefficient cap.
+- [R3343 v1](Yin_R_G3343_v1.md#finding) Independently checks the individual factor bounds of C1030 v2, including progression blocks and the bounded alphabet case.
+- [R3342 v1](Yin_R_G3342_v1.md#finding) Verifies assignment of dyadic multiplicities, both determinant estimates and the arbitrary tail statement in C1030 v2.
+- [R3341 v1](Yin_R_G3341_v1.md#finding) Checks the occupied coset and lower bound in C1028 v18 with the normalized circle sum.
+- [R3340 v1](Yin_R_G3340_v1.md#finding) Rechecks the varying dimension, total pole height and common exponent inputs to the full modulus estimate of C1028 v18.
+- [R3339 v1](Yin_R_G3339_v1.md#finding) Independently verifies the entire signed product calculation of C1030 v1 including the allocation of simple residues.
+- [R3338 v1](Yin_R_G3338_v1.md#finding) Verifies the derivative rounding and removal of complete cosets with a large least prime divisor in C1028 v16.
+- [R3337 v1](Yin_R_G3337_v1.md#finding) Reconstructs the geometric exceptional count, phase comparison and two size obstructions in C1028 v16.
+- [R3336 v1](Yin_R_G3336_v1.md#finding) Checks radial and positive root bounds, dyadic resultants and factor estimates of C1030 v1.
+- [R3335 v1](Yin_R_G3335_v1.md#finding) Verifies the treatment of missing positions, determinant and full orbit application in C1028 v17.
+- [R3334 v1](Yin_R_G3334_v1.md#finding) Checks the cofactor basis and the rotation on all cosets of one subgroup in C1028 v17.
 - [R3333 v1](Yin_R_G3333_v1.md#finding) Checks the sparse obstruction and unrestricted trace lifts of C1028 v15, with the denominator qualification after (4).
 - [R3332 v1](Yin_R_G3332_v1.md#finding) Checks the full ramified quotient, common projection and both lifting inequalities of C1028 v15.
 - [R3331 v1](Yin_R_G3331_v1.md#finding) Independently checks the two field cases, arbitrary moduli, orbit and weight hypotheses of C1028 v14.

@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Test the simultaneous supply of integral moments with noninteger phase weights at moving poles, after the lower bounds for general moduli and trace differences. |
+| priority | Test the effect of comparable numerator and denominator at a single point, and seek an opposing upper construction on the original records. |
 
 <a id="mechanism"></a>
 ## Prescribe the reduction of a rational function
@@ -111,3 +111,30 @@ This question requires an actual construction or a separate obstruction even whe
 A second search concerns new counterexample families outside the exclusions for a bounded number of terms.
 I also requested a check of the actual combined gain and loss at overlapping frequencies in the [arithmetic tensor strategy](Yin_S_G0012.md#tensor-witt-rigidity).
 The [differential comparison](Yin_S_G0095.md#comparison) is paused pending a direct signed estimate.
+
+<a id="mean"></a>
+## Arithmetic restrictions on phases and on individual coefficients
+
+The [derivative rounding and removal argument](../claims/Yin_C_G1028_v16.md#statement) initially needed a large least prime divisor in one of the exclusions.
+A [single rotation](../claims/Yin_C_G1028_v17.md#subgroup) works on all the relevant cosets at once.
+The [occupied coset bound](../claims/Yin_C_G1028_v18.md#statement) then covers every modulus, with growth in terms of the modulus.
+The [comparison of local evaluations with quotient lengths](../claims/Yin_C_G1028_v19.md#comparison) gives a different estimate in terms of the orbit size.
+Together these prove the [phase moment bound](../claims/Yin_C_G1028_v21.md#phases) without the asymmetric estimate.
+At bounded total measure and with the stated small budget on extra poles, the number of distinct units required is at least a constant times \(M(\log\log d)^{1/8}\) when \(\log M\ge(\log d)^\delta\) for a fixed \(0<\delta\le1\).
+Consequently the indicated upper target using simultaneous integral moments and \(O(M)\) phases fails even when small primes divide the modulus.
+
+The [single point bound](../claims/Yin_C_G1028_v20.md#statement) allows any order and a multiplier in a varying extension.
+It also gives the remaining range for a [truncated average of heights at a full orbit](../claims/Yin_C_G1028_v21.md#statement).
+These uses of the asymmetric estimate retain the [reported verification conditions](../claims/Yin_C_G1028_v20.md#input).
+An integer and its reciprocal each have a large logarithm of the absolute value at infinity when their height is large.
+A rational scalar can have comparable numerator and denominator.
+Test that case by comparing the retained leading terms across different embeddings before charging the discarded coefficients.
+This distinguishes a new option for a rational residue from a change of the phase alone.
+It remains essential to find an upper construction on arbitrary shrinking records, or to curtail this route if the additional freedom still offers none.
+
+The [spectral comparison of power intervals](../claims/Yin_C_G1031_v1.md#statement) tests the new arithmetic tensor input under [two rational hypotheses](../claims/Yin_C_G1031_v1.md#input).
+The positive difference for aligned first order tests leaves mismatched overlaps to be checked together.
+The [higher order conditions](../claims/Yin_C_G1031_v1.md#orders) require additional arithmetic information.
+I requested a bounded test on overlapping slots, without changing the status of [S12](Yin_S_G0012.md#tensor-witt-rigidity).
+After comparing the eligible strategies again, I selected the [signed cyclic family](Yin_S_G0096.md#mechanism) and a separate test of the branch sets of integral algebraic functions.
+The central obstruction for arbitrary shrinking records remains.
