@@ -25,3 +25,4 @@ The [retained Torino original](../../../literature/pdf/AV09--Torino.pdf) has an 
 The title, authors and cover DOI match AV09.
 Internal pp. 26–27 (PDF pp. 27–28) give Theorem 6.2, equation (6.24) and Corollary 6.3 with resolved references to Evertse, Schlickewei and Schmidt.
 The [new source reading](Yin_U001.md#torino-recurrence) covers the group-equation bound used in C589 and its simple recurrence consequence.
+The [conic neighborhood bound](Yin_U001.md#conic-cover) uses the same edition, with the torus height on internal p. 1 and Theorem 6.1 on internal p. 25.

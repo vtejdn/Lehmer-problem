@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Seek integral pencils, operator perturbations or reciprocal families with guaranteed positive exterior spectrum and arbitrarily small total expansion without starting from a supplied small-measure polynomial, or prove an unrestricted arithmetic obstruction. |
+| [Lehmer contract](../tasks/Yin_T_G0001_v1.md#contract) | Test the norm of a connected algebraic Hermitian matrix with integral principal minors. Reopen earlier constructions only with the missing simultaneous integral realization and small total expansion. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Paused together with all child counterexample and construction subroutes; resume for a target-free choice of integral lattice or coupled block construction meeting the exterior-root and vanishing-cost conditions simultaneously. |
+| disposition | active |
+| priority | Test the new principal minor construction over fields of unbounded degree. Keep the earlier pencil, lattice and path tests paused at their stated boundaries. |
 
 ## Feedback and lineage
 
@@ -138,3 +138,13 @@ Independently I will test whether a small number of matrix powers applied to the
 The real and complex expanding pairs must be treated together, and the number of such pairs can grow.
 The test must also specify how to exclude outputs of zero measure and what is lost if extra copies of the input are required.
 An obstruction specific to a single exterior root cannot close the unrestricted contract.
+
+<a id="principal"></a>
+## A construction over a varying field
+
+The comparison through S103 left no untested proposed root.
+I resume the construction question for the [new test on integral principal minors](Yin_S_G0104.md#mechanism).
+It starts with algebraic matrices and takes a norm to obtain a monic integer polynomial.
+A growing field can make the elementary trace of diagonal moments expensive even on a connected graph.
+The first question is whether cycle products can realize arbitrarily small positive expansion at their actual arithmetic cost.
+The existing path and pencil restrictions have not acquired a new supply of inputs and remain paused.

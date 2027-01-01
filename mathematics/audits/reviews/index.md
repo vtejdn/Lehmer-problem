@@ -1,5 +1,25 @@
 # Reviews Index
 
+- [R3439 v1](Yin_R_G3439_v1.md#finding) Checks the field and valuation arguments and the large losses in the examples of C933 v252.
+- [R3438 v1](Yin_R_G3438_v1.md#finding) Checks the consecutive determinants, field equivalence and exact denominator test in C933 v252.
+- [R3437 v1](Yin_R_G3437_v1.md#finding) Checks the simultaneous scalar count, individual place bounds and common zeros in C1028 v25.
+- [R3436 v1](Yin_R_G3436_v1.md#finding) Checks the descent, counting argument and variation over rational powers in C1028 v25.
+- [R3435 v1](Yin_R_G3435_v1.md#finding) Checks the complete optimization in C926 v63, including its Gaussian inputs and degree-ten example.
+- [R3434 v1](Yin_R_G3434_v1.md#finding) Checks fields of the data, branch separation and all example certificates in C910 v19.
+- [R3433 v1](Yin_R_G3433_v1.md#finding) Checks C1028 v24 from the choice of conjugate through the application to every prime.
+- [R3432 v1](Yin_R_G3432_v1.md#finding) Checks the uniform constants, the finite lists and the count of separated heights in C1028 v24.
+- [R3431 v1](Yin_R_G3431_v1.md#finding) Checks all powers, conditional densities, rational transfer and the coefficient criteria in C1038 v2.
+- [R3430 v1](Yin_R_G3430_v1.md#finding) Checks the descent, field dependence and interpolation corollary of C1028 v23.
+- [R3429 v1](Yin_R_G3429_v1.md#finding) Checks joint residue orbits, the common scale and the harmonic comparison in C926 v63.
+- [R3428 v1](Yin_R_G3428_v1.md#finding) Checks generic recovery, the exact examples and growing degrees in C910 v19.
+- [R3427 v1](Yin_R_G3427_v1.md#finding) Checks the conditions on denominator primes and the two sampling regimes in C910 v18.
+- [R3426 v1](Yin_R_G3426_v1.md#finding) Checks the product of leading terms at fixed independent points and the field criterion in C1028 v23.
+- [R3425 v1](Yin_R_G3425_v1.md#finding) Checks both constructions in C1038 v2, including the prescribed remainder and sharp thresholds.
+- [R3424 v1](Yin_R_G3424_v1.md#finding) Checks the curvature estimate, finite reductions, Galois action and coefficient denominator in C1038 v3.
+- [R3423 v1](Yin_R_G3423_v1.md#finding) Checks C1036 v11 at the remaining roots of unity and in ramified extensions.
+- [R3422 v1](Yin_R_G3422_v1.md#finding) Checks the binomial observations, sparse tests and examples of C910 v18.
+- [R3421 v1](Yin_R_G3421_v1.md#finding) Checks the moving coefficient block, simultaneous separation and uniform norm estimates in C1038 v3.
+- [R3420 v1](Yin_R_G3420_v1.md#finding) Checks exact orders, product estimates and the conditional sparse presentation in C1036 v11.
 - [R3419 v1](Yin_R_G3419_v1.md#finding) Checks the all-order inequalities in C1038 v1 and distinguishes pairwise from joint independence.
 - [R3418 v1](Yin_R_G3418_v1.md#finding) Checks frequency pairing, all primitive orders and simultaneous probability estimates in C1038 v1.
 - [R3417 v1](Yin_R_G3417_v1.md#finding) Checks uniformity under substitution and the two fixed examples of C1036 v7.

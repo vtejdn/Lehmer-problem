@@ -83,3 +83,34 @@ The underlying subspace and height theorems have not received a proof audit here
 
 The authors' subsequent article AV11 (Theorem 1.1, printed p. 388) also covers recurrences with repeated characteristic roots, with a different bound \(\exp(\exp(70n))\) on the number of progressions.
 Its introduction distinguishes that result from the sharper simple-root estimate above.
+
+<a id="conic-cover"></a>
+## Linear subspaces for points near a group
+
+I checked [the Torino author-final edition](readme.md#torino) for Sheng Yin on 1 January 2027 UTC.
+On [internal p. 1, PDF p. 2](../../../literature/pdf/AV09--Torino.pdf#page=2) the authors use \(n\ge2\), the torus over \(\overline{\mathbb Q}\) and the embedding
+\[
+                     x\longmapsto (1:x_1:\cdots:x_n)
+\]
+with absolute logarithmic Weil height \(h\) in projective space.
+In particular the height here includes a coordinate one.
+The sum of the separate coordinate heights is a different convention, compared with this one on [internal p. 24, PDF p. 25](../../../literature/pdf/AV09--Torino.pdf#page=25).
+
+I checked the definition of the conic neighborhood, (6.23) and Theorem 6.1 on [internal p. 25, PDF p. 26](../../../literature/pdf/AV09--Torino.pdf#page=26), including the exponents in the rendered formula.
+For a subgroup \(\Gamma\subset(\overline{\mathbb Q}^{\times})^n\) of finite rank \(r\), put \(\epsilon=(8n)^{-6n^3}\).
+Consider all \(y=xz\) with entrywise multiplication, \(x\in\Gamma\), \(z\in(\overline{\mathbb Q}^{\times})^n\), satisfying
+\[
+           h(z)\le\epsilon(1+h(x)),\qquad \sum_{i=1}^n y_i=1 .
+\]
+The entire set of such \(y\) lies in a union of at most \((8n)^{6n^3(n+r)}\) proper linear subspaces of \(\overline{\mathbb Q}^{\,n}\).
+The covering subspaces may depend on the group.
+There is no requirement of nondegeneracy and no bound on the degrees of the coordinates.
+The result by itself gives no height bound on the defining linear forms.
+
+I accept the theorem at statement level for relations normalized by one nonzero term when the remaining monomial ratios form a tuple in a fixed group of finite rank and the coefficient perturbation meets this height bound.
+The group may be a direct product of copies of a scalar group.
+In that case one must count its rank in the product, including any generators introduced by a previous equation.
+The theorem applies to all the solutions together for that group, including those with varying perturbations.
+The use of proper subspaces to compare ratios inside a minimal relation is a separate project argument.
+I did not audit the proof of Theorem 6.1 or its cited inputs.
+The [earlier reading of Theorem 6.2](#torino-recurrence) concerns exact group equations and retains its own scope.

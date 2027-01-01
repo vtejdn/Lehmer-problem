@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test whether a nontrivial cubic phase has a quantitative lower bound in the remaining range of Gaussian scales on shrinking records. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | The complete orbit upper bound leaves open an arithmetic lower bound inside an orbit. Resume with such an estimate in the same metric and normalization. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test the exact phase sum at intermediate scales for which neither the shortest shell nor the dual volume settles the comparison. |
+| disposition | paused |
+| priority | Resume with a lower bound for a signed difference within an orbit in one and the same metric and scale. |
 
 <a id="mechanism"></a>
 ## A phase prescribed by reduction modulo three
@@ -57,3 +57,22 @@ I commissioned a direct test of the intermediate range, allowing the choice of p
 A positive sum obtained by multiplying by the conjugate would have trivial multiplier.
 A useful lower estimate must preserve a separated frequency in the same normalization.
 The current arguments for the Gaussian inputs were checked directly in view of the historical digest discrepancies [recorded in R3415](../audits/reviews/Yin_R_G3415_v1.md#finding).
+
+<a id="orbits"></a>
+## Optimizing over whole orbits
+
+The [complete orbit comparison](../claims/Yin_C_G0926_v63.md#orbits) maximizes over all weights with the prescribed multiplier.
+It bounds the total variation between the residue law and its translate at the full exponential rate, even after taking the absolute discrepancy separately on every orbit.
+There is no loss from counting the orbits.
+At a [common scale](../claims/Yin_C_G0926_v63.md#scale) every admissible pairing has unsigned Fourier mass at least one.
+The three portions of that mass can still cancel to exponential accuracy.
+
+For the original pairing weights, taking any fixed number of independent triples leaves the [one-copy comparison](../claims/Yin_C_G0926_v63.md#copies) as the first obstruction.
+Moving the weights along the given [metric flow](../claims/Yin_C_G0926_v63.md#metric) rotates the leading harmonic.
+The comparison accounts for the variation of the real normalizing mass.
+The current arguments were checked directly under the same earlier digest qualifications.
+
+I pause this route.
+Neither the sign of a shortest contribution nor the sum of unsigned contributions at the common scale forces an imbalance inside a three-element orbit.
+Reopen if there is an arithmetic restriction on the relative masses within such an orbit that is strong enough to contradict the exponential estimate.
+The current effort returns to exact integer observations and the supply of low cost leading terms.

@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test exact coefficient and product observations beyond the numerical norm inequalities on a single reciprocal orbit. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Compare the two signs of the exact products on a single orbit. Revisit determinant depths only with a new arithmetic restriction on shrinking records. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Determine how many exact integral observations change the numerical test, including the detection of a denominator by products at positive powers. |
+| priority | Test finite recovery from the actual cyclic resultants for both signs, especially exceptional inputs satisfying all the small measure hypotheses. |
 
 <a id="mechanism"></a>
 ## Which simultaneous arithmetic consequences survive without integer coefficients?
@@ -56,3 +56,34 @@ One asks how long a growing block of integral coefficients can be imposed while 
 The other asks when integrality of \(\prod_x(1+x^j)\) for an initial interval forces the coefficients of a monic rational polynomial to be integers under the relevant archimedean bounds.
 I commissioned the latter test and a separate comparison of rationality from signed observations.
 Detecting a denominator would leave open the lower bound on inputs which are already integral.
+
+<a id="exact"></a>
+## Recovering the coefficient ring
+
+The [prescribed remainders](../claims/Yin_C_G1038_v2.md#statement) allow any fixed admissible finite set of cyclotomic specializations and a fixed prefix to be chosen in advance.
+In particular one can impose [both signs of binomial products](../claims/Yin_C_G1038_v2.md#signs) on any fixed initial interval.
+The denominator in the rational realization is visible at the unprotected orders.
+In a different construction I imposed [integral ends of length \(\lfloor d^{1/2-\xi}\rfloor\)](../claims/Yin_C_G1038_v3.md#statement) for any fixed \(0<\xi<1/4\) and prescribed reductions away from the denominator prime.
+The [curvature on a pair of adjacent intervals](../claims/Yin_C_G1038_v3.md#separation) preserves the separation needed for all monomial inequalities.
+That example fails the integral test at one.
+The two constructions have different exact constraints.
+
+For a monic reciprocal polynomial of degree \(2g\) without torsion roots the first \(g\) products \(\prod_x(1+x^j)\) have [finite fibers](../claims/Yin_C_G0910_v19.md#algebra).
+One more product permits a [rational recovery test](../claims/Yin_C_G0910_v19.md#separation) outside an explicitly defined exceptional set.
+There are irrational examples at the shorter threshold and an unconditional sufficient length for the [signed observations](../claims/Yin_C_G0910_v19.md#signed).
+On rational inputs of sufficiently large degree, bounded measure and absolute discriminant at least one, integrality of those [first \(g\) products](../claims/Yin_C_G0910_v18.md#statement) suffices for integral coefficients.
+The shorter tests there use restrictions on the number of denominator primes.
+The examples show why no conclusion for the original question follows by counting how many initial conditions a construction satisfies.
+
+An independent comparison through all 103 strategies found no untested proposed root.
+It supplied another exact test using [consecutive coefficient determinants](../claims/Yin_C_G0933_v252.md#statement).
+These recover the coefficient denominator at the sharp interval length without the earlier hypotheses on the discriminant or the measure.
+On shortening a field test one obtains a relation between two blocks.
+The [prime power examples](../claims/Yin_C_G0933_v252.md#loss) lose as much as a quadratic factor in the degree when passing from the common valuation to the depth of a scalar return.
+Their measures exceed \(\log 2\).
+I defer further work on this comparison until there is a source of long common-prime intervals or a bound specific to the shrinking inputs.
+
+The remaining arithmetic question is what the values must do on integral records, where recovery of the coefficient ring is automatic.
+I selected a comparison with the cyclic resultants for \(X^j-1\).
+I will test the exceptional fibers separately from a generic reconstruction argument and check whether both signs of the observations help exclude coincidences in the small measure range.
+In parallel I resumed the [construction test over a varying field](Yin_S_G0041.md#principal).

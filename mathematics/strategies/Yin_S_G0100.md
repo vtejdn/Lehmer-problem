@@ -8,14 +8,14 @@ author: Yin
 
 | Task | Scope |
 | --- | --- |
-| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Compare the absolute cost of a prescribed pole with simultaneous orbit values, finite orders and the signed integral of an integral representative. |
+| [Lehmer's problem](../tasks/Yin_T_G0001_v1.md#contract) | Test whether exact arithmetic on the original records supplies more low-cost rational scalars than the ordinary value and leading term counts permit. |
 
 ## Route
 
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare the absolute integral at the original pole with interpolation at the exact order of the unit modulo a large prime power. |
+| priority | Seek a supply of distinct rational scalars at ordinary values on shrinking records, or a mechanism overcoming the cost of common zeros at a prescribed pole. |
 
 <a id="mechanism"></a>
 ## The difference between residues and integral congruences
@@ -92,3 +92,34 @@ Ask for a Laurent polynomial with algebraic integer coefficients taking value \(
 The relevant cost is the mean positive logarithm after dividing by \((X/\alpha-1)(X^L-1)\) over the circle and all embeddings.
 The sequence of powers of the unit modulo the prescribed modulus now determines the relevant period.
 I commissioned a test of the necessary support at different divisors of \(L\), including the possibility of a sparse rational presentation.
+
+<a id="scalars"></a>
+## How many different leading terms can one unit produce?
+
+For the [exact order test](../claims/Yin_C_G1036_v11.md#statement) there is a sharp leading cost on a single arithmetic progression and a gap bound on the support at every intermediate spacing.
+The step to a small numerator of a sparse presentation would need the denominator to survive reduction.
+The [geometric sum](../claims/Yin_C_G1036_v11.md#limits) shows why a general sparse presentation need not have this property.
+
+I compared the expression at two independent images of the same unit, eliminating the common scalar.
+The [fixed point estimate](../claims/Yin_C_G1028_v23.md#field) classifies exactly which fields permit control by the coefficient height at bounded term count.
+It implies [divergence of the cost](../claims/Yin_C_G1028_v23.md#application) for a fixed unit with two independent conjugates as the interpolation modulus tends to infinity.
+This argument permits every return and allows the sparse denominator to vanish after reduction.
+Its constants depend on the input.
+
+For varying units I used [Amoroso and Viada, Theorem 6.1](../audits/literature/AV09/Yin_U001.md#conic-cover) on the ratios in each minimal relation.
+Two different eliminations on a covering hyperplane retain the coefficient cost.
+The [resulting list](../claims/Yin_C_G1028_v24.md#values) has bounded size even when the locations of its entries are uncontrolled.
+The number of sufficiently separated scalar heights is [bounded independently of the unit](../claims/Yin_C_G1028_v24.md#count).
+Thus at each prime, bounded joint height can cover only an [initial interval of length logarithmic in the degree](../claims/Yin_C_G1028_v24.md#cost).
+
+The [count of actual scalars](../claims/Yin_C_G1028_v25.md#statement) now applies even within one height range.
+At fixed term count and bounded heights for the coefficients and multiplier, the number of rational scalars at ordinary values is bounded over all rational powers of the same small unit.
+With common zeros one can already obtain [all quotients of two small positive integers](../claims/Yin_C_G1028_v25.md#example).
+This prevents using the ordinary value count on leading terms without accounting for those zeros.
+The example does not have the requested auxiliary poles.
+
+The completed comparisons leave the supply question open.
+I end further work on counting exceptional heights for its own sake.
+I selected a test of simultaneous signed power returns in the original orders, allowing their integer factors to overlap.
+I also asked a strategy delegate to test whether a single such return forces an impossible concentration of the absolute logarithms of the conjugates.
+These tests concern what an actual sequence of shrinking records would provide.
