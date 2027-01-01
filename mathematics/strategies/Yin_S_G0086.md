@@ -15,7 +15,7 @@ author: Yin
 | Field | Value |
 | --- | --- |
 | disposition | active |
-| priority | Compare the obstruction from quadratic forms with the exact cost of a critical presentation by cubics. |
+| priority | Test whether the inverse branches above nonzero critical values can support the concentration required by the discriminant bound. |
 
 <a id="mechanism"></a>
 ## The output of elimination
@@ -158,3 +158,45 @@ The test is to recover both symmetric forms from the trace dual, keeping track o
 The ideal bound alone does not ensure this parity over the original field.
 I also test whether taking products of conjugates can decrease the charge enough to contradict the stated height inequality.
 A common exponent must account for its height and for the remaining charge at every prime.
+
+<a id="local-denominators"></a>
+## The exact obstruction at two and the index of a generator
+
+On 1 January 2027 UTC I completed [the quadratic denominator calculation](../claims/Yin_C_G1022_v13.md#statement).
+For an integral value \(y\) in its own field \(K\), let \(\mathfrak D\) be the different and \(\mathfrak a\) the annihilator of \(dy\).
+The additive group consisting of zero and the possible denominators generates \(\mathfrak a\cap\tfrac12\mathfrak D\).
+For a prescribed extension the group itself retains a restriction involving squares modulo the extended different.
+For example \(2i\) has a critical presentation over the Gaussian integers with denominator \(i\) but none there with denominator one.
+Passing to finite extensions makes the ideal norm bound attainable.
+I close the quadratic test since even the exact minimum retains the positive limiting obstruction of the earlier estimate.
+
+The [index inequality for arbitrary integral generators](../claims/Yin_C_G1022_v12.md#statement) now keeps the norm of the annihilator at every prime and improves the dyadic loss for the ring of critical values.
+In particular the odd part of the discriminant occurs in full in the norm of the annihilator whenever the generator gives an integral basis by its powers.
+This prevents using the index bound alone as an upper bound on the differential cost.
+For the original construction I am testing the differences between critical points over distinct values together with the behavior of the inverse branches near those same values.
+A comparison needs to include repeated points, several points above one value and clusters with nearby values on a common component.
+
+<a id="products"></a>
+## Can a change of generator lower the cost?
+
+The [simple primes of the trace discriminant](../claims/Yin_C_G0995_v3.md#simple) impose a simultaneous lower bound on the differential cost plus height even when the new point uses radicals of arbitrary products of conjugates and the indicated multipliers.
+A fixed positive margin above the specified threshold already excludes a contradiction by this class of transformations.
+There is no established reason that shrinking records have that margin.
+For the remaining primes, especially when many derivatives are large at once, I compare the actual classes of the logarithmic derivatives of distinct conjugates.
+The aim is to select one simple expression that accounts for both its finite and archimedean costs.
+
+<a id="one-pair"></a>
+## Which transformations still need testing?
+
+With the [small total cost hypothesis](../claims/Yin_C_G0995_v4.md#statement), one unit works for the simultaneous estimates at every prime.
+The resulting comparison loses at most a factor two on the full cost.
+In the inversion case with all occupied blocks full, an ordinary power of sublinear exponent suffices for that comparison.
+The local example tests this calculation without asserting the existence of a record with its local data.
+
+For a [fixed strict margin in the full cost](../claims/Yin_C_G0995_v5.md#statement), resampling two disjoint swaps and combining the same estimates across all places reduces the search to two cases.
+One may keep a radical of a single root with a permitted multiplier, or take a radical of a quotient of two representatives in one block without a multiplier.
+The relative loss in the second case tends to zero.
+The choice is made after summation.
+This leaves the original threshold without a margin open, and gives no reason for either surviving expression to have the required small cost.
+I stop enlarging the support in the product search.
+Further work on these two cases needs an estimate giving actual agreement or disagreement of the logarithmic derivatives on the same representatives at all relevant primes.

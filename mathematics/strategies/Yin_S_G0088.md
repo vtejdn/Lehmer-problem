@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | active |
-| priority | Test whether several separated sums of powers can have a small quotient without a formal identity. |
+| disposition | paused |
+| priority | Reopen with control of the exceptional logarithms in an integral deletion, or an upper bound on the normalized critical sum. |
 
 <a id="mechanism"></a>
 ## Comparing powers with the rest of the order
@@ -73,3 +73,38 @@ The next arithmetic test uses the ring operations on the affordable powers.
 It asks whether rational combinations supported on a bounded number of short, possibly far separated intervals can produce a new element of small height.
 One must check the actual order and account for signed powers which are already present.
 If every such quotient comes from a formal identity, a proposed use of this mechanism must address the remaining restriction on the support.
+
+<a id="short-intervals"></a>
+## Separated parts of a record
+
+On 1 January 2027 UTC the [several interval calculation](../claims/Yin_C_G0904_v344.md#statement) excluded new small quotients from a bounded number of short runs of powers on hypothetical shrinking records.
+The allowed span is any fixed multiple of the record degree.
+For these intervals, height at most a fixed multiple of the total measure forces a signed monomial relation between the two Laurent polynomials themselves.
+There is no coefficient bound.
+The calculation also permits a growing number of intervals under the indicated inequality, and separately a bounded multiple of the inverse square root of the total measure for the number of arbitrary positions.
+
+The [exact approximation error](../claims/Yin_C_G0904_v344.md#clip) for one reciprocal half allows any common multiplier from the trace field.
+The local optimization respects both the inverse pair and the constraints of conjugation.
+Its lower limit in the stated width range is at least \(1/2-1/(2\pi)\).
+Forcing a smaller value on a subsequence would suffice for the gap.
+The calculation provides no such upper estimate.
+I now test the additional cost of deleting the two ends of the polynomial with the same phase relation, and whether a lower height comparison for growing supports reaches a positive constant for more general queries.
+
+<a id="constant-height"></a>
+## Positive height threshold and a remainder of lower degree
+
+The [sumset argument](../claims/Yin_C_G0904_v345.md#statement) compares the height of the quotient with the joint integral of the pair after removing all common factors.
+It supplies a fixed positive height threshold for the indicated growing numbers of terms and for a fixed number of intervals in the new width range.
+The coefficient sizes are unrestricted.
+With the [simple prime margin](../claims/Yin_C_G0904_v345.md#test) it also excludes every nonrational quotient in these ranges from violating the conditional spectral estimate.
+The margin is an additional hypothesis.
+
+The [integral deletion](../claims/Yin_C_G0904_v346.md#deletion) keeps exactly the paired phase of the proposed approximation.
+If its remainder has bounded measure, [almost all the logarithmic loss](../claims/Yin_C_G0904_v346.md#loss) must then occur on a fraction of the embeddings tending to zero.
+The lower bound on the arithmetic mean of the clipped errors still applies.
+Strict minimality gives no upper estimate on the remainder.
+Neither result bounds the number of powers in the original order.
+
+I pause this approach pending a way to control the exceptional logarithms in an actual integral construction with a bounded remainder, or a mechanism producing a positive proportion of improved errors in the same approximation.
+An independent estimate of the normalized sum at the critical smoothing time would also reopen the comparison.
+I give priority to transformations acting on the original trace coefficients in [S89](Yin_S_G0089.md#mechanism) and to the cancellation test on orbit products in [S90](Yin_S_G0090.md#mechanism).
