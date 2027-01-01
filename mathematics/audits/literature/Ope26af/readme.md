@@ -49,7 +49,8 @@ An ideal multiplier controls the archimedean sizes before taking traces.
 Dilation of the sites of an auxiliary tensor separates conjugate prices without changing the array entries.
 The final reduction replaces an integer modulus by a power of two.
 Pages 14 and 18 credit Rodgers, reference 64, for the fixed prime test and the auxiliary tensor idea.
-This records the attribution in Paper I.
+I checked the cited [fixed prime criterion](../Rod26/readme.md#criterion) and [conjugate separation](../Rod26/readme.md#trace) in the original.
+The [inspection of the two implications](Yin_U001.md#ope26af-u001) checks the proof for a given homogeneous extension assuming the dyadic test and records the converse.
 
 <a id="local"></a>
 ## Local laws and the arithmetic system
@@ -74,3 +75,26 @@ The existence argument on p. 15 uses reference 61, Theorem 3.5, from [the earlie
 This dependence matters when assessing a purported new proof of a previous tensor inequality.
 The present comparison identifies the statements and selected arguments only.
 It supplies no verification of the full existence argument or of the later claims about arithmetic sections.
+
+<a id="zeros"></a>
+## Finite Galois labels and the explicit formula
+
+I also inspected [Theorem 8.8(1) on p. 152](../../../literature/pdf/Ope26af--atc-2026-12-30.pdf#page=152) and [the notation in §8.4 on p. 154](../../../literature/pdf/Ope26af--atc-2026-12-30.pdf#page=154).
+The theorem asserts compatible markings for finite Galois extensions, retaining unramified primes, with arithmetic Frobenius at the indicated place.
+The local factor for a primitive Artin function uses a lift of arithmetic Frobenius acting on inertia invariants.
+The mass at an ordinate is the signed order on the critical line.
+The transform uses the inverse of the representation of the label and normalized counting on its finite group.
+
+On 1 January 2027 UTC I also inspected [Lemma 8.10 and Proposition 8.11 on pp. 155–156](../../../literature/pdf/Ope26af--atc-2026-12-30.pdf#page=155) and [Lemma 8.12 with (8.6) on pp. 156–157](../../../literature/pdf/Ope26af--atc-2026-12-30.pdf#page=156).
+The claim about finite Artin orders uses the Dedekind critical line input in reference 60 for the location and the holomorphy input in reference 52 for positivity.
+The argument restricts a virtual character of orders to cyclic subgroups.
+The estimate for the total local zero count retains the degrees of the representations and the field discriminant.
+For bounded variation profiles with strict width margin, (8.5) gives a degree formula with a sum of Hilbert–Schmidt squares against the individual measures.
+
+In (8.6) the time transform uses \(\exp(itx)\), and a test at zero receives the logarithm of the Artin conductor with positive sign.
+For \(x=j\log p>0\) the prime term has coefficient \(-p^{-j/2}\log p\) times the trace of the \(j\)-th power of arithmetic Frobenius on inertia invariants.
+The coefficient at \(-x\) uses the conjugate trace.
+The archimedean term uses both eigenspace dimensions of complex conjugation and retains the full real gamma derivative at zero.
+The authors use the completed functional equation, contour shifts and the partial fractions of the digamma function.
+Linear combinations of these formulas are possible, but nonnegativity for each actual representation gives no corresponding assertion for a difference of representations.
+The inspection records the claimed inputs for conditional tests and supplies no independent proof of the underlying critical line or holomorphy statements.

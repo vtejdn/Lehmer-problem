@@ -5,8 +5,10 @@ The source notes and units own their editions, inspected passages and actual ins
 
 | Work | Source notes and selected units |
 | --- | --- |
+| [GUWZ10](GUWZ10/readme.md#overview) | Unaudited discovery overview and [the notion of a translated observable](GUWZ10/readme.md#motion). |
 | [Ope26ae](Ope26ae/readme.md#overview) | Unaudited discovery overview and [the guide and release comparison](Ope26ae/readme.md#version). |
-| [Ope26af](Ope26af/readme.md#overview) | Unaudited discovery overview and [prescribed prices and height](Ope26af/readme.md#price). |
+| [Rod26](Rod26/readme.md#overview) | Unaudited discovery overview and [the fixed prime criterion](Rod26/readme.md#criterion). |
+| [Ope26af](Ope26af/readme.md#overview) | Unaudited discovery overview and [the proof from dyadic residues to height for a given extension and its converse](Ope26af/Yin_U001.md#ope26af-u001). |
 | [Ope26ag](Ope26ag/readme.md#overview) | Unaudited discovery overview and [sections at independent positions](Ope26ag/readme.md#sections). |
 | [Ope26ah](Ope26ah/readme.md#overview) | Unaudited discovery overview and [specialization of joint diagrams](Ope26ah/readme.md#specialization). |
 | [BS16](BS16/readme.md#overview) | Unaudited discovery overview and [the strong Grunsky inequality for the Faber coefficients](BS16/readme.md#grunsky). |

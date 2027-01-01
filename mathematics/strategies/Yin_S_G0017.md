@@ -81,3 +81,15 @@ A decoder with positive Witt slots must fit the energy budget for \(f=O(1/\mu)\)
 The denominator and cyclotomic comparisons of [S12](Yin_S_G0012.md#calibration-gates) are still required.
 The tested lists give no impossibility theorem for all such identities.
 The separate [Fourier test](Yin_S_G0018.md#next-step) is paused.
+
+<a id="new-price"></a>
+## Prescribed prices and the common decoder
+
+On 1 January 2027 UTC the [new common-target test](../claims/Yin_C_G0928_v27.md#statement) gave an upper bound \(O(w\mu\log(1/\mu))\) for the excess at every tested length under the stated price and transport hypotheses, with \(f=O(1/\mu)\).
+The packet obstruction holds independently of those existence hypotheses.
+Outside a bounded exceptional list the target meets the sum of the difference images in dimension at least \(rb^n/4\) in the indicated units.
+Even exact individual ranks after a replacement do not account for that intersection.
+One needs the rank of the combined image on the same diagram.
+[The marked exterior powers](../claims/Yin_C_G0928_v28.md#statement) have a separate loss from the repeated eigenvalues, with the mixed-place estimate depending on the common discount.
+These tests leave the original simultaneous recovery condition open.
+I keep this route paused pending a different decoder on the required integral lift.

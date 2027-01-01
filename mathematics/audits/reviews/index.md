@@ -1,5 +1,25 @@
 # Reviews Index
 
+- [R3177 v1](Yin_R_G3177_v1.md#finding) Examines the weighted Latin square lower bound and the role of the single-cell upper bound in C931 v5.
+- [R3176 v1](Yin_R_G3176_v1.md#finding) Checks the sparse support requirements and primitive ideal asymptotics in C387 v4.
+- [R3175 v1](Yin_R_G3175_v1.md#finding) Examines the optimized discriminant bound, valuation layers and the Salem comparison of C387 v4.
+- [R3174 v1](Yin_R_G3174_v1.md#finding) Checks the directional sweeps and the Latin square approximation bound in C931 v5.
+- [R3173 v1](Yin_R_G3173_v1.md#finding) Examines arbitrary physical errors at the bad primes and the rational constructions of C931 v6.
+- [R3172 v1](Yin_R_G3172_v1.md#finding) Checks the weighted square, all-place balance and rational sharpness in C931 v6.
+- [R3171 v1](Yin_R_G3171_v1.md#finding) Checks transport for composite moduli, independent boundary labels and the error estimates in C931 v4.
+- [R3170 v1](Yin_R_G3170_v1.md#finding) Examines the two circuits and the full approximation theorem in C931 v4.
+- [R3169 v1](Yin_R_G3169_v1.md#finding) Checks C931 v3 at finite places including primes dividing the order, with the separate graph condition at infinity.
+- [R3168 v1](Yin_R_G3168_v1.md#finding) Examines the transfer of arbitrary entries and the four wire families in C931 v3.
+- [R3167 v1](Yin_R_G3167_v1.md#finding) Checks the marked exterior precision deficit at finite and infinite places in C928 v28.
+- [R3166 v1](Yin_R_G3166_v1.md#finding) Examines the crossing construction, truncated inverse, supporting vectors and sharpness in C931 v2.
+- [R3165 v1](Yin_R_G3165_v1.md#finding) Checks precision on weighted Fourier rectangles with matched labels in C931 v2.
+- [R3164 v1](Yin_R_G3164_v1.md#finding) Examines the fixed-discount formula and the boundary, number field and power-basis applications of C928 v29.
+- [R3163 v1](Yin_R_G3163_v1.md#finding) Checks exact matrix approximation and the diagonal image estimate in C928 v29.
+- [R3162 v1](Yin_R_G3162_v1.md#finding) Examines the local price implication, integral chains and loss of repeated eigenvalues in C928 v28.
+- [R3161 v1](Yin_R_G3161_v1.md#finding) Checks the two spectral signs, cycle counts and large-cofactor threshold of C387 v3.
+- [R3160 v1](Yin_R_G3160_v1.md#finding) Examines the signed explicit formula and common-exponent obstruction in C387 v3.
+- [R3159 v1](Yin_R_G3159_v1.md#finding) Checks the full rank loss, height comparison and choices of parameters in C928 v27.
+- [R3158 v1](Yin_R_G3158_v1.md#finding) Examines the common target, transport assumptions and packet intersection in C928 v27.
 - [R3157 v1](Yin_R_G3157_v1.md#finding) Checks the power degrees, uniform estimates and all 142 choices in the degree ten test of C1021 v6.
 - [R3156 v1](Yin_R_G3156_v1.md#finding) Checks the exact denominator and nonzero trace supports in C1021 v6, including J225.
 - [R3155 v1](Yin_R_G3155_v1.md#finding) Checks the simultaneous area inequality and independently reproduces the negative term in C1022 v2.

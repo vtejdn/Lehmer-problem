@@ -14,8 +14,8 @@ author: Yin
 
 | Field | Value |
 | --- | --- |
-| disposition | paused |
-| priority | Paused together with all live subroutes (S13, S17, S18; S14 and S15 remain superseded) after C928v25--v26 and C931v1 showed persistent placewise height-loss and cyclotomic-unit equivalence barriers across tested placed-tensor probes; unbounded-degree Ope26u Jacobian applications are tracked separately in paused S23 and S8. Reopen only on a concrete single-lift identity or non-split Gaussian placement overcoming those barriers. |
+| disposition | active |
+| priority | Test only the rational placement in S18 for a lower bound beyond the separate determinant formula after the new all-place control comparison. S13 and S17 remain paused. |
 
 2026-12-16 UTC.
 Disposition `active` -> `paused`, including all non-superseded child routes ([S13](Yin_S_G0013.md#route), [S17](Yin_S_G0017.md#route) and [S18](Yin_S_G0018.md#route) are all `paused`; [S14](Yin_S_G0014.md#route) and [S15](Yin_S_G0015.md#route) remain `superseded`).
@@ -105,3 +105,18 @@ Check the following points before undertaking a full external proof audit.
   No general degree loss after every allowed compression has been established.
 
 Any subroute whose discriminating calculation fails Filter 3 after packet or trace compression must record the exact \(d\)-scaling obstruction in fixed ledger evidence and transition immediately to `paused`.
+
+<a id="curve-comparison"></a>
+## Consequences of the arithmetic tensor curve papers
+
+On 1 January 2027 UTC I reconsidered the three surviving tests under the [new series and unchanged earlier sources](../audits/literature/Ope26ae/readme.md#version).
+The [scoped source check](../audits/literature/Ope26af/Yin_U001.md#ope26af-u001) verifies the passage from a dyadic test to a bound on local approximation rates given a compatible homogeneous extension.
+It leaves the existence of the system as a premise.
+[Independent positions](../audits/literature/Ope26ag/readme.md#sections) and [specialization of a finite diagram](../audits/literature/Ope26ah/readme.md#specialization) do not by themselves identify the ranks of an arbitrary pair of arithmetic image spaces or of their sum.
+
+I reopened only the [rational grid test](Yin_S_G0018.md#rational-grid).
+It separates the equal-degree controls after accounting for all places and gives a normalized finite term without a separate dimension loss.
+The [new matrix formula](Yin_S_G0013.md#precision) and the [packet intersection test](Yin_S_G0017.md#new-price) leave their respective mechanisms paused.
+The [spectral and return tests](Yin_S_G0008.md#finite-returns) limit the use of the explicit formula as a substitute for the missing lower bound.
+The immediate comparison is between a joint arithmetic statistic beyond the coefficient norm and a direct estimate of the grid determinant.
+Stop pursuing the local price bounds alone since their exact values for this statistic are now available conditionally.

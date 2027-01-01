@@ -11,3 +11,17 @@ Associated Lean code is outside default source-audit scope and has not been insp
 
 The [geometric argument](Yin_U001.md#ope26i-u001) gives prices for shared labels on points, segments, triangles and rectangles over an algebraic closure of the two-element field.
 The existence argument uses [routing and approximation](Yin_U002.md#ope26i-u002), [exact network compression](Yin_U003.md#ope26i-u003) and [the final contradiction](Yin_U004.md#ope26i-u004) under the assumption that the largest spectral flat has dimension one.
+
+<a id="copying"></a>
+## Copying a label that is already shared
+
+On 1 January 2027 UTC I inspected [Proposition 5.2 on pp. 23–24](../../../literature/pdf/Ope26i.pdf#page=23) for the application to perturbed arrays.
+For a tensor supported on equal marked indices on a finite set of sites, the proposition bounds the price increase for a new copy by the increment in the price of a shared bit times the binary logarithm of the alphabet size.
+Equivalently one can use the cost per unit of natural logarithm with the natural logarithm of the alphabet size.
+In the proof the additional shared label pays for coefficient extraction imposing an integer relation.
+Two specializations with quadratic weights preserve the copied label and leave an independent shared label at the original sites.
+Taking powers removes the constant factor in the size of the new alphabet.
+The nonnegativity in the first specialization uses agreement of the original labels.
+The argument supplies no bound on the Euclidean or maximum norm of the resulting operation on arbitrary unmatched coefficients.
+This inspection isolates the support condition and the mechanism.
+It adds no acceptance of statements on perturbed arrays to the earlier source units.

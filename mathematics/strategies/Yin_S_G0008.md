@@ -46,3 +46,19 @@ Keep `S8` paused unless a new arithmetic estimate produces signed cancellation a
 ## Preserved Historical Milestone Anchors
 
 Earlier cyclic-norm capacity bounds ([C376v2](../claims/Yin_C_G0376_v2.md#statement)), general-unit product transfers ([C391](../claims/Yin_C_G0391_v1.md#statement)), diagonal modular-rounding thresholds, and fixed-rank coefficient quotient gates ([C90](../claims/Yin_C_G0090_v1.md#statement), [C92](../claims/Yin_C_G0092_v1.md#statement)) remain fixed at their linked Claim homes.
+
+<a id="finite-returns"></a>
+## Finite Galois labels and returns at a common exponent
+
+On 1 January 2027 UTC I tested whether [Paper I, §8.4](../audits/literature/Ope26af/readme.md#zeros) and the [specialization results](../audits/literature/Ope26ah/readme.md#specialization) changed the arithmetic input to this route.
+[The signed measure for inversion](../claims/Yin_C_G0387_v3.md#statement) has both signs with infinite mass under its analytic assumptions.
+Cancellation of the absolute field discriminant still leaves an absolute variation cost linear in growing Salem degree.
+No conclusion on existence of a small prime follows from a small proportion of the group.
+
+The separate [discriminant estimate](../claims/Yin_C_G0387_v4.md#statement) bounds the support that could provide the missing returns even when no cofactor bound is imposed.
+It counts original roots at coincident reductions.
+The [primitive ideal asymptotic](../claims/Yin_C_G0387_v4.md#means) on the Salem comparison family retains valuations.
+Even the full norm mean on that family has leading coefficient \((\log\theta)/3<1/2\) at the specified scale.
+The family has positive limiting measure and supplies no shrinking strict records.
+The proposed use of specialization still lacks a lower bound for actual distinct primes with the required returns.
+I keep the cyclic-norm strategy paused and compare [the rational grid test](Yin_S_G0018.md#rational-grid) separately.

@@ -70,3 +70,14 @@ For a new target, give the shared factors and compute the total entry count, the
 For a different upper bound or a finite construction, exhibit the inequality that avoids the [asymptotic obstruction](../ledger/Yin_L_G0465_v1.md#powers).
 Reopen on such evidence and test the [calibration conditions](Yin_S_G0012.md#calibration-gates) before an external proof audit; note also that while Theorem 3.27 of [Ope26y-U001](../audits/literature/Ope26y/Yin_U001.md#euclidean-product-formula) extends placed-tensor comparison from \(\mathbb R^2\) to \(\mathbb R^m\) with simplex Gaussian width \(w(S)\asymp\sqrt{\log m}\) at unit wire length ([L467v1](../ledger/Yin_L_G0467_v1.md#tensor-gluing-reassessment)), over \(\overline{\mathbb Q}\) a standalone separable commutative algebra multiplication \(3\)-tensor still splits into \(I_d\) with equal subrank, geometric rank and tensor rank ([KMZ23-U001](../audits/literature/KMZ23/Yin_U001.md#kmz23-u001)).
 Sibling branches [S17](Yin_S_G0017.md#pause-decision) and [S18](Yin_S_G0018.md#next-step) are likewise `paused` under [parent S12](Yin_S_G0012.md#tensor-witt-rigidity) (with standalone [S14](Yin_S_G0014.md#route) and [S15](Yin_S_G0015.md#route) `superseded`).
+
+<a id="precision"></a>
+## Local precision and the multiplication tensor
+
+On 1 January 2027 UTC the [exact matrix rates](../claims/Yin_C_G0928_v29.md#statement) determined the limiting discount comparison from the nonzero singular values and elementary divisors.
+This part uses ordinary rank and needs no geometric existence input.
+For an injective image of a shared diagonal the conditional higher-order estimate retains the top exterior height of each map.
+For [multiplication in a power basis](../claims/Yin_C_G0928_v29.md#algebra) this bounds the prime contribution by the normalized log of the discriminant part at that prime.
+The [degree ten calculation](../claims/Yin_C_G0928_v29.md#ten) gives squared coefficient norm \(330\) for the tensor and zero dyadic rate.
+The resulting upper bounds give no required lower bound on a finite-place income.
+I keep this route paused under the current [parent allocation](Yin_S_G0012.md#curve-comparison).
